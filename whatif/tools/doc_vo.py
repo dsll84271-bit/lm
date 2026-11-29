@@ -93,7 +93,7 @@ while i < len(quiet):
         j = i
         while j < len(quiet) and quiet[j]:
             j += 1
-        if (j - i) * 0.01 >= 0.1:
+        if (j - i) * 0.01 >= 0.18:  # shorter dips are quiet consonants inside words, not pauses
             sil.append([i * 0.01, j * 0.01])
         i = j
     else:
@@ -141,16 +141,17 @@ remap = []  # (old_start, old_end, new_start)
 gap_at = {}  # silence index -> (new gap start, new gap end)
 sil_idx = [k for k, (a, b) in enumerate(sil) if a > 0.05]
 for n_piece, ((a, b), g) in enumerate(zip(pieces, gaps)):
-    a0, b0 = max(0, a - 0.03), b + 0.03
+    a0, b0 = max(0, a - 0.03), b + 0.06  # keep the natural decay of the last word
     seg = audio[int(a0 * sr): int(b0 * sr)].copy()
-    if len(seg) > 2 * fade:
+    tailf = int(0.04 * sr)
+    if len(seg) > fade + tailf:
         seg[:fade] *= np.linspace(0, 1, fade)
-        seg[-fade:] *= np.linspace(1, 0, fade)
+        seg[-tailf:] *= np.linspace(1, 0, tailf)
     remap.append((a0, b0, newt))
     outbuf.append(seg)
     newt += len(seg) / sr
     if n_piece < len(sil_idx):
-        gap_at[sil_idx[n_piece]] = (newt - 0.03, newt + g + 0.03)
+        gap_at[sil_idx[n_piece]] = (newt - 0.06, newt + g + 0.03)
     outbuf.append(np.zeros(int(g * sr)))
     newt += g
 outbuf.append(np.zeros(int(cfg.get("tail", 1.0) * sr)))
