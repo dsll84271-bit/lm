@@ -4,9 +4,12 @@ Channel: **Fiction Files** (@FictionFilesHQ)
 
 ## Title
 
-**Would Dexter's Forensics Survive a Real Courtroom?**
+**Dexter in a Real Courtroom: His Science Gets In. He Doesn't.**
+
+Verdict titles beat question titles in this niche (see reports/Next banger case file.md).
 
 Backup titles (for "Test & compare"):
+- Would Dexter's Forensics Survive a Real Courtroom?
 - How Long Would Dexter Really Last? (A Real Courtroom Test)
 - Dexter on Trial: What Real Courts Would Do to Him
 
