@@ -1,0 +1,16 @@
+{
+ "ph_farm": 1.625,
+ "ph_ballfield": 3.208,
+ "ph_valley": 2.417,
+ "ph_formation": 2.208,
+ "ph_aerial": 3.208,
+ "ph_blast": 1.208,
+ "ph_guns": 1.0,
+ "ph_airfield": 1.0,
+ "ph_hospital": 1.292,
+ "ph_miller": 0.833,
+ "ph_yamamoto": 0.708,
+ "ph_flag": 1.417,
+ "ph_raf": 1.0,
+ "ph_b25": 0.833
+}
