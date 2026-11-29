@@ -316,7 +316,7 @@ export const S11: React.FC<ShotProps> = ({d, cue}) => (
 // 12 · a dance at the Wheeler officers' club, then poker into the morning
 export const S12: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
-		<Piece id="s12k" x={1080} y={170} rot={3} at={cue('dance')}>
+		<Piece id="s12k" x={1080} y={170} rot={3} at={4}>
 			<div style={{width: 620, background: '#F4EFDD', boxShadow: '8px 12px 22px rgba(20,22,28,.3)', border: `3px double ${NAVY}`, padding: '34px 40px', textAlign: 'center', fontFamily: 'Elite', color: V.ink}}>
 				<div style={{fontSize: 22, letterSpacing: 6, color: NAVY}}>OFFICERS' CLUB</div>
 				<div style={{fontFamily: 'Caslon', fontStyle: 'italic', fontSize: 64, margin: '16px 0'}}>Saturday Dance</div>
@@ -409,8 +409,8 @@ export const S17: React.FC<ShotProps> = ({d, cue}) => {
 	return (
 		<Board d={d}>
 			<Tag id="s17t" text="Rafe's war, in the film" x={110} y={100} rot={-2} at={0} size={32} />
-			{rows.map(([t, at], i) => (
-				<Piece key={t} id={`s17r${i}`} x={120} y={200 + i * 170} rot={i % 2 ? 1.5 : -1.5} at={at}>
+			{rows.map(([t], i) => (
+				<Piece key={t} id={`s17r${i}`} x={120} y={200 + i * 170} rot={i % 2 ? 1.5 : -1.5} at={4 + i * 8}>
 					<div style={{width: 640, background: '#FBF8EF', boxShadow: '6px 9px 16px rgba(20,22,28,.3)', borderLeft: `14px solid ${NAVY}`, padding: '18px 26px', display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
 						<span style={{fontFamily: 'Bebas', fontSize: 64, color: V.ink}}>{t}</span>
 						<span style={{fontFamily: 'Marker', fontSize: 70, color: NAVY}}>✓</span>
@@ -422,7 +422,9 @@ export const S17: React.FC<ShotProps> = ({d, cue}) => {
 			<div style={{position: 'absolute', left: 970, top: 370, fontFamily: 'Elite', fontSize: 30, letterSpacing: 3, color: V.ink, opacity: frame >= cue('hundred') ? 1 : 0}}>AMERICANS IN THE EAGLE SQUADRONS</div>
 			<MarkerNote id="s17h" text="Battle of Britain: only a handful" x={970} y={470} at={cue('handful')} size={46} rot={-2} />
 			<Stamp text="NO KNOWN PILOT DID ALL THREE" x={1350} y={800} at={cue('three')} size={56} rot={-6} color={HOUSE_RED} />
-			<Sfx n="slap0" at={cue('eagle')} />
+			<Sfx n="slap0" at={4} />
+			<Sfx n="slap1" at={12} />
+			<Sfx n="slap2" at={20} />
 			<Sfx n="scribble" at={cue('neither') + 4} />
 			<Sfx n="slap1" at={cue('hundred')} />
 			<Sfx n="marker_s" at={cue('handful')} />

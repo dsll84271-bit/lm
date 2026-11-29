@@ -118,11 +118,11 @@ export const S39: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<Board dark d={d}>
-			<Print src={I('liscome')} x={110} y={160} w={900} h={560} at={cue('liscome')} id="s39p" rot={-1.5} cap="USS Liscome Bay (CVE-56) · U.S. Navy" />
+			<Print src={I('liscome')} x={110} y={160} w={900} h={560} at={4} id="s39p" rot={-1.5} cap="USS Liscome Bay (CVE-56) · U.S. Navy" />
 			<CountUp id="s39n" to={600} at={cue('six')} dur={20} x={1120} y={170} size={180} color="#F3EEE3" comma={false} suffix="+" />
 			<div style={{position: 'absolute', left: 1130, top: 370, fontFamily: 'Elite', fontSize: 32, letterSpacing: 4, color: '#E9E4D8', opacity: frame >= cue('six') ? 1 : 0}}>MEN LOST WITH THE SHIP</div>
 			<Typed text="He was twenty four years old." at={cue('twenty')} x={1120} y={520} size={64} color="#F2D59A" w={700} />
-			<Sfx n="slap0" at={cue('liscome')} />
+			<Sfx n="slap0" at={4} />
 			<Sfx n="slap1" at={cue('six')} />
 		</Board>
 	);
@@ -131,16 +131,16 @@ export const S39: React.FC<ShotProps> = ({d, cue}) => {
 // 40 · 2020: the Navy names a future carrier USS Doris Miller, the first named for an African American
 export const S40: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
-		<Tag id="s40t" text="January 2020 · U.S. Navy" x={110} y={110} rot={-2} at={cue('navy')} size={34} />
-		<Piece id="s40h" x={140} y={260} rot={-1} at={cue('carry')}>
+		<Tag id="s40t" text="January 2020 · U.S. Navy" x={110} y={110} rot={-2} at={4} size={34} />
+		<Piece id="s40h" x={140} y={260} rot={-1} at={8}>
 			<div style={{width: 1640, height: 200, background: '#5b6672', clipPath: 'polygon(0 30%, 6% 0, 94% 0, 100% 50%, 94% 100%, 6% 100%, 0 70%)', boxShadow: '8px 12px 22px rgba(20,22,28,.3)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
 				<span style={{fontFamily: 'Bebas', fontSize: 130, color: '#F3EEE3', letterSpacing: 14}}>USS DORIS MILLER</span>
 			</div>
 		</Piece>
 		<MarkerNote id="s40m" text="the first aircraft carrier named for an African American" x={160} y={580} at={cue('first')} size={56} rot={-2} color={NAVY} />
 		<Credit text="Future Gerald R. Ford-class carrier CVN-81" x={160} y={720} id="s40cr" at={cue('first') + 10} />
-		<Sfx n="slap0" at={cue('navy')} />
-		<S n="whoosh" at={cue('carry')} v={0.4} />
+		<Sfx n="slap0" at={4} />
+		<S n="whoosh" at={8} v={0.4} />
 		<Sfx n="marker_l" at={cue('first')} />
 	</Board>
 );
@@ -159,8 +159,8 @@ export const S42: React.FC<ShotProps> = ({d, cue}) => {
 	];
 	return (
 		<Board d={d}>
-			<Print src={I('b25')} x={110} y={150} w={860} h={560} at={cue('april')} id="s42p" rot={-1.5} cap="B-25 bombers on the assembly line, 1942 · OWI (LoC)" fallback={<BomberArt />} />
-			<Tag id="s42t" text="18 April 1942" x={1080} y={130} rot={2} at={cue('april')} size={36} />
+			<Print src={I('b25')} x={110} y={150} w={860} h={560} at={4} id="s42p" rot={-1.5} cap="B-25 bombers on the assembly line, 1942 · OWI (LoC)" fallback={<BomberArt />} />
+			<Tag id="s42t" text="18 April 1942" x={1080} y={130} rot={2} at={10} size={36} />
 			<CountUp id="s42n" to={16} at={cue('sixteen')} dur={12} x={1080} y={210} size={150} comma={false} />
 			<div style={{position: 'absolute', left: 1260, top: 270, fontFamily: 'Elite', fontSize: 30, letterSpacing: 3, color: V.ink, opacity: useCurrentFrame() >= cue('sixteen') ? 1 : 0}}>B-25 BOMBERS · USS HORNET</div>
 			{cities.map(([c, w], i) => (
@@ -168,7 +168,7 @@ export const S42: React.FC<ShotProps> = ({d, cue}) => {
 					<div style={{background: '#FBF8EF', borderLeft: `10px solid ${FIRE}`, padding: '8px 22px', fontFamily: 'Bebas', fontSize: 58, color: V.ink, boxShadow: '5px 8px 14px rgba(20,22,28,.28)'}}>{c}</div>
 				</Piece>
 			))}
-			<Sfx n="slap0" at={cue('april')} />
+			<Sfx n="slap0" at={4} />
 			<Sfx n="slap1" at={cue('sixteen')} />
 			{cities.map(([, w], i) => (
 				<Sfx key={w} n={i % 2 ? 'slap2' : 'slap0'} at={cue(w)} />

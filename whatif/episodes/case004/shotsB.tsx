@@ -71,7 +71,7 @@ export const S19: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<Board d={d}>
-			<div style={{position: 'absolute', left: 120, top: 180, fontFamily: 'Caslon', fontSize: 96, lineHeight: 1.1, color: V.ink, opacity: lerp(frame, cue('anyone') - 4, cue('anyone') + 4, 0, 1)}}>
+			<div style={{position: 'absolute', left: 120, top: 180, fontFamily: 'Caslon', fontSize: 96, lineHeight: 1.1, color: V.ink, opacity: lerp(frame, 2, 10, 0, 1)}}>
 				Did anyone see
 				<br />
 				it coming?
@@ -277,7 +277,7 @@ export const S30: React.FC<ShotProps> = ({d, cue}) => (
 export const S31: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<Tag id="s31t" text="2 · The President" x={110} y={100} rot={-2} at={0} size={34} />
-		<Print src={I('fdr')} x={110} y={200} w={720} h={520} at={cue('roosevelt')} id="s31p" rot={-2} cap="Roosevelt signs the declaration of war · 8 Dec 1941" />
+		<Print src={I('fdr')} x={110} y={200} w={720} h={520} at={4} id="s31p" rot={-2} cap="Roosevelt signs the declaration of war · 8 Dec 1941" />
 		<Piece id="s31q" x={960} y={230} rot={2} at={cue('wheelchair')}>
 			<div style={{width: 800, background: '#FBF8EF', padding: '30px 40px', boxShadow: '6px 9px 16px rgba(29,28,32,.32)', borderLeft: `14px solid ${FIRE}`}}>
 				<div style={{fontFamily: 'Elite', fontSize: 22, letterSpacing: 3, color: '#5d5a55'}}>IN THE FILM</div>
@@ -286,7 +286,7 @@ export const S31: React.FC<ShotProps> = ({d, cue}) => (
 		</Piece>
 		<Stamp text="NEVER HAPPENED" x={1360} y={640} at={cue('never')} size={90} rot={-7} color={HOUSE_RED} />
 		<Tag id="s31h" text="Historian Nicholas Evan Sarantakes" x={1000} y={820} rot={-1} at={cue('historian')} size={28} />
-		<Sfx n="slap0" at={cue('roosevelt')} />
+		<Sfx n="slap0" at={4} />
 		<Sfx n="slap1" at={cue('wheelchair')} />
 		<S n="stamp" at={cue('never')} v={0.6} />
 		<Sfx n="slap2" at={cue('historian')} />
