@@ -118,7 +118,7 @@ export const S20: React.FC<ShotProps> = ({d, cue}) => (
 export const S21: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<WallClock x={110} y={120} size={340} time="7:02" prev="6:37" at={cue('seven')} id="s21c" label="07:02" />
-		<Print src={I('opana')} x={540} y={120} w={620} h={420} at={cue('radar')} id="s21p" rot={-2} cap="Opana radar site · U.S. Army" />
+		<Print src={I('opana')} x={540} y={120} w={620} h={420} at={cue('radar')} id="s21p" rot={-2} cap="The Opana radar plot · 7 Dec 1941 · NARA" />
 		<Scope x={1240} y={140} size={520} at={cue('radar') + 6} blipAt={cue('large')} />
 		<Tag id="s21t" text="Pvt. Joseph Lockard · Pvt. George Elliott" x={560} y={640} rot={-1} at={cue('joseph')} size={28} />
 		<MarkerNote id="s21m" text="a very large group, from the north" x={560} y={740} at={cue('large')} size={52} rot={-2} color={NAVY} />
