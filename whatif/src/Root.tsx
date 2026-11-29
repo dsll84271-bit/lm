@@ -27,6 +27,7 @@ import {CASE003_FRAMES, Case003} from '../episodes/case003/Episode';
 import {SERIES_DEMO_FRAMES, SeriesDemo} from '../episodes/case003/demo';
 import {HARBOUR_TEST_FRAMES, HarbourTest} from '../episodes/case004/test3d';
 import {CASE004_FRAMES, Case004} from '../episodes/case004/Episode';
+import {Thumb004} from '../episodes/case004/thumb';
 import '../docs-kit/kit';
 import {CaseClosed, CaseIntro, INTRO_FRAMES, OUTRO_FRAMES} from '../docs-kit/case';
 import {TvDemo, VOX_DEMO_FRAMES, VoxDemo} from '../docs-kit/voxdemo';
@@ -48,6 +49,8 @@ export const Root: React.FC = () => (
 		<Composition id="TvDemo" component={TvDemo} width={1920} height={1080} fps={30} durationInFrames={80} />
 		<Composition id="VoxDemo" component={VoxDemo} width={1920} height={1080} fps={30} durationInFrames={VOX_DEMO_FRAMES} />
 		<Composition id="SeriesDemo" component={SeriesDemo} width={1920} height={1080} fps={30} durationInFrames={SERIES_DEMO_FRAMES} />
+		<Composition id="Thumb004" component={Thumb004} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'a'}} />
+		<Composition id="Thumb004b" component={Thumb004} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
 		<Composition id="Case004" component={Case004} width={1920} height={1080} fps={30} durationInFrames={CASE004_FRAMES} />
 		<Composition id="HarbourTest" component={HarbourTest} width={1920} height={1080} fps={30} durationInFrames={HARBOUR_TEST_FRAMES} />
 		<Composition id="Case003" component={Case003} width={1920} height={1080} fps={30} durationInFrames={CASE003_FRAMES} />
