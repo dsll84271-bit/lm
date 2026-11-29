@@ -295,14 +295,13 @@ export const S11: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<NameCard name="RAFE" sub="fictional" x={110} y={150} at={0} id="s11a" rot={-3} cross={cue('fictional')} />
 		<NameCard name="DANNY" sub="fictional" x={110} y={430} at={3} id="s11b" rot={2} cross={cue('fictional') + 6} />
-		<Print src={I('welch')} x={620} y={150} w={520} h={560} at={cue('george')} id="s11p" rot={-2} cap="2nd Lt. George Welch · USAAF" pos="50% 25%" />
-		<Print src={I('taylor')} x={1220} y={190} w={520} h={560} at={cue('kenneth')} id="s11q" rot={2.5} cap="2nd Lt. Kenneth Taylor · USAAF" pos="50% 25%" />
-		<Tag id="s11t" text="47th Pursuit Squadron" x={760} y={900} rot={-1} at={cue('pursuit')} size={30} />
+		<Print src={I('taylorwelch')} x={640} y={170} w={1100} h={620} at={cue('george')} id="s11p" rot={-1.5} cap="2nd Lts. Kenneth Taylor and George Welch · U.S. Army Air Forces" />
+		
+		<Tag id="s11t" text="47th Pursuit Squadron" x={760} y={930} rot={-1} at={cue('pursuit')} size={30} />
 		<MarkerNote id="s11m" text="two real men" x={140} y={760} at={cue('real')} size={60} rot={-3} color={NAVY} />
 		<Sfx n="scribble" at={cue('fictional')} />
 		<Sfx n="slap0" at={cue('george')} />
-		<Sfx n="slap1" at={cue('kenneth')} />
-		<Sfx n="marker_l" at={cue('real')} />
+				<Sfx n="marker_l" at={cue('real')} />
 	</Board>
 );
 
@@ -324,7 +323,7 @@ export const S12: React.FC<ShotProps> = ({d, cue}) => (
 export const S13: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<OahuMap x={90} y={150} at={0} id="s13m" />
-		<Print src={I('p40')} x={1100} y={160} w={680} h={420} at={cue('forty')} id="s13p" rot={2} cap="P-40 fighters, Hawaii · U.S. Army Air Forces" />
+		<Print src={I('p40s')} x={1100} y={160} w={680} h={420} at={cue('forty')} id="s13p" rot={2} cap="P-40s at Wheeler Field after the attack · USAAF" />
 		<MarkerNote id="s13n" text="nobody had ordered him to." x={1080} y={720} at={cue('nobody')} size={56} rot={-3} color={HOUSE_RED} />
 		<Sfx n="slap0" at={0} />
 		<Sfx n="slap1" at={cue('forty')} />

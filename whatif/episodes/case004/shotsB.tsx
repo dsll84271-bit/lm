@@ -318,8 +318,8 @@ export const S33: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<AbsoluteFill>
-			<Plate src={I('honolulu')} d={d} from={1.04} to={1.14} dark={0.25} />
-			<Caption text="Honolulu, 7 December 1941 · U.S. Navy" x={90} y={960} at={8} id="s33c" size={22} />
+			<Plate src={I('aerial')} d={d} from={1.04} to={1.14} dark={0.35} />
+			<Caption text="Pearl Harbor and Ford Island, November 1941 · U.S. Navy" x={90} y={960} at={8} id="s33c" size={22} />
 			<Tag id="s33t" text="Rarely told" x={110} y={110} rot={-2} at={0} size={34} />
 			<CountUp id="s33n" to={49} at={cue('forty')} dur={18} x={110} y={200} size={220} color="#F3EEE3" comma={false} />
 			<div style={{position: 'absolute', left: 120, top: 440, fontFamily: 'Elite', fontSize: 34, letterSpacing: 4, color: '#F3EEE3', textShadow: '0 2px 10px rgba(0,0,0,.7)', opacity: frame >= cue('forty') ? 1 : 0}}>CIVILIANS KILLED ON OAHU · NPS COUNT</div>
