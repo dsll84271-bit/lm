@@ -735,6 +735,91 @@
      960
     ]
    ]
+  },
+  {
+   "id": "case004-tuxedo",
+   "ep": "case004",
+   "start": 105.73,
+   "end": 158.4,
+   "hook": [
+    "THE REAL PEARL HARBOR PILOTS",
+    "FOUGHT IN TUXEDO TROUSERS"
+   ],
+   "crop": [
+    [
+     105.73,
+     1920,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "case004-radar",
+   "ep": "case004",
+   "start": 198.99,
+   "end": 249.84,
+   "hook": [
+    "PEARL HARBOR WAS ON RADAR.",
+    "\u201cDON'T WORRY ABOUT IT.\u201d"
+   ],
+   "crop": [
+    [
+     198.99,
+     1920,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "case004-scenes",
+   "ep": "case004",
+   "start": 309.84,
+   "end": 358.57,
+   "hook": [
+    "2 PEARL HARBOR MOVIE SCENES",
+    "THAT NEVER HAPPENED"
+   ],
+   "crop": [
+    [
+     309.84,
+     1920,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "case004-miller",
+   "ep": "case004",
+   "start": 381.92,
+   "end": 436.05,
+   "hook": [
+    "THE REAL HERO OF PEARL HARBOR",
+    "WAS A MESS ATTENDANT"
+   ],
+   "crop": [
+    [
+     381.92,
+     1920,
+     960
+    ]
+   ]
+  },
+  {
+   "id": "case004-arizona",
+   "ep": "case004",
+   "start": 250.14,
+   "end": 287.36,
+   "hook": [
+    "1,177 MEN",
+    "ON ONE SHIP"
+   ],
+   "crop": [
+    [
+     250.14,
+     1920,
+     960
+    ]
+   ]
   }
  ]
 }

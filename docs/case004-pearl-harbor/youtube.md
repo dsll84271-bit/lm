@@ -34,10 +34,12 @@ Alt for "Test & compare": `thumbnail_b.jpg`, "1941 vs 2001" split: a film-reel f
 
 | File | Title |
 |---|---|
-| case004-tuxedo.mp4 | The Real Pearl Harbor Pilots Went to War in Tuxedo Trousers #PearlHarbor #History #Shorts |
-| case004-radar.mp4 | Pearl Harbor Was Spotted on Radar. "Don't Worry About It." #PearlHarbor #History #Shorts |
-| case004-giant.mp4 | Yamamoto Never Said the "Sleeping Giant" Line #PearlHarbor #History #Shorts |
-| case004-miller.mp4 | The Real Hero of Pearl Harbor Was a Cook #DorieMiller #History #Shorts |
+| case004-tuxedo.mp4 | The Real Pearl Harbor Pilots Fought in Tuxedo Trousers #PearlHarbor #History #Shorts |
+| case004-radar.mp4 | Pearl Harbor Was on Radar. "Don't Worry About It." #PearlHarbor #History #Shorts |
+| case004-scenes.mp4 | 2 Pearl Harbor Movie Scenes That Never Happened #PearlHarbor #History #Shorts |
+| case004-miller.mp4 | The Real Hero of Pearl Harbor Was a Mess Attendant #DorieMiller #History #Shorts |
 | case004-arizona.mp4 | 1,177 Men on One Ship #PearlHarbor #USSArizona #Shorts |
+
+Order: post one a day, starting 4 Dec, each with "Related video" set to the full case file. Post case004-arizona on 7 Dec (the anniversary).
 
 Shorts description: Full case file on the channel: Pearl Harbor (2001), what the movie got wrong 🔎 #PearlHarbor #History #FictionFiles
