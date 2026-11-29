@@ -11,6 +11,7 @@ import type {CaseTheme} from '../../docs-kit/series';
 import {HOUSE_RED} from '../../docs-kit/series';
 import {TV} from '../../docs-kit/tv';
 import LEN from '../../public/case004/film/durations.json';
+import HAVE from '../../public/case004/img/manifest.json';
 import {PaperFinish, Piece, useBoil, useTwos, V} from '../../docs-kit/vox';
 
 export {Sfx, sec} from '../case001/parts';
@@ -24,6 +25,8 @@ export const SIGNAL_Y = '#E6B530';
 export const T: CaseTheme = {no: 4, title: 'PEARL HARBOR', accent: NAVY, accent2: FIRE, dir: 'case004', paper: '#E9E4D6', stamp: HOUSE_RED};
 
 export const I = (n: string) => `case004/img/${n}.jpg`;
+/** Is this archive photo downloaded yet? (public/case004/img/manifest.json) */
+export const has = (src: string) => (HAVE as string[]).includes(src.split('/').pop()!);
 export const F = (n: string) => `case004/film/${n}.mp4`;
 
 /** The paper board every collage scene sits on, with a slow camera that never stops. */
@@ -53,7 +56,7 @@ export const Credit: React.FC<{text: string; x: number; y: number; at?: number; 
 );
 
 /** An archive print: white border, typed caption strip, slaps onto the board and keeps a tiny float. */
-export const Print: React.FC<{src: string; x: number; y: number; w: number; h: number; at: number; id: string; rot?: number; cap?: string; pos?: string; end?: number}> = ({src, x, y, w, h, at, id, rot = 0, cap, pos = '50% 50%', end}) => {
+export const Print: React.FC<{src: string; x: number; y: number; w: number; h: number; at: number; id: string; rot?: number; cap?: string; pos?: string; end?: number; fallback?: React.ReactNode}> = ({src, x, y, w, h, at, id, rot = 0, cap, pos = '50% 50%', end, fallback}) => {
 	const frame = useCurrentFrame();
 	const fl = Math.sin((frame + x) / 40) * 0.5;
 	const zoom = interpolate(frame, [at, at + 240], [1.0, 1.08], clamp);
@@ -61,7 +64,11 @@ export const Print: React.FC<{src: string; x: number; y: number; w: number; h: n
 		<Piece id={id} x={x} y={y} rot={rot + fl} at={at} end={end}>
 			<div style={{width: w, background: '#F7F4EC', padding: 12, paddingBottom: cap ? 46 : 12, boxShadow: '8px 12px 22px rgba(20,22,28,.38)'}}>
 				<div style={{width: w - 24, height: h, overflow: 'hidden', background: '#222'}}>
-					<Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: 'grayscale(1) contrast(1.12) brightness(1.02)', transform: `scale(${zoom})`}} />
+					{has(src) ? (
+						<Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, filter: 'grayscale(1) contrast(1.12) brightness(1.02)', transform: `scale(${zoom})`}} />
+					) : (
+						<div style={{width: '100%', height: '100%', background: '#d9d3c2', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{fallback}</div>
+					)}
 				</div>
 				{cap && <div style={{fontFamily: 'Elite', fontSize: 19, letterSpacing: 2, color: '#3d3a35', marginTop: 10, whiteSpace: 'nowrap', overflow: 'hidden'}}>{cap.toUpperCase()}</div>}
 			</div>
@@ -70,7 +77,7 @@ export const Print: React.FC<{src: string; x: number; y: number; w: number; h: n
 };
 
 /** An archive photo, full frame, with a slow push and a cold steel grade. */
-export const Plate: React.FC<{src: string; d: number; from?: number; to?: number; pos?: string; dark?: number; ox?: [number, number]; oy?: [number, number]}> = ({src, d, from = 1.04, to = 1.16, pos = '50% 50%', dark = 0.1, ox = [0, 0], oy = [0, 0]}) => {
+export const Plate: React.FC<{src: string; d: number; from?: number; to?: number; pos?: string; dark?: number; ox?: [number, number]; oy?: [number, number]; color?: boolean}> = ({src, d, from = 1.04, to = 1.16, pos = '50% 50%', dark = 0.1, ox = [0, 0], oy = [0, 0], color}) => {
 	const frame = useCurrentFrame();
 	const e = interpolate(frame, [0, d], [0, 1], {...clamp, easing: Easing.inOut(Easing.sin)});
 	return (
@@ -82,11 +89,11 @@ export const Plate: React.FC<{src: string; d: number; from?: number; to?: number
 					height: '100%',
 					objectFit: 'cover',
 					objectPosition: pos,
-					filter: 'grayscale(1) contrast(1.14) brightness(.96)',
+					filter: color ? 'saturate(.85) contrast(1.06)' : 'grayscale(1) contrast(1.14) brightness(.96)',
 					transform: `scale(${from + (to - from) * e}) translate(${ox[0] + (ox[1] - ox[0]) * e}px, ${oy[0] + (oy[1] - oy[0]) * e}px)`,
 				}}
 			/>
-			<AbsoluteFill style={{background: NAVY, mixBlendMode: 'soft-light', opacity: 0.4}} />
+			{!color && <AbsoluteFill style={{background: NAVY, mixBlendMode: 'soft-light', opacity: 0.4}} />}
 			<AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 50%, rgba(0,0,0,${dark}) 45%, rgba(0,0,0,${0.55 + dark}) 100%)`}} />
 		</AbsoluteFill>
 	);
@@ -289,9 +296,9 @@ export const RowDiagram: React.FC<{x: number; y: number; at: number; hitAt?: num
 								<path d="M6 35 L40 8 L222 8 Q246 35 222 62 L40 62 Z" fill={colr} />
 								<rect x={92} y={22} width={60} height={26} fill="rgba(0,0,0,.22)" />
 							</svg>
-							<div style={{fontFamily: 'Elite', fontSize: 18, letterSpacing: 2, color: V.ink, marginTop: 2, textDecoration: ret && s.lost ? 'line-through' : 'none'}}>
-								{s.name}
-								{ret && <span style={{color: s.lost ? HOUSE_RED : NAVY}}>{s.lost ? '  · LOST' : '  · BACK TO WAR'}</span>}
+							<div style={{fontFamily: 'Bebas', fontSize: 30, letterSpacing: 2, color: V.ink, marginTop: 2, lineHeight: 1}}>
+								<span style={{textDecoration: ret && s.lost ? 'line-through' : 'none'}}>{s.name}</span>
+								{ret && <div style={{fontFamily: 'Elite', fontSize: 18, letterSpacing: 2, color: s.lost ? HOUSE_RED : NAVY}}>{s.lost ? 'LOST' : 'BACK TO WAR'}</div>}
 							</div>
 							{!inner && null}
 						</div>
@@ -303,3 +310,34 @@ export const RowDiagram: React.FC<{x: number; y: number; at: number; hitAt?: num
 };
 
 export const fadeIn = (f: number, a: number, len = 8) => lerp(f, a, a + len, 0, 1);
+
+/** Fallback drawing of a four-stack destroyer (the USS Ward's class), used until the photo arrives. */
+export const DestroyerArt: React.FC = () => (
+	<svg width="90%" viewBox="0 0 600 160">
+		<path d="M10 110 L60 120 L540 120 L590 100 L560 96 L40 96 Z" fill="#4a5560" />
+		<rect x={150} y={70} width={260} height={28} fill="#4a5560" />
+		{[190, 240, 290, 340].map((x) => (
+			<rect key={x} x={x} y={36} width={20} height={40} fill="#3a444e" />
+		))}
+		<rect x={120} y={50} width={6} height={50} fill="#3a444e" />
+		<rect x={440} y={58} width={5} height={40} fill="#3a444e" />
+		<path d="M0 124 Q150 136 300 124 T600 124 L600 160 L0 160 Z" fill="#9fb2bf" />
+		<text x={300} y={150} textAnchor="middle" fontFamily="Elite" fontSize={16} fill="#2a3138">DD-139 · WICKES CLASS · DIAGRAM</text>
+	</svg>
+);
+
+/** Fallback drawing of a B-25 bomber taking off, used until the photo arrives. */
+export const BomberArt: React.FC = () => (
+	<svg width="90%" viewBox="0 0 600 260">
+		<g transform="rotate(-8 300 130)" fill="#4a5560">
+			<rect x={140} y={118} width={320} height={26} rx={12} />
+			<path d="M60 128 L560 128 L560 136 L60 136 Z" />
+			<rect x={200} y={106} width={26} height={46} rx={6} />
+			<rect x={370} y={106} width={26} height={46} rx={6} />
+			<path d="M440 112 L470 80 L480 80 L470 118 Z" />
+			<path d="M440 150 L470 182 L480 182 L470 146 Z" />
+		</g>
+		<rect x={0} y={220} width={600} height={40} fill="#b9b2a2" />
+		<text x={300} y={248} textAnchor="middle" fontFamily="Elite" fontSize={16} fill="#2a3138">B-25 · DIAGRAM</text>
+	</svg>
+);

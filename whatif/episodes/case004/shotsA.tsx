@@ -139,6 +139,7 @@ export const S01: React.FC<ShotProps> = ({d, cue}) => {
 			<AbsoluteFill style={{background: `radial-gradient(ellipse at 72% 45%, ${NAVY}44 0%, rgba(0,0,0,0) 55%)`}} />
 			<Tag id="s1t" text="7 December 1941 · Oahu" x={110} y={150} rot={-2} at={cue('december')} size={30} />
 			<Says text="Two young pilots still hadn't been to bed." at={cue('two')} x={110} y={240} w={900} size={60} color="#E9E4D8" italic />
+			{frame < cue('poker') && <Print src={I('taylorwelch')} x={1120} y={230} w={640} h={440} at={cue('pilots')} id="s1p" rot={2} cap="Lts. Kenneth Taylor and George Welch" />}
 			{frame < bombs - 2 && <Cards x={1150} y={300} at={cue('poker')} id="s1c" />}
 			{frame < bombs - 2 && <MarkerNote id="s1d" text="a dance, then poker" x={1160} y={660} at={cue('dance')} size={54} color="#F2D59A" rot={-3} />}
 			{frame >= bombs - 4 && <Clip n="ph_formation" x={1360} y={470} w={860} rot={1.5} on={bombs - 4} rate={0.5} />}
@@ -162,7 +163,7 @@ export const S02: React.FC<ShotProps> = ({d, cue}) => {
 	const p = lerp(frame, tri, tri + 18, 0, 1);
 	return (
 		<Board dark d={d}>
-			<Clip n="ph_b25" x={1380} y={430} w={760} rot={1.5} on={cue('raid') - 4} rate={0.45} />
+			<Clip n="ph_b25" x={1380} y={430} w={760} rot={1.5} on={2} rate={0.4} />
 			<Tag id="s2t" text="Hollywood · 2001" x={110} y={130} rot={-2} at={cue('hollywood')} size={30} />
 			<svg width={600} height={420} style={{position: 'absolute', left: 120, top: 230, opacity: frame >= tri ? 1 : 0}}>
 				<path d="M300 30 L560 380 L40 380 Z" fill="none" stroke="#F2D59A" strokeWidth={6} pathLength={1} style={{strokeDasharray: `${p} 1`}} />
@@ -181,7 +182,7 @@ export const S02: React.FC<ShotProps> = ({d, cue}) => {
 			<div style={{position: 'absolute', left: 60, top: 760, fontFamily: 'Anton', fontSize: 130, color: '#F3EEE3', opacity: frame >= cue('hundred') ? 1 : 0}}>$</div>
 			<Sfx n="slap0" at={cue('hollywood')} />
 			<Sfx n="marker_s" at={tri} />
-			<S n="tv_on" at={cue('raid') - 4} v={0.35} />
+			<S n="tv_on" at={2} v={0.35} />
 			<Sfx n="slap1" at={cue('hundred')} />
 		</Board>
 	);
@@ -193,12 +194,12 @@ export const S03: React.FC<ShotProps> = ({d, cue}) => (
 		<Tag id="s3t" text="Box office, worldwide" x={110} y={110} rot={-2} at={0} size={30} />
 		<div style={{position: 'absolute', left: 70, top: 200, fontFamily: 'Anton', fontSize: 170, color: V.ink, opacity: useCurrentFrame() >= cue('four') ? 1 : 0}}>$</div>
 		<CountUp id="s3n" to={449} at={cue('four')} dur={24} x={170} y={200} size={170} suffix=" MILLION" comma={false} />
-		<Print src={I('arizona')} x={1150} y={140} w={640} h={420} at={cue('real')} id="s3p" rot={2} cap="The real attack · U.S. Navy photo" />
+		<Print src={I('arizona')} x={1150} y={140} w={640} h={420} at={6} id="s3p" rot={2} cap="The real attack · U.S. Navy photo" />
 		<Ransom id="s3r" text="85 YEARS" x={1180} y={680} size={100} rot={-3} at={cue('eighty')} />
 		<Says text="How much of the movie actually happened?" at={cue('how')} x={110} y={520} w={980} size={70} color={NAVY} />
 		<Ink id="s3u" d="M 110 690 C 400 678, 700 700, 1000 684" at={cue('happened') + 4} color={FIRE} width={9} />
 		<Sfx n="slap0" at={cue('four')} />
-		<Sfx n="slap1" at={cue('real')} />
+		<Sfx n="slap1" at={6} />
 		<Sfx n="slap2" at={cue('eighty')} />
 		<Sfx n="type0" at={cue('how')} v={0.3} />
 		<S n="riser" at={cue('how') - 40} v={0.35} />
@@ -212,7 +213,7 @@ export const S04: React.FC<ShotProps> = ({d, cue}) => (
 		<Stamp text="REAL" x={430} y={260} at={cue('real')} size={110} rot={-8} color={NAVY} />
 		<Stamp text="INVENTED" x={460} y={500} at={cue('invented')} size={110} rot={6} color={HOUSE_RED} />
 		<Stamp text="STRANGER" x={470} y={740} at={cue('stranger')} size={110} rot={-4} color={FIRE} />
-		<MarkerNote id="s4m" text="down to the minute" x={720} y={300} at={cue('minute')} size={44} rot={-3} />
+		<MarkerNote id="s4m" text="down to the minute" x={640} y={235} at={cue('minute')} size={38} rot={-3} />
 		<S n="stamp" at={cue('real')} v={0.5} />
 		<S n="stamp" at={cue('invented')} v={0.5} />
 		<S n="stamp" at={cue('stranger')} v={0.5} />
@@ -238,6 +239,13 @@ export const S06: React.FC<ShotProps> = ({d, cue}) => (
 export const S07: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<Tag id="s7t" text="First, the fiction" x={110} y={100} rot={-2} at={0} size={34} />
+		<Piece id="s7f" x={130} y={230} rot={-2} at={6} end={cue('rafe') - 2}>
+			<div style={{width: 640, background: '#14181E', boxShadow: '8px 12px 22px rgba(20,22,28,.35)', padding: '34px 40px', textAlign: 'center', fontFamily: 'Elite', color: '#E9E4D6'}}>
+				<div style={{fontSize: 22, letterSpacing: 6, color: '#9CC2E6'}}>A MICHAEL BAY FILM · 2001</div>
+				<div style={{fontFamily: 'Bebas', fontSize: 120, lineHeight: 1, marginTop: 14, letterSpacing: 6}}>PEARL HARBOR</div>
+				<div style={{fontSize: 22, letterSpacing: 4, marginTop: 12}}>BUDGET: $140 MILLION</div>
+			</div>
+		</Piece>
 		<Clip n="ph_farm" x={1360} y={420} w={820} rot={1.5} on={2} rate={0.5} mono />
 		<Credit text="Pearl Harbor (2001) · official trailer" x={1060} y={760} id="s7cr" at={10} />
 		<NameCard name="RAFE" sub="fictional pilot · Tennessee" x={120} y={240} at={cue('rafe')} id="s7a" rot={-3} />
@@ -274,9 +282,9 @@ export const S08: React.FC<ShotProps> = ({d, cue}) => {
 // 9 · then the Doolittle Raid; only one of them comes home
 export const S09: React.FC<ShotProps> = ({d, cue}) => (
 	<Board dark d={d}>
-		<Clip n="ph_b25" x={760} y={470} w={1040} rot={-1} on={2} rate={0.4} />
-		<Tag id="s9t" text="In the film: the Doolittle Raid" x={1320} y={240} rot={2} at={cue('doolittle')} size={28} />
-		<MarkerNote id="s9m" text="only one comes home." x={1320} y={420} at={cue('only')} size={64} color="#F2D59A" rot={-3} />
+		<Clip n="ph_b25" x={640} y={470} w={980} rot={-1} on={2} rate={0.4} />
+		<Tag id="s9t" text="In the film: the Doolittle Raid" x={1200} y={260} rot={2} at={cue('doolittle')} size={26} />
+		<MarkerNote id="s9m" text="only one comes home." x={1200} y={420} at={cue('only')} size={56} color="#F2D59A" rot={-3} />
 		<S n="tv_on" at={2} v={0.35} />
 		<Sfx n="slap0" at={cue('doolittle')} />
 		<Sfx n="marker_l" at={cue('only')} />
@@ -295,12 +303,12 @@ export const S11: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<NameCard name="RAFE" sub="fictional" x={110} y={150} at={0} id="s11a" rot={-3} cross={cue('fictional')} />
 		<NameCard name="DANNY" sub="fictional" x={110} y={430} at={3} id="s11b" rot={2} cross={cue('fictional') + 6} />
-		<Print src={I('taylorwelch')} x={640} y={170} w={1100} h={620} at={cue('george')} id="s11p" rot={-1.5} cap="2nd Lts. Kenneth Taylor and George Welch · U.S. Army Air Forces" />
+		<Print src={I('taylorwelch')} x={760} y={190} w={820} h={560} at={cue('based')} id="s11p" rot={-1.5} cap="Lts. Kenneth Taylor and George Welch · USAAF" />
 		
 		<Tag id="s11t" text="47th Pursuit Squadron" x={760} y={930} rot={-1} at={cue('pursuit')} size={30} />
 		<MarkerNote id="s11m" text="two real men" x={140} y={760} at={cue('real')} size={60} rot={-3} color={NAVY} />
 		<Sfx n="scribble" at={cue('fictional')} />
-		<Sfx n="slap0" at={cue('george')} />
+		<Sfx n="slap0" at={cue('based')} />
 				<Sfx n="marker_l" at={cue('real')} />
 	</Board>
 );
@@ -308,7 +316,14 @@ export const S11: React.FC<ShotProps> = ({d, cue}) => (
 // 12 · a dance at the Wheeler officers' club, then poker into the morning
 export const S12: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
-		<Print src={I('wheeler')} x={1000} y={150} w={780} h={520} at={0} id="s12p" rot={1.5} cap="Wheeler Field, Oahu · U.S. Army Air Forces" />
+		<Piece id="s12k" x={1080} y={170} rot={3} at={cue('dance')}>
+			<div style={{width: 620, background: '#F4EFDD', boxShadow: '8px 12px 22px rgba(20,22,28,.3)', border: `3px double ${NAVY}`, padding: '34px 40px', textAlign: 'center', fontFamily: 'Elite', color: V.ink}}>
+				<div style={{fontSize: 22, letterSpacing: 6, color: NAVY}}>OFFICERS' CLUB</div>
+				<div style={{fontFamily: 'Caslon', fontStyle: 'italic', fontSize: 64, margin: '16px 0'}}>Saturday Dance</div>
+				<div style={{fontSize: 24, letterSpacing: 4}}>WHEELER FIELD · OAHU</div>
+				<div style={{fontSize: 22, letterSpacing: 4, marginTop: 10, color: '#5d5a55'}}>6 DECEMBER 1941</div>
+			</div>
+		</Piece>
 		<Tag id="s12t" text="The night before" x={110} y={120} rot={-2} at={0} size={34} />
 		<MarkerNote id="s12a" text="a dance at the officers' club" x={120} y={240} at={cue('dance')} size={50} rot={-2} />
 		<Cards x={180} y={420} at={cue('poker')} id="s12c" scale={1.15} />
@@ -323,7 +338,7 @@ export const S12: React.FC<ShotProps> = ({d, cue}) => (
 export const S13: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<OahuMap x={90} y={150} at={0} id="s13m" />
-		<Print src={I('p40s')} x={1100} y={160} w={680} h={420} at={cue('forty')} id="s13p" rot={2} cap="P-40s at Wheeler Field after the attack · USAAF" />
+		<Print src={I('p40s')} x={1100} y={160} w={680} h={420} at={cue('forty')} id="s13p" rot={2} cap="An Army P-40 on Oahu, 7 Dec 1941 · U.S. Army" />
 		<MarkerNote id="s13n" text="nobody had ordered him to." x={1080} y={720} at={cue('nobody')} size={56} rot={-3} color={HOUSE_RED} />
 		<Sfx n="slap0" at={0} />
 		<Sfx n="slap1" at={cue('forty')} />
@@ -336,7 +351,7 @@ export const S14: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<OahuMap x={90} y={150} at={0} id="s14m" routeAt={cue('drove')} />
 		<Ransom id="s14r" text="TUXEDO TROUSERS" x={1060} y={160} size={84} rot={-3} at={cue('tuxedo')} />
-		<Clip n="ph_valley" x={1420} y={620} w={700} rot={1.5} on={cue('took') - 4} rate={0.6} />
+		{useCurrentFrame() >= cue('took') - 6 && <Clip n="ph_valley" x={1420} y={620} w={700} rot={1.5} on={cue('took') - 4} rate={0.6} />}
 		<S n="whoosh" at={cue('drove')} v={0.4} />
 		<Sfx n="slap0" at={cue('tuxedo')} />
 		<S n="tv_on" at={cue('took') - 4} v={0.35} />
@@ -368,6 +383,7 @@ export const S15: React.FC<ShotProps> = ({d, cue}) => {
 					<div style={{fontSize: 32, marginTop: 14, lineHeight: 1.35}}>13 DECEMBER 1941 · AMONG THE FIRST AMERICAN HEROES OF THE WAR</div>
 				</div>
 			</Piece>
+			<Print src={I('taylorwelch')} x={1120} y={560} w={600} h={410} at={4} id="s15p" rot={-2} cap="Welch and Taylor · USAAF" />
 			<Medal x={1180} y={180} at={cue('distinguished')} id="s15d" label="DISTINGUISHED SERVICE CROSS" />
 			<Medal x={1480} y={240} at={cue('distinguished') + 6} id="s15e" label="× 2 · 8 JAN 1942" />
 			<Sfx n="slap0" at={cue('six')} />

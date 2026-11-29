@@ -6,7 +6,7 @@ import {EvidenceBoard, ExhibitCard, HOUSE_RED, S} from '../../docs-kit/series';
 import {MarkerNote, Piece, Ransom, Tag, useTwos, V} from '../../docs-kit/vox';
 import {BOARD} from './board';
 import {Harbour3D} from './Harbour3D';
-import {Board, Caption, Clip, CountUp, Credit, FIRE, I, NAVY, Plate, Print, RowDiagram, Sfx, T, WallClock} from './parts';
+import {Board, Caption, Clip, CountUp, Credit, DestroyerArt, FIRE, I, NAVY, Plate, Print, RowDiagram, Sfx, T, WallClock} from './parts';
 import type {ShotProps} from './timeline';
 
 /** A typed timeline card ("06:37 · PERISCOPE SIGHTED"). */
@@ -90,7 +90,7 @@ export const S19: React.FC<ShotProps> = ({d, cue}) => {
 export const S20: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<WallClock x={110} y={120} size={340} time="6:37" prev="5:50" at={cue('six')} id="s20c" label="06:37" />
-		<Print src={I('ward')} x={560} y={110} w={760} h={440} at={cue('destroyer')} id="s20p" rot={-1.5} cap="USS Ward (DD-139) · U.S. Navy" />
+		<Print src={I('ward')} x={560} y={110} w={760} h={440} at={cue('destroyer')} id="s20p" rot={-1.5} cap="USS Ward (DD-139) · U.S. Navy" fallback={<DestroyerArt />} />
 		<LogCard
 			id="s20l"
 			x={1080}
@@ -161,7 +161,7 @@ export const S24: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<AbsoluteFill>
-			<Harbour3D d={d} cam={{from: [-36, 86, -128], to: [-26, 44, 40], look: [0, 0, -10], lookTo: [4, 2, 14]}} planesAt={0} fireAt={cue('attacked')} />
+			<Harbour3D d={d} cam={{from: [-36, 86, -128], to: [-40, 60, 66], look: [0, 0, -10], lookTo: [6, 2, 14]}} planesAt={0} fireAt={cue('attacked')} />
 			<Vignette strength={0.45} />
 			<div style={{position: 'absolute', left: 80, top: 80, transform: 'scale(.5)', transformOrigin: '0 0'}}>
 				<WallClock x={0} y={0} size={340} time="7:55" prev="7:02" at={cue('seven')} id="s24c" />
@@ -185,7 +185,7 @@ export const S25: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<AbsoluteFill>
-			<Plate src={I('arizona')} d={d} from={1.03} to={1.16} />
+			<Plate src={I('arizona')} d={d} from={1.03} to={1.16} color />
 			<Caption text="USS Arizona · 7 December 1941 · U.S. Navy (NARA)" x={90} y={960} at={8} id="s25c" size={22} />
 			<CountUp id="s25n" to={1177} at={cue('thousand')} dur={34} x={110} y={130} size={210} color="#F3EEE3" />
 			<div style={{position: 'absolute', left: 120, top: 360, fontFamily: 'Elite', fontSize: 34, letterSpacing: 4, color: '#F3EEE3', textShadow: '0 2px 10px rgba(0,0,0,.7)', opacity: frame >= cue('thousand') ? 1 : 0}}>MEN ON ONE SHIP</div>
@@ -230,7 +230,7 @@ export const S26: React.FC<ShotProps> = ({d, cue}) => {
 export const S27: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<Tag id="s27t" text="Battleship Row · 7 December 1941" x={110} y={100} rot={-2} at={0} size={32} />
-		<RowDiagram x={160} y={260} at={0} hitAt={2} returnAt={cue('six')} id="s27r" />
+		<RowDiagram x={110} y={220} at={0} hitAt={2} returnAt={cue('six')} id="s27r" scale={1.12} />
 		<Ransom id="s27s" text="6 OF 8 WENT BACK TO WAR" x={160} y={780} size={76} rot={-2} at={cue('repaired')} />
 		<Credit text="Diagram · moorings simplified" x={1440} y={1000} id="s27cr" at={10} />
 		<Sfx n="slap0" at={cue('six')} />
@@ -244,7 +244,7 @@ export const S28: React.FC<ShotProps> = ({d, cue}) => (
 	<Board dark d={d}>
 		<Clip n="ph_aerial" x={520} y={470} w={820} rot={-1.5} on={2} rate={0.5} />
 		<Tag id="s28a" text="The movie, 2001" x={200} y={130} rot={-2} at={4} size={30} />
-		<Print src={I('battleshiprow')} x={1000} y={170} w={800} h={560} at={cue('scale') - 4} id="s28p" rot={2} cap="The real thing · U.S. Navy, 7 Dec 1941" />
+		<Print src={I('battleshiprow')} x={1000} y={170} w={800} h={560} at={cue('scale') - 4} id="s28p" rot={2} cap="The real thing · 7 Dec 1941 · U.S. Navy (LoC)" />
 		<MarkerNote id="s28m" text="the scale of it." x={1040} y={860} at={cue('scale')} size={64} rot={-3} color="#F2D59A" />
 		<S n="tv_on" at={2} v={0.35} />
 		<Sfx n="slap0" at={cue('scale') - 4} />
@@ -297,7 +297,7 @@ export const S31: React.FC<ShotProps> = ({d, cue}) => (
 export const S32: React.FC<ShotProps> = ({d, cue}) => (
 	<Board d={d}>
 		<Tag id="s32t" text="3 · The line" x={110} y={100} rot={-2} at={0} size={34} />
-		<Clip n="ph_yamamoto" x={520} y={440} w={760} rot={-1.5} on={2} rate={0.3} />
+		<Clip n="ph_flag" x={520} y={440} w={760} rot={-1.5} on={2} rate={0.3} />
 		<Piece id="s32q" x={1000} y={200} rot={2} at={cue('giant')}>
 			<div style={{width: 780, background: '#FBF8EF', padding: '30px 40px', boxShadow: '6px 9px 16px rgba(29,28,32,.32)', borderLeft: `14px solid ${NAVY}`}}>
 				<div style={{fontFamily: 'Elite', fontSize: 22, letterSpacing: 3, color: '#5d5a55'}}>THE FAMOUS LINE</div>
@@ -318,8 +318,8 @@ export const S33: React.FC<ShotProps> = ({d, cue}) => {
 	const frame = useCurrentFrame();
 	return (
 		<AbsoluteFill>
-			<Plate src={I('aerial')} d={d} from={1.04} to={1.14} dark={0.35} />
-			<Caption text="Pearl Harbor and Ford Island, November 1941 · U.S. Navy" x={90} y={960} at={8} id="s33c" size={22} />
+			<Plate src={I('shawsmoke')} d={d} from={1.04} to={1.14} dark={0.35} />
+			<Caption text="Pearl Harbor, 7 December 1941 · U.S. Navy (LoC)" x={90} y={960} at={8} id="s33c" size={22} />
 			<Tag id="s33t" text="Rarely told" x={110} y={110} rot={-2} at={0} size={34} />
 			<CountUp id="s33n" to={49} at={cue('forty')} dur={18} x={110} y={200} size={220} color="#F3EEE3" comma={false} />
 			<div style={{position: 'absolute', left: 120, top: 440, fontFamily: 'Elite', fontSize: 34, letterSpacing: 4, color: '#F3EEE3', textShadow: '0 2px 10px rgba(0,0,0,.7)', opacity: frame >= cue('forty') ? 1 : 0}}>CIVILIANS KILLED ON OAHU · NPS COUNT</div>

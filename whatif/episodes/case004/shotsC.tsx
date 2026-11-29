@@ -5,7 +5,7 @@ import {lerp, Stamp} from '../../docs-kit/kit';
 import {CaseClosed, EvidenceBoard, ExhibitCard, HOUSE_RED, RealityScore, S} from '../../docs-kit/series';
 import {Ink, MarkerNote, Piece, Ransom, Tag, useTwos, V} from '../../docs-kit/vox';
 import {BOARD} from './board';
-import {Board, Caption, Clip, CountUp, Credit, FIRE, I, NAVY, Plate, Print, Sfx, SignalFlags, T} from './parts';
+import {BomberArt, Board, Caption, Clip, CountUp, Credit, FIRE, I, NAVY, Plate, Print, Sfx, SignalFlags, T} from './parts';
 import type {ShotProps} from './timeline';
 
 /** The Navy Cross, drawn simply: a bronze cross pattée on a navy-and-white ribbon. */
@@ -50,7 +50,7 @@ export const S35: React.FC<ShotProps> = ({d, cue}) => {
 	return (
 		<Board d={d}>
 			{frame < cue('doris') + 10 && <Clip n="ph_miller" x={1380} y={460} w={720} rot={1.5} on={2} rate={0.3} />}
-			<Print src={I('miller')} x={1080} y={110} w={600} h={760} at={cue('doris')} id="s35p" rot={2} cap="Doris Miller · U.S. Navy photo" pos="50% 22%" />
+			<Print src={I('miller')} x={1080} y={110} w={600} h={760} at={cue('doris')} id="s35p" rot={2} cap="‘Above and beyond the call of duty’ · 1943 poster" pos="50% 30%" />
 			<MarkerNote id="s35a" text="one real man, under his own name" x={120} y={180} at={cue('real')} size={52} rot={-2} color={NAVY} />
 			<Ransom id="s35r" text="DORIE" x={120} y={340} size={170} rot={-3} at={cue('dorie')} />
 			<Typed text="Doris Miller" at={cue('doris')} x={130} y={600} size={80} />
@@ -86,7 +86,7 @@ export const S37: React.FC<ShotProps> = ({d, cue}) => {
 	];
 	return (
 		<Board d={d}>
-			<Print src={I('miller')} x={1300} y={160} w={480} h={600} at={0} id="s37p" rot={2.5} cap="Doris Miller" pos="50% 22%" />
+			<Print src={I('miller')} x={1300} y={160} w={480} h={600} at={0} id="s37p" rot={2.5} cap="Doris Miller · 1943 poster" pos="50% 30%" />
 			<Tag id="s37t" text="USS West Virginia · 7 Dec 1941" x={110} y={100} rot={-2} at={0} size={30} />
 			{steps.map(([t, at], i) => (
 				<Piece key={t} id={`s37s${i}`} x={120 + (i % 2) * 40} y={190 + i * 150} rot={i % 2 ? 1 : -1} at={at}>
@@ -159,7 +159,7 @@ export const S42: React.FC<ShotProps> = ({d, cue}) => {
 	];
 	return (
 		<Board d={d}>
-			<Print src={I('b25')} x={110} y={150} w={860} h={560} at={cue('april')} id="s42p" rot={-1.5} cap="A B-25 leaves USS Hornet · 18 April 1942 · U.S. Navy" />
+			<Print src={I('b25')} x={110} y={150} w={860} h={560} at={cue('april')} id="s42p" rot={-1.5} cap="B-25 bombers on the assembly line, 1942 · OWI (LoC)" fallback={<BomberArt />} />
 			<Tag id="s42t" text="18 April 1942" x={1080} y={130} rot={2} at={cue('april')} size={36} />
 			<CountUp id="s42n" to={16} at={cue('sixteen')} dur={12} x={1080} y={210} size={150} comma={false} />
 			<div style={{position: 'absolute', left: 1260, top: 270, fontFamily: 'Elite', fontSize: 30, letterSpacing: 3, color: V.ink, opacity: useCurrentFrame() >= cue('sixteen') ? 1 : 0}}>B-25 BOMBERS · USS HORNET</div>
@@ -281,7 +281,7 @@ export const S47: React.FC<ShotProps> = ({d, cue}) => {
 		<AbsoluteFill>
 			{frame < closeAt + 10 && (
 				<AbsoluteFill>
-					<Plate src={I('arizona')} d={closeAt + 10} from={1.08} to={1.2} dark={0.3} />
+					<Plate src={I('arizona')} d={closeAt + 10} from={1.08} to={1.2} dark={0.3} color />
 					<Typed text="Eighty five years ago this week." at={cue('eighty')} x={120} y={180} size={70} color="#F3EEE3" w={1400} />
 					<CountUp id="s47n" to={2400} at={cue('two')} dur={30} x={120} y={300} size={150} color="#F3EEE3" />
 					<div style={{position: 'absolute', left: 130, top: 470, fontFamily: 'Elite', fontSize: 32, letterSpacing: 4, color: '#F3EEE3', opacity: frame >= cue('two') ? 1 : 0}}>AMERICANS · IN UNDER TWO HOURS</div>
