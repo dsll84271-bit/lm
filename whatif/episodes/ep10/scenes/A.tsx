@@ -79,7 +79,7 @@ export const Alarm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const cuts = [0, sounds - 3, alarm - 3, hours - 3, others - 3];
 	const open = span(frame, 4, 40);
 	const red = span(frame, alarm, alarm + 6);
-	const lean = 18 * (1 - span(frame, alarm, alarm + 20));
+	const lean = 6 * (1 - span(frame, alarm, alarm + 20));
 	const keeperHead: V3 = [KEEPER[0] - 0.25, 1.75, KEEPER[2] - 0.05];
 	const near = (
 		<group>
@@ -89,7 +89,7 @@ export const Alarm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	);
 	const angles: Angle3[] = [
 		lookFrom([-1.5, 1.85, 2.4], [0.3, 1.5, 0.7], 40, {dyaw: -4}),
-		lookFrom([-0.8, 1.7, 2.6], [0.8, 1.6, 1.1], 30, {dyaw: 3}),
+		lookFrom([-0.9, 1.55, 2.5], [0.75, 1.55, 1.05], 30, {dyaw: 3}),
 		lookFrom([-3.2, 4.2, 5.5], [0, 1.4, -3], 44, {ddist: -1}),
 		lookFrom([-0.9, 1.8, 2.6], [0, 1.55, 0], 34, {ddist: -0.3}),
 		lookFrom([1.1, 3.6, -0.6], [0, 0.8, -26], 50, {ddist: -3, dy: -0.3}),
