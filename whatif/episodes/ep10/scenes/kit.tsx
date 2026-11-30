@@ -493,9 +493,8 @@ export const Coil3D: React.FC<{at: V3; r?: number; glow: number; frame: number; 
 // ---------------------------------------------------------------- the 2026 clinic
 
 /** A bright clinic room, the window at the back looking out on the city at night. Fireworks go off in the window from `fw`. */
-export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: number}> = ({frame, fw = 9999, w = 12, d = 9}) => {
+export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: number; seed?: number; wall?: string; sky?: string; city?: number}> = ({frame, fw = 9999, w = 12, d = 9, seed = 0, wall = '#E4EEF4', sky = '#141A48', city = 1}) => {
 	const h = 4;
-	const wall = '#E4EEF4';
 	return (
 		<group>
 			<mesh position={[0, -0.05, 0]}>
@@ -525,10 +524,10 @@ export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: num
 			{/* the big window */}
 			<group position={[1.6, 2.0, -d / 2 + 0.12]}>
 				<T shape={{kind: 'box', w: 4.2, h: 2.4, d: 0.1}} color="#FFFFFF" outline={0.01} />
-				<Glow shape={{kind: 'box', w: 4.0, h: 2.2, d: 0.02}} color="#141A48" position={[0, 0, 0.06]} />
+				<Glow shape={{kind: 'box', w: 4.0, h: 2.2, d: 0.02}} color={sky} position={[0, 0, 0.06]} />
 				{/* the city */}
 				{[...Array(16)].map((_, i) => {
-					const bh = 0.3 + ((i * 53) % 9) * 0.1;
+					const bh = (0.3 + ((i * 53 + seed * 31) % 9) * 0.1) * city;
 					return (
 						<group key={i}>
 							<Glow shape={{kind: 'box', w: 0.22, h: bh, d: 0.01}} color="#232A5A" position={[-1.85 + i * 0.25, -1.1 + bh / 2, 0.08]} />

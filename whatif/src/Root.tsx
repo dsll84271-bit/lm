@@ -20,6 +20,7 @@ import {EP06_FRAMES, Episode06} from '../episodes/ep06/Episode';
 import {EP07_FRAMES, Episode07} from '../episodes/ep07/Episode';
 import {EP08_FRAMES, Episode08} from '../episodes/ep08/Episode';
 import {EP09_FRAMES, Episode09} from '../episodes/ep09/Episode';
+import {EP10_FRAMES, Episode10} from '../episodes/ep10/Episode';
 import {DOC01_FRAMES, Doc01} from '../episodes/doc01/Episode';
 import {CASE001_FRAMES, Case001} from '../episodes/case001/Episode';
 import {CASE002_FRAMES, Case002} from '../episodes/case002/Episode';
@@ -28,6 +29,7 @@ import {SERIES_DEMO_FRAMES, SeriesDemo} from '../episodes/case003/demo';
 import {HARBOUR_TEST_FRAMES, HarbourTest} from '../episodes/case004/test3d';
 import {CASE004_FRAMES, Case004} from '../episodes/case004/Episode';
 import {Thumb004} from '../episodes/case004/thumb';
+import {Thumb10} from '../episodes/ep10/thumb';
 import '../docs-kit/kit';
 import {CaseClosed, CaseIntro, INTRO_FRAMES, OUTRO_FRAMES} from '../docs-kit/case';
 import {TvDemo, VOX_DEMO_FRAMES, VoxDemo} from '../docs-kit/voxdemo';
@@ -50,6 +52,8 @@ export const Root: React.FC = () => (
 		<Composition id="VoxDemo" component={VoxDemo} width={1920} height={1080} fps={30} durationInFrames={VOX_DEMO_FRAMES} />
 		<Composition id="SeriesDemo" component={SeriesDemo} width={1920} height={1080} fps={30} durationInFrames={SERIES_DEMO_FRAMES} />
 		<Composition id="Thumb004" component={Thumb004} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'a'}} />
+		<Composition id="Thumb10" component={Thumb10} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'a'}} />
+		<Composition id="Thumb10b" component={Thumb10} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
 		<Composition id="Thumb004b" component={Thumb004} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
 		<Composition id="Case004" component={Case004} width={1920} height={1080} fps={30} durationInFrames={CASE004_FRAMES} />
 		<Composition id="HarbourTest" component={HarbourTest} width={1920} height={1080} fps={30} durationInFrames={HARBOUR_TEST_FRAMES} />
@@ -58,6 +62,7 @@ export const Root: React.FC = () => (
 		<Composition id="Case001" component={Case001} width={1920} height={1080} fps={30} durationInFrames={CASE001_FRAMES} />
 		<Composition id="Doc01" component={Doc01} width={1920} height={1080} fps={30} durationInFrames={DOC01_FRAMES} />
 		<Composition id="Ep09" component={Episode09} width={1920} height={1080} fps={30} durationInFrames={EP09_FRAMES} />
+		<Composition id="Ep10" component={Episode10} width={1920} height={1080} fps={30} durationInFrames={EP10_FRAMES} />
 		<Still id="HeroSheet" component={HeroSheet} width={1920} height={1080} />
 		<Still id="TestThumb" component={TestThumb} width={1920} height={1080} />
 		<Still id="Test3D" component={Test3D} width={1920} height={1080} />

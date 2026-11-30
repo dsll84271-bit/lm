@@ -190,7 +190,7 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			</group>
 		) : (
 			<group>
-				<Console3D at={CON} rot={Math.PI} s={{lit: false, lever: frame >= you ? pull : 0}} />
+				<Console3D at={CON} s={{lit: false, lever: frame >= you ? pull : 0}} />
 				{frame < you - 3
 					? people.map((p, i) => <Hero3D key={i} who={p.who} position={p.at} turn={Math.PI} hood={i === 0} face="scared" armR={[60, 100]} reachR={40} look={[0, -0.3]} />)
 					: <Hero3D who={YOU} position={[CON[0] + 1.45, 0, CON[2] + 1.2]} turn={Math.PI} face="determined" armR={[lerp(150, 110, pull), lerp(150, 110, pull)]} reachR={20} />}
