@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {cue, lerp, span, talking, track, Sound, type ShotProps} from '../../../components/stage';
+import {cue, Finish, lerp, span, talking, track, Sound, type ShotProps} from '../../../components/stage';
 import {Big, Label, UI} from '../../../components/ui';
 import {Hero3D} from '../../../three/Hero3D';
 import {CanvasPlane} from '../../../three/props3d2';
@@ -16,8 +16,8 @@ import {BG10, Clinic3D, Console3D, CutFlash, FrostEdge, Hall3D, hallLight, LIGHT
 // when the power nearly failed.
 
 const HEAD = POD.base + 1.36; // your head, standing in the pod
-const KEEPER: V3 = [0.95, 0, 1.05];
-const KEEPER_TURN = Math.atan2(-KEEPER[0], -KEEPER[2]);
+const KEEPER: V3 = [0.95, 0, 1.15];
+const KEEPER_TURN = -1.9;
 
 /** You in your pod in the hall, with the lid `open`. */
 const YouInPod: React.FC<{open: number; frost: number; face?: Parameters<typeof Hero3D>[0]['face']; blink?: number; look?: [number, number]; display?: string; glow?: number}> = ({open, frost, face = 'neutral', blink, look, display = '3026', glow = 1}) => (
@@ -35,7 +35,7 @@ export const Cold: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const cuts = [0, frozen - 3];
 	const blink = 1 - span(frame, 8, 16);
 	const angles: Angle3[] = [
-		{at: [0, 2.02, 0], dist: 2.5, yaw: 0, pitch: 3, fov: 34, ddist: -0.35},
+		{at: [0, 2.02, 0], dist: 4.4, yaw: 0, pitch: 2, fov: 34, ddist: -0.5},
 		{at: [0, 1.6, -2], dist: 8.5, yaw: 24, pitch: 9, fov: 40, dyaw: 6, ddist: 1.2},
 	];
 	return (
@@ -55,7 +55,7 @@ export const Cold: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					<AbsoluteFill>
 						<FrostEdge amount={lerp(0.9, 0.45, span(frame, 0, 60))} />
 						<YearHud frame={frame} year={3026} at={year} />
-						<Big text="FROZEN FOR 1,000 YEARS" x={960} y={920} size={92} frame={frame} at={frozen + 4} color={UI.cyan} />
+						<Big text="FROZEN FOR 1,000 YEARS" x={960} y={850} size={92} frame={frame} at={frozen + 4} color={UI.cyan} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -80,7 +80,7 @@ export const Alarm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const open = span(frame, 4, 40);
 	const red = span(frame, alarm, alarm + 6);
 	const lean = 18 * (1 - span(frame, alarm, alarm + 20));
-	const keeperHead: V3 = [KEEPER[0] - 0.25, 1.55, KEEPER[2] - 0.3];
+	const keeperHead: V3 = [KEEPER[0] - 0.25, 1.75, KEEPER[2] - 0.05];
 	const near = (
 		<group>
 			<YouInPod open={open} frost={lerp(0.75, 0.3, open)} face={frame > alarm + 4 ? 'scared' : frame > word ? 'shocked' : 'neutral'} look={frame < alarm ? [0.6, 0] : [-0.3, 0.2]} />
@@ -88,10 +88,10 @@ export const Alarm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		</group>
 	);
 	const angles: Angle3[] = [
-		lookFrom([-1.6, 1.9, 3.6], [0.25, 1.45, 0.4], 36, {dyaw: -4}),
-		lookFrom([2.6, 1.7, 2.2], [0.2, 1.5, 0.3], 32, {dyaw: 4}),
+		lookFrom([-1.5, 1.85, 2.4], [0.3, 1.5, 0.7], 40, {dyaw: -4}),
+		lookFrom([-0.8, 1.7, 2.6], [0.8, 1.6, 1.1], 30, {dyaw: 3}),
 		lookFrom([-3.2, 4.2, 5.5], [0, 1.4, -3], 44, {ddist: -1}),
-		lookFrom([1.3, 1.75, 2.6], [0, 1.55, 0], 34, {ddist: -0.3}),
+		lookFrom([-0.9, 1.8, 2.6], [0, 1.55, 0], 34, {ddist: -0.3}),
 		lookFrom([1.1, 3.6, -0.6], [0, 0.8, -26], 50, {ddist: -3, dy: -0.3}),
 	];
 	const left = 10800 - Math.max(0, frame - hours) / 30;
@@ -112,11 +112,11 @@ export const Alarm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					<AbsoluteFill>
 						<Mist frame={frame} amount={span(frame, 6, 30) * (1 - span(frame, alarm, alarm + 60) * 0.6)} />
 						{frame < alarm ? <Says cam={cam} head={keeperHead} text="Yu ar wæken, frend? Sæf nu…" frame={frame} at={14} until={alarm - 4} size={34} /> : null}
-						<Label text="You catch one word: “FRIEND?”" x={960} y={930} size={46} frame={frame} at={word + 10} until={alarm - 4} color={UI.cream} />
+						<Label text="You catch one word: “FRIEND?”" x={960} y={850} size={46} frame={frame} at={word + 10} until={alarm - 4} color={UI.cream} />
 						<RedPulse frame={frame} amount={red * 0.8} />
 						<Big text="THE POWER IS FAILING" x={960} y={540} size={96} frame={frame} at={power + 2} until={hours - 4} color={UI.red} />
 						<PowerHud frame={frame} sec={left} at={hours + 4} />
-						<Big text="200 PEOPLE STILL FROZEN" x={960} y={900} size={84} frame={frame} at={others + 12} color={UI.cyan} />
+						<Big text="200 PEOPLE STILL FROZEN" x={960} y={850} size={84} frame={frame} at={others + 12} color={UI.cyan} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -202,7 +202,7 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([0.5, 1.55, 2.4], [0.25, 1.25, 1.6], 30, {ddist: -0.2}),
 		lookFrom([-3.6, 3.1, 0.5], [-6.1, 3.2, -1], 40, {ddist: -0.4}),
 		lookFrom([0, 1, 0], [0, 1, -1], 40),
-		lookFrom([-1.0, 2.2, 8.5], [-3.4, 1.2, 3.6], 34, {ddist: -0.5}),
+		lookFrom([-0.4, 2.6, 9.6], [-3.2, 1.3, 3.8], 36, {ddist: -0.5}),
 		lookFrom([-0.6, 1.8, 5.8], [-2.0, 1.35, 3.6], 30, {ddist: -0.3}),
 	];
 	return (
@@ -210,6 +210,7 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			{inSky ? (
 				<AbsoluteFill style={{background: '#05030C'}}>
 					<SkyChart frame={frame - (sky - 3)} shift={span(frame, sky + 6, sky + 40)} />
+					<Finish />
 				</AbsoluteFill>
 			) : (
 				<Shot3
@@ -228,12 +229,12 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				/>
 			)}
 			<AbsoluteFill>
-				<Label text="BEFORE THE POWER RUNS OUT…" x={960} y={930} size={52} frame={frame} at={8} until={phone - 6} color={UI.cream} />
-				<Big text="YOUR PHONE" x={960} y={170} size={84} frame={frame} at={phone} until={lang - 4} color={UI.yellow} />
-				<Big text="YOUR LANGUAGE" x={960} y={930} size={84} frame={frame} at={lang} until={sky - 4} color={UI.yellow} />
-				<Big text="THE SKY" x={960} y={930} size={84} frame={frame} at={sky} until={nobody - 4} color={UI.yellow} />
-				<Big text="NOBODY CAN SAVE THEM…" x={960} y={170} size={80} frame={frame} at={nobody + 4} until={you - 4} color={UI.red} />
-				<Big text="EXCEPT YOU." x={960} y={170} size={110} frame={frame} at={you + 2} color={UI.cyan} />
+				<Label text="BEFORE THE POWER RUNS OUT…" x={960} y={850} size={52} frame={frame} at={8} until={phone - 6} color={UI.cream} />
+				<Big text="YOUR PHONE" x={960} y={245} size={84} frame={frame} at={phone} until={lang - 4} color={UI.yellow} />
+				<Big text="YOUR LANGUAGE" x={960} y={850} size={84} frame={frame} at={lang} until={sky - 4} color={UI.yellow} />
+				<Big text="THE SKY" x={960} y={850} size={84} frame={frame} at={sky} until={nobody - 4} color={UI.yellow} />
+				<Big text="NOBODY CAN SAVE THEM…" x={960} y={245} size={80} frame={frame} at={nobody + 4} until={you - 4} color={UI.red} />
+				<Big text="EXCEPT YOU." x={960} y={245} size={110} frame={frame} at={you + 2} color={UI.cyan} />
 				<PowerHud frame={frame} sec={10790 - frame / 30} at={0} until={nobody - 4} />
 				<CutFlash frame={frame} at={cuts.slice(1)} />
 			</AbsoluteFill>
@@ -249,7 +250,7 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 
 const CL_POD: V3 = [1.6, 0, -2.4];
 const SITTER: V3 = [-1.3, 0.5, -0.45];
-const DOC: V3 = [0.15, 0, 0.55];
+const DOC: V3 = [-0.15, 0, -0.35];
 const DOC_TURN = Math.atan2(SITTER[0] - DOC[0], SITTER[2] - DOC[2]);
 
 export const Eve: React.FC<ShotProps> = ({frame, dur, lines}) => {
@@ -273,9 +274,9 @@ export const Eve: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const angles: Angle3[] = [
 		lookFrom([0.8, 2.3, 5.2], [-0.2, 1.3, -1], 42, {dyaw: -6}),
 		lookFrom([1.6, 1.9, 4.6], [-0.5, 1.6, -2], 42, {dyaw: 5}),
-		lookFrom([0.4, 1.4, 2.6], [-1.1, 1.1, -0.6], 36, {ddist: -0.3}),
+		lookFrom([-2.0, 1.6, 2.4], [-0.9, 1.3, -0.5], 36, {ddist: -0.3}),
 		lookFrom([-2.6, 1.5, 2.2], [0.8, 1.3, -1.5], 38, {dyaw: 4}),
-		lookFrom([-0.6, 1.25, 1.4], [-1.3, 1.15, -0.4], 30, {ddist: -0.25}),
+		lookFrom([-1.5, 1.55, 1.5], [-1.3, 1.45, -0.45], 30, {ddist: -0.2}),
 	];
 	return (
 		<>
@@ -295,9 +296,9 @@ export const Eve: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					<AbsoluteFill>
 						{rewind ? <AbsoluteFill style={{background: 'repeating-linear-gradient(0deg, rgba(255,255,255,0.06) 0 3px, transparent 3px 9px)'}} /> : null}
 						<YearHud frame={frame} year={year} at={2} spin={rewind && frame > 6} />
-						<Big text="◀◀ 1,000 YEARS EARLIER" x={960} y={930} size={78} frame={frame} at={6} until={nye - 6} color={UI.cyan} />
-						<Label text="NEW YEAR'S EVE · 11:55 PM" x={960} y={930} size={54} frame={frame} at={nye + 6} until={few - 6} color={UI.yellow} />
-						<Label text="Soon: −196 °C" x={960} y={930} size={58} frame={frame} at={few + 20} until={cant - 4} color={UI.cyan} icon="❄️" />
+						<Big text="◀◀ 1,000 YEARS EARLIER" x={960} y={850} size={78} frame={frame} at={6} until={nye - 6} color={UI.cyan} />
+						<Label text="NEW YEAR'S EVE · 11:55 PM" x={960} y={850} size={54} frame={frame} at={nye + 6} until={few - 6} color={UI.yellow} />
+						<Label text="Soon: −196 °C" x={960} y={850} size={58} frame={frame} at={few + 20} until={cant - 4} color={UI.cyan} icon="❄️" />
 					</AbsoluteFill>
 				)}
 			/>
@@ -347,8 +348,8 @@ export const Until: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					<AbsoluteFill>
 						<Mist frame={frame} amount={frost * 0.8} y={760} />
 						<YearHud frame={frame} year={2026} at={0} />
-						<Big text="UNTIL YOU." x={960} y={900} size={110} frame={frame} at={you + 2} until={lid - 4} color={UI.cyan} />
-						<Big text="HAPPY NEW YEAR" x={960} y={180} size={96} frame={frame} at={happy + 4} color={UI.yellow} />
+						<Big text="UNTIL YOU." x={960} y={850} size={110} frame={frame} at={you + 2} until={lid - 4} color={UI.cyan} />
+						<Big text="HAPPY NEW YEAR" x={960} y={245} size={96} frame={frame} at={happy + 4} color={UI.yellow} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -400,7 +401,7 @@ export const Close: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const runP = span(frame, runs - 6, saves - 4);
 	const atLever = frame >= saves - 4 && frame < never - 3;
 	const her: V3 = frame < saves - 4 ? [lerp(RUN_FROM[0], LEVER_AT[0] + 0.1, runP), 0, lerp(RUN_FROM[2], LEVER_AT[2] - 0.55, runP)] : frame < never - 3 ? [LEVER_AT[0] + 0.1, 0, LEVER_AT[2] - 0.55] : REST;
-	const herTurn = frame < saves - 4 ? 0 : atLever ? 0 : Math.atan2(-REST[0], -REST[2]);
+	const herTurn = frame < saves - 4 ? 0 : atLever ? 0 : -0.4;
 	const dark = 0.65;
 	const near = (
 		<group>
@@ -408,7 +409,7 @@ export const Close: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			<PostLever at={LEVER_AT} pull={pull} />
 			{frame >= runs - 6 ? (
 				<group>
-					<Hero3D who={P10.ancestor} position={her} turn={herTurn} hood run={frame < saves - 4} walk={frame < saves - 4 ? frame / 14 : undefined} face={frame >= never ? 'happy' : 'determined'} armR={atLever ? [lerp(150, 100, pull), lerp(160, 110, pull)] : frame >= never - 3 ? [60, 80] : undefined} reachR={atLever ? 30 : frame >= never - 3 ? 60 : 0} />
+					<Hero3D who={P10.ancestor} position={her} turn={herTurn} hood run={frame < saves - 4} walk={frame < saves - 4 ? frame / 14 : undefined} face={frame >= never ? 'happy' : 'determined'} armR={atLever ? [lerp(150, 100, pull), lerp(160, 110, pull)] : undefined} reachR={atLever ? 30 : 0} />
 					{frame < saves - 4 ? <Torch3D at={[her[0] - 0.3, 1.0, her[2] + 0.3]} rot={[0.2, 0, 0]} /> : null}
 				</group>
 			) : null}
@@ -419,8 +420,8 @@ export const Close: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([0.4, 1.8, 2.0], [0, 1.55, 0], 32, {ddist: -0.3}),
 		lookFrom([-1.4, 1.9, 2.8], [0, 1.4, -0.2], 36, {dyaw: 5}),
 		lookFrom([1.4, 1.7, 4.2], [-1.0, 1.1, -8], 40, {ddist: -0.5}),
-		lookFrom([0.6, 1.8, 2.6], [-1.3, 1.4, 0.2], 36),
-		lookFrom([1.4, 1.65, 2.6], [0.2, 1.5, 0.8], 30, {ddist: -0.25}),
+		lookFrom([-0.5, 1.7, 2.9], [-1.3, 1.3, 0.3], 34),
+		lookFrom([-0.4, 1.7, 2.6], [0.25, 1.5, 1.0], 30, {ddist: -0.25}),
 	];
 	return (
 		<>
@@ -440,9 +441,9 @@ export const Close: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						<YearHud frame={frame} year={year} at={0} spin={frame < fails} />
 						<RedPulse frame={frame} amount={frame >= fails && frame < never ? 0.6 : 0} />
 						<TempGauge frame={frame} at={warm + 4} until={never - 6} temp={temp} x={1700} y={520} label="YOUR POD" />
-						<Label text="−130 °C: GLASS TURNS BACK TO ICE" x={820} y={930} size={48} frame={frame} at={glass + 8} until={runs - 4} color={UI.red} icon="⚠️" />
-						<Big text="SAVED." x={960} y={180} size={100} frame={frame} at={saves + 14} until={never - 4} color={UI.green} />
-						<Big text="WHO WAS SHE?" x={960} y={930} size={90} frame={frame} at={will} color={UI.yellow} />
+						<Label text="−130 °C: GLASS TURNS BACK TO ICE" x={820} y={850} size={48} frame={frame} at={glass + 8} until={runs - 4} color={UI.red} icon="⚠️" />
+						<Big text="SAVED." x={960} y={245} size={100} frame={frame} at={saves + 14} until={never - 4} color={UI.green} />
+						<Big text="WHO WAS SHE?" x={960} y={850} size={90} frame={frame} at={will} color={UI.yellow} />
 					</AbsoluteFill>
 				)}
 			/>

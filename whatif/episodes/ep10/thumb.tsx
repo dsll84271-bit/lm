@@ -7,7 +7,7 @@ import {camOf} from '../../three/shot3';
 import {Stage3D} from '../../three/Stage3D';
 import {lookFrom} from '../ep08/scenes/kit';
 import {handAt} from '../ep08/scenes/util';
-import {BG10, FrostEdge, Hall3D, hallLight, Mist, P10, Phone3D, PLATE, POD, Pod3D, YOU} from './scenes/kit';
+import {BG10, FrostEdge, Hall3D, hallLight, Phone3D, PLATE, POD, Pod3D, YOU} from './scenes/kit';
 
 const stroke = (size: number, color: string): React.CSSProperties => ({
 	fontFamily: FONT,
@@ -22,7 +22,7 @@ const stroke = (size: number, color: string): React.CSSProperties => ({
 
 export const Thumb10: React.FC<{variant?: 'a' | 'b'}> = ({variant = 'a'}) => {
 	if (variant === 'a') {
-		const cam = camOf(lookFrom([-0.55, 2.05, 2.15], [-0.28, 1.95, 0], 34), 0);
+		const cam = camOf(lookFrom([0.75, 2.25, 3.0], [0.62, 2.1, 0.3], 38), 0);
 		return (
 			<AbsoluteFill style={{background: BG10.hall, overflow: 'hidden'}}>
 				<Stage3D
@@ -32,7 +32,7 @@ export const Thumb10: React.FC<{variant?: 'a' | 'b'}> = ({variant = 'a'}) => {
 					blur={0}
 					far={<Hall3D />}
 					near={
-						<Pod3D at={[0, 0, 0]} frost={0.72} display="3026">
+						<Pod3D at={[0, 0, 0]} frost={0.9} display="3026">
 							<Hero3D who={YOU} position={[0, POD.base, 0]} face="shocked" blink={0} look={[-0.35, 0.05]} still armL={[10, 6]} armR={[10, 6]} />
 						</Pod3D>
 					}
@@ -49,7 +49,7 @@ export const Thumb10: React.FC<{variant?: 'a' | 'b'}> = ({variant = 'a'}) => {
 	const ME: [number, number, number] = [0.1, 0, 1.4];
 	const armR: [number, number] = [60, 115];
 	const h = handAt(ME, -0.3, armR, 55, 1);
-	const cam = camOf(lookFrom([-0.9, 1.75, 4.1], [0.35, 1.45, 1.4], 34), 0);
+	const cam = camOf(lookFrom([-0.5, 1.75, 3.7], [0.55, 1.5, 1.4], 34), 0);
 	return (
 		<AbsoluteFill style={{background: BG10.hall, overflow: 'hidden'}}>
 			<Stage3D
@@ -62,12 +62,18 @@ export const Thumb10: React.FC<{variant?: 'a' | 'b'}> = ({variant = 'a'}) => {
 					<group>
 						<Pod3D at={[0, 0, 0]} open={1} frost={0.2} display="3026" />
 						<Hero3D who={YOU} position={ME} turn={-0.3} face="shocked" look={[0.6, -0.4]} armR={armR} reachR={55} still />
-						<Phone3D at={[h[0], h[1] + 0.08, h[2]]} rot={[-0.5, -0.3, 0.2]} swell={1} />
-						<Hero3D who={P10.keeper} position={[1.6, 0, 2.2]} turn={-2.3} hood face="neutral" still />
+						<group position={[h[0], h[1] + 0.12, h[2] + 0.05]} scale={2.4}>
+							<Phone3D at={[0, 0, 0]} rot={[-0.3, -0.3, 0.25]} swell={1} />
+						</group>
+						{[...Array(7)].map((_, i) => (
+							<mesh key={i} position={[h[0] - 0.05 + (i % 3) * 0.06, h[1] - 0.12 - i * 0.07, h[2] + 0.08]} rotation={[i, i * 2, i * 0.5]}>
+								<boxGeometry args={[0.035, 0.03, 0.01]} />
+								<meshToonMaterial color={i % 2 ? '#2A2A36' : '#4A4A5A'} />
+							</mesh>
+						))}
 					</group>
 				}
 			/>
-			<Mist frame={20} amount={0.6} y={640} />
 			<div style={{position: 'absolute', left: 40, top: 40}}>
 				<div style={stroke(70, '#FFFFFF')}>YEAR</div>
 				<div style={{...stroke(190, '#FF4A4A'), fontFamily: `${PLATE}, ${FONT}`}}>3026</div>

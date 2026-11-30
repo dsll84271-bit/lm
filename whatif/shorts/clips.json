@@ -760,7 +760,7 @@
    "end": 249.84,
    "hook": [
     "PEARL HARBOR WAS ON RADAR.",
-    "\u201cDON'T WORRY ABOUT IT.\u201d"
+    "“DON'T WORRY ABOUT IT.”"
    ],
    "crop": [
     [
@@ -819,6 +819,46 @@
      1920,
      960
     ]
+   ]
+  },
+  {
+   "id": "ep10-wake-up",
+   "ep": "10",
+   "start": 0,
+   "end": 38.6,
+   "hook": [
+    "WHAT IF YOU WERE FROZEN",
+    "FOR 1,000 YEARS?"
+   ]
+  },
+  {
+   "id": "ep10-freezing",
+   "ep": "10",
+   "start": 54.5,
+   "end": 106.6,
+   "hook": [
+    "WHY FREEZING KILLS YOU",
+    "(AND HOW FROGS CHEAT)"
+   ]
+  },
+  {
+   "id": "ep10-years",
+   "ep": "10",
+   "start": 146.9,
+   "end": 182.2,
+   "hook": [
+    "WHAT 1,000 YEARS",
+    "OF SLEEP LOOKS LIKE"
+   ]
+  },
+  {
+   "id": "ep10-3026",
+   "ep": "10",
+   "start": 317.3,
+   "end": 356.5,
+   "hook": [
+    "TRYING TO SURVIVE",
+    "IN THE YEAR 3026"
    ]
   }
  ]

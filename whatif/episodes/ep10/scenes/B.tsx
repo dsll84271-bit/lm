@@ -1,11 +1,10 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {FONT} from '../../../brand/fonts';
-import {cue, lerp, span, Sound, type ShotProps} from '../../../components/stage';
+import {cue, Finish, lerp, span, Sound, type ShotProps} from '../../../components/stage';
 import {Big, Count, Label, UI} from '../../../components/ui';
 import {Ground} from '../../../three/giant3d';
 import {Hero3D, type Hero3DProps} from '../../../three/Hero3D';
-import {Leaf3D} from '../../../three/props3d2';
 import {Desk3, Room3, ROOM3} from '../../../three/sets3d';
 import {Shot3, type Angle3} from '../../../three/shot3';
 import {Glow, T} from '../../../three/toon';
@@ -82,7 +81,7 @@ export const StrawberryShot: React.FC<ShotProps> = (props) => {
 				hero={{face: frame > you ? 'shocked' : frame > soft ? 'sad' : 'happy', look: frame > you ? [0, -0.5] : [0.7, 0], armL: frame > you ? [40, 80] : [12, 6], armR: frame > you ? [40, 80] : [30, 60], reachL: frame > you ? 50 : 0, reachR: frame > you ? 50 : 20}}
 				overlay={
 					<>
-						<Panel frame={frame} at={2} until={because - 4} x={PX} w={PW} h={PH} title={frame < thaw ? 'IN THE FREEZER' : 'THAWED OUT'}>
+						<Panel frame={frame} at={-12} until={because - 4} x={PX} w={PW} h={PH} title={frame < thaw ? 'IN THE FREEZER' : 'THAWED OUT'}>
 							<svg viewBox="0 0 1060 636" width="100%" height="100%">
 								<rect width={1060} height={636} fill={frame < thaw ? '#1A3048' : '#2A1E66'} />
 								<Strawberry frozen={span(frame, 8, thaw - 6) * (1 - span(frame, thaw, thaw + 20))} mush={span(frame, soft - 4, soft + 26)} x={530} y={300} s={1.3} />
@@ -134,7 +133,7 @@ const WoodFrog: React.FC<{at: V3; frozen: number; frame: number; hop?: number; r
 					))}
 				</group>
 			))}
-			{frozen > 0.05 ? <T shape={{kind: 'sphere', r: 0.48}} color="#E8F6FF" position={[0.1, 0.3, 0]} scale={[1.4, 0.8, 1.05]} opacity={frozen * 0.35} outline={0} /> : null}
+			{frozen > 0.05 ? [...Array(10)].map((_, k) => <Glow key={k} shape={{kind: 'sphere', r: 0.03, seg: 8}} color="#FFFFFF" position={[-0.3 + (k % 5) * 0.16, 0.5 + (k % 2) * 0.06, -0.15 + Math.floor(k / 5) * 0.3]} opacity={frozen * 0.9} />) : null}
 		</group>
 	);
 };
@@ -158,13 +157,13 @@ export const Frog: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const leaves = [...Array(26)].map((_, i) => {
 		const a = i * 2.4;
 		const r = 0.9 + (i % 7) * 0.35;
-		return <Leaf3D key={i} at={[Math.cos(a) * r, 0.02, Math.sin(a) * r]} s={0.5} rot={a} />;
+		return <T key={i} shape={{kind: 'sphere', r: 0.3, seg: 16}} color={['#A0603A', '#C88A4A', '#8A4A2A'][i % 3]} position={[Math.cos(a) * r, 0.01, Math.sin(a) * r]} rotation={[0, a, 0]} scale={[1.5, 0.05, 0.75]} outline={0.01} />;
 	});
 	const angles: Angle3[] = [
 		lookFrom([1.6, 1.4, 2.4], [0.1, 0.3, 0], 34, {dyaw: -5}),
-		lookFrom([1.2, 0.6, 1.0], [0.3, 0.35, 0], 30, {ddist: -0.2}),
-		lookFrom([-1.0, 1.0, 1.8], [0.1, 0.3, 0], 34, {dyaw: 5}),
-		lookFrom([0.9, 0.7, 1.4], [0.2, 0.35, 0], 30, {ddist: -0.15}),
+		lookFrom([1.9, 0.9, 1.6], [0.3, 0.35, 0], 30, {ddist: -0.2}),
+		lookFrom([-1.6, 1.3, 2.4], [0.1, 0.3, 0], 34, {dyaw: 5}),
+		lookFrom([1.6, 1.0, 2.0], [0.2, 0.35, 0], 30, {ddist: -0.15}),
 		lookFrom([1.4, 1.3, 2.6], [0.2, 0.3, 0], 36, {dyaw: 6}),
 		lookFrom([3.2, 1.2, 2.8], [1.3, 0.4, 0], 38, {dyaw: 4}),
 	];
@@ -199,13 +198,13 @@ export const Frog: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				overlay={() => (
 					<AbsoluteFill>
 						<FrostEdge amount={frozen * 0.8} />
-						<Label text="THE WOOD FROG" x={960} y={110} size={54} frame={frame} at={wood} until={heart - 4} color={UI.cream} icon="🐸" />
+						<Label text="THE WOOD FROG" x={960} y={245} size={54} frame={frame} at={wood} until={heart - 4} color={UI.cream} icon="🐸" />
 						<Label text="HEART: STOPPED" x={420} y={260} size={50} frame={frame} at={heart + 4} until={sugar - 4} color={UI.red} icon="❤️" />
 						<Label text="BRAIN: STOPPED" x={420} y={360} size={50} frame={frame} at={brain + 4} until={sugar - 4} color={UI.red} icon="🧠" />
-						<Big text="⅔ OF ITS WATER → ICE" x={960} y={930} size={84} frame={frame} at={two + 8} until={sugar - 4} color={UI.cyan} />
-						<Big text="THE SECRET: SUGAR" x={960} y={180} size={96} frame={frame} at={sugar + 6} until={spring - 4} color={UI.yellow} />
-						<Label text="glucose protects every cell" x={960} y={930} size={50} frame={frame} at={floods + 10} until={spring - 4} color={UI.cream} />
-						<Label text="SPRING" x={960} y={110} size={54} frame={frame} at={spring + 6} color={UI.green} icon="🌱" />
+						<Big text="⅔ OF ITS WATER → ICE" x={960} y={850} size={84} frame={frame} at={two + 8} until={sugar - 4} color={UI.cyan} />
+						<Big text="THE SECRET: SUGAR" x={960} y={245} size={96} frame={frame} at={sugar + 6} until={spring - 4} color={UI.yellow} />
+						<Label text="glucose protects every cell" x={960} y={850} size={50} frame={frame} at={floods + 10} until={spring - 4} color={UI.cream} />
+						<Label text="SPRING" x={960} y={245} size={54} frame={frame} at={spring + 6} color={UI.green} icon="🌱" />
 					</AbsoluteFill>
 				)}
 			/>
@@ -250,7 +249,7 @@ export const GlassShot: React.FC<ShotProps> = (props) => {
 						<AbsoluteFill>
 							<Mist frame={frame} amount={0.9} y={800} />
 							<FrostEdge amount={span(f, 0, 30) * 0.7} />
-							<Big text="−196 °C" x={960} y={200} size={150} frame={f} at={20} color={UI.cyan} />
+							<Big text="−196 °C" x={960} y={245} size={150} frame={f} at={20} color={UI.cyan} />
 							<Label text="LIQUID NITROGEN" x={960} y={330} size={50} frame={f} at={34} color={UI.cream} />
 						</AbsoluteFill>
 					)}
@@ -270,7 +269,7 @@ export const GlassShot: React.FC<ShotProps> = (props) => {
 				hero={{face: frame > turn ? 'shocked' : 'neutral', look: [0.7, 0], armR: [30, 60], reachR: 20, ghost: glass * 0.55}}
 				overlay={
 					<>
-						<Panel frame={frame} at={2} x={PX} w={PW} h={PH} title={frame < replace ? 'CRYONICS' : frame < cool ? 'WATER OUT · ANTIFREEZE IN' : frame < turn ? 'COOLED FAST' : 'NOT ICE: GLASS'}>
+						<Panel frame={frame} at={-12} x={PX} w={PW} h={PH} title={frame < replace ? 'CRYONICS' : frame < cool ? 'WATER OUT · ANTIFREEZE IN' : frame < turn ? 'COOLED FAST' : 'NOT ICE: GLASS'}>
 							<div style={{position: 'absolute', left: 40, top: 20, width: 380, height: 600}}>
 								<Body frame={frame} flow={flow} glass={glass} w={400} h={640} />
 							</div>
@@ -278,7 +277,7 @@ export const GlassShot: React.FC<ShotProps> = (props) => {
 								<Thermo temp={frame < cool ? 37 : temp} />
 							</div>
 						</Panel>
-						<Big text="NO ICE CRYSTALS" x={PX} y={930} size={76} frame={frame} at={turn + 30} color={UI.cyan} />
+						<Big text="NO ICE CRYSTALS" x={PX} y={850} size={76} frame={frame} at={turn + 30} color={UI.cyan} />
 					</>
 				}
 			/>
@@ -321,7 +320,7 @@ const FileCard: React.FC<{frame: number; at: number; until: number}> = ({frame, 
 					<svg viewBox="0 0 220 280" width={220} height={280}>
 						<circle cx={110} cy={110} r={56} fill="#6A5A48" />
 						<path d="M 20 280 q 0 -110 90 -110 q 90 0 90 110 z" fill="#6A5A48" />
-						<text x={110} y={120} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: 60, fill: '#C8B898'}}>?</text>
+						<text x={110} y={245} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: 60, fill: '#C8B898'}}>?</text>
 					</svg>
 				</div>
 				<div style={{fontWeight: 700, fontSize: 40, lineHeight: 1.45}}>
@@ -365,8 +364,8 @@ export const Bedford: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				overlay={() => (
 					<AbsoluteFill>
 						<FileCard frame={frame} at={Math.max(2, bed - 20)} until={today - 6} />
-						<Count from={0} to={600} x={960} y={190} size={150} frame={frame} at={today + 6} dur={60} prefix="≈ " color={UI.cyan} />
-						<Label text="PEOPLE FROZEN TODAY, WAITING" x={960} y={330} size={50} frame={frame} at={today + 20} color={UI.cream} />
+						<Count from={0} to={600} x={960} y={245} size={150} frame={frame} at={today + 6} dur={60} prefix="≈ " color={UI.cyan} />
+						<Label text="PEOPLE FROZEN TODAY, WAITING" x={960} y={385} size={50} frame={frame} at={today + 20} color={UI.cream} />
 						{stamp > 0 ? (
 							<div
 								style={{
@@ -437,8 +436,12 @@ export const Kidney: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			<Desk3 at={[0.3, 0, 0]} w={2.4} d={1.0} h={TOP} color="#E8EEF4" />
 			{ratIn ? null : (
 				<group>
-					<Coil3D at={[COIL[0], TOP + 0.02, 0]} r={0.22} glow={warm > 0 && warm < 1 ? 1 : frame > warmed ? 0.3 : 0} frame={frame} />
-					<T shape={{kind: 'sphere', r: 0.07}} color={kidCol} position={[COIL[0], TOP + 0.12, 0]} scale={[0.8, 1.2, 0.6]} opacity={warm > 0.5 ? 1 : 0.7} outline={0.008} />
+					<Coil3D at={[COIL[0], TOP + 0.02, 0]} s={0.26} glow={warm > 0 && warm < 1 ? 1 : frame > warmed ? 0.3 : 0} frame={frame} />
+					<group position={[COIL[0], TOP + 0.06, 0]} rotation={[-Math.PI / 2, 0, 0.4]}>
+						<T shape={{kind: 'sphere', r: 0.05}} color={kidCol} position={[0, 0.03, 0]} scale={[0.9, 1, 0.55]} opacity={warm > 0.5 ? 1 : 0.75} outline={0.006} />
+						<T shape={{kind: 'sphere', r: 0.05}} color={kidCol} position={[0, -0.03, 0]} scale={[0.9, 1, 0.55]} opacity={warm > 0.5 ? 1 : 0.75} outline={0.006} />
+						<T shape={{kind: 'sphere', r: 0.02}} color="#C84A6A" position={[0.035, 0, 0]} outline={0} />
+					</group>
 				</group>
 			)}
 			{ratIn ? <Rat3D at={[0.25, TOP, 0.05]} rot={0.6} frame={frame} /> : null}
@@ -446,10 +449,10 @@ export const Kidney: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		</group>
 	);
 	const angles: Angle3[] = [
-		lookFrom([0.6, 1.6, 2.6], [-0.2, 1.0, 0], 38, {dyaw: -4}),
-		lookFrom([0.5, 1.15, 0.9], [0.2, 0.88, 0], 32, {ddist: -0.15}),
-		lookFrom([0.9, 1.2, 0.9], [0.25, 0.88, 0.05], 30, {ddist: -0.1}),
-		lookFrom([-0.2, 1.5, 2.8], [-0.8, 1.1, 0], 36, {dyaw: 5}),
+		lookFrom([1.4, 1.8, 3.8], [-0.3, 1.0, 0], 38, {dyaw: -4}),
+		lookFrom([0.75, 1.3, 1.0], [0.2, 0.82, 0], 32, {ddist: -0.1}),
+		lookFrom([1.0, 1.25, 1.1], [0.25, 0.85, 0.05], 30, {ddist: -0.1}),
+		lookFrom([0.2, 1.7, 3.6], [-0.7, 1.15, 0], 36, {dyaw: 5}),
 	];
 	return (
 		<>
@@ -465,11 +468,11 @@ export const Kidney: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				near={near}
 				overlay={() => (
 					<AbsoluteFill>
-						<Label text="2023 · UNIVERSITY OF MINNESOTA" x={960} y={110} size={48} frame={frame} at={team + 4} until={warmed - 4} color={UI.cream} icon="🔬" />
-						<Big text="FROZEN 100 DAYS" x={960} y={930} size={88} frame={frame} at={team + 40} until={warmed - 4} color={UI.cyan} />
-						<Label text="tiny iron particles + a magnet" x={960} y={930} size={50} frame={frame} at={warmed + 12} until={put - 4} color={UI.yellow} icon="🧲" />
-						<Big text="IT WORKED ✓" x={960} y={180} size={110} frame={frame} at={put + 24} until={notp - 4} color={UI.green} />
-						<Big text="BUT IT'S A START" x={960} y={180} size={96} frame={frame} at={start + 2} color={UI.yellow} />
+						<Label text="2023 · UNIVERSITY OF MINNESOTA" x={960} y={245} size={48} frame={frame} at={team + 4} until={warmed - 4} color={UI.cream} icon="🔬" />
+						<Big text="FROZEN 100 DAYS" x={960} y={850} size={88} frame={frame} at={team + 40} until={warmed - 4} color={UI.cyan} />
+						<Label text="tiny iron particles + a magnet" x={960} y={850} size={50} frame={frame} at={warmed + 12} until={put - 4} color={UI.yellow} icon="🧲" />
+						<Big text="IT WORKED ✓" x={960} y={245} size={110} frame={frame} at={put + 24} until={notp - 4} color={UI.green} />
+						<Big text="BUT IT'S A START" x={960} y={245} size={96} frame={frame} at={start + 2} color={UI.yellow} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -533,7 +536,7 @@ export const Counter: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				light={LIGHT10.clinic}
 				bg={R.wall}
 				blur={0}
-				far={<Clinic3D frame={frame} wall={R.wall} seed={R.seed} city={R.city * growth} sky={day ? '#6AB0E8' : '#141A48'} />}
+				far={<Clinic3D frame={frame} wall={R.wall} seed={R.seed} city={R.city * growth} sky={day ? '#6AB0E8' : '#141A48'} clock={false} />}
 				near={
 					<group>
 						<FrozenPod year="2026" />
@@ -542,10 +545,10 @@ export const Counter: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				}
 				overlay={() => (
 					<AbsoluteFill>
-						<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={130} />
+						<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={245} />
 						<CutFlash frame={frame} at={[city + 60, torn + 6, twice + 4]} />
-						<Label text="REBUILT ×2" x={960} y={930} size={56} frame={frame} at={twice + 8} until={some - 4} color={UI.yellow} icon="🏗️" />
-						<Label text="Checked on every day" x={960} y={930} size={54} frame={frame} at={some + 12} color={UI.cream} icon="👀" />
+						<Label text="REBUILT ×2" x={960} y={850} size={56} frame={frame} at={twice + 8} until={some - 4} color={UI.yellow} icon="🏗️" />
+						<Label text="Checked on every day" x={960} y={850} size={54} frame={frame} at={some + 12} color={UI.cream} icon="👀" />
 					</AbsoluteFill>
 				)}
 			/>
@@ -612,7 +615,7 @@ export const Nitrogen: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				light={LIGHT10.clinic}
 				bg={ROOMS[3].wall}
 				blur={0}
-				far={<Clinic3D frame={frame} wall={ROOMS[3].wall} seed={ROOMS[3].seed} city={ROOMS[3].city} />}
+				far={<Clinic3D frame={frame} wall={ROOMS[3].wall} seed={ROOMS[3].seed} city={ROOMS[3].city} clock={false} />}
 				near={
 					<group>
 						<FrozenPod year="2026" />
@@ -645,12 +648,12 @@ export const Nitrogen: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				}
 				overlay={() => (
 					<AbsoluteFill>
-						<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={130} />
-						<Mist frame={frame} amount={0.6} y={900} />
+						<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={245} />
+						<Mist frame={frame} amount={0.6} y={850} />
 						<N2Gauge level={level} frame={frame} at={4} />
-						<Label text="LIQUID NITROGEN BOILS AWAY" x={820} y={930} size={48} frame={frame} at={6} until={tops - 4} color={UI.cyan} />
-						<Label text="TOP-UP EVERY FEW DAYS" x={820} y={930} size={48} frame={frame} at={tops + 10} until={diff - 4} color={UI.yellow} />
-						<Count from={0} to={1000} x={820} y={180} size={90} frame={frame} at={thou + 4} dur={50} suffix="s of keepers" color={UI.cream} />
+						<Label text="LIQUID NITROGEN BOILS AWAY" x={820} y={850} size={48} frame={frame} at={6} until={tops - 4} color={UI.cyan} />
+						<Label text="TOP-UP EVERY FEW DAYS" x={820} y={850} size={48} frame={frame} at={tops + 10} until={diff - 4} color={UI.yellow} />
+						<Count from={0} to={1000} x={820} y={245} size={90} frame={frame} at={thou + 4} dur={50} suffix="s of keepers" color={UI.cream} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -667,15 +670,16 @@ export const HalleyShot: React.FC<ShotProps> = ({frame, lines}) => {
 	const back = cue(l0, 'While');
 	const miss = cue(l0, 'You miss');
 	const per = 22;
-	const passes = frame < back ? (frame >= 10 ? 1 : 0) : Math.min(13, 1 + Math.floor((frame - back) / per));
+	const passes = frame < back ? 1 : Math.min(13, 1 + Math.floor((frame - back) / per));
 	const year = Math.round(lerp(2780, 2830, span(frame, 0, miss, (t) => t)));
 	return (
 		<AbsoluteFill>
 			<Halley frame={frame < back ? Math.min(frame, 15) : frame - back} passes={passes} />
-			<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={130} />
-			<Label text="HALLEY'S COMET · EVERY 76 YEARS" x={960} y={120} size={52} frame={frame} at={6} until={back - 4} color={UI.cream} icon="☄️" />
+			<Finish />
+			<YearHud frame={frame} year={year} at={0} spin size={96} x={300} y={245} />
+			<Label text="HALLEY'S COMET · EVERY 76 YEARS" x={960} y={245} size={52} frame={frame} at={6} until={back - 4} color={UI.cream} icon="☄️" />
 			{frame >= back ? (
-				<div style={{position: 'absolute', left: 1580, top: 140, transform: 'translate(-50%, -50%)', fontFamily: FONT, fontWeight: 700, fontSize: 120, color: UI.yellow, WebkitTextStroke: `10px ${UI.ink}`, paintOrder: 'stroke fill'}}>×{passes}</div>
+				<div style={{position: 'absolute', left: 1580, top: 260, transform: 'translate(-50%, -50%)', fontFamily: FONT, fontWeight: 700, fontSize: 120, color: UI.yellow, WebkitTextStroke: `10px ${UI.ink}`, paintOrder: 'stroke fill'}}>×{passes}</div>
 			) : null}
 			<Big text="YOU MISS EVERY ONE" x={960} y={560} size={96} frame={frame} at={miss + 4} color={UI.cyan} />
 			{frame >= back ? <Sound name="whoosh" at={back} volume={0.2} /> : null}
@@ -706,8 +710,8 @@ export const English: React.FC<ShotProps> = (props) => {
 				hero={{face: frame > enough ? 'shocked' : frame > here ? 'neutral' : 'smug', look: [0.7, 0], armR: frame > enough ? [40, 120] : [30, 60], reachR: 20}}
 				overlay={
 					<>
-						{frame < here ? <YearHud frame={frame} year={year} at={0} spin size={84} x={300} y={130} /> : null}
-						<Panel frame={frame} at={2} until={here - 4} x={PX} w={PW} h={420} title="THE SIGN OUTSIDE">
+						{frame < here ? <YearHud frame={frame} year={year} at={0} spin size={84} x={300} y={245} /> : null}
+						<Panel frame={frame} at={-12} until={here - 4} x={PX} w={PW} h={420} title="THE SIGN OUTSIDE">
 							<div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%', fontFamily: `${PLATE}, ${FONT}`, fontWeight: 700, fontSize: 70, color: UI.cyan, letterSpacing: 3}}>{DRIFT[stage]}</div>
 						</Panel>
 						<Panel frame={frame} at={here} x={PX} w={PW} h={PH} title="ENGLISH, ABOUT THE YEAR 1000" dark={false}>
@@ -719,7 +723,7 @@ export const English: React.FC<ShotProps> = (props) => {
 								<div style={{fontSize: 66, lineHeight: 1.2, marginTop: 10, opacity: span(frame, means, means + 14)}}>Our Father, who art in heaven</div>
 							</div>
 						</Panel>
-						<Big text="1,000 YEARS = A NEW LANGUAGE" x={PX} y={960} size={66} frame={frame} at={enough + 10} color={UI.yellow} />
+						<Big text="1,000 YEARS = A NEW LANGUAGE" x={PX} y={850} size={66} frame={frame} at={enough + 10} color={UI.yellow} />
 					</>
 				}
 			/>
@@ -747,11 +751,11 @@ export const Day: React.FC<ShotProps> = (props) => {
 				hero={{face: frame > notice ? 'smug' : frame > by ? 'shocked' : 'neutral', look: frame > notice ? [0, 0] : [0.7, 0], armL: frame > notice ? [40, 120] : [12, 6], armR: frame > notice ? [40, 120] : [30, 60]}}
 				overlay={
 					<>
-						<YearHud frame={frame} year={year} at={0} spin={frame < by} size={84} x={300} y={130} />
-						<Panel frame={frame} at={2} x={PX} w={PW} h={PH} title={frame < moon ? 'THE LENGTH OF A DAY' : 'THE MOON PULLS THE OCEANS'}>
+						<YearHud frame={frame} year={year} at={0} spin={frame < by} size={84} x={300} y={245} />
+						<Panel frame={frame} at={-12} x={PX} w={PW} h={PH} title={frame < moon ? 'THE LENGTH OF A DAY' : 'THE MOON PULLS THE OCEANS'}>
 							<EarthDay frame={frame} extra={span(frame, by + 10, by + 50)} w={1060} h={636} />
 						</Panel>
-						<Big text="+0.02 SECONDS" x={PX} y={960} size={80} frame={frame} at={by + 50} color={UI.yellow} />
+						<Big text="+0.02 SECONDS" x={PX} y={850} size={80} frame={frame} at={by + 50} color={UI.yellow} />
 					</>
 				}
 			/>

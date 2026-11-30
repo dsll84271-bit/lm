@@ -493,7 +493,7 @@ export const Coil3D: React.FC<{at: V3; r?: number; glow: number; frame: number; 
 // ---------------------------------------------------------------- the 2026 clinic
 
 /** A bright clinic room, the window at the back looking out on the city at night. Fireworks go off in the window from `fw`. */
-export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: number; seed?: number; wall?: string; sky?: string; city?: number}> = ({frame, fw = 9999, w = 12, d = 9, seed = 0, wall = '#E4EEF4', sky = '#141A48', city = 1}) => {
+export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: number; seed?: number; wall?: string; sky?: string; city?: number; clock?: boolean}> = ({frame, fw = 9999, w = 12, d = 9, seed = 0, wall = '#E4EEF4', sky = '#141A48', city = 1, clock = true}) => {
 	const h = 4;
 	return (
 		<group>
@@ -569,7 +569,7 @@ export const Clinic3D: React.FC<{frame: number; fw?: number; w?: number; d?: num
 				})}
 			</group>
 			{/* the wall clock / calendar */}
-			<group position={[-2.2, 2.7, -d / 2 + 0.14]}>
+			<group position={[-2.2, 2.7, -d / 2 + 0.14]} visible={clock}>
 				<T shape={{kind: 'box', w: 1.6, h: 0.6, d: 0.06}} color="#1A1E2A" outline={0.01} />
 				<CanvasPlane
 					w={1.5}
@@ -673,7 +673,7 @@ const fmt = (sec: number) => {
 };
 
 /** The backup-power clock: top right, a bar and H:MM:SS. Full at 3 hours. */
-export const PowerHud: React.FC<{frame: number; sec: number; at?: number; until?: number; x?: number; y?: number; label?: string}> = ({frame, sec, at = 0, until, x = 1600, y = 92, label = 'BACKUP POWER'}) => {
+export const PowerHud: React.FC<{frame: number; sec: number; at?: number; until?: number; x?: number; y?: number; label?: string}> = ({frame, sec, at = 0, until, x = 1650, y = 200, label = 'BACKUP POWER'}) => {
 	const p = span(frame, at, at + 12) * (until === undefined ? 1 : 1 - span(frame, until, until + 10));
 	if (p <= 0.01) {
 		return null;
@@ -689,8 +689,8 @@ export const PowerHud: React.FC<{frame: number; sec: number; at?: number; until?
 				top: y,
 				transform: `translate(-50%, -50%) translateY(${(1 - p) * -60}px)`,
 				opacity: p,
-				width: 520,
-				padding: '14px 22px 18px',
+				width: 440,
+				padding: '10px 18px 14px',
 				background: 'rgba(8,10,22,0.88)',
 				border: `3px solid ${col}`,
 				borderRadius: 18,
@@ -701,8 +701,8 @@ export const PowerHud: React.FC<{frame: number; sec: number; at?: number; until?
 			}}
 		>
 			<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-				<span style={{fontSize: 30, letterSpacing: 2, color: col}}>⚡ {label}</span>
-				<span style={{fontSize: 52, fontFamily: `${PLATE}, ${FONT}`, opacity: blink, color: sec <= 1800 ? UI.red : UI.cream}}>{fmt(sec)}</span>
+				<span style={{fontSize: 24, letterSpacing: 2, color: col}}>⚡ {label}</span>
+				<span style={{fontSize: 44, fontFamily: `${PLATE}, ${FONT}`, opacity: blink, color: sec <= 1800 ? UI.red : UI.cream}}>{fmt(sec)}</span>
 			</div>
 			<div style={{marginTop: 8, height: 22, borderRadius: 11, background: '#1E2236', overflow: 'hidden'}}>
 				<div style={{width: `${k * 100}%`, height: '100%', background: col, borderRadius: 11}} />
@@ -719,7 +719,7 @@ export const powerNow = (globalFrame: number) => {
 };
 
 /** The year: top left, big digits on a dark tag. `spin` adds a blur while it rolls. */
-export const YearHud: React.FC<{frame: number; year: number; at?: number; until?: number; x?: number; y?: number; spin?: boolean; size?: number}> = ({frame, year, at = 0, until, x = 250, y = 100, spin = false, size = 76}) => {
+export const YearHud: React.FC<{frame: number; year: number; at?: number; until?: number; x?: number; y?: number; spin?: boolean; size?: number}> = ({frame, year, at = 0, until, x = 250, y = 235, spin = false, size = 76}) => {
 	const p = pop(frame, at, 240) * (until === undefined ? 1 : 1 - span(frame, until, until + 8));
 	if (p <= 0.01) {
 		return null;
@@ -829,7 +829,7 @@ export const TempGauge: React.FC<{frame: number; at: number; until?: number; tem
 };
 
 /** A choice card pair, A on the left and B on the right. */
-export const Choice: React.FC<{frame: number; at: number; until?: number; a: string; b: string; pick?: 'a' | 'b'; pickAt?: number; y?: number}> = ({frame, at, until, a, b, pick, pickAt = 9e9, y = 860}) => {
+export const Choice: React.FC<{frame: number; at: number; until?: number; a: string; b: string; pick?: 'a' | 'b'; pickAt?: number; y?: number}> = ({frame, at, until, a, b, pick, pickAt = 9e9, y = 790}) => {
 	const out = until === undefined ? 0 : span(frame, until, until + 8);
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>

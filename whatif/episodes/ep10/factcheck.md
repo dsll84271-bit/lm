@@ -25,3 +25,11 @@ The story (you, the pod, the hall of 200 sleepers, the year 2847, the family, th
 | "It's like paying with a Roman coin" | Analogy, not a claim | — |
 
 Things the video does NOT claim: that cryonics works, that anyone can be revived today, or any medical advice. The ending makes clear it's a choice question for the audience.
+
+Added on screen during the build:
+
+| On screen | Status | Source |
+|---|---|---|
+| Thermometer mark "Antarctica −89 °C" (coldest temperature measured on Earth's surface by thermometer) | True (−89.2 °C, Vostok Station, 1983) | World Meteorological Organization archive of weather extremes |
+| "University of Minnesota" for the 2023 kidney study | True | Han et al. 2023; University of Minnesota news release |
+| Wood frogs have a dark mask through the eye (how the frog is drawn) | True | National Geographic |

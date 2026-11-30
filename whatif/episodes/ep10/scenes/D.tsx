@@ -13,10 +13,10 @@ import {BG10, Choice, Console3D, Hall3D, hallLight, HAND, Note3D, P10, POD, Pod3
 // question.
 
 const CON: V3 = [-3.4, 0, 3.2];
-const ME: V3 = [0.2, 0, 1.6];
-const KP: V3 = [1.45, 0, 2.5];
-const ME_TURN = Math.atan2(KP[0] - ME[0], KP[2] - ME[2]);
-const KP_TURN = Math.atan2(ME[0] - KP[0], ME[2] - KP[2]);
+const ME: V3 = [-0.45, 0, 1.75];
+const KP: V3 = [0.8, 0, 1.95];
+const ME_TURN = 0.5;
+const KP_TURN = -0.6;
 
 const PEOPLE = [
 	{who: P10.keeper, at: [-3.9, 0, 4.4] as V3, hood: true},
@@ -94,8 +94,8 @@ export const Blackout: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						<RedPulse frame={frame} amount={0.5} />
 						<Big text="BLACKOUT" x={960} y={540} size={150} frame={frame} at={lights + 8} until={every - 2} color={UI.red} />
 						<TempGauge frame={frame} at={every + 4} temp={temp} x={1720} y={600} label="ALL 200 PODS" />
-						<Label text="ABOVE −130 °C: GLASS → ICE" x={800} y={950} size={50} frame={frame} at={above + 8} until={run - 4} color={UI.red} icon="⚠️" />
-						<Big text="THEY CAN'T READ IT" x={900} y={180} size={92} frame={frame} at={cant + 4} color={UI.yellow} />
+						<Label text="ABOVE −130 °C: GLASS → ICE" x={800} y={850} size={50} frame={frame} at={above + 8} until={run - 4} color={UI.red} icon="⚠️" />
+						<Big text="THEY CAN'T READ IT" x={900} y={850} size={92} frame={frame} at={cant + 4} color={UI.yellow} />
 						{frame >= labels ? <Thought cam={cam} head={[PEOPLE[1].at[0], 1.85, PEOPLE[1].at[2]]} text="??" frame={frame} at={labels + 10} size={40} /> : null}
 						{frame >= labels ? <Says cam={cam} head={[PEOPLE[0].at[0], 1.85, PEOPLE[0].at[2]]} text="Hwæt seyth it?" frame={frame} at={labels + 24} size={34} /> : null}
 					</AbsoluteFill>
@@ -154,8 +154,8 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([-1.6, 2.0, 6.4], [-3.0, 1.4, 4.0], 34, {dyaw: 3}),
 		lookFrom([-3.2, 1.9, 4.6], [-3.6, 1.05, 3.25], 30, {ddist: -0.1}),
 		lookFrom([-2.8, 1.9, 4.6], [-3.0, 1.05, 3.25], 30, {ddist: -0.1}),
-		lookFrom([-0.6, 1.8, 5.4], [-1.8, 1.7, 3.4], 32, {ddist: -0.2}),
-		lookFrom([1.6, 1.2, 6.6], [-2.4, 1.2, 2.6], 42),
+		lookFrom([-0.5, 1.75, 2.9], [-1.75, 1.55, 4.0], 34, {ddist: -0.2}),
+		lookFrom([0.2, 1.4, 2.4], [-1.8, 1.4, 4.0], 40),
 		lookFrom([1.0, 3.6, -0.2], [0, 1.0, -26], 50, {ddist: -3}),
 		lookFrom([1.3, 1.7, 2.6], [0, 1.5, 0], 34),
 		lookFrom([2.6, 3.8, 6.4], [0, 1.2, -6], 46, {ddist: 1}),
@@ -177,12 +177,12 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				overlay={() => (
 					<AbsoluteFill>
 						<PowerHud frame={frame} sec={power} at={0} />
-						<Big text="BUT YOU CAN." x={960} y={180} size={110} frame={frame} at={can + 2} until={gen - 4} color={UI.cyan} />
-						<Label text="✓ BACKUP GENERATOR: ON" x={960} y={950} size={52} frame={frame} at={on + 2} until={nitro - 4} color={UI.green} />
-						<Label text="✓ NITROGEN RESERVE: OPEN" x={960} y={950} size={52} frame={frame} at={open + 2} until={pull - 4} color={UI.green} />
+						<Big text="BUT YOU CAN." x={960} y={245} size={110} frame={frame} at={can + 2} until={gen - 4} color={UI.cyan} />
+						<Label text="✓ BACKUP GENERATOR: ON" x={960} y={850} size={52} frame={frame} at={on + 2} until={nitro - 4} color={UI.green} />
+						<Label text="✓ NITROGEN RESERVE: OPEN" x={960} y={850} size={52} frame={frame} at={open + 2} until={pull - 4} color={UI.green} />
 						<TempGauge frame={frame} at={back - 10} temp={temp} x={1720} y={600} label="ALL 200 PODS" />
-						<Big text="72 HOURS OF POWER" x={900} y={950} size={80} frame={frame} at={back + 44} until={two - 4} color={UI.green} />
-						<Big text="200 PEOPLE · STILL SAFE" x={960} y={950} size={84} frame={frame} at={two + 6} color={UI.cyan} />
+						<Big text="72 HOURS OF POWER" x={900} y={850} size={80} frame={frame} at={back + 44} until={two - 4} color={UI.green} />
+						<Big text="200 PEOPLE · STILL SAFE" x={960} y={850} size={84} frame={frame} at={two + 6} color={UI.cyan} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -270,7 +270,7 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					overlay={() => (
 						<AbsoluteFill>
 							<YearHud frame={frame} year={2847} at={2} />
-							<Big text="SAME FACE." x={960} y={930} size={110} frame={frame} at={18} color={UI.yellow} />
+							<Big text="SAME FACE." x={960} y={850} size={110} frame={frame} at={18} color={UI.yellow} />
 						</AbsoluteFill>
 					)}
 				/>
@@ -279,12 +279,12 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		);
 	}
 	const angles: Angle3[] = [
-		lookFrom([0.4, 1.65, 3.6], [1.4, 1.55, 2.5], 28, {ddist: -0.3}),
-		lookFrom([0.5, 1.7, 3.9], [1.4, 1.6, 2.5], 22, {ddist: -0.15}),
-		lookFrom([-1.3, 1.75, 4.6], [0.8, 1.35, 2.0], 36, {dyaw: 3}),
-		lookFrom([0.6, 1.5, 2.9], [0.6, 1.25, 2.0], 30),
-		lookFrom([0.5, 1.7, 3.9], [1.4, 1.6, 2.5], 24, {ddist: -0.2}),
-		lookFrom([1.6, 1.65, 3.6], [0.25, 1.55, 1.6], 30, {ddist: -0.2}),
+		lookFrom([-0.7, 1.7, 3.9], [0.8, 1.6, 1.95], 28, {ddist: -0.3}),
+		lookFrom([-0.5, 1.75, 3.6], [0.8, 1.7, 1.95], 22, {ddist: -0.15}),
+		lookFrom([0.15, 1.65, 5.0], [0.15, 1.35, 1.8], 36, {dyaw: 3}),
+		lookFrom([0.2, 1.6, 3.4], [0.1, 1.3, 1.9], 30),
+		lookFrom([-0.5, 1.75, 3.6], [0.8, 1.7, 1.95], 24, {ddist: -0.2}),
+		lookFrom([0.15, 1.65, 5.0], [0.15, 1.35, 1.8], 34, {ddist: -0.3}),
 	];
 	return (
 		<>
@@ -317,8 +317,8 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 							</div>
 						) : null}
 						{frame >= says ? <Says cam={cam} head={[KP[0], 1.85, KP[2]]} text="…(your family name)" frame={frame} at={says + 8} until={fam - 2} size={36} /> : null}
-						<Big text="YOUR NAME." x={960} y={180} size={100} frame={frame} at={says + 30} until={fam - 4} color={UI.yellow} />
-						<Label text="Her family has looked after you for 1,000 years" x={960} y={140} size={48} frame={frame} at={fam + 4} color={UI.cream} icon="💛" />
+						<Big text="YOUR NAME." x={960} y={245} size={100} frame={frame} at={says + 30} until={fam - 4} color={UI.yellow} />
+						<Label text="Her family has looked after you for 1,000 years" x={960} y={245} size={48} frame={frame} at={fam + 4} color={UI.cream} icon="💛" />
 						<FamilyLine frame={frame} at={fam + 10} />
 						<PowerHud frame={frame} sec={259200} at={0} />
 					</AbsoluteFill>
@@ -348,7 +348,7 @@ export const Outro: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={cuts}
-				angles={[lookFrom([0.6, 1.9, 5.6], [0.7, 1.3, 1.4], 40, {ddist: -0.4}), lookFrom([0.5, 3.0, 2.0], [0, 1.0, -24], 48, {ddist: -2})]}
+				angles={[lookFrom([0.15, 1.8, 5.6], [0.15, 1.3, 1.4], 40, {ddist: -0.4}), lookFrom([0.5, 3.0, 2.0], [0, 1.0, -24], 48, {ddist: -2})]}
 				light={teaser ? hallLight(0, 0.85) : hallLight()}
 				bg={teaser ? BG10.dark : BG10.hall}
 				blur={0}
@@ -357,15 +357,15 @@ export const Outro: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					teaser ? null : (
 						<group>
 							<Pod3D at={[0, 0, 0]} open={1} frost={0.1} display="3026" />
-							<Hero3D who={YOU} position={ME} turn={0.25} face="smug" armR={frame > a ? [150, 160] : [12, 6]} look={[0, 0]} />
-							<Hero3D who={P10.keeper} position={KP} turn={-0.2} face="happy" look={[0, 0]} />
+							<Hero3D who={YOU} position={ME} turn={0.3} face="smug" armR={frame > a ? [150, 160] : [12, 6]} look={[0, 0]} />
+							<Hero3D who={P10.keeper} position={KP} turn={-0.3} face="happy" look={[0, 0]} />
 						</group>
 					)
 				}
 				grade={teaser ? 'saturate(0.4)' : undefined}
 				overlay={() => (
 					<AbsoluteFill>
-						{teaser ? null : <Big text="WOULD YOU PRESS THE FREEZE BUTTON?" x={960} y={150} size={74} frame={frame} at={4} color={UI.cyan} />}
+						{teaser ? null : <Big text="WOULD YOU PRESS THE FREEZE BUTTON?" x={960} y={245} size={74} frame={frame} at={4} color={UI.cyan} />}
 						{teaser ? null : <Choice frame={frame} at={a - 4} a="FREEZE ME" b="NO WAY" />}
 						<Label text="Comment A or B 👇" x={960} y={700} size={52} frame={frame} at={tell + 4} until={next - 4} color={UI.yellow} />
 						<Label text="NEXT TIME" x={960} y={380} size={56} frame={frame} at={next + 2} color={UI.cream} />

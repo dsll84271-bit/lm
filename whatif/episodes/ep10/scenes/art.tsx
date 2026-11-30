@@ -390,7 +390,7 @@ export const EarthDay: React.FC<{frame: number; extra: number; w?: number; h?: n
 
 export const Halley: React.FC<{frame: number; passes: number; w?: number; h?: number}> = ({frame, passes, w = 1920, h = 1080}) => {
 	const per = 22;
-	const t = (frame % per) / per;
+	const t = ((frame + 9) % per) / per;
 	const cx = lerp(-200, w + 200, t);
 	const cy = lerp(h * 0.25, h * 0.45, t);
 	return (
@@ -411,8 +411,9 @@ export const Halley: React.FC<{frame: number; passes: number; w?: number; h?: nu
 			))}
 			{passes > 0 ? (
 				<g>
-					<path d={`M ${cx - 520} ${cy - 90} L ${cx} ${cy - 14} L ${cx} ${cy + 14} Z`} fill="url(#tail)" />
-					<circle cx={cx} cy={cy} r={18} fill="#FFFFFF" />
+					<path d={`M ${cx - 820} ${cy - 150} L ${cx} ${cy - 30} L ${cx} ${cy + 30} Z`} fill="url(#tail)" />
+					<circle cx={cx} cy={cy} r={60} fill="#BFF0FF" opacity={0.35} />
+					<circle cx={cx} cy={cy} r={30} fill="#FFFFFF" />
 				</g>
 			) : null}
 			{/* the roof of the clinic, at the bottom */}
