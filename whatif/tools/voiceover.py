@@ -70,6 +70,11 @@ def main():
     args = parser.parse_args()
 
     shots = read_script(args.episode / "script.md")
+    # Optional per-episode voice settings, e.g. {"NARRATOR": {"speed": 0.93}}
+    over = args.episode / "voice.json"
+    if over.exists():
+        for who, cfg in json.loads(over.read_text()).items():
+            VOICES[who].update(cfg)
     if args.dry_run:
         for s in shots:
             print(f"### {s['id']}")
