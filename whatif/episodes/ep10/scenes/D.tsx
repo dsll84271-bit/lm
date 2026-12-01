@@ -134,14 +134,14 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	]);
 	const power = frame < back ? 0 : lerp(0, 259200, span(frame, back, back + 40));
 	const atLever = frame >= pull - 3;
-	const MY: V3 = atLever ? [CON[0] + 1.62, 0, CON[2] + 0.95] : [CON[0] - 0.15 + (frame >= nitro - 3 ? 0.6 : 0), 0, CON[2] + 0.95];
+	const MY: V3 = atLever ? [CON[0] + 1.62, 0, CON[2] + 1.35] : [CON[0] - 0.15 + (frame >= nitro - 3 ? 0.6 : 0), 0, CON[2] + 0.95];
 	const arm: [number, number] = atLever ? [lerp(160, 95, lever), lerp(165, 105, lever)] : [55, 70];
 	const s = shake(frame, rumble, 0.06, 30);
 	const near = (
 		<group>
 			<Pod3D at={[0, 0, 0]} open={1} frost={0.1} display={lit > 0.1 ? '3026' : undefined} glow={0.2 + lit * 0.8} />
 			<Console3D at={CON} s={{gen: frame >= on, nitro: frame >= open, lever, lit: frame >= on}} />
-			<Hero3D who={YOU} position={MY} turn={Math.PI} face={frame > two ? 'happy' : 'determined'} armR={arm} reachR={atLever ? 25 : 60} armL={atLever ? arm : [12, 6]} reachL={atLever ? 25 : 0} lean={atLever ? 0 : 12} look={[0, -0.4]} />
+			<Hero3D who={YOU} position={MY} turn={Math.PI} face={frame > two ? 'happy' : 'determined'} armR={arm} reachR={atLever ? 60 : 60} armL={[12, 6]} reachL={0} lean={atLever ? 0 : 12} look={[0, -0.4]} />
 			{PEOPLE.map((p, i) => (
 				<group key={i}>
 					<Hero3D who={p.who} position={[p.at[0] - 0.6 + i * 0.1, 0, p.at[2] + 0.8]} turn={Math.PI - 0.3} hood={p.hood} face={frame > back ? 'happy' : 'scared'} look={[0.3, -0.2]} />
@@ -154,7 +154,7 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([-0.2, 3.0, 8.6], [-3.2, 1.3, 3.9], 34, {dyaw: 3}),
 		lookFrom([-3.2, 1.9, 4.6], [-3.6, 1.05, 3.25], 30, {ddist: -0.1}),
 		lookFrom([-2.8, 1.9, 4.6], [-3.0, 1.05, 3.25], 30, {ddist: -0.1}),
-		lookFrom([-0.5, 1.75, 2.9], [-1.75, 1.55, 4.0], 34, {ddist: -0.2}),
+		lookFrom([0.2, 1.8, 4.7], [-1.9, 1.5, 3.7], 34, {ddist: -0.2}),
 		lookFrom([0.2, 1.4, 2.4], [-1.8, 1.4, 4.0], 40),
 		lookFrom([1.0, 3.6, -0.2], [0, 1.0, -26], 50, {ddist: -3}),
 		lookFrom([1.3, 1.7, 2.6], [0, 1.5, 0], 34),
@@ -208,7 +208,7 @@ const FamilyLine: React.FC<{frame: number; at: number; until?: number}> = ({fram
 	}
 	const gens = [2847, 2872, 2898, 2924, 2950, 2975, 3001, 3026];
 	return (
-		<div style={{position: 'absolute', left: 960, top: 940, transform: `translate(-50%, -50%) scale(${0.9 + 0.1 * p})`, opacity: p, display: 'flex', alignItems: 'center', gap: 0, padding: '18px 30px', background: 'rgba(14,8,34,0.9)', border: `3px solid ${UI.yellow}`, borderRadius: 24, fontFamily: FONT, fontWeight: 700}}>
+		<div style={{position: 'absolute', left: 960, top: 830, transform: `translate(-50%, -50%) scale(${0.9 + 0.1 * p})`, opacity: p, display: 'flex', alignItems: 'center', gap: 0, padding: '18px 30px', background: 'rgba(14,8,34,0.9)', border: `3px solid ${UI.yellow}`, borderRadius: 24, fontFamily: FONT, fontWeight: 700}}>
 			{gens.map((g, i) => {
 				const lit = span(frame, at + 8 + i * 8, at + 14 + i * 8);
 				return (
@@ -279,11 +279,11 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		);
 	}
 	const angles: Angle3[] = [
-		lookFrom([-0.7, 1.7, 3.9], [0.8, 1.6, 1.95], 28, {ddist: -0.3}),
-		lookFrom([-0.5, 1.75, 3.6], [0.8, 1.7, 1.95], 22, {ddist: -0.15}),
+		lookFrom([-0.7, 1.6, 3.9], [0.8, 1.45, 1.95], 28, {ddist: -0.3}),
+		lookFrom([-0.5, 1.6, 3.6], [0.8, 1.45, 1.95], 22, {ddist: -0.15}),
 		lookFrom([0.15, 1.65, 5.0], [0.15, 1.35, 1.8], 36, {dyaw: 3}),
 		lookFrom([0.2, 1.6, 3.4], [0.1, 1.3, 1.9], 30),
-		lookFrom([-0.5, 1.75, 3.6], [0.8, 1.7, 1.95], 24, {ddist: -0.2}),
+		lookFrom([-0.5, 1.6, 3.6], [0.8, 1.45, 1.95], 26, {ddist: -0.2}),
 		lookFrom([0.15, 1.65, 5.0], [0.15, 1.35, 1.8], 34, {ddist: -0.3}),
 	];
 	return (
@@ -317,8 +317,7 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 							</div>
 						) : null}
 						{frame >= says ? <Says cam={cam} head={[KP[0], 1.85, KP[2]]} text="…(your family name)" frame={frame} at={says + 8} until={fam - 2} size={36} /> : null}
-						<Big text="YOUR NAME." x={960} y={245} size={100} frame={frame} at={says + 30} until={fam - 4} color={UI.yellow} />
-						<Label text="Her family has looked after you for 1,000 years" x={960} y={245} size={48} frame={frame} at={fam + 4} color={UI.cream} icon="💛" />
+						<Label text="Her family looked after you for 1,000 years" x={860} y={300} size={48} frame={frame} at={fam + 4} color={UI.cream} icon="💛" />
 						<FamilyLine frame={frame} at={fam + 10} />
 						<PowerHud frame={frame} sec={259200} at={0} />
 					</AbsoluteFill>

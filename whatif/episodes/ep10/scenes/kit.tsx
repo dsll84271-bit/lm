@@ -701,8 +701,8 @@ export const PowerHud: React.FC<{frame: number; sec: number; at?: number; until?
 			}}
 		>
 			<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-				<span style={{fontSize: 24, letterSpacing: 2, color: col}}>⚡ {label}</span>
-				<span style={{fontSize: 44, fontFamily: `${PLATE}, ${FONT}`, opacity: blink, color: sec <= 1800 ? UI.red : UI.cream}}>{fmt(sec)}</span>
+				<span style={{fontSize: 22, letterSpacing: 2, color: col, whiteSpace: 'nowrap'}}>⚡ {label}</span>
+				<span style={{fontSize: 40, whiteSpace: 'nowrap', fontFamily: `${PLATE}, ${FONT}`, opacity: blink, color: sec <= 1800 ? UI.red : UI.cream}}>{fmt(sec)}</span>
 			</div>
 			<div style={{marginTop: 8, height: 22, borderRadius: 11, background: '#1E2236', overflow: 'hidden'}}>
 				<div style={{width: `${k * 100}%`, height: '100%', background: col, borderRadius: 11}} />
