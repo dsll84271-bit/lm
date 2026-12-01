@@ -421,7 +421,7 @@ export const Close: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([-1.4, 1.9, 2.8], [0, 1.4, -0.2], 36, {dyaw: 5}),
 		lookFrom([1.4, 1.7, 4.2], [-1.0, 1.1, -8], 40, {ddist: -0.5}),
 		lookFrom([-0.5, 1.7, 2.9], [-1.3, 1.3, 0.3], 34),
-		lookFrom([-0.4, 1.7, 2.6], [0.25, 1.5, 1.0], 30, {ddist: -0.25}),
+		lookFrom([-0.8, 1.7, 3.5], [0.2, 1.45, 1.0], 30, {ddist: -0.25}),
 	];
 	return (
 		<>

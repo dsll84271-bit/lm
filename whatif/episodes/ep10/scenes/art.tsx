@@ -377,10 +377,10 @@ export const EarthDay: React.FC<{frame: number; extra: number; w?: number; h?: n
 			<circle cx={mx - 10} cy={my - 8} r={9} fill="#9A9AB0" />
 			<g transform="translate(500 520)">
 				<rect x={-10} y={-62} width={480} height={110} rx={20} fill="rgba(8,10,22,0.9)" stroke={UI.cyan} strokeWidth={4} />
-				<text x={20} y={10} style={{fontFamily: 'Oswald', fontWeight: 700, fontSize: 64, fill: UI.cream}}>
+				<text x={20} y={30} style={{fontFamily: 'Oswald', fontWeight: 700, fontSize: 56, fill: UI.cream}}>
 					24:00:00.<tspan fill={extra > 0.5 ? UI.yellow : UI.cream}>{String(Math.round(extra * 2)).padStart(2, '0')}</tspan>
 				</text>
-				<text x={330} y={-20} style={txt(24, UI.cyan)}>ONE DAY</text>
+				<text x={20} y={-28} style={txt(24, UI.cyan)}>ONE DAY LASTS</text>
 			</g>
 		</Svg>
 	);
