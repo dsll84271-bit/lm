@@ -410,7 +410,7 @@ export const Words: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				}
 				overlay={(cam) => (
 					<AbsoluteFill>
-						<Says cam={cam} head={KP_HEAD} text="Yu… sæf… hari, hari!" frame={frame} at={6} until={eng - 6} size={36} />
+						<Says cam={cam} head={[KP[0] - 0.25, 1.72, KP[2]]} text="Yu… sæf… hari!" frame={frame} at={6} until={eng - 6} size={36} />
 						{pill('YOU', 560, you)}
 						{pill('SAFE', 960, safe)}
 						{pill('HURRY', 1380, hurry)}
@@ -499,8 +499,8 @@ export const Money: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				grade={frame >= like - 3 && frame < hist - 3 ? 'brightness(0.5)' : undefined}
 				overlay={() => (
 					<AbsoluteFill>
-						<Panel frame={frame} at={4} until={hist - 4} x={960} y={520} w={1200} h={620} title={frame < like ? 'YOUR MONEY' : 'MONEY FROM ANCIENT ROME'} dark={frame < like}>
-							<svg viewBox="0 0 1200 556" width="100%" height="100%">
+						<Panel frame={frame} at={4} until={hist - 4} x={940} y={575} w={1000} h={600} title={frame < like ? 'YOUR MONEY' : 'MONEY FROM ANCIENT ROME'} dark={frame < like}>
+							<svg viewBox="0 0 1200 640" width="100%" height="100%">
 								<BankCard x={frame < like ? 600 : 340} y={260} rot={-6} s={frame < like ? 1.3 : 0.9} />
 								{frame >= like ? <RomanCoin x={850} y={240} s={1.2} /> : null}
 								{frame >= like ? (
