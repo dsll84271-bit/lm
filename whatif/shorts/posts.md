@@ -125,3 +125,17 @@ These go on the documentary channel. Link each Short to the full video with YouT
 - **Reply to comments with a video.** On TikTok, a video reply to a comment like "what about X?" is a quick extra post.
 - **Use the first second.** Every clip opens on a hook. If one does well, cut more from that episode.
 - **Sounds:** the clips already have music. If you add a trending sound, keep it very quiet under the narrator.
+
+## Episode 10: What If You Were Frozen for 1,000 Years?
+
+**ep10-wake-up.mp4** (39 s)
+> You wake up in 3026. The power is failing and 200 people are still frozen. You have 3 hours 🧊 #whatif #cryonics #future #animation #science
+
+**ep10-freezing.mp4** (52 s)
+> Why freezing kills you, and the frog that freezes solid every winter and hops away in spring 🐸 #science #cryonics #woodfrog #animation #didyouknow
+
+**ep10-years.mp4** (35 s)
+> What 1,000 years of sleep looks like: your building rebuilt twice, Halley's Comet 13 times ☄️ #whatif #future #animation #science
+
+**ep10-3026.mp4** (39 s)
+> Trying to survive in 3026: your phone's a fossil and your money is history 📵 #whatif #future #animation #hypothetical
