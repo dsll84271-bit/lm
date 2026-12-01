@@ -343,7 +343,7 @@ export const Bedford: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const cuts = [0, today - 3, problem - 3];
 	const angles: Angle3[] = [
 		lookFrom([0.6, 2.4, 4.0], [0, 1.4, -4], 42, {ddist: -1}),
-		lookFrom([0.4, 3.0, 1.0], [0, 1.0, -30], 46, {ddist: -6, dy: -0.2}),
+		lookFrom([0, 3.3, -1.8], [0, 1.0, -30], 46, {ddist: -6, dy: -0.2}),
 		lookFrom([-1.6, 1.8, 3.6], [0.2, 1.4, -1], 40, {dyaw: 5}),
 	];
 	const stamp = span(frame, nobody + 6, nobody + 12);
