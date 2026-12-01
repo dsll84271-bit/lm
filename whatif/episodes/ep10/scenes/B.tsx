@@ -653,7 +653,7 @@ export const Nitrogen: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						<N2Gauge level={level} frame={frame} at={4} />
 						<Label text="LIQUID NITROGEN BOILS AWAY" x={820} y={850} size={48} frame={frame} at={6} until={tops - 4} color={UI.cyan} />
 						<Label text="TOP-UP EVERY FEW DAYS" x={820} y={850} size={48} frame={frame} at={tops + 10} until={diff - 4} color={UI.yellow} />
-						<Count from={0} to={1000} x={820} y={245} size={90} frame={frame} at={thou + 4} dur={50} suffix="s of keepers" color={UI.cream} />
+						<Big text="THOUSANDS OF KEEPERS" x={820} y={245} size={84} frame={frame} at={thou + 4} color={UI.cream} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -723,7 +723,7 @@ export const English: React.FC<ShotProps> = (props) => {
 								<div style={{fontSize: 66, lineHeight: 1.2, marginTop: 10, opacity: span(frame, means, means + 14)}}>Our Father, who art in heaven</div>
 							</div>
 						</Panel>
-						<Big text="1,000 YEARS = A NEW LANGUAGE" x={PX} y={850} size={66} frame={frame} at={enough + 10} color={UI.yellow} />
+						<Big text="1,000 YEARS = A NEW LANGUAGE" x={PX} y={908} size={56} frame={frame} at={enough + 10} color={UI.yellow} />
 					</>
 				}
 			/>
