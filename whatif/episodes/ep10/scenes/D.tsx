@@ -109,6 +109,27 @@ export const Blackout: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	);
 };
 
+/** The old panel's labelled switch, drawn big: the label plate and the toggle flipping to ON. */
+const SwitchCard: React.FC<{frame: number; at: number; until: number; label: string; onAt: number}> = ({frame, at, until, label, onAt}) => {
+	const p = span(frame, at, at + 8) * (1 - span(frame, until, until + 8));
+	if (p <= 0.01) {
+		return null;
+	}
+	const on = span(frame, onAt, onAt + 4);
+	return (
+		<div style={{position: 'absolute', left: 560, top: 520, transform: `translate(-50%, -50%) scale(${0.9 + 0.1 * p})`, opacity: p, width: 620, padding: 30, background: '#1C2230', border: '6px solid #4A5266', borderRadius: 20, boxShadow: '0 20px 60px rgba(0,0,0,0.6)', textAlign: 'center'}}>
+			<div style={{background: '#E8E2C8', color: '#141414', fontFamily: 'Oswald', fontWeight: 700, fontSize: 56, letterSpacing: 2, padding: '8px 0', borderRadius: 6}}>{label}</div>
+			<div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 40, marginTop: 30}}>
+				<div style={{position: 'relative', width: 90, height: 150, background: '#0E0E16', borderRadius: 14}}>
+					<div style={{position: 'absolute', left: 37, top: on > 0.5 ? 10 : 70, width: 16, height: 70, background: '#C9D2DC', borderRadius: 8}} />
+				</div>
+				<div style={{width: 60, height: 60, borderRadius: 30, background: on > 0.5 ? '#4CFF7A' : '#5A1A1A', boxShadow: on > 0.5 ? '0 0 30px #4CFF7A' : 'none'}} />
+				<div style={{fontFamily: 'Oswald', fontWeight: 700, fontSize: 56, color: on > 0.5 ? '#4CFF7A' : '#9AA4B8'}}>{on > 0.5 ? 'ON' : 'OFF'}</div>
+			</div>
+		</div>
+	);
+};
+
 // ---------------------------------------------------------------- fix
 
 export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
@@ -152,10 +173,10 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	);
 	const angles: Angle3[] = [
 		lookFrom([-0.2, 3.0, 8.6], [-3.2, 1.3, 3.9], 34, {dyaw: 3}),
-		lookFrom([-3.2, 1.9, 4.6], [-3.6, 1.05, 3.25], 30, {ddist: -0.1}),
-		lookFrom([-2.8, 1.9, 4.6], [-3.0, 1.05, 3.25], 30, {ddist: -0.1}),
-		lookFrom([0.2, 1.8, 4.7], [-1.9, 1.5, 3.7], 34, {ddist: -0.2}),
-		lookFrom([0.2, 1.4, 2.4], [-1.8, 1.4, 4.0], 40),
+		lookFrom([-1.2, 2.6, 7.6], [-3.4, 1.3, 3.9], 30, {dyaw: -3}),
+		lookFrom([-5.6, 2.6, 7.6], [-3.2, 1.3, 3.9], 30, {dyaw: 3}),
+		lookFrom([-0.3, 1.55, 3.0], [-1.9, 1.45, 3.9], 36, {ddist: -0.2}),
+		lookFrom([0.4, 2.2, 6.2], [-2.2, 1.4, 3.6], 36),
 		lookFrom([1.0, 3.6, -0.2], [0, 1.0, -26], 50, {ddist: -3}),
 		lookFrom([1.3, 1.7, 2.6], [0, 1.5, 0], 34),
 		lookFrom([2.6, 3.8, 6.4], [0, 1.2, -6], 46, {ddist: 1}),
@@ -178,8 +199,8 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					<AbsoluteFill>
 						<PowerHud frame={frame} sec={power} at={0} />
 						<Big text="BUT YOU CAN." x={960} y={245} size={110} frame={frame} at={can + 2} until={gen - 4} color={UI.cyan} />
-						<Label text="✓ BACKUP GENERATOR: ON" x={960} y={850} size={52} frame={frame} at={on + 2} until={nitro - 4} color={UI.green} />
-						<Label text="✓ NITROGEN RESERVE: OPEN" x={960} y={850} size={52} frame={frame} at={open + 2} until={pull - 4} color={UI.green} />
+						<SwitchCard frame={frame} at={gen - 2} until={nitro - 4} label="BACKUP GENERATOR" onAt={on} />
+						<SwitchCard frame={frame} at={nitro - 2} until={pull - 4} label="NITROGEN RESERVE" onAt={open} />
 						<TempGauge frame={frame} at={back - 10} temp={temp} x={1720} y={600} label="ALL 200 PODS" />
 						<Big text="72 HOURS OF POWER" x={900} y={850} size={80} frame={frame} at={back + 44} until={two - 4} color={UI.green} />
 						<Big text="200 PEOPLE · STILL SAFE" x={960} y={850} size={84} frame={frame} at={two + 6} color={UI.cyan} />
@@ -245,7 +266,7 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const flashback = frame >= start - 3;
 	const noteCard = frame >= yours - 3 && frame < says - 3;
 	if (flashback) {
-		const REST: V3 = [0.25, 0, 1.0];
+		const REST: V3 = [0.95, 0, 0.85];
 		return (
 			<>
 				<Shot3
@@ -253,7 +274,7 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					dur={dur}
 					lines={lines}
 					cuts={[0]}
-					angles={[lookFrom([1.5, 1.7, 2.7], [0.25, 1.5, 0.9], 30, {ddist: -0.25})]}
+					angles={[lookFrom([0.9, 1.65, 3.6], [0.5, 1.5, 0.6], 32, {ddist: -0.3})]}
 					light={hallLight(0.6, 0.6, [{at: [0.8, 1.8, 2.2], color: '#FFF4C8', intensity: 2.2, distance: 4}])}
 					bg={BG10.dark}
 					blur={0}
@@ -263,7 +284,7 @@ export const Twist: React.FC<ShotProps> = ({frame, dur, lines}) => {
 							<Pod3D at={[0, 0, 0]} frost={0.8} display="2847" glow={0.5}>
 								<Hero3D who={YOU} position={[0, POD.base, 0]} blink={1} still armL={[10, 6]} armR={[10, 6]} />
 							</Pod3D>
-							<Hero3D who={P10.ancestor} position={REST} turn={Math.atan2(-REST[0], -REST[2])} face="happy" armR={[60, 80]} reachR={60} />
+							<Hero3D who={P10.ancestor} position={REST} turn={-0.25} face="happy" armL={[40, 60]} reachL={10} />
 						</group>
 					}
 					grade="sepia(0.45) contrast(1.05)"
