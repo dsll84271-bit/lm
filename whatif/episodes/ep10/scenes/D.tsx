@@ -151,7 +151,7 @@ export const Fix: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		</group>
 	);
 	const angles: Angle3[] = [
-		lookFrom([-1.6, 2.0, 6.4], [-3.0, 1.4, 4.0], 34, {dyaw: 3}),
+		lookFrom([-0.2, 3.0, 8.6], [-3.2, 1.3, 3.9], 34, {dyaw: 3}),
 		lookFrom([-3.2, 1.9, 4.6], [-3.6, 1.05, 3.25], 30, {ddist: -0.1}),
 		lookFrom([-2.8, 1.9, 4.6], [-3.0, 1.05, 3.25], 30, {ddist: -0.1}),
 		lookFrom([-0.5, 1.75, 2.9], [-1.75, 1.55, 4.0], 34, {ddist: -0.2}),
