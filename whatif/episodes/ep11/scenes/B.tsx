@@ -354,7 +354,7 @@ export const Relay: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([x + 4, 2.0, 9], [x + 3, 1.0, 0], 40, {dyaw: -3}),
 		lookFrom([x - 5, 1.6, 4], [x + 3, 1.0, 0], 40),
 		lookFrom([1.8, 1.7, 2.4], [0, 1.0, 0], 36, {ddist: -0.3}),
-		lookFrom([x + 0.4, 1.3, 1.6], [x - 1.05, 0.95, 0], 30),
+		lookFrom([x + 1.0, 1.6, 2.4], [x - 1.1, 1.2, 0], 34),
 		lookFrom([x + 6, 3, 12], [x + 3, 1, 0], 42, {dyaw: 3}),
 	];
 	return (
