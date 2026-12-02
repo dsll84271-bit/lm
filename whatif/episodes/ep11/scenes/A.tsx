@@ -38,7 +38,7 @@ export const Cold: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const breakX = x - 7 + Math.max(0, frame - behind) * 0.02;
 	const apart = span(frame, behind, behind + 60);
 	const cuts = [0, behind - 3];
-	const angles: Angle3[] = [lookFrom([x - 4.2, 1.7, 4.2], [x + 2.2, 1.0, -0.2], 40), lookFrom([x + 7, 3.4, 4.6], [x - 5, 0.4, 0], 40)];
+	const angles: Angle3[] = [lookFrom([x + 0.7, 1.8, 3.8], [x - 2.4, 1.0, -0.6], 40), lookFrom([x + 7, 3.4, 4.6], [x - 5, 0.4, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -251,7 +251,7 @@ export const NomeShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([-26, 3.2, 0], [10, 1.6, 0], 42, {ddist: -4}),
 		lookFrom([30, 14, 26], [0, 0, -10], 46, {dyaw: 4}),
 		lookFrom([4, 2.0, 3], [-4, 1.6, -4], 40, {dyaw: -4}),
-		lookFrom([4.2, 1.8, -1.8], [-0.4, 2.0, -6.4], 38, {ddist: -0.5}),
+		lookFrom([3.6, 2.0, -0.4], [-0.9, 2.2, -6.2], 40, {ddist: -0.5}),
 	];
 	return (
 		<>
@@ -376,7 +376,7 @@ export const NoPlane: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			</>
 		);
 	}
-	const angles: Angle3[] = [lookFrom([6.5, 2.6, 6.5], [-0.5, 1.4, -1.2], 42, {dyaw: 4}), lookFrom([2.4, 2.6, 2.6], [0.5, 1.9, 0], 36, {ddist: -0.4}), lookFrom([-6, 3.0, 6], [0, 1.6, -2], 42)];
+	const angles: Angle3[] = [lookFrom([6.5, 2.6, 6.5], [-0.5, 1.4, -1.2], 42, {dyaw: 4}), lookFrom([3.8, 3.2, 3.8], [0.4, 1.6, 0.6], 38, {ddist: -0.4}), lookFrom([-6, 3.0, 6], [0, 1.6, -2], 42)];
 	return (
 		<>
 			<Shot3

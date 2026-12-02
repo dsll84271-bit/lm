@@ -9,7 +9,7 @@ import {Choice} from '../../ep10/scenes/kit';
 import {NortonMap} from './art';
 import {Driver, Flat, SPEED, STRIDE} from './A';
 import {OTHER2} from './B';
-import {Aurora, BG11, Blizzard, Cabin3D, COATS, FarRange, forestAlong, FrostRim, LIGHT11, PARKA, Roadhouse3D, SeaIce3D, Sled3D, SleepingHusky, Snowfall, Snowfield, Spruces, Stars11, Team3D, TrailHud, type V3} from './kit';
+import {Aurora, BG11, Blizzard, Cabin3D, COATS, FarRange, forestAlong, FrostRim, LIGHT11, PARKA, Roadhouse3D, SeaIce3D, Shore, Sled3D, SleepingHusky, Snowfall, Snowfield, Spruces, Stars11, Team3D, TrailHud, type V3} from './kit';
 
 // Part C: meeting the relay, the choice, the crossing, the night at Isaac's
 // Point, the ice gone in the morning, and the climb to Golovin.
@@ -49,7 +49,7 @@ export const Meet: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const x = turned ? xOut : xIn;
 	const r = yoursAt(249.2 + frame / 30);
 	const waver: V3 = [-14, 0, 3.4];
-	const angles: Angle3[] = [lookFrom([-1, 2.0, 7], [-10, 1.2, 1.5], 40, {dyaw: 3}), lookFrom([-9.5, 1.7, 7], [-13, 1.5, 2.6], 34), lookFrom([-6, 1.8, 6], [-10, 1.1, 0.5], 36), lookFrom([x - 10, 2.4, 9], [x + 2, 1, 0], 40)];
+	const angles: Angle3[] = [lookFrom([-8, 1.8, 7.5], [-13.5, 1.4, 2.5], 38, {dyaw: 3}), lookFrom([-9.5, 1.7, 7], [-13, 1.5, 2.6], 34), lookFrom([-6, 1.8, 6], [-10, 1.1, 0.5], 36), lookFrom([x - 10, 2.4, 9], [x + 2, 1, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -131,9 +131,7 @@ export const ChoiceShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				blur={0}
 				far={
 					<group>
-						<group position={[-60, 0, 0]}>
-							<Snowfield seed={16} x0={-100} x1={60} />
-						</group>
+						<Shore edge={-2} seed={16} />
 						<SeaIce3D frame={frame} x0={0} x1={160} />
 						<Stars11 frame={frame} at={[x, 0, 0]} />
 					</group>
@@ -227,7 +225,7 @@ export const Sleep: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const two = cue(l0, 'And at two');
 	const r = yoursAt(304.3 + frame / 30);
 	const out = frame >= two;
-	const angles: Angle3[] = [lookFrom([6, 3, 12], [0, 1.5, 0], 40, {dyaw: 3}), lookFrom([4.5, 2.4, 8.5], [1.5, 0.4, 3.4], 34, {ddist: -0.5}), lookFrom([-4, 2.2, 9], [2, 1.2, 2], 38)];
+	const angles: Angle3[] = [lookFrom([6, 3, 12], [0, 1.5, 0], 40, {dyaw: 3}), lookFrom([7, 3.5, 13], [0, 1, 1.5], 38, {ddist: -0.5}), lookFrom([-4, 2.2, 9], [2, 1.2, 2], 38)];
 	return (
 		<>
 			<Shot3
@@ -283,15 +281,13 @@ export const Broke: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={[0, few - 3]}
-				angles={[lookFrom([-30, 18, 40], [10, 0, 0], 44, {ddist: -6}), lookFrom([-14, 9, 22], [12, 0, 0], 44, {ddist: -3})]}
-				light={LIGHT11.dusk([0, 0, 0])}
-				bg={BG11.dusk}
+				angles={[lookFrom([-26, 12, 26], [12, 0, 0], 44, {ddist: -5}), lookFrom([-12, 7, 15], [14, 0, 0], 44, {ddist: -2})]}
+				light={LIGHT11.day([0, 0, 0])}
+				bg={BG11.day}
 				blur={0}
 				far={
 					<group>
-						<group position={[-110, 0, 0]}>
-							<Snowfield seed={19} x0={-80} x1={70} />
-						</group>
+						<Shore edge={-42} seed={19} />
 						<SeaIce3D frame={frame} breakX={200} apart={apart} x0={-40} x1={160} />
 						{/* your sled tracks running out onto the ice */}
 						<mesh position={[30, 0.12 - apart * 0.1, 0]} rotation={[-Math.PI / 2, 0, 0]}>

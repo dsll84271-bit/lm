@@ -792,9 +792,9 @@ export const SleepingHusky: React.FC<{at: V3; rot?: number; coat?: Coat; s?: num
 	const breathe = 1 + Math.sin(frame * 0.08 + at[0]) * 0.03;
 	return (
 		<group position={at} rotation={[0, rot, 0]} scale={s}>
-			<T shape={{kind: 'torus', r: 0.2, tube: 0.13}} color={coat.back} position={[0, 0.14, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, breathe, 1]} outline={0.012} />
-			<T shape={{kind: 'sphere', r: 0.16}} color={coat.belly} position={[0, 0.12, 0]} scale={[1.1, 0.6, 1.1]} outline={0} />
-			<group position={[0.2, 0.2, 0.1]} rotation={[0, 0.8, 0]}>
+			<T shape={{kind: 'sphere', r: 0.34}} color={coat.back} position={[-0.05, 0.2, 0]} scale={[1.15, 0.62 * breathe, 1.0]} outline={0.012} />
+			<T shape={{kind: 'sphere', r: 0.24}} color={coat.belly} position={[0.12, 0.14, 0.12]} scale={[1.0, 0.5, 0.9]} outline={0} />
+			<group position={[0.24, 0.3, 0.12]} rotation={[0, 0.8, 0]}>
 				<T shape={{kind: 'sphere', r: 0.12}} color={coat.back} outline={0.01} />
 				<T shape={{kind: 'sphere', r: 0.1}} color={coat.mask} position={[0.04, -0.03, 0]} outline={0} />
 				{[-1, 1].map((z) => (
@@ -805,8 +805,8 @@ export const SleepingHusky: React.FC<{at: V3; rot?: number; coat?: Coat; s?: num
 				))}
 			</group>
 			{/* the tail across the nose */}
-			<T shape={{kind: 'capsule', r: 0.07, len: 0.3}} color={coat.back} position={[0.28, 0.17, -0.02]} rotation={[0, 0.4, Math.PI / 2]} outline={0.01} />
-			<T shape={{kind: 'sphere', r: 0.06}} color={coat.belly} position={[0.42, 0.17, -0.08]} outline={0} />
+			<T shape={{kind: 'capsule', r: 0.08, len: 0.34}} color={coat.back} position={[0.34, 0.2, -0.06]} rotation={[0, 0.5, Math.PI / 2]} outline={0.01} />
+			<T shape={{kind: 'sphere', r: 0.07}} color={coat.belly} position={[0.5, 0.2, -0.16]} outline={0} />
 			{/* snow dusting on the back */}
 			<T shape={{kind: 'sphere', r: 0.14}} color="#FFFFFF" position={[-0.08, 0.27, -0.06]} scale={[1.3, 0.3, 1]} outline={0} opacity={0.9} />
 		</group>
@@ -960,5 +960,20 @@ export const MuseumCase3D: React.FC<{at: V3; frame: number; label?: string}> = (
 				}}
 			/>
 		</group>
+	</group>
+);
+
+/** Snowy land that ends at x = `edge` (the sea ice begins beyond it), with a few drifts and trees. */
+export const Shore: React.FC<{edge: number; seed?: number; trees?: boolean}> = ({edge, seed = 1, trees = true}) => (
+	<group>
+		<mesh position={[edge - 150, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
+			<planeGeometry args={[300, 400]} />
+			<meshToonMaterial color="#EEF3FF" />
+		</mesh>
+		<mesh position={[edge - 0.5, -0.2, 0]}>
+			<boxGeometry args={[1.2, 0.5, 400]} />
+			<meshToonMaterial color="#DCE6F4" />
+		</mesh>
+		{trees ? <Spruces spots={forestAlong(edge - 120, edge - 12, seed, 10, 50, 0.6)} /> : null}
 	</group>
 );

@@ -45,7 +45,7 @@ export const You: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const go = span(frame, east - 6, east + 20);
 	const x = Math.max(0, frame - (east - 6)) * SPEED * go;
 	const cuts = [0, team - 3, east - 3];
-	const angles: Angle3[] = [lookFrom([-6, 2.6, 7], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([12.2, 1.8, 4.2], [9.0, 1.0, 0.4], 36, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
+	const angles: Angle3[] = [lookFrom([-6, 2.6, 7], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([6.3, 1.7, 3.4], [8.8, 1.0, 0.5], 36, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -102,7 +102,7 @@ export const Cold50: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const cuts = [0, breath - 3, wind - 3, fur - 3];
 	const x = frame * SPEED;
 	const head: V3 = [x - 1.2, 1.42, 0];
-	const angles: Angle3[] = [lookFrom([x + 1.0, 1.65, 1.5], [x - 1.2, 1.35, 0], 32, {ddist: -0.2}), lookFrom([x + 0.6, 1.55, 1.1], [x - 1.15, 1.4, 0.1], 30, {ddist: -0.1}), lookFrom([x + 1.0, 1.65, 1.5], [x - 1.2, 1.35, 0], 32), lookFrom([x + 3, 1.8, 6.5], [x + 1, 1.0, 0], 38)];
+	const angles: Angle3[] = [lookFrom([x + 1.0, 1.65, 1.5], [x - 1.2, 1.35, -0.9], 32, {ddist: -0.2}), lookFrom([x + 0.6, 1.55, 1.1], [x - 1.15, 1.4, 0.1], 30, {ddist: -0.1}), lookFrom([x + 1.0, 1.65, 1.5], [x - 1.2, 1.35, -0.9], 32), lookFrom([x + 3, 1.8, 6.5], [x + 1, 1.0, 0], 38)];
 	const crystals = frame >= breath
 		? [...Array(18)].map((_, i) => {
 				const t = ((frame * 0.02 + i / 18) % 1);

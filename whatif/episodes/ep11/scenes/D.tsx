@@ -11,7 +11,7 @@ import {Choice} from '../../ep10/scenes/kit';
 import {Newspaper} from './art';
 import {Driver, Flat, SPEED, STRIDE} from './A';
 import {OTHER} from './B';
-import {BG11, Blizzard, FarRange, Sled3D, forestAlong, FrostRim, Husky3D, LEAD, LIGHT11, MuseumCase3D, Nome3D, OLD, PARKA, RelayMap, Roadhouse3D, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Statue3D, Team3D, Telegram, TrailHud, type V3} from './kit';
+import {BG11, Blizzard, FarRange, Shore, Sled3D, forestAlong, FrostRim, Husky3D, LEAD, LIGHT11, MuseumCase3D, Nome3D, OLD, PARKA, RelayMap, Roadhouse3D, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Statue3D, Team3D, Telegram, TrailHud, type V3} from './kit';
 
 // Part D: the storm and the lost medicine, Nome at dawn, frozen solid, the
 // second shipment, the statue, the real people, the race today, the question.
@@ -55,14 +55,14 @@ export const Storm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const tip = flipped ? span(frame, flip, flip + 10) : 0;
 	const fall = span(frame, flip + 4, flip + 26);
 	const found = frame >= dig + 50;
-	const bundleAt: V3 = found ? [x - 0.4, 0.5, 1.2] : [lerp(x + 0.05, x + 1.4, fall), lerp(0.86, 0.05, fall), lerp(0, 1.6, fall)];
+	const bundleAt: V3 = found ? [x + 0.35, 0.62, 2.25] : [lerp(x + 0.05, x + 0.5, fall), lerp(0.86, 0.08, fall), lerp(0, 2.5, fall)];
 	const passing = frame >= last - 3;
 	const px = (frame - (last - 3)) * SPEED * 1.2;
 	const angles: Angle3[] = [
 		lookFrom([x + 3, 1.6, 8], [x + 3, 1.0, 0], 38),
 		lookFrom([x + 3, 1.6, 8], [x + 3, 1.0, 0], 38, {dyaw: 3}),
 		lookFrom([x + 4, 1.6, 6.5], [x + 1, 0.6, 0.6], 36),
-		lookFrom([x + 0.9, 1.0, 2.8], [x + 0.4, 0.3, 1.2], 32, {ddist: -0.2}),
+		lookFrom([x + 1.8, 1.5, 5.0], [x + 0.2, 0.6, 1.9], 34, {ddist: -0.3}),
 		lookFrom([px + 4, 2.2, 9], [px - 2, 1.4, -2], 40),
 	];
 	return (
@@ -95,7 +95,7 @@ export const Storm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 								<Sled3D cargo={frame < flip + 4} />
 								{frame < flip ? <Hero3D who={OTHER} position={[-1.2, 0.06, 0]} turn={Math.PI / 2} hood face="determined" armL={[25, 40]} armR={[25, 40]} reachL={55} reachR={55} /> : null}
 							</group>
-							{frame >= flip ? <Hero3D who={OTHER} position={[x + 0.2, 0, 1.9]} turn={Math.PI} hood face="scared" lean={frame >= dig ? 38 : 10} armL={frame >= dig ? [30, 20] : [12, 6]} armR={frame >= dig ? [30, 20] : [12, 6]} reachL={frame >= dig ? 60 + Math.sin(frame * 0.5) * 20 : 0} reachR={frame >= dig ? 60 + Math.cos(frame * 0.5) * 20 : 0} /> : null}
+							{frame >= flip ? <Hero3D who={OTHER} position={[x + 0.2, 0, 1.6]} turn={0.2} hood face="scared" lean={frame >= dig ? 38 : 10} armL={frame >= dig ? [30, 20] : [12, 6]} armR={frame >= dig ? [30, 20] : [12, 6]} reachL={frame >= dig ? 60 + Math.sin(frame * 0.5) * 20 : 0} reachR={frame >= dig ? 60 + Math.cos(frame * 0.5) * 20 : 0} /> : null}
 							{frame >= flip ? <Bundle at={bundleAt} rot={[fall * 3, fall * 2, 0]} /> : null}
 						</group>
 					)
@@ -388,7 +388,7 @@ export const Real: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				}
 				near={
 					museum ? (
-						<MuseumCase3D at={[0, 0, 0]} frame={frame} />
+						<MuseumCase3D at={[0, 0, 0]} frame={frame} label="TOGO" />
 					) : (
 						<Team3D at={[0, 0, 0]} run={0} speed={0} frame={frame} breath={1}>
 							<Driver face="happy" />
@@ -503,15 +503,13 @@ export const Outro: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={[0]}
-				angles={[lookFrom([-4.5, 2.1, 8.5], [-1.5, 1.0, 0], 40, {dyaw: 3})]}
+				angles={[lookFrom([-6.5, 2.4, 10.5], [-3, 1.0, 0], 40, {dyaw: 3})]}
 				light={LIGHT11.dusk([0, 0, 0])}
 				bg={BG11.dusk}
 				blur={0}
 				far={
 					<group>
-						<group position={[-60, 0, 0]}>
-							<Snowfield seed={35} x0={-80} x1={62} />
-						</group>
+						<Shore edge={2} seed={35} trees={false} />
 						<SeaIce3D frame={frame} breakX={60} apart={0.8} x0={4} x1={120} />
 					</group>
 				}

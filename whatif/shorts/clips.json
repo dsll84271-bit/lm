@@ -860,6 +860,46 @@
     "TRYING TO SURVIVE",
     "IN THE YEAR 3026"
    ]
+  },
+  {
+   "id": "ep11-ice",
+   "ep": "11",
+   "start": 280.0,
+   "end": 325.1,
+   "hook": [
+    "YOU TAKE A SHORTCUT",
+    "ACROSS A FROZEN SEA"
+   ]
+  },
+  {
+   "id": "ep11-fifty-below",
+   "ep": "11",
+   "start": 133.5,
+   "end": 179.0,
+   "hook": [
+    "WHAT -50°F DOES TO YOU",
+    "(AND HOW HUSKIES SURVIVE)"
+   ]
+  },
+  {
+   "id": "ep11-frozen",
+   "ep": "11",
+   "start": 373.5,
+   "end": 407.1,
+   "hook": [
+    "THE MEDICINE ARRIVED",
+    "FROZEN SOLID"
+   ]
+  },
+  {
+   "id": "ep11-noplane",
+   "ep": "11",
+   "start": 78.8,
+   "end": 122.1,
+   "hook": [
+    "WHY COULDN'T THEY JUST",
+    "FLY IT IN 1925?"
+   ]
   }
  ]
 }
