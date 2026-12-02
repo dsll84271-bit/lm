@@ -45,7 +45,7 @@ export const You: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const go = span(frame, east - 6, east + 20);
 	const x = Math.max(0, frame - (east - 6)) * SPEED * go;
 	const cuts = [0, team - 3, east - 3];
-	const angles: Angle3[] = [lookFrom([-6, 2.6, 7], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([10.5, 1.4, 2.6], [8.6, 1.0, 0], 34, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
+	const angles: Angle3[] = [lookFrom([-6, 2.6, 7], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([12.2, 1.8, 4.2], [9.0, 1.0, 0.4], 36, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -71,9 +71,9 @@ export const You: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						<Team3D at={[x, 0, 0]} run={frame / STRIDE} speed={go} frame={frame} breath={1}>
 							{frame >= east - 6 ? <Driver /> : null}
 						</Team3D>
-						{frame < east - 6 ? <Hero3D who={PARKA} position={[9.3, 0, 0.9]} turn={Math.PI * 0.9} hood lean={22} armR={[40, 60]} reachR={60} armL={[40, 60]} reachL={60} face="determined" look={[0.3, -0.4]} /> : null}
+						{frame < east - 6 ? <Hero3D who={PARKA} position={[9.4, 0, 0.9]} turn={-0.9} hood lean={22} armR={[40, 60]} reachR={60} armL={[40, 60]} reachL={60} face="determined" look={[0.3, -0.4]} /> : null}
 						{TOWNS.map((w, i) => (
-							<Hero3D key={i} who={w} position={[-6 + i * 7, 0, -5.2 + (i % 2) * 10.4]} turn={i % 2 ? Math.PI : 0} hood still={false} face="neutral" />
+							<Hero3D key={i} who={w} position={[-14 + i * 8, 0, i % 2 ? 5.6 : -5.6]} turn={i % 2 ? Math.PI : 0} hood still={false} face="happy" />
 						))}
 					</group>
 				}
@@ -102,7 +102,7 @@ export const Cold50: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const cuts = [0, breath - 3, wind - 3, fur - 3];
 	const x = frame * SPEED;
 	const head: V3 = [x - 1.2, 1.42, 0];
-	const angles: Angle3[] = [lookFrom([x - 0.2, 1.5, 1.6], [x - 1.2, 1.35, 0], 30, {ddist: -0.2}), lookFrom([x - 0.4, 1.45, 1.3], [x - 1.15, 1.4, 0], 26, {ddist: -0.1}), lookFrom([x - 0.2, 1.5, 1.6], [x - 1.2, 1.35, 0], 30), lookFrom([x + 3, 1.8, 6.5], [x + 1, 1.0, 0], 38)];
+	const angles: Angle3[] = [lookFrom([x + 0.9, 1.7, 2.8], [x - 1.2, 1.35, 0], 30, {ddist: -0.2}), lookFrom([x + 0.5, 1.55, 2.0], [x - 1.15, 1.4, 0], 28, {ddist: -0.1}), lookFrom([x + 0.9, 1.7, 2.8], [x - 1.2, 1.35, 0], 30), lookFrom([x + 3, 1.8, 6.5], [x + 1, 1.0, 0], 38)];
 	const crystals = frame >= breath
 		? [...Array(18)].map((_, i) => {
 				const t = ((frame * 0.02 + i / 18) % 1);
@@ -171,11 +171,11 @@ export const Dogs: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const panel = frame >= coats - 3 && frame < sleep - 3;
 	const sleeping = frame >= sleep - 3 && frame < eat - 3;
 	const angles: Angle3[] = [
-		lookFrom([1.2, 0.9, 1.9], [0.15, 0.6, 0], 30, {dyaw: 6}),
-		lookFrom([1.2, 0.9, 1.9], [0.15, 0.6, 0], 30),
-		lookFrom([0.9, 0.35, 1.0], [0.3, 0.15, 0], 30),
-		lookFrom([1.2, 0.9, 1.9], [0.15, 0.6, 0], 30),
-		lookFrom([1.0, 0.9, 1.6], [0.1, 0.2, 0], 32, {ddist: -0.2}),
+		lookFrom([2.4, 1.3, 3.4], [0.2, 0.65, 0], 32, {dyaw: 6}),
+		lookFrom([2.4, 1.3, 3.4], [0.2, 0.65, 0], 32),
+		lookFrom([2.0, 0.9, 2.6], [0.3, 0.4, 0], 32),
+		lookFrom([2.4, 1.3, 3.4], [0.2, 0.65, 0], 32),
+		lookFrom([1.6, 1.6, 3.4], [0.1, 0.2, -0.3], 34, {ddist: -0.3}),
 		lookFrom([-1.5, 1.5, 4.5], [1.5, 0.6, 0], 36),
 	];
 	return (
@@ -186,8 +186,8 @@ export const Dogs: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				lines={lines}
 				cuts={cuts}
 				angles={angles}
-				light={LIGHT11.dusk([0, 0, 0])}
-				bg={BG11.dusk}
+				light={LIGHT11.day([0, 0, 0])}
+				bg={BG11.day}
 				far={
 					<group>
 						<Snowfield trail={false} seed={8} />
@@ -448,7 +448,7 @@ export const East: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const angles: Angle3[] = [
 		lookFrom([x - 3, 1.8, 8], [x - 3, 1.0, 0], 38, {dyaw: 3}),
 		lookFrom([x + 8, 6, 18], [x - 4, 1, -6], 44),
-		lookFrom([x + 1.5, 1.6, 2.4], [x + 1.2, 1.4, 0], 30, {ddist: -0.2}),
+		lookFrom([x - 0.8, 1.7, 2.8], [x + 1.2, 1.35, 0], 30, {ddist: -0.2}),
 		lookFrom([x - 12, 1.4, 1.5], [x, 1.2, 0], 32, {ddist: -1}),
 	];
 	return (

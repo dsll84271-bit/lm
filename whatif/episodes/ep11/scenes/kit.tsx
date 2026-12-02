@@ -153,7 +153,7 @@ export const Husky3D: React.FC<{at: V3; rot?: number; coat?: Coat; run?: number;
 				{breath > 0
 					? [0, 1, 2].map((k) => {
 							const t = ((frame * 0.03 + k / 3) % 1);
-							return <Glow key={k} shape={{kind: 'sphere', r: 0.05 + t * 0.1, seg: 10}} color="#FFFFFF" position={[0.76 + t * 0.35, 0.78 + t * 0.1, 0]} opacity={breath * (1 - t) * 0.45} />;
+							return <Glow key={k} shape={{kind: 'sphere', r: 0.035 + t * 0.07, seg: 10}} color="#FFFFFF" position={[0.76 + t * 0.3, 0.78 + t * 0.08, 0]} opacity={breath * (1 - t) * 0.3} />;
 						})
 					: null}
 			</group>
