@@ -170,8 +170,8 @@ export const Ice: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const angles: Angle3[] = [
 		lookFrom([x + 3, 1.6, 8.5], [x + 3, 1.0, 0], 38, {dyaw: -3}),
 		lookFrom([x - 6, 2.4, 3.5], [x + 4, 0.9, 0], 40),
-		lookFrom([x + 0.9, 1.6, 1.3], [x - 1.15, 1.3, 0], 32, {ddist: -0.1}),
-		lookFrom([x + 0.5, 1.4, 1.0], [x - 1.1, 1.2, 0.1], 30),
+		lookFrom([x + 1.2, 1.7, 1.9], [x - 1.15, 1.25, 0], 34, {ddist: -0.1}),
+		lookFrom([x + 1.0, 1.65, 1.6], [x - 1.1, 1.2, 0.1], 32),
 		lookFrom([LEADX + 2.2, 0.9, 1.4], [LEADX, 0.8, 0], 30, {ddist: -0.2}),
 		lookFrom([x + 12, 5, 16], [x + 3, 0.6, 0], 42, {dyaw: 4}),
 	];
