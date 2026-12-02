@@ -631,7 +631,7 @@ export const TrailHud: React.FC<{frame: number; hours: number; miles: number; te
 		<div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) translateY(${(1 - p) * -50}px)`, opacity: p, width: 470, padding: '10px 18px 14px', background: 'rgba(8,12,26,0.88)', border: `3px solid ${UI.cyan}`, borderRadius: 18, fontFamily: FONT, fontWeight: 700, color: UI.cream}}>
 			<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
 				<span style={{fontSize: 22, letterSpacing: 2, color: UI.cyan, whiteSpace: 'nowrap'}}>HOUR</span>
-				<span style={{fontSize: 40, fontFamily: `${PLATE}, ${FONT}`, whiteSpace: 'nowrap'}}>{hours.toFixed(hours < 100 ? 1 : 0)}</span>
+				<span style={{fontSize: 40, fontFamily: `${PLATE}, ${FONT}`, whiteSpace: 'nowrap'}}>{hours.toFixed(1)}</span>
 				<span style={{fontSize: 22, letterSpacing: 2, color: UI.yellow, whiteSpace: 'nowrap'}}>MILES LEFT</span>
 				<span style={{fontSize: 40, fontFamily: `${PLATE}, ${FONT}`, color: UI.yellow, whiteSpace: 'nowrap'}}>{Math.max(0, Math.round(miles))}</span>
 			</div>
@@ -940,7 +940,7 @@ export const MuseumCase3D: React.FC<{at: V3; frame: number; label?: string}> = (
 			<meshStandardMaterial color="#CFEFFF" transparent opacity={0.18} roughness={0.1} depthWrite={false} />
 		</mesh>
 		<Glow shape={{kind: 'cone', r: 1.2, h: 3.0}} color="#FFF4D8" position={[0, 2.6, 0]} opacity={0.12} />
-		<Glow shape={{kind: 'sphere', r: 0.35, seg: 16}} color="#FFF4D8" position={[0, 1.4, 0]} opacity={0.35 + 0.1 * Math.sin(frame * 0.1)} />
+		<Husky3D at={[-0.35, 0.92, 0]} rot={0.2} coat={{back: '#EDE4D0', belly: '#F6F0E0', mask: '#F6F0E0', eye: '#C8BCA0'}} speed={0} harness="#EDE4D0" s={0.95} frame={frame} />
 		<group position={[0, 0.55, 0.62]}>
 			<T shape={{kind: 'box', w: 1.6, h: 0.3, d: 0.04}} color="#C8A050" outline={0.008} />
 			<CanvasPlane

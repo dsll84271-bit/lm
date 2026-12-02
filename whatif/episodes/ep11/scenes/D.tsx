@@ -133,7 +133,7 @@ export const Arrive: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const x = -36 + Math.min(frame, 200) * SPEED * 0.9;
 	const slow = frame > 200 ? 0.2 : 1;
 	const r = lastAt(373.5 + frame / 30);
-	const angles: Angle3[] = [lookFrom([-14, 2.0, 6], [x + 4, 1.2, 0], 40), lookFrom([x + 14, 2.4, 4], [x, 1.2, 0], 38), lookFrom([10, 9, 18], [0, 1, 0], 44, {dyaw: 3})];
+	const angles: Angle3[] = [lookFrom([-14, 2.0, 6], [x + 4, 1.2, 0], 40), lookFrom([x + 14, 2.4, 4], [x, 1.2, 0], 38), lookFrom([-36, 6, 0.5], [-4, 1, 0], 40, {ddist: -3})];
 	return (
 		<>
 			<Shot3
@@ -240,7 +240,7 @@ export const Frozen: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						{bottles.map((b, i) => (
 							<Bottle key={i} at={b} frost={frost} />
 						))}
-						<T shape={{kind: 'cyl', r: 0.3, h: 0.5, seg: 20}} color="#9A9AA2" position={[0.62, 1.06, 0.1]} rotation={[0, 0, 1.3]} outline={0.01} />
+						<T shape={{kind: 'cyl', r: 0.16, h: 0.34, seg: 20}} color="#9A9AA2" position={[0.6, 0.98, 0.15]} rotation={[0, 0, 1.4]} outline={0.008} />
 					</group>
 				}
 				overlay={() => (
@@ -503,7 +503,7 @@ export const Outro: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={[0]}
-				angles={[lookFrom([-3, 2.0, 8], [3, 1.0, 0], 40, {dyaw: 3})]}
+				angles={[lookFrom([-4.5, 2.1, 8.5], [-1.5, 1.0, 0], 40, {dyaw: 3})]}
 				light={LIGHT11.dusk([0, 0, 0])}
 				bg={BG11.dusk}
 				blur={0}
