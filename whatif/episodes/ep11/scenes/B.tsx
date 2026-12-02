@@ -45,7 +45,7 @@ export const You: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const go = span(frame, east - 6, east + 20);
 	const x = Math.max(0, frame - (east - 6)) * SPEED * go;
 	const cuts = [0, team - 3, east - 3];
-	const angles: Angle3[] = [lookFrom([-6, 2.6, 7], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([6.3, 1.7, 3.4], [8.8, 1.0, 0.5], 36, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
+	const angles: Angle3[] = [lookFrom([-6, 2.4, 4.4], [3, 1.0, 0], 40, {dyaw: 3}), lookFrom([6.3, 1.7, 3.4], [8.8, 1.0, 0.5], 36, {ddist: -0.3}), lookFrom([x - 6, 2.2, 6], [x + 4, 1, 0], 40)];
 	return (
 		<>
 			<Shot3
