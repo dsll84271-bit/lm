@@ -8,7 +8,7 @@ import {T} from '../../../three/toon';
 import {lookFrom} from '../../ep08/scenes/kit';
 import {CutFlash} from '../../ep10/scenes/kit';
 import {FrostHand, NortonMap} from './art';
-import {Aurora, BG11, Biplane3D, Blizzard, FarRange, forestAlong, FrostRim, LIGHT11, MUSHER, Nome3D, PARKA, RelayMap, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Team3D, Telegram, TrailHud, type V3} from './kit';
+import {Aurora, BG11, Biplane3D, Blizzard, Sled3D, FarRange, forestAlong, FrostRim, LIGHT11, MUSHER, Nome3D, PARKA, RelayMap, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Team3D, Telegram, TrailHud, type V3} from './kit';
 
 // Part A: the cold open on the breaking sea ice, the stakes, the roadmap,
 // Nome in January 1925, the telegram, why no plane, and the plan.
@@ -38,7 +38,7 @@ export const Cold: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const breakX = x - 7 + Math.max(0, frame - behind) * 0.02;
 	const apart = span(frame, behind, behind + 60);
 	const cuts = [0, behind - 3];
-	const angles: Angle3[] = [lookFrom([x + 2.6, 1.25, 8.6], [x + 3.4, 1.0, 0], 36), lookFrom([x + 7, 3.4, 4.6], [x - 5, 0.4, 0], 40)];
+	const angles: Angle3[] = [lookFrom([x - 4.2, 1.7, 4.2], [x + 2.2, 1.0, -0.2], 40), lookFrom([x + 7, 3.4, 4.6], [x - 5, 0.4, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -102,7 +102,7 @@ export const Stakes: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			</>
 		);
 	}
-	const angles: Angle3[] = [lookFrom([x + 0.9, 1.5, 1.6], [x + 0.05, 0.9, 0], 32, {ddist: -0.2}), lookFrom([x - 0.6, 1.2, 1.9], [x + 0.05, 0.86, 0], 28, {ddist: -0.2})];
+	const angles: Angle3[] = [lookFrom([x - 2.4, 2.0, 1.4], [x + 0.2, 0.9, 0], 34, {ddist: -0.3}), lookFrom([x + 1.6, 1.5, 2.4], [x - 0.3, 1.0, 0], 32, {ddist: -0.2})];
 	return (
 		<>
 			<Shot3
@@ -170,10 +170,12 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					</group>
 				}
 				near={
-					<group position={[x, 0, 0]} rotation={[flip * 1.2, 0, 0]}>
-						<Team3D at={[0, 0, 0]} run={frame / STRIDE} frame={frame} breath={1}>
+					<group position={[x, 0, 0]}>
+						<Team3D at={[0, 0, 0]} run={frame / STRIDE} speed={1 - flip} frame={frame} breath={1} sledHidden />
+						<group position={[0, 0, 0]} rotation={[flip * 1.3, 0, 0]}>
+							<Sled3D />
 							<Driver face="scared" />
-						</Team3D>
+						</group>
 					</group>
 				}
 				overlay={() => <Blizzard frame={frame} amount={0.85} wind={1.6} />}
@@ -249,7 +251,7 @@ export const NomeShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 		lookFrom([-26, 3.2, 0], [10, 1.6, 0], 42, {ddist: -4}),
 		lookFrom([30, 14, 26], [0, 0, -10], 46, {dyaw: 4}),
 		lookFrom([4, 2.0, 3], [-4, 1.6, -4], 40, {dyaw: -4}),
-		lookFrom([1.2, 1.7, 0.5], [0, 1.6, -5.5], 34, {ddist: -0.6}),
+		lookFrom([4.2, 1.8, -1.8], [-0.4, 2.0, -6.4], 38, {ddist: -0.5}),
 	];
 	return (
 		<>
@@ -273,7 +275,7 @@ export const NomeShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						<FarRange z={160} />
 					</group>
 				}
-				near={<Hero3D who={DOCTOR} position={[0, 0, -4.2]} turn={Math.PI} still />}
+				near={<Hero3D who={DOCTOR} position={[-1.6, 0, -4.6]} turn={Math.PI * 0.85} still face="sad" />}
 				grade={`sepia(${0.25})`}
 				overlay={() => (
 					<AbsoluteFill>
@@ -313,7 +315,7 @@ export const TelegramShot: React.FC<ShotProps> = ({frame, lines}) => {
 		<>
 			<Flat bg="linear-gradient(#0A0E24, #1E2650)">
 				<Snowfall frame={frame} amount={0.5} />
-				<Telegram frame={frame} at={2} lines={['MEDICINE NEEDED IN NOME', 'SEND ONE MILLION UNITS', 'SICKNESS SPREADING']} />
+				<Telegram frame={frame} at={-8} lines={['MEDICINE NEEDED IN NOME', 'SEND ONE MILLION UNITS', 'SICKNESS SPREADING']} />
 			</Flat>
 			<Sound name="tick" at={10} volume={0.35} />
 			<Sound name="tick" at={20} volume={0.35} />
@@ -374,7 +376,7 @@ export const NoPlane: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			</>
 		);
 	}
-	const angles: Angle3[] = [lookFrom([-7, 3.2, 7], [0, 1.4, -1], 42, {dyaw: 4}), lookFrom([2.5, 2.4, 3.2], [0.2, 1.7, 0], 36, {ddist: -0.4}), lookFrom([6, 2.6, 6], [0, 1.2, 0], 40)];
+	const angles: Angle3[] = [lookFrom([6.5, 2.6, 6.5], [-0.5, 1.4, -1.2], 42, {dyaw: 4}), lookFrom([2.4, 2.6, 2.6], [0.5, 1.9, 0], 36, {ddist: -0.4}), lookFrom([-6, 3.0, 6], [0, 1.6, -2], 42)];
 	return (
 		<>
 			<Shot3
@@ -387,7 +389,7 @@ export const NoPlane: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				bg="#1A120C"
 				blur={0}
 				far={<Shed />}
-				near={<Biplane3D at={[0, 0, 0]} rot={-0.2} frost={0.6} />}
+				near={<Biplane3D at={[0, 0, 0.6]} rot={0} frost={0.6} />}
 				overlay={() => (
 					<AbsoluteFill>
 						<Label text="OPEN COCKPIT" x={700} y={245} size={50} frame={frame} at={open + 8} until={day - 4} color={UI.cream} icon="✈️" />

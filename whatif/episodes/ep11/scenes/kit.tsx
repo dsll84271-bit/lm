@@ -45,7 +45,7 @@ const L = (sky: string, ground: string, ambient: number, sun: V3, sunColor: stri
 
 /** Lights that follow a point `at` (the team moves along x). */
 export const LIGHT11 = {
-	night: (at: V3 = [0, 0, 0], fog = 70): Light3 => L('#5A6AB0', '#2A3460', 1.15, [-8, 14, 10], '#CFDCFF', 1.6, '#7FE0FF', 1.3, {fog: {color: '#141C3A', near: 18, far: fog}, shadow: {size: 14, far: 60, at}}),
+	night: (at: V3 = [0, 0, 0], fog = 70): Light3 => L('#4A5A9A', '#1A2448', 0.8, [-8, 14, 10], '#BFD0FF', 1.25, '#7FE0FF', 1.5, {fog: {color: '#141C3A', near: 18, far: fog}, shadow: {size: 14, far: 60, at}}),
 	dusk: (at: V3 = [0, 0, 0]): Light3 => L('#FFB89A', '#5A5A8A', 1.25, [-12, 8, 10], '#FFC89A', 2.0, '#9FB8FF', 1.2, {fog: {color: '#C8A8C8', near: 30, far: 160}, shadow: {size: 14, far: 60, at}}),
 	day: (at: V3 = [0, 0, 0]): Light3 => L('#D8E8FF', '#9AA8C0', 1.35, [-10, 14, 12], '#FFFFFF', 2.2, '#FFE8C8', 1.1, {fog: {color: '#DCE8F6', near: 40, far: 220}, shadow: {size: 14, far: 60, at}}),
 	storm: (at: V3 = [0, 0, 0]): Light3 => L('#8A96B0', '#4A5470', 1.25, [-6, 14, 8], '#E8F0FF', 1.3, '#BFD8FF', 1.0, {fog: {color: '#B8C4D8', near: 4, far: 34}, shadow: {size: 14, far: 60, at}}),
@@ -218,7 +218,7 @@ export const Sled3D: React.FC<{at?: V3; cargo?: boolean; glow?: number}> = ({at 
  * back. `run` drives the strides; `speed` how hard they pull. Everything faces +x;
  * rotate with `rot`. `children` ride along (e.g. you).
  */
-export const Team3D: React.FC<{at: V3; rot?: number; run: number; speed?: number; pairs?: number; frame: number; breath?: number; children?: React.ReactNode; glow?: number; leadLook?: number}> = ({
+export const Team3D: React.FC<{at: V3; rot?: number; run: number; speed?: number; pairs?: number; frame: number; breath?: number; children?: React.ReactNode; glow?: number; leadLook?: number; sledHidden?: boolean}> = ({
 	at,
 	rot = 0,
 	run,
@@ -229,12 +229,13 @@ export const Team3D: React.FC<{at: V3; rot?: number; run: number; speed?: number
 	children,
 	glow = 0,
 	leadLook = 0,
+	sledHidden = false,
 }) => {
 	const spots = useMemo(() => teamSpots(pairs), [pairs]);
 	const leadX = spots[spots.length - 1].p[0];
 	return (
 		<group position={at} rotation={[0, rot, 0]}>
-			<Sled3D glow={glow} />
+			{sledHidden ? null : <Sled3D glow={glow} />}
 			{/* the gangline from the sled to the lead dog */}
 			<mesh position={[(1.3 + leadX) / 2, 0.6, 0]} rotation={[0, 0, Math.PI / 2]}>
 				<cylinderGeometry args={[0.012, 0.012, leadX - 1.3, 6]} />
@@ -563,11 +564,11 @@ export const SeaIce3D: React.FC<{breakX?: number; apart?: number; frame: number;
 				return (
 					<mesh key={f.k} position={[f.x + dx, -sink, f.z + dz]} rotation={[0, f.r * (broken ? 1 + drift : 0.15), 0]} receiveShadow>
 						<boxGeometry args={[broken ? f.w - drift * 1.2 : f.w + 0.4, 0.2, broken ? f.d - drift * 1.2 : f.d + 0.4]} />
-						<meshToonMaterial color={(f.k % 3 === 0 ? '#DDE8F6' : f.k % 3 === 1 ? '#E8F0FA' : '#D2E0F2')} />
+						<meshToonMaterial color={(f.k % 3 === 0 ? '#B8C8E0' : f.k % 3 === 1 ? '#C4D2E8' : '#ACC0DA')} />
 					</mesh>
 				);
 			})}
-			<Many kind="iceblocks" geom={() => new THREE.BoxGeometry(1, 1, 1)} items={ridges} color="#C8DCF2" outline={0.03} />
+			<Many kind="iceblocks" geom={() => new THREE.BoxGeometry(1, 1, 1)} items={ridges} color="#A8C0E0" outline={0.03} />
 		</group>
 	);
 };
@@ -649,7 +650,7 @@ const LON0 = -169;
 const LON1 = -146;
 const LAT0 = 60.6;
 const LAT1 = 67.2;
-const mp = (lat: number, lon: number): [number, number] => [((lon - LON0) / (LON1 - LON0)) * 1600, ((LAT1 - lat) / (LAT1 - LAT0)) * 900];
+const mp = (lat: number, lon: number): [number, number] => [80 + ((lon - LON0) / (LON1 - LON0)) * 1440, 125 + ((LAT1 - lat) / (LAT1 - LAT0)) * 650];
 
 /** Stops on the relay, Nenana to Nome (approximate coordinates). */
 export const STOPS: Array<{name: string; lat: number; lon: number; mile: number}> = [
@@ -693,7 +694,9 @@ const COAST: Array<[number, number]> = [
 /** The relay map: the route drawn up to `p` (0..1 by miles), a dot at the front, the stops. */
 export const RelayMap: React.FC<{frame: number; p: number; highlight?: [number, number]; showStops?: boolean}> = ({frame, p, highlight, showStops = true}) => {
 	const pts = STOPS.map((s) => mp(s.lat, s.lon));
-	const land = [...COAST.map(([la, lo]) => mp(la, lo)), [1600, 900], [1600, 0]] as Array<[number, number]>;
+	const c0 = mp(COAST[0][0], COAST[0][1]);
+	const c1 = mp(COAST[COAST.length - 1][0], COAST[COAST.length - 1][1]);
+	const land = [[c0[0], 0], ...COAST.map(([la, lo]) => mp(la, lo)), [c1[0], 900], [1600, 900], [1600, 0]] as Array<[number, number]>;
 	const mile = p * 674;
 	// position along the polyline by miles
 	let dot = pts[0];
@@ -810,43 +813,63 @@ export const SleepingHusky: React.FC<{at: V3; rot?: number; coat?: Coat; s?: num
 	);
 };
 
-/** A 1920s biplane, taken apart for winter: the body on trestles, wings stacked by the wall. Faces +x. */
+/** A 1920s biplane, nose to +x. `apart` takes the wings off and leans them on a wall behind (z −). */
 export const Biplane3D: React.FC<{at: V3; rot?: number; apart?: boolean; frost?: number; spin?: number}> = ({at, rot = 0, apart = true, frost = 0, spin = 0}) => {
-	const skin = frost > 0.5 ? '#C8D4E2' : '#B8A070';
+	const skin = '#C8A868';
+	const trim = '#8A3A2A';
+	const wing = (y: number) => (
+		<group position={[0.5, y, 0]}>
+			<T shape={{kind: 'box', w: 1.5, h: 0.1, d: 8.6, round: 0}} color={skin} outline={0.02} />
+			{[-3.6, -2.4, -1.2, 1.2, 2.4, 3.6].map((z) => (
+				<T key={z} shape={{kind: 'box', w: 1.52, h: 0.11, d: 0.05}} color="#A88848" position={[0, 0, z]} outline={0} />
+			))}
+			<T shape={{kind: 'box', w: 1.52, h: 0.11, d: 0.5}} color={trim} position={[0, 0, 4.1]} outline={0} />
+			<T shape={{kind: 'box', w: 1.52, h: 0.11, d: 0.5}} color={trim} position={[0, 0, -4.1]} outline={0} />
+		</group>
+	);
 	return (
 		<group position={at} rotation={[0, rot, 0]}>
-			<T shape={{kind: 'box', w: 5.2, h: 0.9, d: 0.9}} color={skin} position={[0, 1.4, 0]} outline={0.02} />
-			<T shape={{kind: 'cone', r: 0.55, h: 1.4}} color={skin} position={[-3.2, 1.45, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.02} />
-			<T shape={{kind: 'cyl', r: 0.5, h: 0.5, seg: 16}} color="#5A5A62" position={[2.8, 1.4, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.015} />
-			<group position={[3.1, 1.4, 0]} rotation={[spin, 0, 0]}>
-				<T shape={{kind: 'box', w: 0.1, h: 2.4, d: 0.18}} color="#6A4422" outline={0.01} />
+			{/* fuselage: a box tapering to the tail */}
+			<T shape={{kind: 'box', w: 2.6, h: 0.95, d: 0.9}} color={skin} position={[0.9, 1.45, 0]} outline={0.02} />
+			<T shape={{kind: 'cyl', r: 0.48, r2: 0.12, h: 3.6, seg: 4}} color={skin} position={[-2.2, 1.5, 0]} rotation={[Math.PI / 4, 0, Math.PI / 2]} outline={0.02} />
+			<T shape={{kind: 'box', w: 0.6, h: 0.97, d: 0.92}} color={trim} position={[0.2, 1.45, 0]} outline={0.01} />
+			{/* engine cowl and propeller */}
+			<T shape={{kind: 'cyl', r: 0.5, h: 0.55, seg: 18}} color="#6A6A72" position={[2.45, 1.45, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.015} />
+			<group position={[2.78, 1.45, 0]} rotation={[spin, 0, 0]}>
+				<T shape={{kind: 'box', w: 0.1, h: 2.5, d: 0.2}} color="#6A4422" outline={0.01} />
+				<T shape={{kind: 'sphere', r: 0.14}} color="#4A4A52" outline={0.01} />
 			</group>
-			{/* open cockpit */}
-			<T shape={{kind: 'cyl', r: 0.35, h: 0.1, seg: 16}} color="#2A1A10" position={[0.2, 1.86, 0]} outline={0.01} />
-			<T shape={{kind: 'box', w: 0.8, h: 0.9, d: 0.06}} color={skin} position={[-3.6, 2.0, 0]} outline={0.015} />
+			{/* open cockpit and windscreen */}
+			<T shape={{kind: 'cyl', r: 0.32, h: 0.06, seg: 16}} color="#1A100A" position={[0.5, 1.93, 0]} outline={0.01} />
+			<T shape={{kind: 'box', w: 0.06, h: 0.3, d: 0.55}} color="#CFEFFF" position={[0.95, 2.05, 0]} rotation={[0, 0, -0.4]} outline={0.006} opacity={0.6} />
+			{/* tail */}
+			<T shape={{kind: 'box', w: 0.9, h: 0.06, d: 2.4}} color={skin} position={[-3.6, 1.55, 0]} outline={0.015} />
+			<T shape={{kind: 'box', w: 0.9, h: 1.0, d: 0.06}} color={trim} position={[-3.7, 2.0, 0]} rotation={[0, 0, 0.2]} outline={0.015} />
+			{/* undercarriage */}
+			{[-0.6, 0.6].map((z) => (
+				<group key={z}>
+					<T shape={{kind: 'cyl', r: 0.04, h: 1.0, seg: 8}} color="#3A3A42" position={[1.2, 0.85, z * 0.7]} rotation={[z * 0.5, 0, 0]} outline={0.006} />
+					<T shape={{kind: 'cyl', r: 0.42, h: 0.14, seg: 18}} color="#2A2A30" position={[1.2, 0.42, z]} rotation={[Math.PI / 2, 0, 0]} outline={0.01} />
+				</group>
+			))}
 			{apart ? (
-				<group>
-					{[0, 1, 2].map((i) => (
-						<T key={i} shape={{kind: 'box', w: 7, h: 0.18, d: 1.4}} color={skin} position={[0.5, 0.1 + i * 0.22, 3.0]} rotation={[0, 0.05 * i, 0]} outline={0.015} />
-					))}
-					{[-1.6, 1.6].map((x) => (
-						<T key={x} shape={{kind: 'box', w: 0.2, h: 0.95, d: 1.1}} color="#5A3A22" position={[x, 0.47, 0]} outline={0.01} />
+				<group position={[0, 0, -4.2]}>
+					{[0, 1].map((i) => (
+						<group key={i} position={[-1 + i * 2.2, 2.0, 0]} rotation={[-1.35, 0, Math.PI / 2]}>
+							{wing(0)}
+						</group>
 					))}
 				</group>
 			) : (
 				<group>
-					{[1.0, 2.6].map((y) => (
-						<T key={y} shape={{kind: 'box', w: 1.6, h: 0.12, d: 9}} color={skin} position={[0.6, y, 0]} outline={0.015} />
-					))}
-					{[-3, 3].map((z) => (
-						<T key={z} shape={{kind: 'box', w: 0.08, h: 1.6, d: 0.08}} color="#5A3A22" position={[0.6, 1.8, z]} outline={0.008} />
-					))}
-					{[-0.7, 0.7].map((z) => (
-						<T key={`w${z}`} shape={{kind: 'cyl', r: 0.4, h: 0.15, seg: 16}} color="#2A2A30" position={[1.4, 0.4, z]} rotation={[Math.PI / 2, 0, 0]} outline={0.01} />
+					{wing(0.95)}
+					{wing(2.55)}
+					{[-2.6, 2.6].map((z) => (
+						<T key={z} shape={{kind: 'box', w: 0.07, h: 1.6, d: 0.07}} color="#5A3A22" position={[0.5, 1.75, z]} outline={0.008} />
 					))}
 				</group>
 			)}
-			{frost > 0 ? <T shape={{kind: 'box', w: 5.3, h: 0.08, d: 0.95}} color="#F4F8FF" position={[0, 1.88, 0]} outline={0} opacity={frost} /> : null}
+			{frost > 0 ? <T shape={{kind: 'box', w: 2.6, h: 0.06, d: 0.92}} color="#F4F8FF" position={[0.9, 1.94, 0]} outline={0} opacity={frost} /> : null}
 		</group>
 	);
 };
