@@ -747,7 +747,7 @@ export const RelayMap: React.FC<{frame: number; p: number; highlight?: [number, 
 				? STOPS.map((s, i) => (
 						<g key={s.name}>
 							<circle cx={pts[i][0]} cy={pts[i][1]} r={i === 0 || i === STOPS.length - 1 ? 14 : 9} fill={mile >= s.mile ? '#E8453C' : '#FFFFFF'} stroke="#140A28" strokeWidth={4} />
-							<text x={pts[i][0] + (s.name === 'Kaltag' ? -40 : s.name === 'Nulato' ? 30 : 0)} y={pts[i][1] + (s.name === 'Kaltag' ? 46 : s.name === 'Nulato' ? -24 : i % 2 ? 46 : -24)} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: i === 0 || i === STOPS.length - 1 ? 38 : 26, fill: '#140A28', paintOrder: 'stroke', stroke: '#FFFFFF', strokeWidth: 6}}>
+							<text x={pts[i][0] + (s.name === 'Kaltag' ? -40 : s.name === 'Nulato' ? 30 : s.name === 'Golovin' ? -10 : 0)} y={pts[i][1] + (s.name === 'Kaltag' ? 46 : s.name === 'Nulato' || s.name === 'Golovin' ? -24 : i % 2 ? 46 : -24)} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: i === 0 || i === STOPS.length - 1 ? 38 : 26, fill: '#140A28', paintOrder: 'stroke', stroke: '#FFFFFF', strokeWidth: 6}}>
 								{s.name}
 							</text>
 						</g>
@@ -760,7 +760,7 @@ export const RelayMap: React.FC<{frame: number; p: number; highlight?: [number, 
 			<text x={mp(62.6, -167.5)[0]} y={mp(62.6, -167.5)[1]} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: 34, fill: '#9AC0E8', fontStyle: 'italic'}}>
 				Bering Sea
 			</text>
-			<text x={mp(63.95, -163.4)[0]} y={mp(63.95, -163.4)[1]} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: 30, fill: '#9AC0E8', fontStyle: 'italic'}}>
+			<text x={mp(63.7, -163.3)[0]} y={mp(63.7, -163.3)[1]} textAnchor="middle" style={{fontFamily: FONT, fontWeight: 700, fontSize: 30, fill: '#9AC0E8', fontStyle: 'italic'}}>
 				Norton Sound
 			</text>
 		</svg>
