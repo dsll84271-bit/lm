@@ -21,6 +21,7 @@ import {EP07_FRAMES, Episode07} from '../episodes/ep07/Episode';
 import {EP08_FRAMES, Episode08} from '../episodes/ep08/Episode';
 import {EP09_FRAMES, Episode09} from '../episodes/ep09/Episode';
 import {EP10_FRAMES, Episode10} from '../episodes/ep10/Episode';
+import {EP11_FRAMES, Episode11} from '../episodes/ep11/Episode';
 import {DOC01_FRAMES, Doc01} from '../episodes/doc01/Episode';
 import {CASE001_FRAMES, Case001} from '../episodes/case001/Episode';
 import {CASE002_FRAMES, Case002} from '../episodes/case002/Episode';
@@ -68,6 +69,7 @@ export const Root: React.FC = () => (
 		<Composition id="Doc01" component={Doc01} width={1920} height={1080} fps={30} durationInFrames={DOC01_FRAMES} />
 		<Composition id="Ep09" component={Episode09} width={1920} height={1080} fps={30} durationInFrames={EP09_FRAMES} />
 		<Composition id="Ep10" component={Episode10} width={1920} height={1080} fps={30} durationInFrames={EP10_FRAMES} />
+		<Composition id="Ep11" component={Episode11} width={1920} height={1080} fps={30} durationInFrames={EP11_FRAMES} />
 		<Still id="HeroSheet" component={HeroSheet} width={1920} height={1080} />
 		<Still id="TestThumb" component={TestThumb} width={1920} height={1080} />
 		<Still id="Test3D" component={Test3D} width={1920} height={1080} />

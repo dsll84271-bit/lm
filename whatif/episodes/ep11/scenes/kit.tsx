@@ -781,3 +781,161 @@ export const Telegram: React.FC<{frame: number; at: number; until?: number; line
 		</div>
 	);
 };
+
+// ---------------------------------------------------------------- more props
+
+/** A sled dog lying curled in the snow, tail over its nose. Faces +x. */
+export const SleepingHusky: React.FC<{at: V3; rot?: number; coat?: Coat; s?: number; frame?: number}> = ({at, rot = 0, coat = COATS[0], s = 1.15, frame = 0}) => {
+	const breathe = 1 + Math.sin(frame * 0.08 + at[0]) * 0.03;
+	return (
+		<group position={at} rotation={[0, rot, 0]} scale={s}>
+			<T shape={{kind: 'torus', r: 0.2, tube: 0.13}} color={coat.back} position={[0, 0.14, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, breathe, 1]} outline={0.012} />
+			<T shape={{kind: 'sphere', r: 0.16}} color={coat.belly} position={[0, 0.12, 0]} scale={[1.1, 0.6, 1.1]} outline={0} />
+			<group position={[0.2, 0.2, 0.1]} rotation={[0, 0.8, 0]}>
+				<T shape={{kind: 'sphere', r: 0.12}} color={coat.back} outline={0.01} />
+				<T shape={{kind: 'sphere', r: 0.1}} color={coat.mask} position={[0.04, -0.03, 0]} outline={0} />
+				{[-1, 1].map((z) => (
+					<T key={z} shape={{kind: 'cone', r: 0.045, h: 0.1}} color={coat.back} position={[-0.03, 0.1, z * 0.06]} outline={0.006} scale={[1, 1, 0.5]} />
+				))}
+				{[-1, 1].map((z) => (
+					<T key={`e${z}`} shape={{kind: 'box', w: 0.04, h: 0.008, d: 0.03}} color="#141018" position={[0.1, 0.02, z * 0.05]} outline={0} />
+				))}
+			</group>
+			{/* the tail across the nose */}
+			<T shape={{kind: 'capsule', r: 0.07, len: 0.3}} color={coat.back} position={[0.28, 0.17, -0.02]} rotation={[0, 0.4, Math.PI / 2]} outline={0.01} />
+			<T shape={{kind: 'sphere', r: 0.06}} color={coat.belly} position={[0.42, 0.17, -0.08]} outline={0} />
+			{/* snow dusting on the back */}
+			<T shape={{kind: 'sphere', r: 0.14}} color="#FFFFFF" position={[-0.08, 0.27, -0.06]} scale={[1.3, 0.3, 1]} outline={0} opacity={0.9} />
+		</group>
+	);
+};
+
+/** A 1920s biplane, taken apart for winter: the body on trestles, wings stacked by the wall. Faces +x. */
+export const Biplane3D: React.FC<{at: V3; rot?: number; apart?: boolean; frost?: number; spin?: number}> = ({at, rot = 0, apart = true, frost = 0, spin = 0}) => {
+	const skin = frost > 0.5 ? '#C8D4E2' : '#B8A070';
+	return (
+		<group position={at} rotation={[0, rot, 0]}>
+			<T shape={{kind: 'box', w: 5.2, h: 0.9, d: 0.9}} color={skin} position={[0, 1.4, 0]} outline={0.02} />
+			<T shape={{kind: 'cone', r: 0.55, h: 1.4}} color={skin} position={[-3.2, 1.45, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.02} />
+			<T shape={{kind: 'cyl', r: 0.5, h: 0.5, seg: 16}} color="#5A5A62" position={[2.8, 1.4, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.015} />
+			<group position={[3.1, 1.4, 0]} rotation={[spin, 0, 0]}>
+				<T shape={{kind: 'box', w: 0.1, h: 2.4, d: 0.18}} color="#6A4422" outline={0.01} />
+			</group>
+			{/* open cockpit */}
+			<T shape={{kind: 'cyl', r: 0.35, h: 0.1, seg: 16}} color="#2A1A10" position={[0.2, 1.86, 0]} outline={0.01} />
+			<T shape={{kind: 'box', w: 0.8, h: 0.9, d: 0.06}} color={skin} position={[-3.6, 2.0, 0]} outline={0.015} />
+			{apart ? (
+				<group>
+					{[0, 1, 2].map((i) => (
+						<T key={i} shape={{kind: 'box', w: 7, h: 0.18, d: 1.4}} color={skin} position={[0.5, 0.1 + i * 0.22, 3.0]} rotation={[0, 0.05 * i, 0]} outline={0.015} />
+					))}
+					{[-1.6, 1.6].map((x) => (
+						<T key={x} shape={{kind: 'box', w: 0.2, h: 0.95, d: 1.1}} color="#5A3A22" position={[x, 0.47, 0]} outline={0.01} />
+					))}
+				</group>
+			) : (
+				<group>
+					{[1.0, 2.6].map((y) => (
+						<T key={y} shape={{kind: 'box', w: 1.6, h: 0.12, d: 9}} color={skin} position={[0.6, y, 0]} outline={0.015} />
+					))}
+					{[-3, 3].map((z) => (
+						<T key={z} shape={{kind: 'box', w: 0.08, h: 1.6, d: 0.08}} color="#5A3A22" position={[0.6, 1.8, z]} outline={0.008} />
+					))}
+					{[-0.7, 0.7].map((z) => (
+						<T key={`w${z}`} shape={{kind: 'cyl', r: 0.4, h: 0.15, seg: 16}} color="#2A2A30" position={[1.4, 0.4, z]} rotation={[Math.PI / 2, 0, 0]} outline={0.01} />
+					))}
+				</group>
+			)}
+			{frost > 0 ? <T shape={{kind: 'box', w: 5.3, h: 0.08, d: 0.95}} color="#F4F8FF" position={[0, 1.88, 0]} outline={0} opacity={frost} /> : null}
+		</group>
+	);
+};
+
+/** A small 1920s steam locomotive and one car, on a track along x, with steam. Faces +x. */
+export const Train3D: React.FC<{at: V3; frame: number}> = ({at, frame}) => (
+	<group position={at}>
+		{[-0.7, 0.7].map((z) => (
+			<T key={z} shape={{kind: 'box', w: 40, h: 0.1, d: 0.1}} color="#4A4A52" position={[-10, 0.05, z]} outline={0} />
+		))}
+		<T shape={{kind: 'cyl', r: 0.9, h: 4.2, seg: 20}} color="#2A2A30" position={[1.0, 1.7, 0]} rotation={[0, 0, Math.PI / 2]} outline={0.02} />
+		<T shape={{kind: 'box', w: 2.2, h: 2.8, d: 2.2}} color="#3A3A42" position={[-1.9, 2.0, 0]} outline={0.02} />
+		<T shape={{kind: 'cyl', r: 0.3, r2: 0.45, h: 1.1, seg: 14}} color="#2A2A30" position={[2.4, 3.1, 0]} outline={0.015} />
+		<T shape={{kind: 'box', w: 2.6, h: 0.18, d: 2.3}} color="#7A2A22" position={[-1.9, 3.5, 0]} outline={0.015} />
+		<Glow shape={{kind: 'sphere', r: 0.28}} color="#FFE6A0" position={[3.15, 2.0, 0]} />
+		{[-2, -0.6, 0.8, 2.2].map((x) => (
+			<T key={x} shape={{kind: 'cyl', r: 0.45, h: 0.18, seg: 16}} color="#7A2A22" position={[x, 0.55, 1.0]} rotation={[Math.PI / 2, 0, 0]} outline={0.01} />
+		))}
+		{/* the car behind */}
+		<T shape={{kind: 'box', w: 7, h: 2.6, d: 2.4}} color="#6A4A2A" position={[-7.6, 1.9, 0]} outline={0.02} />
+		{[-9.6, -7.6, -5.6].map((x) => (
+			<Glow key={x} shape={{kind: 'box', w: 1.0, h: 0.8, d: 0.02}} color="#FFC870" position={[x, 2.3, 1.22]} />
+		))}
+		{[0, 1, 2, 3, 4].map((k) => {
+			const t = (frame * 0.015 + k / 5) % 1;
+			return <T key={k} shape={{kind: 'sphere', r: 0.5 + t * 1.4, seg: 12}} color="#E8ECF4" position={[2.4 - t * 4, 3.8 + t * 3, 0]} opacity={0.75 * (1 - t)} outline={0} shadow={false} />;
+		})}
+	</group>
+);
+
+/** A small cabin with no sign (villages, Golovin), front faces +z. */
+export const Cabin3D: React.FC<{at: V3; rot?: number; s?: number; lit?: boolean; color?: string}> = ({at, rot = 0, s = 1, lit = true, color = '#7A4E2A'}) => (
+	<group position={at} rotation={[0, rot, 0]} scale={s}>
+		<T shape={{kind: 'box', w: 4, h: 2.4, d: 3.4}} color={color} position={[0, 1.2, 0]} outline={0.02} />
+		{[-1, 1].map((k) => (
+			<T key={k} shape={{kind: 'box', w: 4.4, h: 0.2, d: 2.2}} color="#F4F8FF" position={[0, 2.85, k * 0.9]} rotation={[k * 0.55, 0, 0]} outline={0.015} />
+		))}
+		<Glow shape={{kind: 'box', w: 0.8, h: 0.6, d: 0.02}} color={lit ? '#FFC870' : '#1A1A28'} position={[0.9, 1.4, 1.71]} />
+		<T shape={{kind: 'box', w: 0.8, h: 1.6, d: 0.06}} color="#3A2414" position={[-0.9, 0.8, 1.71]} outline={0.008} />
+	</group>
+);
+
+/** A cast-iron stove with a fire glowing inside. */
+export const Stove3D: React.FC<{at: V3; frame: number}> = ({at, frame}) => (
+	<group position={at}>
+		<T shape={{kind: 'box', w: 0.9, h: 0.8, d: 0.7}} color="#2A2A30" position={[0, 0.6, 0]} outline={0.015} />
+		{[-0.35, 0.35].map((x) => [-0.25, 0.25].map((z) => <T key={`${x}${z}`} shape={{kind: 'cyl', r: 0.04, h: 0.2, seg: 8}} color="#2A2A30" position={[x, 0.1, z]} outline={0} />))}
+		<T shape={{kind: 'cyl', r: 0.1, h: 2.2, seg: 12}} color="#3A3A42" position={[0.25, 2.1, -0.15]} outline={0.01} />
+		<Glow shape={{kind: 'box', w: 0.5, h: 0.3, d: 0.02}} color="#FF8A3D" position={[0, 0.55, 0.36]} opacity={0.75 + 0.25 * Math.sin(frame * 0.5)} />
+	</group>
+);
+
+/** A bronze statue of a sled dog on a stone base. Faces +x. */
+export const Statue3D: React.FC<{at: V3; rot?: number; snow?: boolean}> = ({at, rot = 0, snow = true}) => (
+	<group position={at} rotation={[0, rot, 0]}>
+		<T shape={{kind: 'box', w: 1.8, h: 1.2, d: 1.0}} color="#8A8A92" position={[0, 0.6, 0]} outline={0.02} />
+		<Husky3D at={[0, 1.2, 0]} coat={{back: '#7A5A2E', belly: '#9A7A3E', mask: '#9A7A3E', eye: '#5A3A1A'}} speed={0} s={1.5} harness="#6A4A22" />
+		{snow ? <T shape={{kind: 'box', w: 1.85, h: 0.1, d: 1.05}} color="#F4F8FF" position={[0, 1.22, 0]} outline={0} /> : null}
+	</group>
+);
+
+/** A museum glass case with a spotlight and a small plaque. Front faces +z. */
+export const MuseumCase3D: React.FC<{at: V3; frame: number; label?: string}> = ({at, frame, label = 'HOME · SEPTEMBER 2026'}) => (
+	<group position={at}>
+		<T shape={{kind: 'box', w: 2.4, h: 0.9, d: 1.2}} color="#2A2A36" position={[0, 0.45, 0]} outline={0.02} />
+		<mesh position={[0, 1.5, 0]}>
+			<boxGeometry args={[2.3, 1.2, 1.1]} />
+			<meshStandardMaterial color="#CFEFFF" transparent opacity={0.18} roughness={0.1} depthWrite={false} />
+		</mesh>
+		<Glow shape={{kind: 'cone', r: 1.2, h: 3.0}} color="#FFF4D8" position={[0, 2.6, 0]} opacity={0.12} />
+		<Glow shape={{kind: 'sphere', r: 0.35, seg: 16}} color="#FFF4D8" position={[0, 1.4, 0]} opacity={0.35 + 0.1 * Math.sin(frame * 0.1)} />
+		<group position={[0, 0.55, 0.62]}>
+			<T shape={{kind: 'box', w: 1.6, h: 0.3, d: 0.04}} color="#C8A050" outline={0.008} />
+			<CanvasPlane
+				w={1.5}
+				h={0.26}
+				px={500}
+				dep={label}
+				position={[0, 0, 0.03]}
+				draw={(ctx, W, H) => {
+					ctx.fillStyle = '#E8D090';
+					ctx.fillRect(0, 0, W, H);
+					ctx.fillStyle = '#2A1A10';
+					ctx.font = `700 ${Math.round(H * 0.5)}px ${OLD}, serif`;
+					ctx.textAlign = 'center';
+					ctx.textBaseline = 'middle';
+					ctx.fillText(label, W / 2, H * 0.55);
+				}}
+			/>
+		</group>
+	</group>
+);
