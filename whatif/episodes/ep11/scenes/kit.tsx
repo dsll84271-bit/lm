@@ -558,12 +558,12 @@ export const SeaIce3D: React.FC<{breakX?: number; apart?: number; frame: number;
 			{floes.map((f) => {
 				const broken = f.x < breakX;
 				const drift = broken ? apart : 0;
-				const dx = drift * (rnd(f.k * 7.7) - 0.5) * 5;
-				const dz = drift * (rnd(f.k * 8.3) - 0.5) * 6 + drift * 4 * Math.sign(f.z || 1);
+				const dx = drift * (rnd(f.k * 7.7) - 0.5) * 9;
+				const dz = drift * (rnd(f.k * 8.3) - 0.5) * 12 + drift * 9 * Math.sign(f.z || 1);
 				const sink = broken ? drift * 0.08 + Math.sin(frame * 0.05 + f.k) * 0.02 * drift : 0;
 				return (
 					<mesh key={f.k} position={[f.x + dx, -sink, f.z + dz]} rotation={[0, f.r * (broken ? 1 + drift : 0.15), 0]} receiveShadow>
-						<boxGeometry args={[broken ? f.w - drift * 1.2 : f.w + 0.4, 0.2, broken ? f.d - drift * 1.2 : f.d + 0.4]} />
+						<boxGeometry args={[broken ? f.w - drift * 2.6 : f.w + 0.4, 0.2, broken ? f.d - drift * 2.6 : f.d + 0.4]} />
 						<meshToonMaterial color={(f.k % 3 === 0 ? '#B8C8E0' : f.k % 3 === 1 ? '#C4D2E8' : '#ACC0DA')} />
 					</mesh>
 				);

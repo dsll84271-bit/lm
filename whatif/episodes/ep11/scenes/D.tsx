@@ -11,7 +11,7 @@ import {Choice} from '../../ep10/scenes/kit';
 import {Newspaper} from './art';
 import {Driver, Flat, SPEED, STRIDE} from './A';
 import {OTHER} from './B';
-import {BG11, Blizzard, FarRange, forestAlong, FrostRim, Husky3D, LEAD, LIGHT11, MuseumCase3D, Nome3D, OLD, PARKA, RelayMap, Roadhouse3D, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Statue3D, Team3D, Telegram, TrailHud, type V3} from './kit';
+import {BG11, Blizzard, FarRange, Sled3D, forestAlong, FrostRim, Husky3D, LEAD, LIGHT11, MuseumCase3D, Nome3D, OLD, PARKA, RelayMap, Roadhouse3D, SeaIce3D, Snowfall, Snowfield, Spruces, Stars11, Statue3D, Team3D, Telegram, TrailHud, type V3} from './kit';
 
 // Part D: the storm and the lost medicine, Nome at dawn, frozen solid, the
 // second shipment, the statue, the real people, the race today, the question.
@@ -90,10 +90,10 @@ export const Storm: React.FC<ShotProps> = ({frame, dur, lines}) => {
 						</Team3D>
 					) : (
 						<group>
-							<group position={[x, 0, 0]} rotation={[tip * 1.25, 0, 0]}>
-								<Team3D at={[0, 0, 0]} run={flipped ? 0 : frame / STRIDE} speed={flipped ? 0.2 : 1} frame={frame} breath={1}>
-									{frame < flip ? <Hero3D who={OTHER} position={[-1.2, 0.06, 0]} turn={Math.PI / 2} hood face="determined" armL={[25, 40]} armR={[25, 40]} reachL={55} reachR={55} /> : null}
-								</Team3D>
+							<Team3D at={[x, 0, 0]} run={flipped ? 0 : frame / STRIDE} speed={flipped ? 0 : 1} frame={frame} breath={1} sledHidden leadLook={flipped ? 2.4 : 0} />
+							<group position={[x, 0, 0]} rotation={[tip * 1.35, 0, 0]}>
+								<Sled3D cargo={frame < flip + 4} />
+								{frame < flip ? <Hero3D who={OTHER} position={[-1.2, 0.06, 0]} turn={Math.PI / 2} hood face="determined" armL={[25, 40]} armR={[25, 40]} reachL={55} reachR={55} /> : null}
 							</group>
 							{frame >= flip ? <Hero3D who={OTHER} position={[x + 0.2, 0, 1.9]} turn={Math.PI} hood face="scared" lean={frame >= dig ? 38 : 10} armL={frame >= dig ? [30, 20] : [12, 6]} armR={frame >= dig ? [30, 20] : [12, 6]} reachL={frame >= dig ? 60 + Math.sin(frame * 0.5) * 20 : 0} reachR={frame >= dig ? 60 + Math.cos(frame * 0.5) * 20 : 0} /> : null}
 							{frame >= flip ? <Bundle at={bundleAt} rot={[fall * 3, fall * 2, 0]} /> : null}

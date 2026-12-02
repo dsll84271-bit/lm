@@ -49,7 +49,7 @@ export const Meet: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const x = turned ? xOut : xIn;
 	const r = yoursAt(249.2 + frame / 30);
 	const waver: V3 = [-14, 0, 3.4];
-	const angles: Angle3[] = [lookFrom([4, 2.2, 10], [-9, 1.2, 1.5], 40, {dyaw: 3}), lookFrom([-9.5, 1.7, 7], [-13, 1.5, 2.6], 34), lookFrom([-6, 1.8, 6], [-10, 1.1, 0.5], 36), lookFrom([x - 10, 2.4, 9], [x + 2, 1, 0], 40)];
+	const angles: Angle3[] = [lookFrom([-1, 2.0, 7], [-10, 1.2, 1.5], 40, {dyaw: 3}), lookFrom([-9.5, 1.7, 7], [-13, 1.5, 2.6], 34), lookFrom([-6, 1.8, 6], [-10, 1.1, 0.5], 36), lookFrom([x - 10, 2.4, 9], [x + 2, 1, 0], 40)];
 	return (
 		<>
 			<Shot3
@@ -108,7 +108,8 @@ export const ChoiceShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			<>
 				<Flat bg="#1A3A5A">
 					<NortonMap frame={frame} round={span(frame, round, round + 40)} across={span(frame, across, across + 30)} pick={frame >= go ? 'across' : undefined} />
-					<Choice frame={frame} at={crack + 10} a="ACROSS THE ICE (SAVE A DAY)" b="THE LONG WAY ROUND" y={790} />
+					<Choice frame={frame} at={crack + 10} a="ACROSS THE ICE" b="THE LONG WAY ROUND" y={790} />
+					<Label text="A saves a day · B is safer" x={960} y={890} size={40} frame={frame} at={crack + 20} color={UI.cream} />
 					<Label text="Which would YOU pick?" x={960} y={245} size={52} frame={frame} at={l0.b + 4} color={UI.yellow} />
 				</Flat>
 				<Sound name="tick" at={l0.b + 6} volume={0.3} />
@@ -171,8 +172,8 @@ export const Ice: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const angles: Angle3[] = [
 		lookFrom([x + 3, 1.6, 8.5], [x + 3, 1.0, 0], 38, {dyaw: -3}),
 		lookFrom([x - 6, 2.4, 3.5], [x + 4, 0.9, 0], 40),
-		lookFrom([x - 0.2, 1.45, 1.5], [x - 1.15, 1.25, 0], 30, {ddist: -0.1}),
-		lookFrom([x - 0.4, 1.3, 1.2], [x - 1.0, 1.1, 0], 26),
+		lookFrom([x + 0.9, 1.6, 1.3], [x - 1.15, 1.3, 0], 32, {ddist: -0.1}),
+		lookFrom([x + 0.5, 1.4, 1.0], [x - 1.1, 1.2, 0.1], 30),
 		lookFrom([LEADX + 2.2, 0.9, 1.4], [LEADX, 0.8, 0], 30, {ddist: -0.2}),
 		lookFrom([x + 12, 5, 16], [x + 3, 0.6, 0], 42, {dyaw: 4}),
 	];
@@ -226,7 +227,7 @@ export const Sleep: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const two = cue(l0, 'And at two');
 	const r = yoursAt(304.3 + frame / 30);
 	const out = frame >= two;
-	const angles: Angle3[] = [lookFrom([6, 3, 12], [0, 1.5, 0], 40, {dyaw: 3}), lookFrom([3.2, 1.0, 4.8], [2.4, 0.3, 3.2], 32, {ddist: -0.3}), lookFrom([-4, 2.2, 9], [2, 1.2, 2], 38)];
+	const angles: Angle3[] = [lookFrom([6, 3, 12], [0, 1.5, 0], 40, {dyaw: 3}), lookFrom([4.5, 2.4, 8.5], [1.5, 0.4, 3.4], 34, {ddist: -0.5}), lookFrom([-4, 2.2, 9], [2, 1.2, 2], 38)];
 	return (
 		<>
 			<Shot3
@@ -336,7 +337,7 @@ export const Climb: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					dur={dur}
 					lines={lines}
 					cuts={[0, ninety - 3, total - 3]}
-					angles={[lookFrom([4, 2.4, 9], [-1, 1.1, 0.5], 40), lookFrom([1.5, 1.6, 4], [-0.5, 1.2, 0], 32), lookFrom([10, 6, 16], [0, 1, 0], 42)]}
+					angles={[lookFrom([4, 2.4, 9], [-1, 1.1, 0.5], 40), lookFrom([-1.0, 2.2, 6.2], [-3.8, 1.2, 0.6], 34), lookFrom([10, 6, 16], [0, 1, 0], 42)]}
 					light={LIGHT11.dusk([0, 0, 0])}
 					bg={BG11.dusk}
 					blur={0}
