@@ -1,0 +1,434 @@
+{
+ "seconds": 480.05,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 13.751,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're running in the Olympics. It's ninety degrees, you can barely see through the dust, and you haven't had a drink in miles. And a runner you passed an hour ago just went by you, waving, in the back of a car.",
+     "start": 0.25,
+     "end": 13.251
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 13.751,
+   "end": 25.643,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This really happened, in nineteen oh four. Thirty two runners started this race, in the heat, with just one place to get water. Fewer than half of them will make it to the finish line.",
+     "start": 14.001,
+     "end": 25.143
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 25.643,
+   "end": 35.573,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before this race is over, a runner will be chased off the course by a dog, another will stop for a nap, and the winner will barely be able to stand.",
+     "start": 25.893,
+     "end": 34.773
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "start": 35.573,
+   "end": 57.289,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Welcome to St. Louis, in the summer of nineteen oh four. The whole city is hosting a giant World's Fair, with palaces, rides and crowds from all over the world. And as part of the fair, the Olympic Games are being held in America for the very first time. There's no air conditioning, and nobody has ever heard of a sports drink.",
+     "start": 35.823,
+     "end": 56.889
+    }
+   ]
+  },
+  {
+   "id": "marathon",
+   "start": 57.289,
+   "end": 81.572,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your event is the marathon. It's about twenty five miles, a bit shorter than today's marathons. You'll run five laps of the stadium, then head out onto country roads, over hills, and all the way back again. No one here has ever run a marathon in heat like this. The marathon is still a brand new event. The very first Olympic marathon was run only eight years ago.",
+     "start": 57.539,
+     "end": 81.172
+    }
+   ]
+  },
+  {
+   "id": "runners",
+   "start": 81.572,
+   "end": 97.699,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Look around you at the starting line. Thirty two runners, from seven countries. Some are top athletes, in proper running gear. Some have never run a marathon before, and they're wearing whatever they had. And a few of them got here in very strange ways.",
+     "start": 81.822,
+     "end": 97.299
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "start": 97.699,
+   "end": 111.764,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The man next to you is a mailman from Cuba. On his way here, he lost all his money in a game of dice, and had to hitchhike the rest of the way. He's running in his everyday clothes, with the trousers cut off short.",
+     "start": 97.949,
+     "end": 111.364
+    }
+   ]
+  },
+  {
+   "id": "africa",
+   "start": 111.764,
+   "end": 130.035,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And over there are two runners from South Africa. They're in St. Louis because they're part of an exhibit at the World's Fair. Back home, they carried messages over long distances on foot. Today, they're about to become the first Black athletes ever to compete at the Olympics.",
+     "start": 112.014,
+     "end": 129.535
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "start": 130.035,
+   "end": 137.796,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It's three o'clock in the afternoon, the hottest part of the day. Ninety degrees. The gun goes off, and you're running.",
+     "start": 130.285,
+     "end": 137.396
+    }
+   ]
+  },
+  {
+   "id": "laps",
+   "start": 137.796,
+   "end": 153.495,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Five laps of the stadium, all thirty two of you bunched together, with the crowd cheering you on. It feels amazing. Enjoy it, because it's not going to last. Then, out through the gate, past the crowds, and onto the dusty country roads.",
+     "start": 138.046,
+     "end": 153.095
+    }
+   ]
+  },
+  {
+   "id": "dust",
+   "start": 153.495,
+   "end": 169.504,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is where it gets hard. The race officials are riding in cars, just ahead of the runners. Every car throws up a huge cloud of dust, right into your face. Your eyes are stinging, your mouth is full of grit, and you can barely breathe.",
+     "start": 153.745,
+     "end": 169.104
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "start": 169.504,
+   "end": 184.874,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The sun is blazing, the roads are steep and rocky, and there's almost no shade. Your shirt is soaked. Your mouth is so dry that you can't even swallow. You're getting thirstier with every step, and every hill feels steeper than the last.",
+     "start": 169.754,
+     "end": 184.474
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "start": 184.874,
+   "end": 191.165,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So where's the water? There's just one well, halfway round the course, at mile twelve. That's it.",
+     "start": 185.124,
+     "end": 190.765
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 191.165,
+   "end": 212.738,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Why so little water? The man in charge of the Games said he wanted to study what happens to people when they don't drink. He called it purposeful dehydration. Imagine running twenty five miles in ninety degree heat, with one drink in the middle. Today, that would never be allowed. Every big marathon has water every few miles.",
+     "start": 191.415,
+     "end": 212.138
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "start": 212.738,
+   "end": 223.258,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Around nine miles in, one of the runners ahead of you stops. He climbs into one of the cars, and rides away down the road. As he passes you, he waves.",
+     "start": 212.988,
+     "end": 222.758
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 223.258,
+   "end": 232.74,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're hot, you're thirsty, and there's a long way to go. A car slows down beside you. Would you hop in? Or keep running? You keep running.",
+     "start": 223.508,
+     "end": 232.14
+    }
+   ]
+  },
+  {
+   "id": "garcia",
+   "start": 232.74,
+   "end": 246.946,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Not everyone can keep going. One runner breathes in so much dust that it makes him very ill. He's found lying by the side of the road and rushed to the hospital. Luckily, after a few days, he gets better.",
+     "start": 232.99,
+     "end": 246.446
+    }
+   ]
+  },
+  {
+   "id": "dog",
+   "start": 246.946,
+   "end": 261.303,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then you hear barking. A dog has come out of nowhere, and it's chasing one of the South African runners, right off the course, and across a field. He has to run about a mile out of his way. And he still finishes ninth.",
+     "start": 247.196,
+     "end": 260.803
+    }
+   ]
+  },
+  {
+   "id": "peaches",
+   "start": 261.303,
+   "end": 274.828,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, the runner from Cuba is having the time of his life. He chats with people along the road. He hasn't eaten for about forty hours, so when he sees someone holding two peaches, he grabs them, and runs.",
+     "start": 261.553,
+     "end": 274.428
+    }
+   ]
+  },
+  {
+   "id": "orchard",
+   "start": 274.828,
+   "end": 288.106,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then he spots an apple orchard, and eats some apples. Bad idea. They're rotten. He gets terrible stomach cramps, lies down under a tree, and takes a nap. In the middle of the Olympic marathon.",
+     "start": 275.078,
+     "end": 287.706
+    }
+   ]
+  },
+  {
+   "id": "fourth",
+   "start": 288.106,
+   "end": 294.696,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the crazy part. After his nap, he gets up, keeps running, and still finishes fourth.",
+     "start": 288.356,
+     "end": 294.096
+    }
+   ]
+  },
+  {
+   "id": "well",
+   "start": 294.696,
+   "end": 310.466,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At last, you reach the well. Halfway there. You pull up a bucket and drink as much as you can, and splash the cold water on your face. It's the best thing you've ever tasted. Then it's back onto the road. There's no more water until the finish.",
+     "start": 294.946,
+     "end": 310.066
+    }
+   ]
+  },
+  {
+   "id": "leader",
+   "start": 310.466,
+   "end": 320.34,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Far ahead of you, the man in the lead is in real trouble. He wants to lie down, but his helpers, riding beside him in a car, won't let him stop.",
+     "start": 310.716,
+     "end": 319.94
+    }
+   ]
+  },
+  {
+   "id": "medicine",
+   "start": 320.34,
+   "end": 335.856,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Instead, they give him something to keep him going. It's a dangerous poison called strychnine, in tiny doses, mixed with egg whites and brandy. It could have killed him. Today, it's completely banned, and he'd be thrown out of the race.",
+     "start": 320.59,
+     "end": 335.256
+    }
+   ]
+  },
+  {
+   "id": "breakdown",
+   "start": 335.856,
+   "end": 344.667,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And remember the runner who got in the car? At about mile nineteen, his car breaks down. So he gets out, and starts running again.",
+     "start": 336.106,
+     "end": 344.267
+    }
+   ]
+  },
+  {
+   "id": "finish",
+   "start": 344.667,
+   "end": 355.535,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He runs into the stadium, crosses the finish line first, and the crowd goes wild. He's photographed with the President's daughter, and he's about to be given the gold medal.",
+     "start": 344.917,
+     "end": 355.135
+    }
+   ]
+  },
+  {
+   "id": "caught",
+   "start": 355.535,
+   "end": 373.911,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But then people start shouting. They saw him in the car. He admits it straight away, and says it was all just a joke. Nobody is laughing. He's banned from racing. Imagine running all those miles in the heat, and then seeing someone who rode in a car nearly take the gold medal.",
+     "start": 355.785,
+     "end": 373.311
+    }
+   ]
+  },
+  {
+   "id": "winner",
+   "start": 373.911,
+   "end": 391.096,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the real leader stumbles into the stadium, barely able to stand. His helpers practically carry him across the line. His time is three hours, twenty eight minutes and fifty three seconds. It's still the slowest winning time in Olympic marathon history.",
+     "start": 374.161,
+     "end": 390.496
+    }
+   ]
+  },
+  {
+   "id": "doctors",
+   "start": 391.096,
+   "end": 401.171,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He's carried off on a stretcher, and it takes four doctors to look after him. Without them, he might not have survived. During the race, he lost eight pounds.",
+     "start": 391.346,
+     "end": 400.671
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "start": 401.171,
+   "end": 420.221,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, finally, it's you. You stagger into the stadium, covered from head to toe in dust, and cross the finish line. Your legs are shaking, your throat is full of dust, and you've never been so happy to stop. Only fourteen of the thirty two runners make it all the way. You're one of them.",
+     "start": 401.421,
+     "end": 419.621
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 420.221,
+   "end": 442.458,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Races are very different now. Marathons have water and medical help every few miles, and the kind of drugs that the winner was given are banned. Every marathon is now exactly twenty six point two miles long. And the runner who rode in the car? His ban was cut short, and the next year he won the Boston Marathon, running every step.",
+     "start": 420.471,
+     "end": 441.858
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 442.458,
+   "end": 461.052,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the race was won by Thomas Hicks. The runner in the car was Fred Lorz. The mailman from Cuba who took a nap was Andareen Karvahal. The runners from South Africa were Len Taunyahneh and Jan Mashiani. And the runner hurt by the dust was William Garcia.",
+     "start": 442.708,
+     "end": 460.652
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 461.052,
+   "end": 480.05,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. Ninety degrees, choking dust, and a car slows down beside you. Would you hop in? Or keep running? A, or B? Tell me in the comments. And next time, you're landing on an asteroid that a spaceship crashed into on purpose.",
+     "start": 461.302,
+     "end": 477.05
+    }
+   ]
+  }
+ ]
+}
