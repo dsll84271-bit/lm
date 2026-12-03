@@ -150,7 +150,7 @@ const Pyramids: React.FC<{frame: number; at: number}> = ({frame, at}) => (
 // ---------------------------------------------------------------- the run-up splash
 
 /** The Empire State Building, as a pale ghost for scale, 1,454 ft to the tip. */
-const EmpireState: React.FC<{at: V3; k: number}> = ({at, k}) => {
+export const EmpireState: React.FC<{at: V3; k: number}> = ({at, k}) => {
 	if (k <= 0.01) return null;
 	const H = RUNUP * (1454 / 1720);
 	return (

@@ -118,7 +118,7 @@ export const OtherFjords: React.FC<{frame: number; at: number; at2: number}> = (
 	);
 	return (
 		<AbsoluteFill>
-			{card(span(frame, at, at + 12), 180, 'ALASKA · 2015', '600 FT', 'NOBODY SAW IT HAPPEN', UI.cyan)}
+			{card(span(frame, at, at + 12), 180, 'ALASKA · 2015', '633 FT', 'NOBODY SAW IT HAPPEN', UI.cyan)}
 			{card(span(frame, at2, at2 + 12), 1040, 'GREENLAND · 2023', '9 DAYS', 'OF WATER SLOSHING BACK AND FORTH', UI.yellow)}
 		</AbsoluteFill>
 	);

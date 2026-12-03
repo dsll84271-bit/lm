@@ -940,6 +940,46 @@
     "50 PEOPLE. 1 LIFT.",
     "A LAKE POURING IN."
    ]
+  },
+  {
+   "id": "ep13-splash",
+   "ep": "13",
+   "start": 155.9,
+   "end": 199.7,
+   "hook": [
+    "A MOUNTAIN FALLS IN.",
+    "THE SPLASH: 1,720 FT"
+   ]
+  },
+  {
+   "id": "ep13-climb",
+   "ep": "13",
+   "start": 222.4,
+   "end": 263.5,
+   "hook": [
+    "YOUR ANCHOR IS STUCK.",
+    "THE WAVE IS COMING."
+   ]
+  },
+  {
+   "id": "ep13-spit",
+   "ep": "13",
+   "start": 263.6,
+   "end": 306.4,
+   "hook": [
+    "A BOAT CARRIED",
+    "OVER THE TREETOPS"
+   ]
+  },
+  {
+   "id": "ep13-tracy",
+   "ep": "13",
+   "start": 386.2,
+   "end": 428.6,
+   "hook": [
+    "IT HAPPENED AGAIN",
+    "IN 2025"
+   ]
   }
  ]
 }

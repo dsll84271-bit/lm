@@ -171,3 +171,15 @@ Post the full episode first, then one Short a day.
 
 **ep12-lift.mp4** (37 s)
 > About 50 people, one lift, and a lake pouring in from above. Nobody pushed, and nobody panicked ⏱️ #history #lakepeigneur #louisiana #truestory #animation
+
+**ep13-splash.mp4** (44 s)
+> A slab of mountain fell into an Alaskan bay, and the splash ran 1,720 feet up the ridge. Higher than the Empire State Building 🌊 #history #lituyabay #alaska #tsunami #animation
+
+**ep13-climb.mp4** (41 s)
+> Your anchor is stuck and a 100-foot wave is coming. Race for the exit, or face it? ⚠️ #whatif #lituyabay #survival #truestory #animation
+
+**ep13-spit.mp4** (43 s)
+> In 1958 a wave carried a fishing boat backwards over a forest, way above the treetops 🌲 #history #lituyabay #alaska #truestory #animation
+
+**ep13-tracy.mp4** (42 s)
+> In August 2025 it happened again: water ran 1,578 feet up a fjord wall in Alaska. Luckily, nobody was there 😮 #science #tracyarm #alaska #tsunami #didyouknow

@@ -7,7 +7,8 @@ import {renderStill, selectComposition} from '@remotion/renderer';
 import path from 'node:path';
 
 const [id, outDir, frames, scale = '0.5'] = process.argv.slice(2);
-const serveUrl = await bundle({entryPoint: path.resolve(process.env.ENTRY || 'src/index.ts'), publicDir: process.env.PUBLIC_DIR || undefined});
+// OUT_BUNDLE: reuse one fixed folder for the bundle instead of a new temp folder each run (saves disk).
+const serveUrl = await bundle({entryPoint: path.resolve(process.env.ENTRY || 'src/index.ts'), publicDir: process.env.PUBLIC_DIR || undefined, ...(process.env.OUT_BUNDLE ? {outDir: process.env.OUT_BUNDLE} : {})});
 const browserExecutable = process.env.CHROME || undefined;
 const composition = await selectComposition({serveUrl, id, browserExecutable});
 for (const f of frames.split(',')) {
