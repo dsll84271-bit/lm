@@ -1020,6 +1020,46 @@
 				"THE FASTEST WIND",
 				"EVER MEASURED BY PEOPLE"
 			]
+		},
+		{
+			"id": "ep15-water",
+			"ep": "15",
+			"start": 184.9,
+			"end": 212.7,
+			"hook": [
+				"ONE DRINK",
+				"IN 25 MILES. ON PURPOSE."
+			]
+		},
+		{
+			"id": "ep15-dog",
+			"ep": "15",
+			"start": 246.9,
+			"end": 261.3,
+			"hook": [
+				"CHASED OFF THE COURSE",
+				"BY A DOG"
+			]
+		},
+		{
+			"id": "ep15-nap",
+			"ep": "15",
+			"start": 261.3,
+			"end": 294.7,
+			"hook": [
+				"HE TOOK A NAP",
+				"MID-MARATHON"
+			]
+		},
+		{
+			"id": "ep15-caught",
+			"ep": "15",
+			"start": 335.9,
+			"end": 373.9,
+			"hook": [
+				"HE CROSSED THE LINE FIRST",
+				"...AFTER RIDING IN A CAR"
+			]
 		}
 	]
 }

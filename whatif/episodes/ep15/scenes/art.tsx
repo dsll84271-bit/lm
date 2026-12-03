@@ -42,8 +42,8 @@ export const StakesPanel: React.FC<{frame: number; at: number; cut: number}> = (
 				const k = pop(frame, at + i * 1.2, 260);
 				const dim = finishers.has(i) ? 0 : span(frame, cut + (i % 7) * 3, cut + (i % 7) * 3 + 10);
 				return k > 0.01 ? (
-					<g key={i} transform={`translate(${210 + c * 100}, ${560 + r * 190}) scale(${k})`}>
-						<Fig x={0} y={0} s={1.25} vest={vests[i % 8]} skin={skins[(i * 3) % 8]} dim={dim} stride={frame * 0.3 + i} />
+					<g key={i} transform={`translate(${210 + c * 100}, ${545 + r * 200}) scale(${k})`}>
+						<Fig x={0} y={0} s={1.55} vest={vests[i % 8]} skin={skins[(i * 3) % 8]} dim={dim} stride={frame * 0.3 + i} />
 					</g>
 				) : null;
 			})}

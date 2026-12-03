@@ -101,7 +101,7 @@ export const BG15 = {
 // ---------------------------------------------------------------- the country road
 
 /** Height of the land: rolling hills, and the road dips with them. */
-export const landH = (x: number, z: number) => 3.2 * Math.sin(z / 37) + 1.6 * Math.sin(z / 13 + 1) * 0.4 + 0.004 * x * x * 0.0 + 2.2 * Math.sin(x / 29 + z / 51) * Math.min(1, Math.abs(x) / 12);
+export const landH = (x: number, z: number) => 3.2 * Math.sin(z / 37) + 0.64 * Math.sin(z / 13 + 1) + 2.2 * Math.sin(x / 29 + z / 51) * clamp((Math.abs(x) - 7) / 12);
 /** The road's height at z (the road runs along x = 0). */
 export const roadY = (z: number) => landH(0, z);
 
@@ -214,11 +214,11 @@ export const Orchard: React.FC<{at: V3}> = ({at}) => {
 			const x = at[0] + c * 5;
 			const z = at[2] - r * 5;
 			const y = landH(x, z);
-			trunks.push({p: [x, y + 0.7, z], s: [0.14, 1.4, 0.14]});
-			crowns.push({p: [x, y + 2.2, z], s: [1.8, 1.4, 1.8]});
+			trunks.push({p: [x, y + 0.95, z], s: [0.15, 1.9, 0.15]});
+			crowns.push({p: [x, y + 2.75, z], s: [1.8, 1.25, 1.8]});
 			for (let a = 0; a < 7; a++) {
 				const t = rnd(r * 31 + c * 7 + a) * Math.PI * 2;
-				apples.push({p: [x + Math.cos(t) * 1.7, y + 1.8 + rnd(a * 3 + c) * 1.0, z + Math.sin(t) * 1.7], s: 0.1});
+				apples.push({p: [x + Math.cos(t) * 1.7, y + 2.3 + rnd(a * 3 + c) * 0.9, z + Math.sin(t) * 1.7], s: 0.1});
 			}
 			for (let a = 0; a < 4; a++) apples.push({p: [x + (rnd(a * 5 + c * 3 + r) - 0.5) * 3, y + 0.08, z + (rnd(a * 7 + c + r * 9) - 0.5) * 3], s: 0.1});
 		}

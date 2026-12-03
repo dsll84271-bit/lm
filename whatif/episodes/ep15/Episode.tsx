@@ -18,7 +18,7 @@ const Run: React.FC<{Scene: React.FC<ShotProps>; dur: number; lines: ShotProps['
 
 /**
  * Music: one score built by tools/ep15_music.py from public-domain Musopen
- * recordings (Grieg, Mozart, Beethoven), each piece placed under
+ * recordings (Grieg, Mendelssohn, Beethoven, Mozart), each piece placed under
  * the shots it scores and ducked under the narration.
  */
 export const Episode15: React.FC = () => (

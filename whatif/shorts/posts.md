@@ -197,3 +197,17 @@ Post the full episode first, then one Short a day.
 
 **ep14-231.mp4** (31 s)
 > 231 mph, timed twice with a stopwatch. Still the fastest wind ever measured by people 🌪️ #history #weatherrecord #mountwashington #truestory #animation
+
+## Episode 15: the 1904 Olympic marathon
+
+**ep15-water.mp4** (28 s)
+> 1904 Olympic marathon: 90°F, 25 miles, and one well. The organizer wanted to see what happens when people don't drink 💧 #history #olympics #marathon #truestory #animation
+
+**ep15-dog.mp4** (14 s)
+> A dog chased an Olympic marathon runner about a mile off the course. He still finished 9th 🐕 #olympics #history #marathon #didyouknow #animation
+
+**ep15-nap.mp4** (33 s)
+> He ate rotten apples, took a nap in the middle of the Olympic marathon, and still finished 4th 🍎😴 #olympics #history #marathon #truestory #animation
+
+**ep15-caught.mp4** (38 s)
+> He crossed the line first and the crowd went wild. Then people remembered seeing him in a car 🚗 #olympics #history #marathon #truestory #animation
