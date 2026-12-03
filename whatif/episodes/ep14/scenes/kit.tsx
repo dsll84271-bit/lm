@@ -141,7 +141,7 @@ export const MountainTerrain: React.FC<{snow?: number; building?: boolean}> = ({
 	return (
 		<group>
 			<mesh geometry={geom} receiveShadow castShadow>
-				<meshToonMaterial vertexColors flatShading gradientMap={toonRamp()} />
+				<meshToonMaterial vertexColors gradientMap={toonRamp()} />
 			</mesh>
 			{building ? <T shape={{kind: 'box', w: 0.6, h: 0.4, d: 0.5}} color="#7A5A3A" position={[0, mtnH(0, 0) + 0.2, 0]} /> : null}
 		</group>
@@ -167,8 +167,8 @@ export const Summit: React.FC<{rime?: number; snow?: number}> = ({rime = 1, snow
 	return (
 		<group>
 			{/* the mound */}
-			<mesh position={[0, -3.4, 0]} receiveShadow>
-				<sphereGeometry args={[60, 48, 16, 0, Math.PI * 2, 0, 0.62]} />
+			<mesh position={[0, -3.6, 0]} receiveShadow>
+				<cylinderGeometry args={[4, 60, 7.2, 48]} />
 				<meshToonMaterial color={snow > 0.4 ? '#DCE2EC' : '#8A8C94'} gradientMap={toonRamp()} />
 			</mesh>
 			<mesh position={[0, -40, 0]} receiveShadow>
@@ -229,7 +229,7 @@ const Chain: React.FC<{pts: V3[]; tight?: number; seed?: number}> = ({pts, tight
 export const HOUSE = {w: 6, d: 4.4, h: 2.8, roof: 1.3};
 
 /** The little wooden building chained to the summit, with the heated anemometer on a post above the roof. */
-export const StageOffice: React.FC<{frame: number; rime?: number; shake?: number; door?: number; ice?: number; glow?: number; smoke?: boolean; lit?: boolean}> = ({frame, rime = 0, shake = 0, door = 0, ice = 0, glow = 1, smoke = true, lit = true}) => {
+export const StageOffice: React.FC<{frame: number; rime?: number; shake?: number; door?: number; ice?: number; glow?: number; smoke?: boolean; lit?: boolean; cut?: boolean}> = ({frame, rime = 0, shake = 0, door = 0, ice = 0, glow = 1, smoke = true, lit = true, cut = false}) => {
 	const {w, d, h, roof} = HOUSE;
 	const wob = shake * (Math.sin(frame * 1.7) * 0.6 + Math.sin(frame * 2.9) * 0.4);
 	const roofA = Math.atan2(roof, d / 2);
@@ -287,7 +287,7 @@ export const StageOffice: React.FC<{frame: number; rime?: number; shake?: number
 				</group>
 				{/* the anemometer post on the roof ridge, east end */}
 				<group position={[w / 2 - 0.8, h + roof, 0]}>
-					<Anemometer frame={frame} spin={1} glow={glow} ice={ice} />
+					<Anemometer frame={frame} spin={1} glow={glow} ice={ice} cut={cut} />
 				</group>
 				{/* rime on the roof edges and the walls facing the wind */}
 				<RimeLine a={[w / 2, h + roof, 0]} b={[w / 2, h, d / 2]} k={rime * 0.9} n={18} seed={11} />
@@ -328,16 +328,16 @@ export const Anemometer: React.FC<{frame: number; spin?: number; glow?: number; 
 			<T shape={{kind: 'cyl', r: 0.06, h: 3.0}} color="#5A5A62" position={[0, 1.5, 0]} outline={0.015} />
 			{/* the rotor: a copper pan with six shallow fins */}
 			<group position={[0, 3.05, 0]} rotation={[0, a, 0]}>
-				<T shape={{kind: 'cyl', r: 0.11, r2: 0.08, h: 0.06, seg: 24}} color="#C87A3A" outline={0.012} />
+				<T shape={{kind: 'cyl', r: 0.2, r2: 0.15, h: 0.1, seg: 28}} color="#C87A3A" outline={0.014} opacity={cut ? 0.35 : 1} />
 				{Array.from({length: 6}, (_, i) => (
 					<group key={i} rotation={[0, (i / 6) * Math.PI * 2, 0]}>
-						<T shape={{kind: 'box', w: 0.1, h: 0.05, d: 0.015}} color="#D88A4A" position={[0.08, 0.01, 0]} rotation={[0.5, 0, 0]} outline={0.006} />
+						<T shape={{kind: 'box', w: 0.2, h: 0.09, d: 0.025}} color="#D88A4A" position={[0.16, 0.02, 0]} rotation={[0.5, 0, 0]} outline={0.008} />
 					</group>
 				))}
-				{glow > 0 ? <Glow shape={{kind: 'sphere', r: 0.06}} color="#FF8A30" position={[0, 0.02, 0]} opacity={0.7 * glow} /> : null}
+				{glow > 0 ? <Glow shape={{kind: 'sphere', r: cut ? 0.2 : 0.12}} color="#FF8A30" position={[0, 0.03, 0]} opacity={0.7 * glow} /> : null}
 			</group>
 			{/* the counter box under the rotor */}
-			<T shape={{kind: 'box', w: 0.14, h: 0.16, d: 0.14}} color="#6A6A72" position={[0, 2.92, 0]} outline={0.01} />
+			<T shape={{kind: 'box', w: 0.22, h: 0.24, d: 0.22}} color="#6A6A72" position={[0, 2.88, 0]} outline={0.012} opacity={cut ? 0.35 : 1} />
 			{/* rime packed on the post */}
 			{ice > 0.02 ? (
 				<group>
@@ -347,7 +347,13 @@ export const Anemometer: React.FC<{frame: number; spin?: number; glow?: number; 
 					<T shape={{kind: 'box', w: 0.14 + ice * 0.3, h: 1.4, d: 0.12 + ice * 0.16, round: 0.04}} color="#E8F2FF" position={[0.04 + ice * 0.1, 2.3, 0]} outline={0.01} />
 				</group>
 			) : null}
-			{cut ? null : null}
+			{cut ? (
+				<group position={[0, 2.92, 0]}>
+					{[0, 1, 2, 3].map((i) => (
+						<T key={i} shape={{kind: 'torus', r: 0.08 + (i % 2) * 0.03, tube: 0.012}} color="#FF8A30" emissive="#FF5A10" emissiveIntensity={1.6 + Math.sin(frame * 0.3 + i) * 0.3} position={[0, -0.06 + i * 0.045, 0]} rotation={[Math.PI / 2, 0, 0]} />
+					))}
+				</group>
+			) : null}
 		</group>
 	);
 };

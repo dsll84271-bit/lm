@@ -69,7 +69,7 @@ export const ClicksPanel: React.FC<{frame: number; fast: number}> = ({frame, fas
 	return (
 		<svg width={1920} height={1080} style={{position: 'absolute'}}>
 			{/* the anemometer */}
-			<g transform="translate(420, 520)">
+			<g transform="translate(330, 560) scale(1.7)">
 				<rect x={-10} y={0} width={20} height={300} fill="#6A6A72" stroke={INK} strokeWidth={5} />
 				<g transform={`rotate(${frame * speed * 3}, 0, -20)`}>
 					{[0, 60, 120, 180, 240, 300].map((a) => (
