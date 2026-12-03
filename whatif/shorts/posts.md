@@ -139,3 +139,19 @@ These go on the documentary channel. Link each Short to the full video with YouT
 
 **ep10-3026.mp4** (39 s)
 > Trying to survive in 3026: your phone's a fossil and your money is history 📵 #whatif #future #animation #hypothetical
+
+## Episode 11: What If You Had to Carry Medicine 674 Miles Through an Alaskan Blizzard?
+
+Post the full episode first, then one Short a day. Post them all again in the anniversary week, 27 Jan – 2 Feb.
+
+**ep11-ice.mp4** (45 s)
+> You take a shortcut across a frozen sea at night. A few hours later, it breaks apart 🧊 #whatif #serumrun #alaska #history #animation
+
+**ep11-fifty-below.mp4** (46 s)
+> What −50°F does to your hands, and why a husky can sleep in it ❄️ #science #husky #sleddogs #alaska #didyouknow
+
+**ep11-frozen.mp4** (34 s)
+> 674 miles later, the medicine arrived frozen solid. Did it still work? 💉 #history #serumrun #alaska #animation #truestory
+
+**ep11-noplane.mp4** (43 s)
+> Why couldn't they just fly the medicine to Nome in 1925? ✈️ #history #serumrun #alaska #aviation #didyouknow
