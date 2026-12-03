@@ -155,3 +155,19 @@ Post the full episode first, then one Short a day. Post them all again in the an
 
 **ep11-noplane.mp4** (43 s)
 > Why couldn't they just fly the medicine to Nome in 1925? ✈️ #history #serumrun #alaska #aviation #didyouknow
+
+## Episode 12: What If You Were 1,500 Feet Under a Lake When It Fell In?
+
+Post the full episode first, then one Short a day.
+
+**ep12-lights.mp4** (33 s)
+> 1,500 feet underground, the lights flicker three times. Finish the job, or drop everything? ⚠️ #whatif #lakepeigneur #louisiana #history #animation
+
+**ep12-whirlpool.mp4** (45 s)
+> In 1980 a lake in Louisiana turned into a whirlpool and swallowed an oil rig, a tugboat and 11 barges 🌀 #history #lakepeigneur #disaster #truestory #animation
+
+**ep12-salt.mp4** (41 s)
+> How one stuck drill turned a whole lake into a drain. It's all about the salt 🧂 #science #lakepeigneur #geology #didyouknow #history
+
+**ep12-lift.mp4** (37 s)
+> About 50 people, one lift, and a lake pouring in from above. Nobody pushed, and nobody panicked ⏱️ #history #lakepeigneur #louisiana #truestory #animation

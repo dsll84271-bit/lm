@@ -900,6 +900,46 @@
     "WHY COULDN'T THEY JUST",
     "FLY IT IN 1925?"
    ]
+  },
+  {
+   "id": "ep12-lights",
+   "ep": "12",
+   "start": 193.4,
+   "end": 226.3,
+   "hook": [
+    "THE LIGHTS FLICKER 3 TIMES",
+    "1,500 FT UNDERGROUND"
+   ]
+  },
+  {
+   "id": "ep12-whirlpool",
+   "ep": "12",
+   "start": 263.2,
+   "end": 308.6,
+   "hook": [
+    "A WHIRLPOOL SWALLOWS",
+    "AN OIL RIG AND 11 BARGES"
+   ]
+  },
+  {
+   "id": "ep12-salt",
+   "ep": "12",
+   "start": 152.3,
+   "end": 193.3,
+   "hook": [
+    "HOW ONE DRILL TURNED",
+    "A LAKE INTO A DRAIN"
+   ]
+  },
+  {
+   "id": "ep12-lift",
+   "ep": "12",
+   "start": 226.4,
+   "end": 263.1,
+   "hook": [
+    "50 PEOPLE. 1 LIFT.",
+    "A LAKE POURING IN."
+   ]
   }
  ]
 }

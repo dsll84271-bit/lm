@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Renders a documentary in chunks (resumable), then joins them and sets the loudness.
+# Set PUBLIC_DIR (see tools/slim_public.sh) to keep the bundle small on a tight disk.
 #   DOC=01 bash tools/render_doc.sh
 #   COMP=Case001 TIMINGS=public/case001/vo/timings.json OUT=renders/case001 NAME=case001 bash tools/render_doc.sh
 set -euo pipefail
@@ -14,6 +15,8 @@ mkdir -p "$CHUNKS"
 TOTAL=$(node -e "const t=require('./'+process.argv[1]);console.log(Math.ceil(t.seconds*30))" "$TIMINGS")
 BROWSER=()
 if [ -n "${CHROME:-}" ]; then BROWSER=(--browser-executable "$CHROME"); fi
+# PUBLIC_DIR: a slim public folder (just what this video uses) so each chunk's bundle copy stays small.
+if [ -n "${PUBLIC_DIR:-}" ]; then BROWSER+=(--public-dir "$PUBLIC_DIR"); fi
 : > "$CHUNKS/list.txt"
 for (( from = 0; from < TOTAL; from += SIZE )); do
 	to=$(( from + SIZE - 1 ))

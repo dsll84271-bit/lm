@@ -51,6 +51,9 @@ export type Hero3DProps = {
 	/** Scuba gear: dive mask, mouthpiece, tank on the back, straps and fins. `mask` 0 pushes the mask up onto the forehead. */
 	scuba?: boolean;
 	mask?: number;
+	/** A miner's hard hat in this colour, with a headlamp; `lamp` 0..1 lights the lamp. */
+	hardHat?: string;
+	lamp?: number;
 };
 
 const R = 0.32; // head radius
@@ -111,6 +114,8 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 	shimmer,
 	scuba = false,
 	mask = 1,
+	hardHat,
+	lamp = 0,
 }) => {
 	const g = Math.max(0, Math.min(1, ghost));
 	const eyesOnly = g > 0.5;
@@ -245,6 +250,16 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 						<meshBasicMaterial map={tex} transparent alphaTest={0.05} toneMapped={false} />
 					</mesh>
 					{scuba ? <Mask down={mask} /> : null}
+					{hardHat ? (
+						<group position={[0, 0.17, -0.01]}>
+							<T shape={{kind: 'sphere', r: R * 1.08, seg: 40}} color={hardHat} scale={[1, 0.66, 1.04]} outline={0.018} />
+							<T shape={{kind: 'cyl', r: R * 1.3, h: 0.03, seg: 40}} color={hardHat} position={[0, -0.06, 0.03]} outline={0.012} />
+							<T shape={{kind: 'box', w: 0.07, h: 0.06, d: 0.62, round: 0.03}} color={hardHat} position={[0, 0.2, 0]} outline={0.01} />
+							<T shape={{kind: 'cyl', r: 0.065, h: 0.07, seg: 24}} color="#3A3A44" position={[0, 0.02, 0.36]} rotation={[Math.PI / 2, 0, 0]} outline={0.008} />
+							<Glow shape={{kind: 'cyl', r: 0.05, h: 0.01, seg: 24}} color={lamp > 0 ? '#FFF6C8' : '#8A8A70'} position={[0, 0.02, 0.4]} rotation={[Math.PI / 2, 0, 0]} />
+							{lamp > 0 ? <Glow shape={{kind: 'cone', r: 0.5, h: 2.2}} color="#FFF2B0" position={[0, 0.02, 1.5]} rotation={[-Math.PI / 2, 0, 0]} opacity={0.12 * lamp} /> : null}
+						</group>
+					) : null}
 					{/* gloss highlight */}
 					<mesh position={[-0.13, 0.17, 0.22]} rotation={[0, -0.4, -0.5]} scale={[1, 0.55, 0.3]}>
 						<sphereGeometry args={[0.06, 16, 12]} />
