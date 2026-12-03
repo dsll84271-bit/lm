@@ -332,7 +332,7 @@ export const ChoiceShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				overlay={() => (
 					<AbsoluteFill>
 						<Big text="SOMEONE HAS TO GO OUT" x={960} y={170} size={84} frame={frame} at={8} until={would - 2} color={UI.yellow} />
-						<Choice frame={frame} at={would} until={dur - 6} a="GO OUT WITH THE CLUB" b="STAY IN AND KEEP COUNTING" pick="a" pickAt={grab} />
+						<Choice frame={frame} at={would} until={dur - 6} a="GO OUT WITH THE CLUB" b="STAY BY THE STOVE" pick="a" pickAt={grab} />
 					</AbsoluteFill>
 				)}
 			/>
@@ -352,7 +352,7 @@ export const Door: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const fall = span(frame, 6, 18);
 	let you: React.ReactNode;
 	if (frame < crawl - 2) {
-		you = <You position={[0.2, 0.2 * fall, lerp(2.5, 3.1, fall)]} turn={0} face="shocked" lean={-lerp(0, 75, fall)} armL={[150, 30]} armR={[150, 30]} still />;
+		you = <You position={[0.2, 0, lerp(2.6, 3.3, fall)]} turn={0} face="shocked" sit={fall > 0.5} lean={-lerp(0, 40, fall)} armL={[lerp(20, 150, fall), 30]} armR={[lerp(20, 150, fall), 30]} still />;
 	} else if (frame < turn - 2) {
 		const k = span(frame, crawl, turn - 2, (x) => x);
 		you = <You position={[0.2 + k * 0.6, 0.25, 3.5 + k * 0.9]} turn={0.6} face="determined" sit lean={70} armL={[100, 10]} armR={[100, 10]} still />;
@@ -367,7 +367,7 @@ export const Door: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={[0, crawl - 2]}
-				angles={[lookFrom([1.7, 1.0, 5.9], [0.2, 0.7, 3.0], 46, {ddist: -0.5}), lookFrom([-0.6, 1.5, 7.6], [-0.9, 0.4, 4.3], 48, {dyaw: 8})]}
+				angles={[lookFrom([3.4, 1.2, 4.9], [0.2, 0.7, 3.1], 46, {ddist: -0.5}), lookFrom([-0.6, 1.5, 7.6], [-0.9, 0.4, 4.3], 48, {dyaw: 8})]}
 				light={LIGHT14.night([0, 0, 3], 45)}
 				bg={BG14.night}
 				blur={0}
@@ -412,7 +412,7 @@ export const Ladder: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				dur={dur}
 				lines={lines}
 				cuts={[0, whack - 4]}
-				angles={[lookFrom([w / 2 + 5, lerp(1.6, h + 1.2, climb), 2.8], [w / 2 + 0.4, lerp(1.2, h + 0.3, climb), -0.7], 50), lookFrom([POST[0] - 1.0, POST[1] + 2.4, 3.2], [POST[0] + 0.4, POST[1] + 1.4, 0.3], 52, {dyaw: 6})]}
+				angles={[lookFrom([w / 2 + 5, lerp(1.6, h + 1.2, climb), 2.8], [w / 2 + 0.4, lerp(1.2, h + 0.3, climb), -0.7], 50), lookFrom([POST[0] - 3.6, POST[1] + 1.3, 2.3], [POST[0] + 0.4, POST[1] + 1.05, 0.35], 56, {dyaw: 6})]}
 				light={LIGHT14.night(POST, 45)}
 				bg={BG14.night}
 				blur={0}

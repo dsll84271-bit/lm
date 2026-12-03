@@ -143,7 +143,7 @@ export const RacePanel: React.FC<{frame: number; k: number; show: number}> = ({f
 				const vis = span(frame, show + i * 8, show + i * 8 + 10);
 				const x = 160 + (l.v / 240) * 1400 * k;
 				return (
-					<div key={l.name} style={{position: 'absolute', left: 0, top: 260 + i * 170, width: 1920, height: 150, opacity: vis}}>
+					<div key={l.name} style={{position: 'absolute', left: 0, top: 330 + i * 170, width: 1920, height: 150, opacity: vis}}>
 						<div style={{position: 'absolute', left: 120, right: 120, top: 120, height: 6, background: '#4A3A8A'}} />
 						<div style={{position: 'absolute', left: x - 60, top: 30, width: 120, height: 80, borderRadius: 24, background: l.color, border: `6px solid ${INK}`}} />
 						<div style={{position: 'absolute', left: 140, top: -16, ...TX(40, l.color)}}>{l.name}</div>
@@ -191,8 +191,8 @@ export const WorldPins: React.FC<{frame: number; second: number}> = ({frame, sec
 			<path d="M 900 420 L 1080 400 L 1130 560 L 1040 760 L 960 700 L 910 540 Z" fill="#5A8A5A" stroke={INK} strokeWidth={6} />
 			<path d="M 1080 220 L 1620 210 L 1720 340 L 1560 470 L 1420 520 L 1260 470 L 1120 360 Z" fill="#5A8A5A" stroke={INK} strokeWidth={6} />
 			<path d="M 1460 700 L 1660 680 L 1720 790 L 1600 860 L 1480 830 Z" fill="#5A8A5A" stroke={INK} strokeWidth={6} />
-			{pin(600, 330, span(frame, 4, 16), UI.yellow)}
-			<text x={640} y={290} style={TX(44)} fill={UI.yellow}>231 MPH · 1934</text>
+			{pin(640, 400, span(frame, 4, 16), UI.yellow)}
+			<text x={680} y={360} style={TX(44)} fill={UI.yellow}>231 MPH · 1934</text>
 			{pin(1475, 715, span(frame, second, second + 12), '#FF7A5A')}
 			<text x={1320} y={640} style={TX(44)} fill="#FF9A7A" opacity={span(frame, second, second + 12)}>253 MPH · 1996</text>
 		</svg>
