@@ -31,6 +31,12 @@ V = read verbatim on the page. X = search excerpt only.
 | ESA's Hera launched 7 Oct 2024, flew past Mars and its moon Deimos on 12 March 2025, and arrived at Didymos in November 2026. | Nov 2026 | WH (V); SP (X) | Solid |
 | Hera's first science images (25 Nov 2026) show a huge crater from DART, Dimorphos tumbling, and hundreds of boulders around the pair. | 25 Nov 2026 | WD (V, cites ESA); LS/UT (X) | Solid. "Stadium-sized" and "flattened face" are press wording (X): use "a crater as big as a stadium" only with LS credited |
 | Hera carries two CubeSats, Milani and Juventas (about 12 kg each). Juventas has a radar to look inside the asteroid and a gravimeter, and is planned to land on Dimorphos at the end of its mission. | 12 kg | WH (V); ESA (X) | Solid. Deployment "January 2027" is summary-only: say "early 2027", not a date |
+| The asteroid that wiped out the dinosaurs hit about 66 million years ago and was roughly 10 km wide (Chicxulub). | 66 Myr; ~10 km | Wikipedia "Chicxulub crater"; Natural History Museum (X) | Solid |
+| DART was built and flown by the Johns Hopkins Applied Physics Laboratory for NASA. NASA calls it humanity's first time purposely changing the motion of a celestial object. | — | JHU Hub (Oct 2022); NASA (X) | Solid |
+| Dimorphos was tidally locked (one face to Didymos) before the impact. | — | WD (V) | Solid |
+| Andrea Milani (1948–2018), University of Pisa, started Europe's asteroid impact-monitoring system (NEODyS) and came up with the original concept behind Hera and DART. | — | ESA "CubeSat named for pioneer of European planetary defence" (X); ESA NEOCC (X) | Solid |
+| Dimorphos was discovered on 20 Nov 2003 by Petr Pravec and colleagues. | 2003 | WD (V) | Solid |
+| Teaser: on 19 Sept 1783 at Versailles, a sheep, a duck and a rooster flew under a Montgolfier balloon, the first living passengers of a man-made flying craft. | 1783 | Château de Versailles; Smithsonian Air and Space; Guinness (X) | Solid |
 | The CubeSats have to be released at a few centimetres per second, or they'd escape. | cm/s | ESA (X) | Range: ESA excerpt only, consistent with 8.7 cm/s escape speed |
 
 ## Rules for the script

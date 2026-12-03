@@ -72,8 +72,14 @@ def main():
     shots = read_script(args.episode / "script.md")
     # Optional per-episode voice settings, e.g. {"NARRATOR": {"speed": 0.93}}
     over = args.episode / "voice.json"
+    # "_say" maps a word to a respelling the voice pronounces better; the
+    # timings keep the original text.
+    say = {}
     if over.exists():
         for who, cfg in json.loads(over.read_text()).items():
+            if who == "_say":
+                say = cfg
+                continue
             VOICES[who].update(cfg)
     if args.dry_run:
         for s in shots:
@@ -112,7 +118,10 @@ def main():
                 silence(GAP_LINE)
             first = False
             v = VOICES[it["who"]]
-            audio, rate = kokoro.create(it["text"], voice=v["voice"], speed=v["speed"], lang=v["lang"])
+            spoken_text = it["text"]
+            for w, r in say.items():
+                spoken_text = re.sub(rf"\b{re.escape(w)}\b", r, spoken_text)
+            audio, rate = kokoro.create(spoken_text, voice=v["voice"], speed=v["speed"], lang=v["lang"])
             assert rate == RATE
             audio = pitch_up(np.asarray(audio, dtype=np.float32), v["pitch"])
             # Trim Kokoro's own leading and trailing quiet.
