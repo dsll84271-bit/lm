@@ -88,7 +88,7 @@ export const Winner: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			dur={dur}
 			lines={lines}
 			cuts={[0, carry - 4]}
-			angles={[lookFrom([x + 6, 1.45, -42.5], [x, 1.1, -42.5], 40, {ddist: -0.8}), lookFrom([x + 2, 1.4, -36.5], [x, 1.1, -42.5], 44)]}
+			angles={[lookFrom([x + 6, 1.45, -42.5], [x, 1.1, -42.5], 40, {ddist: -0.8}), lookFrom([x + 4.5, 1.6, -39], [x, 1.1, -42.5], 42)]}
 			light={LIGHT15.stadium([0, 0, -42])}
 			bg={BG15.stadium}
 			blur={0}

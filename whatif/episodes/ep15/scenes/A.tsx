@@ -201,12 +201,12 @@ export const FairShot: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			dur={d}
 			lines={lines}
 			cuts={[0]}
-			angles={[lookFrom([3.2, 1.7, 32], [-0.4, 1.4, 24], 42, {ddist: -0.8})]}
+			angles={[lookFrom([-21.5, 1.7, 31], [-17.2, 1.4, 24], 42, {ddist: -0.8})]}
 			light={LIGHT15.hot([0, 0, 24], 400)}
 			bg={BG15.hot}
 			blur={0}
 			far={<Fair frame={frame} crowd />}
-			near={<You who={VEST} position={[-0.3, 0, 24]} turn={0.5} face="sad" armR={[150, 60]} reachR={30} still />}
+			near={<You who={VEST} position={[-17.2, 0, 24]} turn={-0.4} face="sad" armR={[150, 60]} reachR={30} still />}
 			overlay={() => (
 				<>
 					<Label text="NO AIR CONDITIONING" x={1400} y={300} size={52} frame={f} at={6} color={UI.cream} />
