@@ -1,6 +1,6 @@
 # YouTube upload pack: Hypothetical You, Episode 12
 
-File: `ep12.mp4` (7:35, mid-roll ads allowed).
+File: `ep12.mp4` (7:35). It is under 8:00, so YouTube will not offer mid-roll ads on it.
 
 Publish: Tuesday 29 December 2026, two weeks after Episode 11 (latest Tuesday 12 Jan 2027).
 
