@@ -210,7 +210,7 @@ export const Ice: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const tears = cue(l0, 'and tears');
 	const boats = cue(l0, 'From the boats');
 	const fall = span(frame, tears, tears + 40, (x) => x * x);
-	const angles: Angle3[] = [lookFrom([-26, 12, -54], [-40, 4, -78], 44, {ddist: -3}), lookFrom([10, 4, 64], [-38, 10, -80], 30)];
+	const angles: Angle3[] = [lookFrom([-30, 7, -58], [-39, 3.5, -75], 46), lookFrom([10, 4, 64], [-38, 10, -80], 30)];
 	return (
 		<>
 			<Shot3
@@ -225,14 +225,22 @@ export const Ice: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				far={<Aerial frame={frame} runup={1} boats={false} />}
 				near={
 					<group>
-						{/* the glacier front: a cliff of blue ice, a slice of it breaking away */}
-						<T shape={{kind: 'box', w: 12, h: 5, d: 2}} color="#BFE4F4" position={[-38.5, 2.3, -74.8]} outline={0.05} />
-						{fall < 1 ? (
-							<group position={[-38.5, 2.5 - fall * 4, -73.2 + fall * 3]} rotation={[fall * 1.1, 0, 0]}>
-								<T shape={{kind: 'box', w: 11, h: 4.6, d: 1.4}} color="#D8F2FF" outline={0.05} />
-							</group>
-						) : null}
-						{frame > tears ? <Glow shape={{kind: 'sphere', r: 4}} color="#F4FBFF" position={[-38.5, 1.5, -70]} opacity={0.55 * (1 - span(frame, tears + 30, tears + 90))} /> : null}
+						{/* the glacier front: a jagged cliff of blue ice; a slice of it breaks away and crashes into the water */}
+						{Array.from({length: 12}, (_, i) => {
+							const x = -44.2 + i * 1.04;
+							const h = 4.2 + rnd(i * 2.3) * 2.2;
+							const breaks = i >= 3 && i <= 8;
+							const f = breaks ? span(frame, tears + (i - 3) * 3, tears + (i - 3) * 3 + 34, (t) => t * t) : 0;
+							if (f >= 1) return null;
+							const col = ['#BFE4F4', '#9FD0EC', '#E4F6FF', '#8CC4E6'][i % 4];
+							return (
+								<group key={i} position={[x, h / 2 - f * 6, -74.4 + (breaks ? 1.2 : 0) + f * 3.5]} rotation={[f * 1.3, 0, (rnd(i * 5.1) - 0.5) * 0.12]}>
+									<T shape={{kind: 'box', w: 1.1, h, d: breaks ? 1.2 : 2.4}} color={col} outline={0.04} />
+									<T shape={{kind: 'box', w: 0.16, h: h * 0.7, d: 0.05}} color="#5A9AC8" position={[0.2, -h * 0.1, (breaks ? 0.6 : 1.2) + 0.03]} />
+								</group>
+							);
+						})}
+						<Spray frame={frame} at={[-38.5, 0.5, -71]} k={span(frame, tears + 20, tears + 34) * (1 - span(frame, tears + 70, tears + 120))} r={7} />
 					</group>
 				}
 				overlay={() => (

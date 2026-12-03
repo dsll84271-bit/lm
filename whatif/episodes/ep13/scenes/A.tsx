@@ -171,7 +171,7 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const [l0] = lines;
 	const splash = cue(l0, 'the water will');
 	const boat = cue(l0, 'and a boat');
-	const angles: Angle3[] = [lookFrom([12, 42, -18], [-34, 8, -66], 44), lookFrom([-12, 14, -46], [-44, 8, -64], 46), lookFrom([-50, 7, 52], [0, 15, 0], 46)];
+	const angles: Angle3[] = [lookFrom([12, 42, -18], [-34, 8, -66], 44), lookFrom([-12, 14, -46], [-44, 8, -64], 46), lookFrom([-50, 20, 66], [0, 22, -10], 46)];
 	const seg = frame < splash - 3 ? 0 : frame < boat - 3 ? 1 : 2;
 	const fallT = span(frame, 10, splash - 6);
 	const upK = span(frame, splash, boat - 6);
@@ -196,8 +196,8 @@ export const Roadmap: React.FC<ShotProps> = ({frame, dur, lines}) => {
 					) : (
 						<group>
 							<SpitTrees />
-							<Troller3D at={[0, 6 + lift * 18, 20 - lift * 30]} yaw={Math.PI} pitch={-0.2} hull="#3A6AA8" />
-							<WaveWall z={-14 + lift * 30} H={34} width={600} frame={frame} />
+							<Troller3D at={[0, 36.4, lerp(-32, 2, lift) - 1]} yaw={0} pitch={-0.2} roll={Math.sin(frame * 0.2) * 0.08} hull="#3A6AA8" />
+							<WaveWall z={lerp(-32, 2, lift)} H={34} width={600} frame={frame} />
 						</group>
 					)
 				}
