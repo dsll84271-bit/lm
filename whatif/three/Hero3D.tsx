@@ -53,6 +53,8 @@ export type Hero3DProps = {
 	mask?: number;
 	/** A miner's hard hat in this colour, with a headlamp; `lamp` 0..1 lights the lamp. */
 	hardHat?: string;
+	/** A 1904 straw boater hat. */
+	boater?: boolean;
 	lamp?: number;
 };
 
@@ -115,6 +117,7 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 	scuba = false,
 	mask = 1,
 	hardHat,
+	boater = false,
 	lamp = 0,
 }) => {
 	const g = Math.max(0, Math.min(1, ghost));
@@ -250,6 +253,13 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 						<meshBasicMaterial map={tex} transparent alphaTest={0.05} toneMapped={false} />
 					</mesh>
 					{scuba ? <Mask down={mask} /> : null}
+					{boater ? (
+						<group position={[0, 0.25, -0.01]} rotation={[-0.08, 0, 0]}>
+							<T shape={{kind: 'cyl', r: R * 1.45, h: 0.025, seg: 36}} color="#E8D090" outline={0.01} />
+							<T shape={{kind: 'cyl', r: R * 0.92, h: 0.15, seg: 36}} color="#E8D090" position={[0, 0.075, 0]} outline={0.01} />
+							<T shape={{kind: 'cyl', r: R * 0.93, h: 0.045, seg: 36}} color="#2A2A3A" position={[0, 0.04, 0]} />
+						</group>
+					) : null}
 					{hardHat ? (
 						<group position={[0, 0.17, -0.01]}>
 							<T shape={{kind: 'sphere', r: R * 1.08, seg: 40}} color={hardHat} scale={[1, 0.66, 1.04]} outline={0.018} />

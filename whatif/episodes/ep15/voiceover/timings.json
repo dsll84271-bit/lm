@@ -1,5 +1,5 @@
 {
- "seconds": 480.05,
+ "seconds": 481.05,
  "shots": [
   {
    "id": "cold",
@@ -420,7 +420,7 @@
   {
    "id": "outro",
    "start": 461.052,
-   "end": 480.05,
+   "end": 481.05,
    "lines": [
     {
      "who": "NARRATOR",

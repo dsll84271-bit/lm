@@ -231,4 +231,4 @@ NARRATOR: In real life, the race was won by Thomas Hicks. The runner in the car 
 
 NARRATOR: So, be honest. Ninety degrees, choking dust, and a car slows down beside you. Would you hop in? Or keep running? A, or B? Tell me in the comments. And next time, you're landing on an asteroid that a spaceship crashed into on purpose.
 
-[hold 3.0]
+[hold 4.0]
