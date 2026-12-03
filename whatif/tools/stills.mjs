@@ -7,7 +7,7 @@ import {renderStill, selectComposition} from '@remotion/renderer';
 import path from 'node:path';
 
 const [id, outDir, frames, scale = '0.5'] = process.argv.slice(2);
-const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), publicDir: process.env.PUBLIC_DIR || undefined});
+const serveUrl = await bundle({entryPoint: path.resolve(process.env.ENTRY || 'src/index.ts'), publicDir: process.env.PUBLIC_DIR || undefined});
 const browserExecutable = process.env.CHROME || undefined;
 const composition = await selectComposition({serveUrl, id, browserExecutable});
 for (const f of frames.split(',')) {
