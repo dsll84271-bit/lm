@@ -183,3 +183,17 @@ Post the full episode first, then one Short a day.
 
 **ep13-tracy.mp4** (42 s)
 > In August 2025 it happened again: water ran 1,578 feet up a fjord wall in Alaska. Luckily, nobody was there 😮 #science #tracyarm #alaska #tsunami #didyouknow
+
+## Episode 14: Mount Washington, 231 mph
+
+**ep14-club.mp4** (39 s)
+> 4 a.m., wind over 100 mph, and ice is choking the wind meter. Would you go out with the club? 🌬️ #whatif #mountwashington #weather #truestory #animation
+
+**ep14-radio.mp4** (33 s)
+> In 1934 a mountaintop crew sent the wind's clicks out live on the radio, and a scientist 142 miles away timed them 📻 #history #weather #mountwashington #didyouknow #animation
+
+**ep14-push.mp4** (31 s)
+> Wind twice as fast pushes four times as hard. So how do you stand up in it? 💨 #science #weather #mountwashington #wind #animation
+
+**ep14-231.mp4** (31 s)
+> 231 mph, timed twice with a stopwatch. Still the fastest wind ever measured by people 🌪️ #history #weatherrecord #mountwashington #truestory #animation
