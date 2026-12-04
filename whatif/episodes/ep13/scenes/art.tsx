@@ -56,7 +56,7 @@ export const SlidePanel: React.FC<{frame: number; k: number; mountain: number; l
 };
 
 /** Two bathtubs: tilting (a normal tsunami) and a cannonball (a megatsunami). */
-export const Bathtubs: React.FC<{frame: number; left: number; right: number}> = ({frame, left, right}) => {
+export const Bathtubs: React.FC<{frame: number; left: number; right: number; ghost?: number}> = ({frame, left, right, ghost = 0}) => {
 	const tilt = Math.sin(frame * 0.08) * 4 * left;
 	const wave = (x0: number, w: number, amp: number, phase: number) => {
 		let d = `M ${x0} 640`;
@@ -67,17 +67,17 @@ export const Bathtubs: React.FC<{frame: number; left: number; right: number}> = 
 	return (
 		<svg width={1920} height={1080} style={{position: 'absolute'}}>
 			{/* left tub */}
-			<g transform={`rotate(${tilt}, 520, 700)`} opacity={left}>
+			<g transform={`rotate(${tilt}, 520, 700)`} opacity={Math.max(left, ghost)}>
 				<path d={wave(180, 680, 30 * left, frame * 0.15)} fill="#4AA8E0" />
 				<path d="M 160 520 L 160 760 Q 160 820 220 820 L 820 820 Q 880 820 880 760 L 880 520" fill="none" stroke="#F4F4FF" strokeWidth={22} strokeLinecap="round" />
 			</g>
 			{/* right tub */}
-			<g opacity={right}>
+			<g opacity={Math.max(right, ghost)}>
 				<path d={wave(1100, 680, 8, 0)} fill="#4AA8E0" />
 				<path d="M 1080 520 L 1080 760 Q 1080 820 1140 820 L 1740 820 Q 1800 820 1800 760 L 1800 520" fill="none" stroke="#F4F4FF" strokeWidth={22} strokeLinecap="round" />
 				{/* the kid's cannonball, then the splash */}
 				{right > 0.05 && drop < 1 ? <circle cx={1440} cy={lerp(200, 600, drop)} r={60} fill="#FFD23A" stroke={INK} strokeWidth={8} /> : null}
-				{drop >= 1
+				{drop >= 1 && right > 0.05
 					? Array.from({length: 16}, (_, i) => {
 							const a = (i / 15) * Math.PI;
 							const up = span(frame, 18, 40) * (1 - span(frame, 60, 100) * 0.6);

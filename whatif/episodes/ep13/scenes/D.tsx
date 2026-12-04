@@ -130,7 +130,7 @@ export const Science: React.FC<ShotProps> = ({frame, lines}) => {
 	return (
 		<AbsoluteFill>
 			<Studio>
-				<Bathtubs frame={frame >= cannon ? frame - cannon : frame} left={left * (1 - span(frame, mega, mega + 10) * 0.6)} right={right} />
+				<Bathtubs frame={frame >= cannon ? frame - cannon : frame} left={left * (1 - span(frame, mega, mega + 10) * 0.6)} right={right} ghost={span(frame, 4, 24) * 0.45} />
 				<Big text="WHAT WAS IT?" x={960} y={200} size={100} frame={frame} at={4} until={tilt - 34} color={UI.cream} />
 				<Label text="NORMAL TSUNAMI" x={520} y={330} size={60} frame={frame} at={tilt - 20} color={UI.cyan} />
 				<Label text="THE SEA FLOOR MOVES" x={520} y={420} size={44} frame={frame} at={tilt} color={UI.cream} />
