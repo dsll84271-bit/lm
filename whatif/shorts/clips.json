@@ -1,0 +1,1105 @@
+{
+	"_doc": "Vertical clips cut from the finished episodes. start/end are seconds in the episode (shot boundaries from timings.json). hook: two lines, the second in yellow. crop: optional list of [from_second_in_episode, width, centre_x] to change how much of the 1920-wide picture is kept (default 1440, centred); cx shifts the centre.",
+	"clips": [
+		{
+			"id": "ep02-read-minds",
+			"ep": "02",
+			"start": 142.5,
+			"end": 199.5,
+			"hook": [
+				"WHAT IF YOU COULD",
+				"READ MINDS?"
+			],
+			"crop": [
+				[
+					168.1,
+					1440,
+					1200
+				]
+			]
+		},
+		{
+			"id": "ep02-quiz-show",
+			"ep": "02",
+			"start": 266.6,
+			"end": 314.1,
+			"hook": [
+				"READING MINDS ON",
+				"A TV QUIZ SHOW"
+			],
+			"crop": [
+				[
+					266.6,
+					1920,
+					960
+				],
+				[
+					287.8,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep03-invisible-blind",
+			"ep": "03",
+			"start": 15,
+			"end": 63,
+			"hook": [
+				"AN INVISIBLE PERSON",
+				"WOULD BE BLIND"
+			],
+			"crop": [
+				[
+					24,
+					1440,
+					720
+				],
+				[
+					34.5,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep03-still-seen",
+			"ep": "03",
+			"start": 188.3,
+			"end": 250.4,
+			"hook": [
+				"3 THINGS THAT CAN",
+				"SEE INVISIBLE YOU"
+			],
+			"crop": [
+				[
+					210.1,
+					1440,
+					720
+				],
+				[
+					223,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep04-ant-size",
+			"ep": "04",
+			"start": 0,
+			"end": 67.5,
+			"hook": [
+				"WHAT IF YOU SHRANK",
+				"TO THE SIZE OF AN ANT?"
+			],
+			"crop": [
+				[
+					0,
+					1440,
+					720
+				],
+				[
+					16,
+					1440,
+					1000
+				],
+				[
+					36.3,
+					1440,
+					960
+				],
+				[
+					45,
+					1440,
+					760
+				]
+			]
+		},
+		{
+			"id": "ep04-ant-count",
+			"ep": "04",
+			"start": 121,
+			"end": 170.9,
+			"hook": [
+				"20 QUADRILLION ANTS",
+				"LIVE ON EARTH"
+			],
+			"crop": [
+				[
+					121,
+					1920,
+					960
+				],
+				[
+					136.2,
+					1440,
+					960
+				],
+				[
+					150.4,
+					1920,
+					960
+				],
+				[
+					157.2,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep05-fly",
+			"ep": "05",
+			"start": 0,
+			"end": 54.6,
+			"hook": [
+				"WHAT IF YOU",
+				"COULD FLY?"
+			],
+			"crop": [
+				[
+					33.6,
+					1440,
+					880
+				]
+			]
+		},
+		{
+			"id": "ep05-cloud-weight",
+			"ep": "05",
+			"start": 187.4,
+			"end": 245.3,
+			"hook": [
+				"A CLOUD WEIGHS AS",
+				"MUCH AS 100 ELEPHANTS"
+			]
+		},
+		{
+			"id": "ep06-grimoire",
+			"ep": "06",
+			"start": 0,
+			"end": 59.3,
+			"hook": [
+				"WHAT IF YOU FOUND A",
+				"5-LEAF GRIMOIRE?"
+			]
+		},
+		{
+			"id": "ep06-lightning",
+			"ep": "06",
+			"start": 292.1,
+			"end": 375.8,
+			"hook": [
+				"COULD A SWORD",
+				"STOP LIGHTNING?"
+			],
+			"crop": [
+				[
+					326.7,
+					1440,
+					1160
+				],
+				[
+					344.4,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep07-blue-whale",
+			"ep": "07",
+			"start": 36.4,
+			"end": 85.1,
+			"hook": [
+				"WHY A BLUE WHALE",
+				"CAN'T SWALLOW YOU"
+			],
+			"crop": [
+				[
+					64.3,
+					1440,
+					800
+				]
+			]
+		},
+		{
+			"id": "ep07-ambergris",
+			"ep": "07",
+			"start": 271.5,
+			"end": 304.8,
+			"hook": [
+				"THIS WHALE LUMP IS",
+				"WORTH $1.5 MILLION"
+			],
+			"crop": [
+				[
+					271.5,
+					1600,
+					1110
+				]
+			]
+		},
+		{
+			"id": "ep07-real-cases",
+			"ep": "07",
+			"start": 400,
+			"end": 435,
+			"hook": [
+				"2 PEOPLE WHO ENDED UP",
+				"INSIDE A WHALE'S MOUTH"
+			]
+		},
+		{
+			"id": "ep08-wake-up",
+			"ep": "08",
+			"start": 0,
+			"end": 50.5,
+			"hook": [
+				"WHAT IF YOU WOKE UP",
+				"100 METRES TALL?"
+			],
+			"crop": [
+				[
+					16.2,
+					1440,
+					1060
+				],
+				[
+					33.4,
+					1500,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep08-eiffel",
+			"ep": "08",
+			"start": 50.5,
+			"end": 93,
+			"hook": [
+				"YOU'D WEIGH AS MUCH",
+				"AS THE EIFFEL TOWER"
+			],
+			"crop": [
+				[
+					63.4,
+					1600,
+					960
+				],
+				[
+					75.7,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep08-voice",
+			"ep": "08",
+			"start": 133,
+			"end": 162.6,
+			"hook": [
+				"AT 100 M TALL, NOBODY",
+				"COULD HEAR YOU"
+			]
+		},
+		{
+			"id": "ep08-bridge",
+			"ep": "08",
+			"start": 351,
+			"end": 424.2,
+			"hook": [
+				"A GIANT VS A",
+				"COLLAPSING BRIDGE"
+			]
+		},
+		{
+			"id": "ep09-wake-up",
+			"ep": "09",
+			"start": 0,
+			"end": 37.9,
+			"hook": [
+				"WHAT IF YOU WOKE UP",
+				"INSIDE A VIDEO GAME?"
+			],
+			"crop": [
+				[
+					0,
+					1440,
+					760
+				]
+			]
+		},
+		{
+			"id": "ep09-npcs",
+			"ep": "09",
+			"start": 66.8,
+			"end": 92.7,
+			"hook": [
+				"EVERYONE SAYS",
+				"THE SAME THING"
+			],
+			"crop": [
+				[
+					66.8,
+					1440,
+					760
+				],
+				[
+					81.7,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep09-vanishes",
+			"ep": "09",
+			"start": 108.6,
+			"end": 146,
+			"hook": [
+				"IN A GAME, THE WORLD",
+				"VANISHES BEHIND YOU"
+			],
+			"crop": [
+				[
+					108.6,
+					1440,
+					760
+				],
+				[
+					119.5,
+					1440,
+					960
+				],
+				[
+					131.9,
+					1440,
+					760
+				]
+			]
+		},
+		{
+			"id": "ep09-cars",
+			"ep": "09",
+			"start": 238,
+			"end": 277.2,
+			"hook": [
+				"REAL CARS DON'T",
+				"EXPLODE LIKE THIS"
+			],
+			"crop": [
+				[
+					238,
+					1440,
+					760
+				],
+				[
+					248.4,
+					1440,
+					960
+				],
+				[
+					263,
+					1440,
+					760
+				],
+				[
+					272.4,
+					1440,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep09-escape",
+			"ep": "09",
+			"start": 378.4,
+			"end": 435.3,
+			"hook": [
+				"ESCAPING A GAME BEFORE",
+				"IT SWITCHES OFF"
+			],
+			"crop": [
+				[
+					378.4,
+					1440,
+					760
+				]
+			]
+		},
+		{
+			"id": "doc01-younger",
+			"ep": "doc01",
+			"start": 45.22,
+			"end": 107.39,
+			"hook": [
+				"MIAMI IS YOUNGER THAN",
+				"THE EIFFEL TOWER"
+			],
+			"crop": [
+				[
+					45.22,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "doc01-pink",
+			"ep": "doc01",
+			"start": 188.09,
+			"end": 257.25,
+			"hook": [
+				"WHY VICE CITY",
+				"IS PINK"
+			],
+			"crop": [
+				[
+					188.09,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "doc01-grassrivers",
+			"ep": "doc01",
+			"start": 289.9,
+			"end": 335.49,
+			"hook": [
+				"GTA 6'S SWAMP NAME",
+				"IS A HIDDEN CLUE"
+			],
+			"crop": [
+				[
+					289.9,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "doc01-florida-man",
+			"ep": "doc01",
+			"start": 335.54,
+			"end": 393.81,
+			"hook": [
+				"WHY FLORIDA MAN",
+				"REALLY EXISTS"
+			],
+			"crop": [
+				[
+					335.54,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "doc01-vice",
+			"ep": "doc01",
+			"start": 443.18,
+			"end": 484.77,
+			"hook": [
+				"WHERE VICE CITY",
+				"REALLY CAME FROM"
+			],
+			"crop": [
+				[
+					443.18,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case001-real-reaping",
+			"ep": "case001",
+			"start": 113.01,
+			"end": 164.43,
+			"hook": [
+				"AMERICA HELD A",
+				"REAL REAPING"
+			],
+			"crop": [
+				[
+					113.01,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case001-rigged",
+			"ep": "case001",
+			"start": 209.3,
+			"end": 248.67,
+			"hook": [
+				"THE 1969 LOTTERY",
+				"WAS RIGGED"
+			],
+			"crop": [
+				[
+					209.3,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case001-your-number",
+			"ep": "case001",
+			"start": 159.21,
+			"end": 191.87,
+			"hook": [
+				"WHAT WAS YOUR",
+				"1969 NUMBER?"
+			],
+			"crop": [
+				[
+					159.21,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case001-father",
+			"ep": "case001",
+			"start": 251.83,
+			"end": 295.31,
+			"hook": [
+				"THE HUNGER GAMES",
+				"AUTHOR'S FATHER"
+			],
+			"crop": [
+				[
+					251.83,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case002-moorhen",
+			"ep": "case002",
+			"start": 128.69,
+			"end": 165.62,
+			"hook": [
+				"THE REAL SCROOGE",
+				"ATE A RAT'S LEFTOVERS"
+			],
+			"crop": [
+				[
+					128.69,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case002-housekeeper",
+			"ep": "case002",
+			"start": 173.7,
+			"end": 213.37,
+			"hook": [
+				"HIS SERVANT DIED",
+				"IN HIS HOUSE"
+			],
+			"crop": [
+				[
+					173.7,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case002-gravestone",
+			"ep": "case002",
+			"start": 264.59,
+			"end": 293.97,
+			"hook": [
+				"DID A GRAVESTONE",
+				"NAME SCROOGE?"
+			],
+			"crop": [
+				[
+					264.59,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case002-dickens",
+			"ep": "case002",
+			"start": 375.68,
+			"end": 412.77,
+			"hook": [
+				"DICKENS WAS 12",
+				"IN A FACTORY"
+			],
+			"crop": [
+				[
+					375.68,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case003-dookhan",
+			"ep": "case003",
+			"start": 331.1,
+			"end": 360.38,
+			"hook": [
+				"ONE CHEMIST GOT",
+				"21,587 CASES THROWN OUT"
+			],
+			"crop": [
+				[
+					331.1,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case003-oneinnine",
+			"ep": "case003",
+			"start": 198.43,
+			"end": 238.68,
+			"hook": [
+				"REAL EXPERTS GOT",
+				"1 IN 9 ANSWERS WRONG"
+			],
+			"crop": [
+				[
+					198.43,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case003-joebryan",
+			"ep": "case003",
+			"start": 238.99,
+			"end": 281.24,
+			"hook": [
+				"40 HOURS OF TRAINING.",
+				"33 YEARS IN PRISON."
+			],
+			"crop": [
+				[
+					238.99,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case003-coinflip",
+			"ep": "case003",
+			"start": 423.27,
+			"end": 462.42,
+			"hook": [
+				"HOW LONG WOULD DEXTER",
+				"REALLY LAST?"
+			],
+			"crop": [
+				[
+					423.27,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case003-onedata",
+			"ep": "case003",
+			"start": 474.46,
+			"end": 511.45,
+			"hook": [
+				"HOW REAL KILLERS",
+				"ACTUALLY GET CAUGHT"
+			],
+			"crop": [
+				[
+					474.46,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case004-tuxedo",
+			"ep": "case004",
+			"start": 105.73,
+			"end": 158.4,
+			"hook": [
+				"THE REAL PEARL HARBOR PILOTS",
+				"FOUGHT IN TUXEDO TROUSERS"
+			],
+			"crop": [
+				[
+					105.73,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case004-radar",
+			"ep": "case004",
+			"start": 198.99,
+			"end": 249.84,
+			"hook": [
+				"PEARL HARBOR WAS ON RADAR.",
+				"“DON'T WORRY ABOUT IT.”"
+			],
+			"crop": [
+				[
+					198.99,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case004-scenes",
+			"ep": "case004",
+			"start": 309.84,
+			"end": 358.57,
+			"hook": [
+				"2 PEARL HARBOR MOVIE SCENES",
+				"THAT NEVER HAPPENED"
+			],
+			"crop": [
+				[
+					309.84,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case004-miller",
+			"ep": "case004",
+			"start": 381.92,
+			"end": 436.05,
+			"hook": [
+				"THE REAL HERO OF PEARL HARBOR",
+				"WAS A MESS ATTENDANT"
+			],
+			"crop": [
+				[
+					381.92,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "case004-arizona",
+			"ep": "case004",
+			"start": 250.14,
+			"end": 287.36,
+			"hook": [
+				"1,177 MEN",
+				"ON ONE SHIP"
+			],
+			"crop": [
+				[
+					250.14,
+					1920,
+					960
+				]
+			]
+		},
+		{
+			"id": "ep10-wake-up",
+			"ep": "10",
+			"start": 0,
+			"end": 38.6,
+			"hook": [
+				"WHAT IF YOU WERE FROZEN",
+				"FOR 1,000 YEARS?"
+			]
+		},
+		{
+			"id": "ep10-freezing",
+			"ep": "10",
+			"start": 54.5,
+			"end": 106.6,
+			"hook": [
+				"WHY FREEZING KILLS YOU",
+				"(AND HOW FROGS CHEAT)"
+			]
+		},
+		{
+			"id": "ep10-years",
+			"ep": "10",
+			"start": 146.9,
+			"end": 182.2,
+			"hook": [
+				"WHAT 1,000 YEARS",
+				"OF SLEEP LOOKS LIKE"
+			]
+		},
+		{
+			"id": "ep10-3026",
+			"ep": "10",
+			"start": 317.3,
+			"end": 356.5,
+			"hook": [
+				"TRYING TO SURVIVE",
+				"IN THE YEAR 3026"
+			]
+		},
+		{
+			"id": "ep11-ice",
+			"ep": "11",
+			"start": 280.0,
+			"end": 325.1,
+			"hook": [
+				"YOU TAKE A SHORTCUT",
+				"ACROSS A FROZEN SEA"
+			]
+		},
+		{
+			"id": "ep11-fifty-below",
+			"ep": "11",
+			"start": 133.5,
+			"end": 179.0,
+			"hook": [
+				"WHAT -50°F DOES TO YOU",
+				"(AND HOW HUSKIES SURVIVE)"
+			]
+		},
+		{
+			"id": "ep11-frozen",
+			"ep": "11",
+			"start": 373.5,
+			"end": 407.1,
+			"hook": [
+				"THE MEDICINE ARRIVED",
+				"FROZEN SOLID"
+			]
+		},
+		{
+			"id": "ep11-noplane",
+			"ep": "11",
+			"start": 78.8,
+			"end": 122.1,
+			"hook": [
+				"WHY COULDN'T THEY JUST",
+				"FLY IT IN 1925?"
+			]
+		},
+		{
+			"id": "ep12-lights",
+			"ep": "12",
+			"start": 193.4,
+			"end": 226.3,
+			"hook": [
+				"THE LIGHTS FLICKER 3 TIMES",
+				"1,500 FT UNDERGROUND"
+			]
+		},
+		{
+			"id": "ep12-whirlpool",
+			"ep": "12",
+			"start": 263.2,
+			"end": 308.6,
+			"hook": [
+				"A WHIRLPOOL SWALLOWS",
+				"AN OIL RIG AND 11 BARGES"
+			]
+		},
+		{
+			"id": "ep12-salt",
+			"ep": "12",
+			"start": 152.3,
+			"end": 193.3,
+			"hook": [
+				"HOW ONE DRILL TURNED",
+				"A LAKE INTO A DRAIN"
+			]
+		},
+		{
+			"id": "ep12-lift",
+			"ep": "12",
+			"start": 226.4,
+			"end": 263.1,
+			"hook": [
+				"50 PEOPLE. 1 LIFT.",
+				"A LAKE POURING IN."
+			]
+		},
+		{
+			"id": "ep13-splash",
+			"ep": "13",
+			"start": 155.9,
+			"end": 199.7,
+			"hook": [
+				"A MOUNTAIN FALLS IN.",
+				"THE SPLASH: 1,720 FT"
+			]
+		},
+		{
+			"id": "ep13-climb",
+			"ep": "13",
+			"start": 222.4,
+			"end": 263.5,
+			"hook": [
+				"YOUR ANCHOR IS STUCK.",
+				"THE WAVE IS COMING."
+			]
+		},
+		{
+			"id": "ep13-spit",
+			"ep": "13",
+			"start": 263.6,
+			"end": 306.4,
+			"hook": [
+				"A BOAT CARRIED",
+				"OVER THE TREETOPS"
+			]
+		},
+		{
+			"id": "ep13-tracy",
+			"ep": "13",
+			"start": 386.2,
+			"end": 428.6,
+			"hook": [
+				"IT HAPPENED AGAIN",
+				"IN 2025"
+			]
+		},
+		{
+			"id": "ep14-club",
+			"ep": "14",
+			"start": 206.2,
+			"end": 245.3,
+			"hook": [
+				"4 AM. 200 MPH WIND.",
+				"SOMEONE HAS TO GO OUT"
+			]
+		},
+		{
+			"id": "ep14-radio",
+			"ep": "14",
+			"start": 256.7,
+			"end": 289.4,
+			"hook": [
+				"THEY PUT THE WIND",
+				"LIVE ON THE RADIO"
+			]
+		},
+		{
+			"id": "ep14-push",
+			"ep": "14",
+			"start": 289.4,
+			"end": 320.4,
+			"hook": [
+				"COULD YOU STAND UP",
+				"IN 231 MPH WIND?"
+			]
+		},
+		{
+			"id": "ep14-231",
+			"ep": "14",
+			"start": 320.4,
+			"end": 351.4,
+			"hook": [
+				"THE FASTEST WIND",
+				"EVER MEASURED BY PEOPLE"
+			]
+		},
+		{
+			"id": "ep15-water",
+			"ep": "15",
+			"start": 184.9,
+			"end": 212.7,
+			"hook": [
+				"ONE DRINK",
+				"IN 25 MILES. ON PURPOSE."
+			]
+		},
+		{
+			"id": "ep15-dog",
+			"ep": "15",
+			"start": 246.9,
+			"end": 261.3,
+			"hook": [
+				"CHASED OFF THE COURSE",
+				"BY A DOG"
+			]
+		},
+		{
+			"id": "ep15-nap",
+			"ep": "15",
+			"start": 261.3,
+			"end": 294.7,
+			"hook": [
+				"HE TOOK A NAP",
+				"MID-MARATHON"
+			]
+		},
+		{
+			"id": "ep15-caught",
+			"ep": "15",
+			"start": 335.9,
+			"end": 373.9,
+			"hook": [
+				"HE CROSSED THE LINE FIRST",
+				"...AFTER RIDING IN A CAR"
+			]
+		},
+		{
+			"id": "ep16-impact",
+			"ep": "16",
+			"start": 140.1,
+			"end": 169.8,
+			"hook": [
+				"NASA CRASHED INTO AN ASTEROID",
+				"...ON PURPOSE"
+			]
+		},
+		{
+			"id": "ep16-result",
+			"ep": "16",
+			"start": 184.6,
+			"end": 217.1,
+			"hook": [
+				"THE GOAL: 73 SECONDS",
+				"THE RESULT: 32 MINUTES"
+			]
+		},
+		{
+			"id": "ep16-paperclip",
+			"ep": "16",
+			"start": 309.0,
+			"end": 327.4,
+			"hook": [
+				"ON THIS ASTEROID",
+				"YOU'D WEIGH LESS THAN A PAPERCLIP"
+			]
+		},
+		{
+			"id": "ep16-glove",
+			"ep": "16",
+			"start": 327.4,
+			"end": 354.6,
+			"hook": [
+				"DROP YOUR GLOVE HERE",
+				"IT TAKES 4 MINUTES TO LAND"
+			]
+		}
+	]
+}
