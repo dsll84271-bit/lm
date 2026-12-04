@@ -267,3 +267,172 @@ export const Viewfinder: React.FC<{frame: number; range: string}> = ({frame, ran
 		<div style={{position: 'absolute', left: 290, top: 820, ...TX(34, '#9FE8FF')}}>{range}</div>
 	</AbsoluteFill>
 );
+
+/** Inside Dimorphos: a cut-away full of loose rocks with dark gaps, held in by arrows of weak gravity. */
+const CUT = {x: 960, y: 600, rx: 600, ry: 300};
+const GAPS: Array<[number, number, number]> = [[1210, 660, 46], [700, 540, 38], [1000, 760, 30]];
+const cutPath = (() => {
+	const pts = Array.from({length: 48}, (_, i) => {
+		const a = (i / 48) * Math.PI * 2;
+		const k = 1 + 0.08 * Math.sin(a * 2 + 0.5) + 0.06 * Math.sin(a * 3 + 1) + 0.04 * Math.sin(a * 5 + 2);
+		return `${CUT.x + Math.cos(a) * CUT.rx * k},${CUT.y + Math.sin(a) * CUT.ry * k}`;
+	});
+	return `M ${pts.join(' L ')} Z`;
+})();
+const PACK = (() => {
+	const out: Array<{x: number; y: number; r: number; s: number}> = [];
+	let i = 0;
+	for (let y = CUT.y - CUT.ry - 20; y < CUT.y + CUT.ry + 30; y += 46) {
+		for (let x = CUT.x - CUT.rx - 30; x < CUT.x + CUT.rx + 30; x += 52) {
+			i++;
+			const big = rnd(i * 7.3) > 0.9;
+			const px = x + (rnd(i * 1.7) - 0.5) * 30 + ((y / 46) % 2) * 26;
+			const py = y + (rnd(i * 2.3) - 0.5) * 22;
+			const e = ((px - CUT.x) / CUT.rx) ** 2 + ((py - CUT.y) / CUT.ry) ** 2;
+			if (e > 1.15) continue;
+			const r0 = big ? 48 + rnd(i * 3.3) * 20 : 14 + rnd(i * 4.9) * 14;
+			if (GAPS.some(([gx, gy, gr]) => Math.hypot(px - gx, py - gy) < gr + r0 * 0.6)) continue;
+			out.push({x: px, y: py, r: r0, s: i});
+		}
+	}
+	// big boulders drawn last, so they sit on top of the gravel
+	return out.sort((a, b) => a.r - b.r);
+})();
+
+export const RubblePanel: React.FC<{frame: number; at: number; rocks: number; grav: number}> = ({frame, at, rocks, grav}) => {
+	const open = span(frame, at, at + 24);
+	const g = span(frame, grav, grav + 20);
+	const r = pop(frame, rocks, 220);
+	const tag = (x: number, y: number, tx: number, ty: number, text: string, p: number) =>
+		p < 0.01 ? null : (
+			<g opacity={p}>
+				<line x1={tx} y1={ty} x2={x} y2={y} stroke={UI.yellow} strokeWidth={5} />
+				<circle cx={x} cy={y} r={9} fill={UI.yellow} />
+				<text x={tx} y={ty - 14} textAnchor="middle" style={{...TX(40, UI.yellow), fontSize: 40}} fill={UI.yellow} stroke={INK} strokeWidth={8} paintOrder="stroke">
+					{text}
+				</text>
+			</g>
+		);
+	const biggest = PACK[PACK.length - 1];
+	return (
+		<svg width={1920} height={1080} style={{position: 'absolute'}}>
+			<defs>
+				<clipPath id="rubble-cut">
+					<path d={cutPath} />
+				</clipPath>
+			</defs>
+			<path d={cutPath} fill="#15101C" stroke={INK} strokeWidth={10} />
+			<g clipPath="url(#rubble-cut)">
+				{PACK.map((p, k) => {
+					const d = ((CUT.y + CUT.ry - p.y) / (CUT.ry * 2)) * 36 + rnd(p.s * 8.3) * 8;
+					const t = span(frame, at + d, at + d + 14);
+					if (t <= 0) return null;
+					const wob = Math.sin(frame * 0.05 + p.s) * 1.2;
+					const shade = 0.75 + rnd(p.s * 6.1) * 0.25;
+					const c = Math.round(140 * shade);
+					return <Rock2D key={k} x={p.x + wob} y={p.y - (1 - t) * 60} r={p.r * open} seed={p.s % 9} fill={`rgb(${c}, ${Math.round(c * 0.95)}, ${Math.round(c * 0.9)})`} />;
+				})}
+			</g>
+			<path d={cutPath} fill="none" stroke="#C8BEB2" strokeWidth={6} opacity={0.5} />
+			{tag(biggest.x, biggest.y, 330, 1000, 'BOULDERS', r)}
+			{tag(GAPS[0][0], GAPS[0][1], 1620, 1000, 'EMPTY GAPS', r)}
+			{/* weak gravity: small arrows pointing in */}
+			{Array.from({length: 10}, (_, i) => {
+				const a = (i / 10) * Math.PI * 2 + 0.3;
+				const pulse = 0.5 + 0.5 * Math.sin(frame * 0.12 - i);
+				const ox = CUT.x + Math.cos(a) * (CUT.rx + 90);
+				const oy = CUT.y + Math.sin(a) * (CUT.ry + 70);
+				const ix = CUT.x + Math.cos(a) * (CUT.rx + 30 - pulse * 12);
+				const iy = CUT.y + Math.sin(a) * (CUT.ry + 18 - pulse * 8);
+				return (
+					<g key={i} opacity={g * 0.9}>
+						<line x1={ox} y1={oy} x2={ix} y2={iy} stroke={UI.cyan} strokeWidth={6} strokeLinecap="round" />
+						<circle cx={ix} cy={iy} r={8} fill={UI.cyan} />
+					</g>
+				);
+			})}
+		</svg>
+	);
+};
+
+/** Didymos spinning fast and throwing off rubble, which gathers into a little moon. */
+export const ShedPanel: React.FC<{frame: number; at: number}> = ({frame, at}) => {
+	const t = frame - at;
+	const grow = span(frame, at + 20, at + 110);
+	return (
+		<svg width={1920} height={1080} style={{position: 'absolute'}}>
+			<g transform={`rotate(${t * 2.2}, 640, 590)`}>
+				<Rock2D x={640} y={590} r={250} seed={3} fill="#9A9288" />
+			</g>
+			{[0, 1, 2].map((i) => (
+				<path key={i} d={`M ${640 + Math.cos(-0.4 + i * 2.1 + t * 0.04) * 300} ${590 + Math.sin(-0.4 + i * 2.1 + t * 0.04) * 260} A 300 260 0 0 1 ${640 + Math.cos(0.3 + i * 2.1 + t * 0.04) * 300} ${590 + Math.sin(0.3 + i * 2.1 + t * 0.04) * 260}`} fill="none" stroke={UI.cream} strokeWidth={6} strokeLinecap="round" opacity={0.5} />
+			))}
+			{Array.from({length: 26}, (_, i) => {
+				const s = ((t * 0.012 + rnd(i * 3.7)) % 1);
+				const y0 = 590 + (rnd(i * 1.9) - 0.5) * 90;
+				const x = lerp(900, 1380, s);
+				const y = lerp(y0, 590 + (rnd(i * 5.1) - 0.5) * 60, s) - Math.sin(s * Math.PI) * 40;
+				return <Rock2D key={i} x={x} y={y} r={10 + rnd(i * 2.2) * 10} seed={i} />;
+			})}
+			<g transform={`translate(1460, 590) scale(${0.25 + grow * 0.75})`}>
+				<Rock2D x={0} y={0} r={110} seed={6} fill="#8C867E" />
+			</g>
+			<text x={640} y={930} textAnchor="middle" style={TX(52, UI.cream)} fill={UI.cream} stroke={INK} strokeWidth={8} paintOrder="stroke">DIDYMOS</text>
+			<text x={1460} y={800} textAnchor="middle" style={TX(46, UI.cream)} fill={UI.cream} stroke={INK} strokeWidth={8} paintOrder="stroke" opacity={grow}>DIMORPHOS</text>
+		</svg>
+	);
+};
+
+/** A close-up: your glove pushes into the loose ground and the pebbles slide aside. */
+const GRAVEL = (() => {
+	const out: Array<{x: number; y: number; r: number; s: number}> = [];
+	let i = 0;
+	for (let y = 560; y < 1120; y += 34) {
+		for (let x = -20; x < 1960; x += 40) {
+			i++;
+			out.push({x: x + (rnd(i * 1.3) - 0.5) * 26 + ((y / 34) % 2) * 20, y: y + (rnd(i * 2.7) - 0.5) * 16, r: 12 + rnd(i * 3.9) * 16, s: i});
+		}
+	}
+	return out;
+})();
+
+export const GravelPanel: React.FC<{frame: number; at: number}> = ({frame, at}) => {
+	const down = span(frame, at, at + 70);
+	const hx = 960;
+	const hy = lerp(200, 760, down * down * (3 - 2 * down));
+	return (
+		<svg width={1920} height={1080} style={{position: 'absolute'}}>
+			<rect x={0} y={540} width={1920} height={540} fill="#2A2228" />
+			{GRAVEL.map((p, k) => {
+				const dx = p.x - hx;
+				const dy = p.y - hy;
+				const d = Math.hypot(dx, dy * 1.4);
+				const push = hy > p.y - 80 ? Math.max(0, 1 - d / 230) * 0.6 : 0;
+				const wob = Math.sin(frame * 0.04 + p.s) * 1;
+				const c = Math.round(120 + rnd(p.s * 6.1) * 50);
+				return <Rock2D key={k} x={p.x + Math.sign(dx || 1) * push * 120 + wob} y={p.y - push * 50} r={p.r} seed={p.s % 9} fill={`rgb(${c}, ${Math.round(c * 0.95)}, ${Math.round(c * 0.9)})`} />;
+			})}
+			{/* the glove and sleeve */}
+			<g transform={`translate(${hx}, ${hy})`}>
+				<rect x={-110} y={-760} width={220} height={560} rx={60} fill="#F2F4F8" stroke={INK} strokeWidth={8} />
+				<rect x={-118} y={-260} width={236} height={60} rx={20} fill="#FF8A2A" stroke={INK} strokeWidth={7} />
+				<path d="M -100 -205 Q -120 -60 -80 20 Q -40 70 10 70 Q 80 70 100 10 Q 120 -80 100 -205 Z" fill="#D8DEE8" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+				{[-60, -20, 20, 60].map((x) => (
+					<line key={x} x1={x} y1={-30} x2={x} y2={50} stroke={INK} strokeWidth={5} strokeLinecap="round" opacity={0.6} />
+				))}
+				<path d="M -100 -150 Q -170 -110 -150 -40" fill="none" stroke={INK} strokeWidth={8} />
+			</g>
+			{/* pebbles that are still on top cover the glove as it goes in */}
+			{GRAVEL.filter((p) => p.s % 3 !== 0 && p.y > 575 && p.y < hy + 90 && Math.abs(p.x - hx) < 140).map((p, k) => {
+				const c = Math.round(120 + rnd(p.s * 6.1) * 50);
+				return <Rock2D key={`t${k}`} x={p.x + Math.sign(p.x - hx || 1) * 18} y={p.y} r={p.r * 0.95} seed={p.s % 9} fill={`rgb(${c}, ${Math.round(c * 0.95)}, ${Math.round(c * 0.9)})`} />;
+			})}
+			{Array.from({length: 14}, (_, i) => {
+				const t = frame - at - 40 - i * 2;
+				if (t < 0 || t > 90) return null;
+				const vx = (rnd(i * 4.3) - 0.5) * 9;
+				return <Rock2D key={`f${i}`} x={hx + vx * t} y={560 - t * (2.2 + rnd(i) * 1.5) + t * t * 0.01} r={8 + rnd(i * 2.1) * 8} seed={i} />;
+			})}
+		</svg>
+	);
+};

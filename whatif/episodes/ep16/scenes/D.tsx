@@ -5,7 +5,7 @@ import {Big, Label, UI} from '../../../components/ui';
 import {project} from '../../../three/Stage3D';
 import {Choice} from '../../ep10/scenes/kit';
 import {HOLD_BIG, Holding} from './A';
-import {NameCard, NudgePanel, Studio, TX} from './art';
+import {NameCard, NudgePanel, GravelPanel, RubblePanel, ShedPanel, Studio, TX} from './art';
 import {CubeSat, Didymos, Dimorphos, DustPuff, Earth, Hera, Lander, Rope, You, add, look, onRock, orbitAt, tether, type V3} from './kit';
 import {SpaceShot, SurfShot, part} from './sets';
 
@@ -111,31 +111,35 @@ export const Walk: React.FC<ShotProps> = ({frame, dur, lines}) => {
 export const Rubble: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const [l0] = lines;
 	const pile = cue(l0, 'rubble pile');
+	const rocks = cue(l0, 'rocks and boulders');
+	const grav = cue(l0, 'held together');
 	const formed = cue(l0, 'Scientists think');
 	const push = cue(l0, 'Push your hand');
-	const sink = span(frame, push, push + 60);
+	if (frame < formed) {
+		return (
+			<Studio tint="#2A2030">
+				<RubblePanel frame={frame} at={6} rocks={rocks} grav={grav} />
+				<Big text="A RUBBLE PILE" x={960} y={130} size={92} frame={frame} at={pile} color={UI.yellow} />
+				<Label text="HELD TOGETHER BY WEAK GRAVITY" x={960} y={240} size={42} frame={frame} at={grav + 6} color={UI.cyan} />
+				<Sound name="whoosh" at={6} volume={0.2} />
+			</Studio>
+		);
+	}
+	if (frame < push) {
+		return (
+			<Studio>
+				<ShedPanel frame={frame} at={formed} />
+				<Label text="MADE FROM BITS OF DIDYMOS?" x={960} y={170} size={56} frame={frame} at={formed + 4} color={UI.cream} />
+			</Studio>
+		);
+	}
 	return (
-		<SurfShot
-			frame={frame}
-			dur={dur}
-			lines={lines}
-			seed={4}
-			cuts={[0]}
-			angles={[look([3.4, 0.9, 1.6], [0.2, 0.45, 0.5], 42, {ddist: -0.3})]}
-			near={
-				<>
-					<You position={onRock(0, 0, -0.32)} turn={0.5} sit face={frame > push ? 'shocked' : 'happy'} lean={32} armR={[15 + sink * 5, 15]} reachR={10} armL={[30, 40]} look={[0.3, 0.6]} headUp={-12} />
-					<DustPuff at={onRock(0.35, 0.75)} t={frame - push} n={50} r={0.8} seed={9} />
-				</>
-			}
-			overlay={() => (
-				<>
-					<Big text="A RUBBLE PILE" x={960} y={230} size={92} frame={frame} at={pile} color={UI.yellow} />
-					<Label text="MADE FROM BITS OF DIDYMOS?" x={960} y={820} size={48} frame={frame} at={formed} until={push - 4} color={UI.cream} />
-					<Label text="LIKE A BAG OF GRAVEL" x={960} y={820} size={50} frame={frame} at={push + 20} color={UI.orange} />
-				</>
-			)}
-		/>
+		<Studio tint="#1A1830">
+			<GravelPanel frame={frame} at={push} />
+			<Label text="PUSH YOUR HAND IN..." x={960} y={150} size={52} frame={frame} at={push + 2} color={UI.cream} />
+			<Big text="LIKE A BAG OF GRAVEL" x={960} y={260} size={80} frame={frame} at={push + 70} color={UI.orange} />
+			<Sound name="whoosh" at={push + 40} volume={0.2} />
+		</Studio>
 	);
 };
 
