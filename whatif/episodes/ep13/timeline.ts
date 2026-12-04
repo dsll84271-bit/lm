@@ -5,11 +5,14 @@ import type {Line} from '../../components/stage';
 export const FPS = 30;
 const f = (s: number) => Math.round(s * FPS);
 
+// Rounded up, so the render script's frame count (ceil) always fits.
+export const TOTAL = Math.ceil(timings.seconds * FPS);
+
 export type TimedShot = {id: string; from: number; dur: number; lines: Line[]};
 
 export const SHOTS: TimedShot[] = timings.shots.map((s, i) => {
 	const from = f(s.start);
-	const next = i + 1 < timings.shots.length ? f(timings.shots[i + 1].start) : f(timings.seconds);
+	const next = i + 1 < timings.shots.length ? f(timings.shots[i + 1].start) : TOTAL;
 	return {
 		id: s.id,
 		from,
@@ -18,4 +21,4 @@ export const SHOTS: TimedShot[] = timings.shots.map((s, i) => {
 	};
 });
 
-export const TOTAL = f(timings.seconds);
+
