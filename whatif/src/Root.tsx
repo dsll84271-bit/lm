@@ -24,6 +24,7 @@ import {EP10_FRAMES, Episode10} from '../episodes/ep10/Episode';
 import {EP11_FRAMES, Episode11} from '../episodes/ep11/Episode';
 import {EP12_FRAMES, Episode12} from '../episodes/ep12/Episode';
 import {EP13_FRAMES, Episode13} from '../episodes/ep13/Episode';
+import {EP14_FRAMES, Episode14} from '../episodes/ep14/Episode';
 import {DOC01_FRAMES, Doc01} from '../episodes/doc01/Episode';
 import {CASE001_FRAMES, Case001} from '../episodes/case001/Episode';
 import {CASE002_FRAMES, Case002} from '../episodes/case002/Episode';
@@ -37,6 +38,7 @@ import {Test11} from '../episodes/ep11/test';
 import {Thumb11} from '../episodes/ep11/thumb';
 import {Thumb12} from '../episodes/ep12/thumb';
 import {Thumb13} from '../episodes/ep13/thumb';
+import {Thumb14} from '../episodes/ep14/thumb';
 import '../docs-kit/kit';
 import {CaseClosed, CaseIntro, INTRO_FRAMES, OUTRO_FRAMES} from '../docs-kit/case';
 import {TvDemo, VOX_DEMO_FRAMES, VoxDemo} from '../docs-kit/voxdemo';
@@ -65,6 +67,8 @@ export const Root: React.FC = () => (
 		<Composition id="Thumb12b" component={Thumb12} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
 		<Composition id="Thumb13" component={Thumb13} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'a'}} />
 		<Composition id="Thumb13b" component={Thumb13} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
+		<Composition id="Thumb14" component={Thumb14} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'a'}} />
+		<Composition id="Thumb14b" component={Thumb14} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{variant: 'b'}} />
 		<Composition id="Test11" component={Test11} width={1920} height={1080} fps={30} durationInFrames={60} defaultProps={{v: 0}} />
 		<Composition id="Test11b" component={Test11} width={1920} height={1080} fps={30} durationInFrames={60} defaultProps={{v: 1}} />
 		<Composition id="Test11c" component={Test11} width={1920} height={1080} fps={30} durationInFrames={60} defaultProps={{v: 2}} />
@@ -83,6 +87,7 @@ export const Root: React.FC = () => (
 		<Composition id="Ep11" component={Episode11} width={1920} height={1080} fps={30} durationInFrames={EP11_FRAMES} />
 		<Composition id="Ep12" component={Episode12} width={1920} height={1080} fps={30} durationInFrames={EP12_FRAMES} />
 		<Composition id="Ep13" component={Episode13} width={1920} height={1080} fps={30} durationInFrames={EP13_FRAMES} />
+		<Composition id="Ep14" component={Episode14} width={1920} height={1080} fps={30} durationInFrames={EP14_FRAMES} />
 		<Still id="HeroSheet" component={HeroSheet} width={1920} height={1080} />
 		<Still id="TestThumb" component={TestThumb} width={1920} height={1080} />
 		<Still id="Test3D" component={Test3D} width={1920} height={1080} />
