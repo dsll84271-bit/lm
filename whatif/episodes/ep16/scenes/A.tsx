@@ -370,7 +370,7 @@ export const Watcher: React.FC<ShotProps> = ({frame, dur, lines}) => {
 			dur={dur}
 			lines={lines}
 			size={12}
-			angles={[look([8.5, 1.8, 7.5], [1.0, -0.9, -1.4], 42, {ddist: -0.8})]}
+			angles={[look(add(lp, [2.3 - t * 0.002, 0.1, 3.3]), add(lp, [-0.55 * (1 - Math.min(1, t / 200)), 0.3 * (1 - Math.min(1, t / 200)), -0.3]), 40, {ddist: -0.3})]}
 			near={
 				<>
 					<Dart />
@@ -378,11 +378,11 @@ export const Watcher: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				</>
 			}
 			overlay={(cam) => {
-				const [x, y] = project(cam, add(lp, [0, 0.8, 0]));
+				const [x, y] = project(cam, lp);
 				return (
 					<>
-						<Label text="LICIACUBE: THE CAMERA" x={x} y={Math.max(220, y - 60)} size={46} frame={frame} at={friend + 10} color={UI.cyan} />
-						<Label text="ABOUT THE SIZE OF A SHOEBOX" x={960} y={830} size={46} frame={frame} at={shoebox} color={UI.cream} />
+						<Label text="LICIACUBE: THE CAMERA" x={Math.min(1500, x + 380)} y={Math.min(760, Math.max(240, y + 40))} size={46} frame={frame} at={friend + 10} color={UI.cyan} />
+						<Label text="ABOUT THE SIZE OF A SHOEBOX" x={Math.min(1500, x + 380)} y={Math.min(840, Math.max(320, y + 120))} size={42} frame={frame} at={shoebox} color={UI.cream} />
 					</>
 				);
 			}}
