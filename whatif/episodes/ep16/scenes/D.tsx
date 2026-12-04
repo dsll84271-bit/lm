@@ -179,8 +179,8 @@ export const CubeSats: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const one = cue(l0, 'One will map');
 	const radar = cue(l0, 'The other has');
 	const k = span(frame, 0, dur, (x) => x);
-	const m: V3 = onRock(-1.4, -0.8, lerp(5.5, 2.6, k));
-	const j: V3 = onRock(1.5, -1.8, lerp(6.5, 1.6, k));
+	const m: V3 = onRock(-1.4, -0.8, lerp(3.9, 2.4, k));
+	const j: V3 = onRock(1.6, -1.8, lerp(4.2, 1.5, k));
 	return (
 		<SurfShot
 			frame={frame}
@@ -196,8 +196,8 @@ export const CubeSats: React.FC<ShotProps> = ({frame, dur, lines}) => {
 				</>
 			}
 			overlay={(cam) => {
-				const [mx, my] = project(cam, add(m, [0, 0.9, 0]));
-				const [jx, jy] = project(cam, add(j, [0, 0.9, 0]));
+				const [mx, my] = project(cam, add(m, [0, 0.7, 0]));
+				const [jx, jy] = project(cam, add(j, [0, 0.7, 0]));
 				return (
 					<>
 						<Label text="MILANI" x={mx} y={Math.max(220, my - 40)} size={46} frame={frame} at={two} color={UI.cyan} />

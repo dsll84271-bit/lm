@@ -401,6 +401,9 @@ export const Hera: React.FC<{at?: V3; rot?: V3; s?: number; lander?: boolean; ch
 export const CubeSat: React.FC<{at?: V3; rot?: V3; s?: number; color?: string; radar?: boolean}> = ({at = [0, 0, 0], rot = [0, 0, 0], s = 1, color = SILVER, radar = false}) => (
 	<group position={at} rotation={rot} scale={s}>
 		<T shape={{kind: 'box', w: 0.22, h: 0.34, d: 0.12}} color={color} outline={0.008} />
+		<T shape={{kind: 'box', w: 0.16, h: 0.12, d: 0.01}} color={GOLD} position={[0, 0.08, 0.062]} outline={0} />
+		<T shape={{kind: 'cyl', r: 0.03, h: 0.03, seg: 12}} color="#1A1A22" position={[0, -0.08, 0.07]} rotation={[Math.PI / 2, 0, 0]} outline={0.004} />
+		<Glow shape={{kind: 'sphere', r: 0.018, seg: 8}} color={radar ? '#FF9A3A' : '#5AE0FF'} position={[0.07, 0.15, 0.065]} />
 		<SolarWing len={0.3} w={0.3} cells={2} at={[0.11, 0, 0]} />
 		<SolarWing len={0.3} w={0.3} cells={2} at={[-0.11, 0, 0]} flip />
 		{radar ? [-1, 1].map((x) => <T key={x} shape={{kind: 'box', w: 0.01, h: 0.012, d: 1.4}} color="#E8E0C8" position={[x * 0.08, 0.17, 0.7]} outline={0.002} />) : null}
