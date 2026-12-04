@@ -218,7 +218,7 @@ export const BayTerrain: React.FC<{front?: number; runup?: number; scar?: number
 	}, [geom, front, runup, scar, grow]);
 	return (
 		<mesh geometry={geom} receiveShadow castShadow>
-			<meshToonMaterial vertexColors flatShading gradientMap={toonRamp()} />
+			<meshToonMaterial vertexColors {...({flatShading: true} as object)} gradientMap={toonRamp()} />
 		</mesh>
 	);
 };

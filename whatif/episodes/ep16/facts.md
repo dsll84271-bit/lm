@@ -37,6 +37,10 @@ V = read verbatim on the page. X = search excerpt only.
 | Andrea Milani (1948–2018), University of Pisa, started Europe's asteroid impact-monitoring system (NEODyS) and came up with the original concept behind Hera and DART. | — | ESA "CubeSat named for pioneer of European planetary defence" (X); ESA NEOCC (X) | Solid |
 | Dimorphos was discovered on 20 Nov 2003 by Petr Pravec and colleagues. | 2003 | WD (V) | Solid |
 | Teaser: on 19 Sept 1783 at Versailles, a sheep, a duck and a rooster flew under a Montgolfier balloon, the first living passengers of a man-made flying craft. | 1783 | Château de Versailles; Smithsonian Air and Space; Guinness (X) | Solid |
+| Didymos is about 780 m across (ESA; Wikipedia gives 765 ± 15 m), about five times wider than Dimorphos, and spins once every 2.26 hours. | ~780 m; 2.26 h | ESA "Didymos: facts & figures" (X); Wikipedia "65803 Didymos" (X); A&A 2024 table (X) | Solid. Script: "around five times wider", "two and a quarter hours" |
+| LICIACube's closest approach was about 165–167 s after the impact, about 57–58 km from Dimorphos. | 167 s; 58 km | Nature (2024) "The Dimorphos ejecta plume properties revealed by LICIACube" (X); Wikipedia "LICIACube" (X) | Solid. Script: "less than three minutes later", "less than sixty kilometres away" |
+| A dropped glove from shoulder height (~1.5 m) would take about 4 minutes to land: g ≈ 9.81/200,000 ≈ 4.9×10⁻⁵ m/s², t = √(2h/g) ≈ 250 s. On Earth, ≈ 0.55 s. | ~4 min | Derived from WD/ESA gravity | Derived arithmetic (ignores spin and tides, which change local gravity slightly; "about four minutes" is approximate) |
+| The orbit change (about 32 min ≈ 1,920 s) was about 26 times NASA's 73-second goal. | ×26 | Derived from WD/NASA | Derived arithmetic. Script: "about twenty five times" |
 | The CubeSats have to be released at a few centimetres per second, or they'd escape. | cm/s | ESA (X) | Range: ESA excerpt only, consistent with 8.7 cm/s escape speed |
 
 ## Rules for the script

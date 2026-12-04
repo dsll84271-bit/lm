@@ -37,6 +37,13 @@ NARRATOR: So scientists picked a safe target. It's a pair of asteroids. The big 
 
 [hold 0.4]
 
+### size
+*Size comparison: Dimorphos next to a football stadium; then Didymos beside it, five times wider. Labels: 150 M · ABOUT 780 M.*
+
+NARRATOR: And how big are they? Dimorphos is about a hundred and fifty metres across. That's about one and a half football fields. The big one, Didymos, is around five times wider, and it spins really fast. One whole day on Didymos lasts just two and a quarter hours.
+
+[hold 0.4]
+
 ### test
 *Studio panel: a clock face over the little moon's orbit. Label: ONE LAP: 11 HOURS 55 MINUTES.*
 
@@ -47,7 +54,7 @@ NARRATOR: Here's the clever part. Dimorphos takes eleven hours and fifty five mi
 ### dart
 *The DART spacecraft in space: a box with two long solar wings. Label: DART · 610 KG.*
 
-NARRATOR: The spacecraft was called DART. It was a box about as tall as a grown-up, with two long solar panels, each over eight metres long. It launched in November twenty twenty one, and flew for ten months, all on its own, with one job. To hit Dimorphos.
+NARRATOR: The spacecraft was called DART. It weighed about six hundred kilograms. It was a box about as tall as a grown-up, with two long solar panels, each over eight metres long. It launched in November twenty twenty one, and flew for ten months, all on its own, with one job. To hit Dimorphos.
 
 [hold 0.4]
 
@@ -75,21 +82,21 @@ NARRATOR: Then, at about fourteen thousand miles an hour, it hit. First, its sol
 ### plume
 *The little satellite flies past, its camera clicking, the dust cone glowing in sunlight.*
 
-NARRATOR: A few minutes later, the little camera satellite flew past, about fifty seven kilometres away, and snapped the pictures. About ten million kilograms of dust and boulders were flying off into space.
+NARRATOR: Less than three minutes later, the little camera satellite flew past, less than sixty kilometres away, snapping pictures as fast as it could. About ten million kilograms of dust and boulders were flying off into space.
 
 [hold 0.4]
 
 ### tail
 *Wide space shot: the asteroid pair with a long, glowing dust tail stretching away. Label: 160,000 KM.*
 
-NARRATOR: Telescopes back on Earth watched the dust stream away, like the tail of a comet. It grew to about a hundred and sixty thousand kilometres long. That's longer than twelve Earths lined up in a row.
+NARRATOR: Telescopes on Earth, and the Hubble Space Telescope, watched the dust stream away, like the tail of a comet. It grew to about a hundred and sixty thousand kilometres long. That's longer than twelve Earths lined up in a row.
 
 [hold 0.4]
 
 ### result
 *The clock from before: the lap time drops. Labels: BEFORE 11:55 · AFTER 11:22. Count: -32 MINUTES.*
 
-NARRATOR: And did it work? Remember, the goal was seventy three seconds. The crash changed Dimorphos's orbit by about thirty two minutes. Humans had moved a natural object in space, on purpose, for the very first time.
+NARRATOR: And did it work? Remember, the goal was seventy three seconds. The crash changed Dimorphos's orbit by about thirty two minutes. That's about twenty five times more than the goal. Humans had moved a natural object in space, on purpose, for the very first time.
 
 [hold 0.6]
 
@@ -163,6 +170,13 @@ NARRATOR: The gravity here is about two hundred thousand times weaker than on Ea
 
 [hold 0.4]
 
+### drop
+*You let go of a glove at shoulder height. It hangs in the air, sinking very slowly. A timer runs: 1 MIN, 2 MIN, 3 MIN, 4 MIN.*
+
+NARRATOR: Here's how weak it is. If you let go of your glove at shoulder height, it wouldn't drop. It would drift down, slowly, slowly. It would take about four minutes to reach the ground. On Earth, it takes about half a second.
+
+[hold 0.4]
+
 ### jump
 *You crouch, then push off gently, rising and rising past the boulders. Label: ESCAPE SPEED: 8.7 CM/S.*
 
@@ -180,7 +194,7 @@ NARRATOR: So you can't walk. You have to pull yourself along, hand over hand, fr
 ### rubble
 *Close-up: the ground is loose pebbles and rocks; your glove sinks in. Label: A RUBBLE PILE.*
 
-NARRATOR: And the ground isn't solid. Dimorphos is a rubble pile. It's a heap of rocks and boulders, held together by its own very weak gravity. Push your hand in, and it sinks, like reaching into a bag of gravel.
+NARRATOR: And the ground isn't solid. Dimorphos is a rubble pile. It's a heap of rocks and boulders, held together by its own very weak gravity. Scientists think it formed from rubble that broke off the big asteroid. Push your hand in, and it sinks, like reaching into a bag of gravel.
 
 [hold 0.4]
 
@@ -222,6 +236,6 @@ NARRATOR: In real life, DART was built and flown for NASA by the Johns Hopkins A
 ### outro
 *You, clinging to a rock, the big asteroid behind you. Choice cards return: A · STAY IN ORBIT · B · LAND ON IT. Then: NEXT TIME: THE FIRST BALLOON PASSENGERS (A SHEEP, A DUCK, A ROOSTER).*
 
-NARRATOR: So, be honest. A tumbling asteroid, gravity weaker than a paperclip, and one wrong hop sends you into space forever. Would you stay in orbit, or land on it? A, or B? Tell me in the comments. And next time, you're on the first balloon flight ever to carry passengers. A sheep, a duck and a rooster.
+NARRATOR: So, be honest. A tumbling asteroid, where you weigh less than a paperclip, and one wrong hop sends you into space forever. Would you stay in orbit, or land on it? A, or B? Tell me in the comments. And next time, you're on the first balloon flight ever to carry passengers. A sheep, a duck and a rooster.
 
 [hold 4.0]

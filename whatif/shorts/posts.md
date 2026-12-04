@@ -211,3 +211,17 @@ Post the full episode first, then one Short a day.
 
 **ep15-caught.mp4** (38 s)
 > He crossed the line first and the crowd went wild. Then people remembered seeing him in a car 🚗 #olympics #history #marathon #truestory #animation
+
+## Episode 16: landing on Dimorphos
+
+**ep16-impact.mp4** (30 s)
+> In 2022, NASA flew a spacecraft into an asteroid at about 14,000 mph. On purpose. Here's why ☄️ #space #nasa #asteroid #science #animation
+
+**ep16-result.mp4** (33 s)
+> NASA hoped to change the asteroid's orbit by 73 seconds. It changed it by about 32 minutes 🎯 #space #nasa #dart #science #animation
+
+**ep16-paperclip.mp4** (18 s)
+> On the asteroid Dimorphos, gravity is about 200,000 times weaker than on Earth. You'd weigh less than a paperclip 📎 #space #asteroid #science #didyouknow #animation
+
+**ep16-glove.mp4** (27 s)
+> Let go of your glove on this asteroid and it takes about four minutes to reach the ground. Jump, and you'd never come back 🧤 #space #asteroid #physics #science #animation

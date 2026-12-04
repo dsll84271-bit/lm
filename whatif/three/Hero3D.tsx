@@ -55,6 +55,8 @@ export type Hero3DProps = {
 	hardHat?: string;
 	/** A 1904 straw boater hat. */
 	boater?: boolean;
+	/** A spacesuit: glass bubble helmet, neck ring and life-support pack. `space` is the suit's trim colour. */
+	space?: string;
 	lamp?: number;
 };
 
@@ -118,6 +120,7 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 	mask = 1,
 	hardHat,
 	boater = false,
+	space,
 	lamp = 0,
 }) => {
 	const g = Math.max(0, Math.min(1, ghost));
@@ -233,11 +236,26 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 						))}
 					</group>
 				) : null}
-				{!who.collar
+				{space ? (
+					<group>
+						<T shape={{kind: 'box', w: 0.5, h: 0.62, d: 0.26, round: 0.07}} color="#E8ECF2" position={[0, 0.86, -0.38]} outline={0.016} />
+						<T shape={{kind: 'box', w: 0.38, h: 0.1, d: 0.04, round: 0.02}} color={space} position={[0, 1.04, -0.52]} outline={0.008} />
+						<T shape={{kind: 'box', w: 0.26, h: 0.16, d: 0.06, round: 0.02}} color="#C8CED8" position={[0, 0.66, 0.27]} outline={0.01} />
+						{[-0.06, 0.06].map((x, i) => (
+							<Glow key={x} shape={{kind: 'sphere', r: 0.022, seg: 10}} color={i ? '#5AF08A' : '#FF6A3A'} position={[x, 0.68, 0.31]} />
+						))}
+						<T shape={{kind: 'cyl', r: 0.305, r2: 0.29, h: 0.06, seg: 40}} color={space} position={[0, 0.56, 0]} outline={0.008} />
+						{[-1, 1].map((x) => (
+							<T key={x} shape={{kind: 'box', w: 0.05, h: 0.5, d: 0.04}} color={space} position={[x * 0.27, 0.8, 0.02]} outline={0.006} />
+						))}
+					</group>
+				) : null}
+				{space ? <T shape={{kind: 'cyl', r: 0.3, r2: 0.33, h: 0.12, seg: 40}} color="#D8DEE8" position={[0, 1.12, 0]} outline={0.014} /> : null}
+				{!who.collar && !space
 					? [-0.07, 0.07].map((x) => <T key={x} shape={{kind: 'capsule', r: 0.012, len: 0.12}} color={who.sole} position={[x, 0.98, 0.25]} outline={0.006} />)
 					: null}
-				<Limb side={-1} a={baseL} reach={reachL + (walk !== undefined ? armSwing * 40 : 0)} color={who.hoodie} dark={who.hoodieDark} hand={who.head} fist={fists} sway={sway} />
-				<Limb side={1} a={baseR} reach={reachR - (walk !== undefined ? armSwing * 40 : 0)} color={who.hoodie} dark={who.hoodieDark} hand={who.head} fist={fists} sway={-sway} />
+				<Limb side={-1} a={baseL} reach={reachL + (walk !== undefined ? armSwing * 40 : 0)} color={who.hoodie} dark={who.hoodieDark} hand={space ? "#D8DEE8" : who.head} fist={fists} sway={sway} />
+				<Limb side={1} a={baseR} reach={reachR - (walk !== undefined ? armSwing * 40 : 0)} color={who.hoodie} dark={who.hoodieDark} hand={space ? "#D8DEE8" : who.head} fist={fists} sway={-sway} />
 				{/* head */}
 				<group position={[0, 1.36, 0]} rotation={[nod - deg(headUp), 0, deg(tilt)]}>
 					{who.hair === 'long' ? <T shape={{kind: 'capsule', r: 0.31, len: 0.25}} color={hairColor} position={[0, -0.1, -0.08]} /> : null}
@@ -270,6 +288,25 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 							{lamp > 0 ? <Glow shape={{kind: 'cone', r: 0.5, h: 2.2}} color="#FFF2B0" position={[0, 0.02, 1.5]} rotation={[-Math.PI / 2, 0, 0]} opacity={0.12 * lamp} /> : null}
 						</group>
 					) : null}
+					{space ? (
+						<group>
+							<mesh renderOrder={5}>
+								<sphereGeometry args={[R * 1.42, 48, 36]} />
+								<meshBasicMaterial color="#CFE8FF" transparent opacity={0.16} depthWrite={false} toneMapped={false} />
+							</mesh>
+							<mesh renderOrder={4} material={glassRim()}>
+								<sphereGeometry args={[R * 1.44, 48, 36]} />
+							</mesh>
+							<mesh position={[-0.2, 0.2, 0.33]} rotation={[0, -0.5, -0.6]} scale={[1, 0.35, 0.2]} renderOrder={6}>
+								<sphereGeometry args={[0.1, 16, 12]} />
+								<meshBasicMaterial color="#ffffff" transparent opacity={0.8} toneMapped={false} depthWrite={false} />
+							</mesh>
+							<mesh position={[0.24, -0.12, 0.3]} rotation={[0, 0.5, 0.4]} scale={[1, 0.25, 0.2]} renderOrder={6}>
+								<sphereGeometry args={[0.06, 16, 12]} />
+								<meshBasicMaterial color="#ffffff" transparent opacity={0.55} toneMapped={false} depthWrite={false} />
+							</mesh>
+						</group>
+					) : null}
 					{/* gloss highlight */}
 					<mesh position={[-0.13, 0.17, 0.22]} rotation={[0, -0.4, -0.5]} scale={[1, 0.55, 0.3]}>
 						<sphereGeometry args={[0.06, 16, 12]} />
@@ -293,6 +330,16 @@ export const Hero3D: React.FC<Hero3DProps> = ({
 		</Fade.Provider>
 	);
 };
+
+/** A glass bubble's edge: clear in the middle, darkening to an ink rim at the silhouette. */
+let rimMat: THREE.ShaderMaterial | null = null;
+const glassRim = () =>
+	(rimMat ??= new THREE.ShaderMaterial({
+		transparent: true,
+		depthWrite: false,
+		vertexShader: 'varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
+		fragmentShader: 'varying vec3 vN; varying vec3 vV; void main(){ float f = 1.0 - abs(dot(normalize(vN), normalize(vV))); float a = smoothstep(0.55, 0.95, f); gl_FragColor = vec4(mix(vec3(0.75,0.88,1.0), vec3(0.04,0.03,0.08), smoothstep(0.85,0.98,f)), a * 0.9); }',
+	}));
 
 const SCUBA = {fin: '#FFD23A', tank: '#FFD23A', rubber: '#24203A', frame: '#2EC4E8'};
 

@@ -1060,6 +1060,46 @@
 				"HE CROSSED THE LINE FIRST",
 				"...AFTER RIDING IN A CAR"
 			]
+		},
+		{
+			"id": "ep16-impact",
+			"ep": "16",
+			"start": 140.1,
+			"end": 169.8,
+			"hook": [
+				"NASA CRASHED INTO AN ASTEROID",
+				"...ON PURPOSE"
+			]
+		},
+		{
+			"id": "ep16-result",
+			"ep": "16",
+			"start": 184.6,
+			"end": 217.1,
+			"hook": [
+				"THE GOAL: 73 SECONDS",
+				"THE RESULT: 32 MINUTES"
+			]
+		},
+		{
+			"id": "ep16-paperclip",
+			"ep": "16",
+			"start": 309.0,
+			"end": 327.4,
+			"hook": [
+				"ON THIS ASTEROID",
+				"YOU'D WEIGH LESS THAN A PAPERCLIP"
+			]
+		},
+		{
+			"id": "ep16-glove",
+			"ep": "16",
+			"start": 327.4,
+			"end": 354.6,
+			"hook": [
+				"DROP YOUR GLOVE HERE",
+				"IT TAKES 4 MINUTES TO LAND"
+			]
 		}
 	]
 }
