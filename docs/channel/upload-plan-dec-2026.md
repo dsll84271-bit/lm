@@ -35,12 +35,14 @@ At the moment the limit is how often videos go up. Production isn't the bottlene
 | Date | Episode | New title (put this one first in Test & compare) | Thumbnail |
 |---|---|---|---|
 | **Sat 5 Dec (today)** | Ep16 | **Hera Just Reached Dimorphos. What If YOU Landed There?** | A ("NASA HIT IT ON PURPOSE") |
-| Mon 7 Dec | Ep13 | **What If YOU Were in Lituya Bay When the 1,720 ft Wave Hit?** | **B** ("1,720 FT SPLASH"); A shows no wave |
+| Mon 7 Dec | Ep11 | **What If YOU Joined the 1925 Serum Run to Nome?** | A ("674 MILES") |
 | Wed 9 Dec | Ep12 | **What If YOU Were in the Mine When Lake Peigneur Vanished?** | **B** ("LAKE GONE IN 3 HOURS") |
-| Fri 11 Dec | Ep15 | **What If YOU Ran the 1904 Olympic Marathon?** | A ("HE TOOK A CAR") |
-| Sun 13 Dec | Ep14 | **What If YOU Were on Mount Washington in 231 MPH Wind?** | A ("231 MPH") |
-| Tue 15 Dec | Ep11 | **What If YOU Joined the 1925 Serum Run to Nome?** | A ("674 MILES") |
+| Fri 11 Dec | Ep13 | **What If YOU Were in Lituya Bay When the 1,720 ft Wave Hit?** | **B** ("1,720 FT SPLASH"); A shows no wave |
+| Sun 13 Dec | Ep15 | **What If YOU Ran the 1904 Olympic Marathon?** | A ("HE TOOK A CAR") |
+| Tue 15 Dec | Ep14 | **What If YOU Were on Mount Washington in 231 MPH Wind?** | A ("231 MPH") |
 | ~Sat 19 Dec | Ep17 (new, faster format) | What If YOU Were on Apollo 8? (first humans around the Moon, launched 21 Dec 1968) | coming |
+
+Why this order: Ep11's ending says "next time, a whole lake disappears" (Ep12), and Ep12's ending sets up the wave (Ep13), so those three go out in that order. Ep16's ending promises a balloon episode; that becomes Ep18, right after Apollo 8.
 
 Alternative titles for Test & compare:
 - **Ep16:** keep "NASA Hit This Asteroid at 14,000 MPH. Now You're Landing On It." as option 2.
