@@ -1,0 +1,343 @@
+{
+ "seconds": 342.071,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 11.31,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're behind the Moon. The radio has gone completely silent. Nobody on Earth can see you, or hear you. And no human in history has ever been this far from home.",
+     "start": 0.25,
+     "end": 10.81
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 11.31,
+   "end": 25.068,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It's December nineteen sixty eight. This is Apollo 8, the first time people ever left Earth and flew to the Moon. In real life, there were three seats. In this story, there's a fourth one. And it's yours.",
+     "start": 11.56,
+     "end": 24.668
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 25.068,
+   "end": 36.096,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before this is over, you'll go faster than any human ever had, see something no human had ever seen, and be there when one of the most famous photos ever is taken.",
+     "start": 25.318,
+     "end": 35.496
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "start": 36.096,
+   "end": 57.939,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This flight wasn't supposed to go to the Moon at all. The plan was a test, close to Earth, with a moon landing craft. But that landing craft had more than a hundred serious problems. So in August, NASA made a bold call. Leave the lander behind, and send the crew all the way to the Moon. In December. That gives you four months to get ready.",
+     "start": 36.346,
+     "end": 57.539
+    }
+   ]
+  },
+  {
+   "id": "rocket",
+   "start": 57.939,
+   "end": 67.873,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This is your ride. The Saturn V. It's three hundred and sixty three feet tall, and it has never carried a single person before. You'll be the first.",
+     "start": 58.189,
+     "end": 67.473
+    }
+   ]
+  },
+  {
+   "id": "suitup",
+   "start": 67.873,
+   "end": 74.829,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On launch morning you squeeze into the capsule. It's going to be very cramped. Four people, for six days.",
+     "start": 68.123,
+     "end": 74.529
+    }
+   ]
+  },
+  {
+   "id": "launch",
+   "start": 74.829,
+   "end": 91.215,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Seven fifty one in the morning. Five giant engines light up underneath you, pushing with seven and a half million pounds of force. The whole capsule rattles. And for two and a half minutes, they burn and burn, until the first part of the rocket falls away.",
+     "start": 75.079,
+     "end": 90.815
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "start": 91.215,
+   "end": 100.152,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Soon you're in orbit, circling the Earth. For about two and a half hours, everyone checks that everything works. Because next comes the big one.",
+     "start": 91.465,
+     "end": 99.852
+    }
+   ]
+  },
+  {
+   "id": "tli",
+   "start": 100.152,
+   "end": 116.374,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The radio crackles. You are go for T L I. That means, go for the Moon. The last part of the rocket fires for more than five minutes, and you speed up to about twenty four thousand miles an hour. Faster than any human has ever travelled.",
+     "start": 100.402,
+     "end": 115.974
+    }
+   ]
+  },
+  {
+   "id": "wholeearth",
+   "start": 116.374,
+   "end": 127.214,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then you look back. And there's the whole Earth, all of it, round and blue, hanging in the dark. Nobody had ever seen that with their own eyes before. You're the first.",
+     "start": 116.624,
+     "end": 126.714
+    }
+   ]
+  },
+  {
+   "id": "sick",
+   "start": 127.214,
+   "end": 138.537,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It's not all magic. Floating makes your stomach go crazy, and one of the crew gets really sick. Doctors now think it was space sickness, which lots of astronauts get.",
+     "start": 127.464,
+     "end": 138.237
+    }
+   ]
+  },
+  {
+   "id": "coast",
+   "start": 138.537,
+   "end": 148.583,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Getting to the Moon takes nearly three days. Sixty eight hours of coasting through empty space, with the Earth getting smaller and smaller behind you.",
+     "start": 138.787,
+     "end": 148.183
+    }
+   ]
+  },
+  {
+   "id": "behind",
+   "start": 148.583,
+   "end": 161.12,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On Christmas Eve, you swing round behind the Moon. And the radio cuts out. For the first time ever, humans are out of contact with Earth. One of the crew says, we'll see you on the other side.",
+     "start": 148.833,
+     "end": 160.72
+    }
+   ]
+  },
+  {
+   "id": "burn",
+   "start": 161.12,
+   "end": 176.664,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the scary part. Right now, behind the Moon, with nobody listening, your engine has to fire for four whole minutes to slow you down. If it doesn't work, you can't stop. And nobody on Earth will know until you come back round.",
+     "start": 161.37,
+     "end": 176.064
+    }
+   ]
+  },
+  {
+   "id": "farside",
+   "start": 176.664,
+   "end": 186.356,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It works. And out of the window is something no human had ever seen. The far side of the Moon. Grey, and full of craters, as far as you can see.",
+     "start": 176.914,
+     "end": 185.956
+    }
+   ]
+  },
+  {
+   "id": "orbits",
+   "start": 186.356,
+   "end": 192.845,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're only about sixty nine miles above the surface, and you'll go round ten times in twenty hours.",
+     "start": 186.606,
+     "end": 192.545
+    }
+   ]
+  },
+  {
+   "id": "earthrise",
+   "start": 192.845,
+   "end": 206.585,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, on the fourth time round, something comes up over the edge of the Moon. It's the Earth. Rising. One of the crew shouts, oh my God, look at that picture over there! And everyone scrambles for colour film.",
+     "start": 193.095,
+     "end": 206.085
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "start": 206.585,
+   "end": 216.494,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That photo is called Earthrise. It was named one of the hundred photographs that changed the world, and it helped inspire the very first Earth Day.",
+     "start": 206.835,
+     "end": 215.894
+    }
+   ]
+  },
+  {
+   "id": "christmas",
+   "start": 216.494,
+   "end": 240.448,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That night, on the ninth time round, the crew points a camera at the Moon and talks to Earth, live. They read the first ten verses of the Bible's book of Genesis. It's thought that a quarter of all the people alive saw it. At the time, it was the most watched TV show ever. And it ends like this. Good night, good luck, a Merry Christmas, and God bless all of you, all of you on the good Earth.",
+     "start": 216.744,
+     "end": 239.848
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "start": 240.448,
+   "end": 250.403,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On Christmas Day, it's time to go home. And again, the engine has to fire behind the Moon, with nobody listening. It works. You're heading home.",
+     "start": 240.698,
+     "end": 250.003
+    }
+   ]
+  },
+  {
+   "id": "oops",
+   "start": 250.403,
+   "end": 263.372,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the way back, the navigator accidentally wipes part of the computer's memory. So he does it the old way. He finds two bright stars, Rigel and Sirius, and uses them to work out where you are.",
+     "start": 250.653,
+     "end": 262.972
+    }
+   ]
+  },
+  {
+   "id": "reentry",
+   "start": 263.372,
+   "end": 276.417,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then you hit the air. The capsule becomes a fireball, and you're squashed into your seat at six times your weight. At thirty thousand feet, little parachutes pop out. At ten thousand feet, three big ones.",
+     "start": 263.622,
+     "end": 276.017
+    }
+   ]
+  },
+  {
+   "id": "splash",
+   "start": 276.417,
+   "end": 293.469,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Splash. You land in the Pacific Ocean, and the capsule flips upside down. But three big balloons puff up and turn you the right way. And a navy ship comes to pick you up. Six days, and two hundred and thirty four thousand miles from home, at the farthest point.",
+     "start": 276.667,
+     "end": 292.969
+    }
+   ]
+  },
+  {
+   "id": "saved",
+   "start": 293.469,
+   "end": 306.189,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Nineteen sixty eight had been a really hard year. And after you got home, the crew got a telegram from a stranger. It said, thank you Apollo 8. You saved nineteen sixty eight.",
+     "start": 293.719,
+     "end": 305.589
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 306.189,
+   "end": 320.794,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the three people who flew Apollo 8 were Frank Borman, the commander, Jim Lovell, the navigator, and Bill Anders, who took the Earthrise photo. Seven months later, Apollo 11 landed on the Moon.",
+     "start": 306.439,
+     "end": 320.394
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 320.794,
+   "end": 342.071,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. Three days from home, behind the Moon, with no radio, and one engine that has to work. Would you go? A, or B? Tell me in the comments. And next time, you're on the first balloon flight ever to carry passengers. A sheep, a duck and a rooster.",
+     "start": 321.044,
+     "end": 338.071
+    }
+   ]
+  }
+ ]
+}
