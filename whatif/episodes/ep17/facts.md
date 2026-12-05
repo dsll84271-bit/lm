@@ -33,3 +33,23 @@ Sources:
 | Telegram: "Thank you Apollo 8. You saved 1968."; Time's Men of the Year | A8 | |
 | Crew: Frank Borman (commander), Jim Lovell (command module pilot, navigator), Bill Anders (lunar module pilot, took Earthrise) | A8 | named only at the end |
 | Apollo 11 landed seven months later (July 1969) | A8 legacy / common knowledge | |
+
+**Added for the 8-minute cut (version B), all from A8:**
+
+| Claim used in the script | Source | Note |
+|---|---|---|
+| Zond 5 (Soviet) flew living creatures, including Russian tortoises, around the Moon and back to Earth, returning 21 Sep 1968; speculation in NASA and the press that cosmonauts might fly round the Moon before the end of 1968 | A8 | |
+| Apollo 6 (April 1968, uncrewed): severe pogo oscillation, two second-stage engine failures, third stage failed to reignite; fix used helium gas to absorb vibrations; final tests of the fixes 18 Dec, three days before launch | A8 | |
+| The crew rated the mission as having only a fifty-fifty chance of fully succeeding | A8 | |
+| Sleep hard because of constant radio chatter and mechanical noises; planned sleep shifts abandoned | A8 | |
+| Three of the five windows fogged up (oils out-gassed from silicone sealant); the Moon almost impossible to see on the way out | A8 | |
+| Moon described as "plaster of Paris or sort of a grayish beach sand" | A8 | said by Lovell; script says "one of the crew" |
+| Crew scouted future landing sites, including the one in Mare Tranquillitatis where Apollo 11 later landed; over eight hundred 70 mm still photos | A8 | |
+| Crew exhausted, making mistakes, asking for answers to be repeated; commander ordered the other two to sleep and scrubbed the rest of the Moon observing, to be alert for the TV broadcast | A8 | |
+| After TEI, on regaining contact: "Please be informed, there is a Santa Claus"; CAPCOM: "That's affirmative, you are the best ones to know." | A8 | |
+| Christmas afternoon: TV tour of the spacecraft; afterwards a present in the food locker from Slayton (Director of Flight Crew Operations): a real turkey dinner with stuffing | A8 | "the crew's boss" |
+| Six minutes before entry the crew saw the Moon rising above Earth's horizon, as calculated; capsule rose briefly "like a skipping stone" | A8 | |
+| 10-foot swell after splashdown; first frogman 43 min after splashdown; on the Yorktown's deck 45 min later | A8 | |
+| Time "Men of the Year" 1968; the broadcasts won an Emmy; 1969 US stamp with the Earthrise and "In the beginning God ..." | A8 | |
+| First glimpses of the Moon came about ten minutes before the lunar orbit burn, sunlight obliquely lighting the surface; little time to appreciate the view | A8 | |
+| Pravda quoted the Interkosmos chairman calling the flight an "outstanding achievement of American space sciences and technology" | A8 | "official newspaper" |

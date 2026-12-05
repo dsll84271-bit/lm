@@ -2,7 +2,9 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {FONT} from '../../brand/fonts';
 import type {ShotProps} from '../../components/stage';
+import {Captions, type Word} from '../../flat/captions';
 import {SCENES} from './scenes';
+import words from './voiceover/words.json';
 import {SHOTS, TOTAL} from './timeline';
 
 export const EP17_FRAMES = TOTAL;
@@ -31,6 +33,7 @@ export const Episode17: React.FC = () => (
 				</Sequence>
 			);
 		})}
+		<Captions words={words as Word[]} />
 		<Audio src={staticFile('ep17-voiceover/voiceover.wav')} />
 		<Audio src={staticFile('ep17/music.mp3')} volume={0.85} />
 	</AbsoluteFill>

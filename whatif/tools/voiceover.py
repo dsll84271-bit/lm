@@ -74,11 +74,23 @@ def main():
     over = args.episode / "voice.json"
     # "_say" maps a word to a respelling the voice pronounces better; the
     # timings keep the original text.
+    # "_gap" / "_edge" override the silences between lines and at shot starts;
+    # "_holds" scales every [hold]/[pause] (0.5 = half as long). Faster pacing.
     say = {}
+    gap_line, shot_edge, hold_scale = GAP_LINE, SHOT_EDGE, 1.0
     if over.exists():
         for who, cfg in json.loads(over.read_text()).items():
             if who == "_say":
                 say = cfg
+                continue
+            if who == "_gap":
+                gap_line = float(cfg)
+                continue
+            if who == "_edge":
+                shot_edge = float(cfg)
+                continue
+            if who == "_holds":
+                hold_scale = float(cfg)
                 continue
             VOICES[who].update(cfg)
     if args.dry_run:
@@ -108,14 +120,14 @@ def main():
         lines = []
         spoken = [it for it in s["items"] if it["kind"] == "line"]
         if spoken:
-            silence(SHOT_EDGE)
+            silence(shot_edge)
         first = True
         for it in s["items"]:
             if it["kind"] in ("hold", "pause"):
-                silence(it["seconds"])
+                silence(it["seconds"] * hold_scale)
                 continue
             if not first:
-                silence(GAP_LINE)
+                silence(gap_line)
             first = False
             v = VOICES[it["who"]]
             spoken_text = it["text"]

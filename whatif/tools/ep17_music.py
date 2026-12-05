@@ -36,7 +36,8 @@ CUES = [
     ("stakes", "morning", 0, -1),  # Apollo 8, your seat
     ("roadmap", "coriolan", 0, -1),  # fastest, never seen, the photo
     ("plan", "figaro", 0, -4),  # the bold change of plan
-    ("rocket", "king", 0, -2),  # the Saturn V
+    ("race", "coriolan", 120, -3),  # the race with Zond 5
+    ("rocket", "king", 0, -2),  # the Saturn V and its shaky test
     ("launch", "coriolan", 40, 0),  # lift-off
     ("orbit", "anitra", 0, -3),  # checking everything
     ("tli", "king", 90, -1),  # go for the Moon
@@ -46,11 +47,14 @@ CUES = [
     ("behind", "ase", 0, -2),  # loss of signal
     ("farside", "hebrides", 120, -1),  # the far side
     ("earthrise", "morning", 0, -1),  # Earthrise
+    ("tired", "anitra", 100, -4),  # exhausted crew
     ("christmas", "ase", 30, -3),  # Christmas Eve broadcast
     ("home", "anitra", 60, -3),  # heading home
+    ("santa", "figaro", 30, -4),  # Santa Claus, turkey dinner
     ("reentry", "coriolan", 0, 0),  # the fireball
     ("splash", "figaro", 100, -4),  # splashdown
     ("saved", "ase", 60, -3),  # the telegram
+    ("legacy", "morning", 90, -2),  # Men of the Year, the stamp
     ("real", "morning", 60, -2),  # the real crew
     ("outro", "hebrides", 0, -1),  # the question
 ]

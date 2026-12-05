@@ -30,10 +30,24 @@ NARRATOR: This flight wasn't supposed to go to the Moon at all. The plan was a t
 
 [hold 0.4]
 
+### race
+*Flat: a small Soviet capsule loops round the Moon and back. Inside, a tortoise. Label: ZOND 5 · SEPTEMBER 1968. Then a newspaper: WHO'S FIRST?*
+
+NARRATOR: Why the rush? Because it's a race. In September, a Soviet spacecraft called Zond 5 flew all the way round the Moon and came back to Earth, with passengers on board. Tortoises. Real, live tortoises. And people at NASA, and in the newspapers, started to wonder if the Soviets would send people round the Moon next, before the year was even out.
+
+[hold 0.4]
+
 ### rocket
 *Photo: the Saturn V on the pad at twilight. A side-by-side scale: you, a house, the rocket. Label: 363 FEET.*
 
 NARRATOR: This is your ride. The Saturn V. It's three hundred and sixty three feet tall, and it has never carried a single person before. You'll be the first.
+
+[hold 0.4]
+
+### shaky
+*Flat: the rocket shaking up and down, warning tags: SHAKING · 2 ENGINES FAILED · WON'T RESTART. Then a coin spinning. Label: 50 / 50.*
+
+NARRATOR: And there's a problem. The last time this rocket flew, with nobody on board, it went badly. It shook up and down like a pogo stick. Two engines on the second stage failed. And the last stage wouldn't restart. Engineers spend months fixing it, using helium gas to soak up the shaking. The last tests of the fixes finish just three days before launch. Even the crew think there's only a fifty fifty chance the whole mission goes to plan.
 
 [hold 0.4]
 
@@ -86,10 +100,17 @@ NARRATOR: Getting to the Moon takes nearly three days. Sixty eight hours of coas
 
 [hold 0.4]
 
+### nosleep
+*Flat: the cabin at night, a speaker crackling, you wide awake. Then the windows fog over, the Moon a blur behind them. Label: 3 OF 5 WINDOWS FOGGED.*
+
+NARRATOR: And nobody sleeps properly. The radio chatters all the time, the machines hum and click, and the plan to take turns sleeping falls apart. Even worse, three of the five windows fog up, from oils leaking out of the window seals. So for almost the whole trip, you can barely see the Moon you're flying to.
+
+[hold 0.4]
+
 ### behind
 *Map: the dot slips behind the Moon. The radio line from Earth snaps. HUD: LOSS OF SIGNAL.*
 
-NARRATOR: On Christmas Eve, you swing round behind the Moon. And the radio cuts out. For the first time ever, humans are out of contact with Earth. One of the crew says, we'll see you on the other side.
+NARRATOR: On Christmas Eve, you swing round behind the Moon. And the radio cuts out. For the first time ever, humans are out of contact with Earth. One of the crew says, we'll see you on the other side. Ten minutes before the big burn, you finally get your first real look at the Moon, sunlight just catching the craters. But there's no time to stare.
 
 [hold 0.4]
 
@@ -104,6 +125,13 @@ NARRATOR: And here's the scary part. Right now, behind the Moon, with nobody lis
 *Photo: the cratered grey far side, sliding past the window.*
 
 NARRATOR: It works. And out of the window is something no human had ever seen. The far side of the Moon. Grey, and full of craters, as far as you can see.
+
+[hold 0.4]
+
+### firstlook
+*Flat: the window, craters below, a camera clicking. A map pin drops on a flat dark patch: SEA OF TRANQUILLITY. Counter: PHOTOS 0 → 800+.*
+
+NARRATOR: Over the radio, one of the crew describes it. Like plaster of Paris, or greyish beach sand. And you have a job to do. You're scouting places where future crews could land, including a flat, dark patch called the Sea of Tranquillity. In July next year, the first people will walk on the Moon, right there. By the end of the trip, you've taken more than eight hundred photos.
 
 [hold 0.4]
 
@@ -128,6 +156,13 @@ NARRATOR: That photo is called Earthrise. It was named one of the hundred photog
 
 [hold 0.6]
 
+### tired
+*Flat: the cabin, everyone drooping, a checklist with mistakes crossed out. The commander points: SLEEP. Label: NO REAL SLEEP IN 3 DAYS.*
+
+NARRATOR: By now, nobody has had a proper night's sleep in three days. The crew start making mistakes, and asking for things to be repeated. So the commander orders the other two to get some sleep, and cancels the rest of the Moon watching. Because tonight, a huge number of people are going to be watching you.
+
+[hold 0.4]
+
 ### christmas
 *Flat: an old 1960s TV in a living room, then a map of the world full of little glowing TVs. Label: ¼ OF EVERYONE ALIVE.*
 
@@ -142,6 +177,13 @@ NARRATOR: On Christmas Day, it's time to go home. And again, the engine has to f
 
 [hold 0.4]
 
+### santa
+*Map: the dot comes round the Moon, the radio line reconnects. Radio card: "PLEASE BE INFORMED, THERE IS A SANTA CLAUS."*
+
+NARRATOR: When you come back round, and the radio comes back, the navigator has a message for Earth. Please be informed, there is a Santa Claus. And mission control replies, that's affirmative. You are the best ones to know.
+
+[hold 0.4]
+
 ### oops
 *Flat: the computer panel, numbers vanishing. You look out at two bright stars, labelled RIGEL and SIRIUS.*
 
@@ -149,17 +191,24 @@ NARRATOR: On the way back, the navigator accidentally wipes part of the computer
 
 [hold 0.4]
 
+### dinner
+*Flat: a TV camera in the cabin, then the food locker opens: a turkey dinner pack with a bow. Label: A PRESENT FROM HOUSTON.*
+
+NARRATOR: On Christmas afternoon, the crew gives a TV tour of the capsule. And afterwards, they find a surprise hidden in the food locker. A present from their boss back on Earth. A real turkey dinner, with stuffing.
+
+[hold 0.4]
+
 ### reentry
 *Photo: the re-entry fireball streaking across the sky. Then inside: you pressed into your seat. Label: 6 G.*
 
-NARRATOR: Then you hit the air. The capsule becomes a fireball, and you're squashed into your seat at six times your weight. At thirty thousand feet, little parachutes pop out. At ten thousand feet, three big ones.
+NARRATOR: Six minutes before you hit the air, you watch the Moon rise over the edge of the Earth, exactly when the maths said it would. Then you hit the air. The capsule becomes a fireball, and you're squashed into your seat at six times your weight. For a moment it even bounces back up, like a skipping stone. At thirty thousand feet, little parachutes pop out. At ten thousand feet, three big ones.
 
 [hold 0.4]
 
 ### splash
 *Flat: the capsule hits the Pacific, flips upside down, then three orange bags puff up and turn it the right way. A ship on the horizon. Label: USS YORKTOWN.*
 
-NARRATOR: Splash. You land in the Pacific Ocean, and the capsule flips upside down. But three big balloons puff up and turn you the right way. And a navy ship comes to pick you up. Six days, and two hundred and thirty four thousand miles from home, at the farthest point.
+NARRATOR: Splash. You land in the Pacific Ocean, and the capsule flips upside down. But three big balloons puff up and turn you the right way. Ten foot waves rock you while you wait. A navy diver reaches you after forty three minutes, and soon you're standing on the deck of an aircraft carrier. Six days, and two hundred and thirty four thousand miles from home, at the farthest point.
 
 [hold 0.5]
 
@@ -169,6 +218,13 @@ NARRATOR: Splash. You land in the Pacific Ocean, and the capsule flips upside do
 NARRATOR: Nineteen sixty eight had been a really hard year. And after you got home, the crew got a telegram from a stranger. It said, thank you Apollo 8. You saved nineteen sixty eight.
 
 [hold 0.6]
+
+### legacy
+*Cards stack up: MEN OF THE YEAR · AN EMMY AWARD · A POSTAGE STAMP ("IN THE BEGINNING GOD...").*
+
+NARRATOR: The crew were named Time magazine's Men of the Year. Their TV broadcasts won an Emmy award. And the Earthrise photo went on a postage stamp, with the words, in the beginning, God. Even in the Soviet Union, the official newspaper called it an outstanding achievement.
+
+[hold 0.4]
 
 ### real
 *Name cards over the Earthrise photo.*
