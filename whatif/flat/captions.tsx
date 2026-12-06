@@ -10,7 +10,7 @@ import {UI} from '../components/ui';
 
 export type Word = [number, number, string];
 
-const KEY = /\d|^(no|never|first|nobody|fastest|scary|fireball|splash|earthrise)$/i;
+const KEY = /\d|^(no|never|first|nobody|fastest|scary|fireball|splash|earthrise|alive|pitchforks|smacks|sheep|duck|rooster)$/i;
 
 export const Captions: React.FC<{words: Word[]; fps?: number; bar?: number}> = ({words, fps = 30, bar = 138}) => {
 	const frame = useCurrentFrame();

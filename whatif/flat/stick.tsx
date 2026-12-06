@@ -32,6 +32,8 @@ export type StickProps = {
 	/** Gold visor down (for crew members, so no real person is shown). */
 	visor?: boolean;
 	thinking?: boolean;
+	/** A hat: a 1780s tricorn. */
+	hat?: 'tricorn';
 	opacity?: number;
 	still?: boolean;
 };
@@ -62,6 +64,7 @@ export const Stick: React.FC<StickProps> = ({
 	suit = false,
 	visor = false,
 	thinking = false,
+	hat,
 	opacity = 1,
 	still = false,
 }) => {
@@ -167,6 +170,19 @@ export const Stick: React.FC<StickProps> = ({
 					{mouth}
 				</>
 			)}
+			{hat === 'tricorn' ? (
+				<g>
+					<path
+						d={`M -185 ${headY - 50} Q -175 ${headY - 150} -70 ${headY - 128} Q 0 ${headY - 215} 70 ${headY - 128} Q 175 ${headY - 150} 185 ${headY - 50} Q 95 ${headY - 92} 0 ${headY - 74} Q -95 ${headY - 92} -185 ${headY - 50} Z`}
+						fill="#2B2540"
+						stroke={edge}
+						strokeWidth={12}
+						strokeLinejoin="round"
+					/>
+					<path d={`M -170 ${headY - 58} Q -95 ${headY - 98} 0 ${headY - 82} Q 95 ${headY - 98} 170 ${headY - 58}`} stroke="#D9A43A" strokeWidth={10} fill="none" strokeLinecap="round" />
+					<circle cx={40} cy={headY - 120} r={14} fill="#D9A43A" />
+				</g>
+			) : null}
 			{suit ? (
 				<g>
 					<circle cx={0} cy={headY} r={R * 1.5} fill="rgba(190,230,255,0.10)" stroke={edge} strokeWidth={10} />
