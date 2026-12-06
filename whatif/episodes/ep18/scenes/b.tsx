@@ -666,10 +666,10 @@ const Mania: React.FC<ShotProps> = ({frame, dur, lines}) => {
 	const king = cue(l, 'And the King makes');
 	if (frame < king - 3) {
 		const items = [
-			{at: appear, x: 420, label: 'FANS'},
-			{at: appear + 14, x: 800, label: 'FURNITURE'},
-			{at: appear + 28, x: 1180, label: 'HANDKERCHIEFS'},
-			{at: appear + 42, x: 1540, label: 'UMBRELLAS'},
+			{at: Math.min(appear, 10), x: 420, label: 'FANS'},
+			{at: Math.min(appear, 10) + 14, x: 800, label: 'FURNITURE'},
+			{at: Math.min(appear, 10) + 28, x: 1180, label: 'HANDKERCHIEFS'},
+			{at: Math.min(appear, 10) + 42, x: 1540, label: 'UMBRELLAS'},
 		];
 		return (
 			<AbsoluteFill style={{background: '#4A2E2A'}}>
