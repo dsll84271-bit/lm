@@ -1,0 +1,356 @@
+{
+ "seconds": 159.013,
+ "shots": [
+  {
+   "id": "title",
+   "start": 0.0,
+   "end": 9.463,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The thirty ninth Hunger Games were held inside a cave, where one minute without light got a tribute torn to pieces by creatures no one could explain.",
+     "start": 0.8,
+     "end": 9.463
+    }
+   ]
+  },
+  {
+   "id": "cavern",
+   "start": 9.463,
+   "end": 16.754,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The tributes rise into a cavern buried under a mountain. The only daylight falls through a single hole in the roof,",
+     "start": 10.263,
+     "end": 16.754
+    }
+   ]
+  },
+  {
+   "id": "horn",
+   "start": 16.754,
+   "end": 20.049,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "and it lands right on the Cornucopia.",
+     "start": 17.554,
+     "end": 20.049
+    }
+   ]
+  },
+  {
+   "id": "lantern",
+   "start": 20.049,
+   "end": 24.637,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Every tribute starts with a burning lantern, and one night of oil,",
+     "start": 20.849,
+     "end": 24.637
+    }
+   ]
+  },
+  {
+   "id": "cans",
+   "start": 24.637,
+   "end": 29.315,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "and every other drop is stacked in cans inside the Cornucopia.",
+     "start": 25.437,
+     "end": 29.315
+    }
+   ]
+  },
+  {
+   "id": "gong",
+   "start": 29.315,
+   "end": 31.609,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "When the gong rings,",
+     "start": 30.115,
+     "end": 31.609
+    }
+   ]
+  },
+  {
+   "id": "careers",
+   "start": 31.609,
+   "end": 38.298,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "the Careers from One, Two, and Four take the Cornucopia, so six tributes now own all of the oil.",
+     "start": 32.409,
+     "end": 38.298
+    }
+   ]
+  },
+  {
+   "id": "eight",
+   "start": 38.298,
+   "end": 47.359,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the first night, a girl from District Eight lets her lantern burn down, and something white crawls down the tunnel wall on all fours, and rips her apart.",
+     "start": 39.098,
+     "end": 47.359
+    }
+   ]
+  },
+  {
+   "id": "pale",
+   "start": 47.359,
+   "end": 51.488,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Capitol calls them the Pale Ones. They won't go near light,",
+     "start": 48.159,
+     "end": 51.488
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "start": 51.488,
+   "end": 56.625,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "and the broadcast starts a one minute clock every time a lantern goes out.",
+     "start": 52.288,
+     "end": 56.625
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "start": 56.625,
+   "end": 62.7,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Capitol bets on a boy from District Twelve, because his whole district works underground.",
+     "start": 57.425,
+     "end": 62.7
+    }
+   ]
+  },
+  {
+   "id": "miner",
+   "start": 62.7,
+   "end": 68.873,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He makes one night of oil last three, and then the pack catches him at the Cornucopia, taking more.",
+     "start": 63.5,
+     "end": 68.873
+    }
+   ]
+  },
+  {
+   "id": "hunt",
+   "start": 68.873,
+   "end": 77.153,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The pack hunts in ones and twos, and the girl from District One stays back to guard the oil, and refill the lanterns every morning.",
+     "start": 69.673,
+     "end": 77.153
+    }
+   ]
+  },
+  {
+   "id": "four",
+   "start": 77.153,
+   "end": 83.712,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the third day, the girl from District Four is deep in a tunnel when her flame dies, hours too early.",
+     "start": 77.953,
+     "end": 83.712
+    }
+   ]
+  },
+  {
+   "id": "blame",
+   "start": 83.712,
+   "end": 88.151,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Two more Careers go the same way, and the pack blames the cave.",
+     "start": 84.512,
+     "end": 88.151
+    }
+   ]
+  },
+  {
+   "id": "sixth",
+   "start": 88.151,
+   "end": 93.23,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "By the sixth day, every other district is dead, and three Careers are left.",
+     "start": 88.951,
+     "end": 93.23
+    }
+   ]
+  },
+  {
+   "id": "roof",
+   "start": 93.23,
+   "end": 97.734,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Gamemakers seal the hole in the roof, and there's one can of oil.",
+     "start": 94.03,
+     "end": 97.734
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "start": 97.734,
+   "end": 102.571,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They agree to split it three ways, and the girl from One does the pouring.",
+     "start": 98.534,
+     "end": 102.571
+    }
+   ]
+  },
+  {
+   "id": "chase",
+   "start": 102.571,
+   "end": 110.451,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The boy from District Two kills her district partner and comes for her, and she runs into the tunnels, and stays just ahead of him.",
+     "start": 103.371,
+     "end": 110.451
+    }
+   ]
+  },
+  {
+   "id": "hisout",
+   "start": 110.451,
+   "end": 115.032,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then his lantern dies hours early, exactly like the others.",
+     "start": 111.251,
+     "end": 115.032
+    }
+   ]
+  },
+  {
+   "id": "shutter",
+   "start": 115.032,
+   "end": 120.846,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He runs for her light, and she lets him get halfway, before she closes the shutter on hers.",
+     "start": 115.832,
+     "end": 120.846
+    }
+   ]
+  },
+  {
+   "id": "clocks",
+   "start": 120.846,
+   "end": 126.101,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now they're both in the dark, but his minute started thirty seconds before hers.",
+     "start": 121.646,
+     "end": 126.101
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "start": 126.101,
+   "end": 134.159,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "She stands against the wall and listens, and when the Pale Ones reach him, she opens the shutter, with half a minute left on her own clock.",
+     "start": 126.901,
+     "end": 134.159
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "start": 134.159,
+   "end": 139.459,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The victor of the thirty ninth Hunger Games is Sable Voss, from District One.",
+     "start": 134.959,
+     "end": 139.459
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 139.459,
+   "end": 146.026,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "She filled every lantern the pack carried, and four Careers died because of how little oil she poured.",
+     "start": 140.259,
+     "end": 146.026
+    }
+   ]
+  },
+  {
+   "id": "mentor",
+   "start": 146.026,
+   "end": 152.343,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "She goes home to District One and becomes a mentor, and two of her tributes are Gloss and Cashmere,",
+     "start": 146.826,
+     "end": 152.343
+    }
+   ]
+  },
+  {
+   "id": "siblings",
+   "start": 152.343,
+   "end": 159.013,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "the brother and sister who win the sixty third and sixty fourth Hunger Games.",
+     "start": 153.143,
+     "end": 157.513
+    }
+   ]
+  }
+ ]
+}
