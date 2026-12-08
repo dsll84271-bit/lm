@@ -1,0 +1,174 @@
+{
+ "seconds": 54.37,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.028,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Dallas traded the best young player in the world. Now he's number one in the MVP race.",
+     "start": 0.08,
+     "end": 5.028
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "start": 5.028,
+   "end": 12.397,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "February 2025, just after midnight. The Mavericks sent Luka Don\u010di\u0107 to the Lakers, for Anthony Davis.",
+     "start": 5.108,
+     "end": 12.397
+    }
+   ]
+  },
+  {
+   "id": "finals",
+   "start": 12.397,
+   "end": 16.182,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Eight months earlier, Luka had carried Dallas to the NBA Finals.",
+     "start": 12.477,
+     "end": 16.182
+    }
+   ]
+  },
+  {
+   "id": "reason",
+   "start": 16.182,
+   "end": 19.505,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The general manager's reason? Defense wins championships.",
+     "start": 16.262,
+     "end": 19.505
+    }
+   ]
+  },
+  {
+   "id": "hurt",
+   "start": 19.505,
+   "end": 21.715,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Davis got hurt in his very first game.",
+     "start": 19.585,
+     "end": 21.715
+    }
+   ]
+  },
+  {
+   "id": "lottery",
+   "start": 21.715,
+   "end": 27.899,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Dallas did get one lucky break. A 1.8% lottery chance hit, and handed them Cooper Flagg.",
+     "start": 21.795,
+     "end": 27.899
+    }
+   ]
+  },
+  {
+   "id": "fired",
+   "start": 27.899,
+   "end": 33.723,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But the fans never stopped chanting. Fire Nico. Nine months after the trade, Dallas fired him.",
+     "start": 27.979,
+     "end": 33.723
+    }
+   ]
+  },
+  {
+   "id": "again",
+   "start": 33.723,
+   "end": 37.02,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then they traded Davis too, for role players and late picks.",
+     "start": 33.803,
+     "end": 37.02
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "start": 37.02,
+   "end": 40.657,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "His whole Dallas career? 29 games. 16 wins.",
+     "start": 37.1,
+     "end": 40.657
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "start": 40.657,
+   "end": 43.182,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So Luka Don\u010di\u0107 turned into 16 wins.",
+     "start": 40.737,
+     "end": 43.182
+    }
+   ]
+  },
+  {
+   "id": "crash",
+   "start": 43.182,
+   "end": 46.263,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Last season, Dallas went 26 and 56.",
+     "start": 43.262,
+     "end": 46.263
+    }
+   ]
+  },
+  {
+   "id": "luka",
+   "start": 46.263,
+   "end": 51.794,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And Luka? Over 36 points a game, the most in the league. The Lakers are 18 and 5.",
+     "start": 46.343,
+     "end": 51.794
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 51.794,
+   "end": 54.37,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Worst trade in NBA history? Yes or no?",
+     "start": 51.874,
+     "end": 54.37
+    }
+   ]
+  }
+ ]
+}
