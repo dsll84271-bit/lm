@@ -1,0 +1,160 @@
+{
+ "seconds": 175.923,
+ "shots": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 21.668,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, palate cleanser. Because after that one, we need something a bit sillier.",
+     "start": 0.85,
+     "end": 5.314
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's nineteen ninety-nine. Las Vegas. And if you weren't around in the nineties, you need to understand something. Beanie Babies were not just toys. People collected them. People thought they were an investment. People got, let's say, very serious about them.",
+     "start": 5.734,
+     "end": 21.668
+    }
+   ]
+  },
+  {
+   "id": "divorce",
+   "start": 21.668,
+   "end": 50.098,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, a married couple get divorced, and the divorce goes through earlier that year. And in the divorce, they're supposed to split their Beanie Baby collection. Which, according to the local paper, was estimated to be worth somewhere between two and a half, and five thousand dollars.",
+     "start": 22.518,
+     "end": 39.441
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they just. Don't. The collection stays with the ex-wife.",
+     "start": 39.861,
+     "end": 43.41
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the ex-husband goes back to court. To ask a judge to make her hand over his share of the Beanie Babies.",
+     "start": 43.83,
+     "end": 50.098
+    }
+   ]
+  },
+  {
+   "id": "judge",
+   "start": 50.098,
+   "end": 95.293,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the judge, Gerald Hardcastle, of the family court in Clark County, had clearly had enough.",
+     "start": 50.948,
+     "end": 56.742
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He told the Las Vegas Sun, quote, this isn't about toys. It's about control.",
+     "start": 57.162,
+     "end": 61.833
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He also pointed out that, because they couldn't sort it out themselves, it now needed a district court judge, a bailiff, and a court reporter. For Beanie Babies.",
+     "start": 62.253,
+     "end": 71.482
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he came up with a solution. They had to bring all the Beanie Babies into court, spread them out on the floor, and take turns picking, one each, until they were all gone.",
+     "start": 71.902,
+     "end": 81.589
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And, here's the best part. He invited the press.",
+     "start": 82.009,
+     "end": 84.735
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His logic was basically, if you're not embarrassed to stand in front of a judge and ask him to divide your Beanie Babies, why would you be embarrassed if reporters are watching?",
+     "start": 85.155,
+     "end": 95.293
+    }
+   ]
+  },
+  {
+   "id": "floor",
+   "start": 95.293,
+   "end": 149.486,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, on a Friday morning in November, there they are. Dozens of stuffed toys, spread across a courtroom floor in Las Vegas. The ex-wife crouching down next to her ex-husband.",
+     "start": 96.143,
+     "end": 107.173
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She got first pick. And according to the Sun, Maple the Bear was the first to go.",
+     "start": 107.593,
+     "end": 112.347
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the courtroom was silent, for about three minutes, while the two of them took turns picking Beanie Babies. In total silence. In front of a judge, and the press.",
+     "start": 112.767,
+     "end": 122.377
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Ten minutes after the hearing started, the judge adjourned it. And they picked up their babies, and left.",
+     "start": 122.797,
+     "end": 128.56
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A photographer was there, and the photo of the two of them on the floor surrounded by toys is still going around the internet decades later. Snopes checked it, and it's real.",
+     "start": 128.98,
+     "end": 139.414
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her lawyer said the thing everyone was thinking. Quote. Two people should be able to divide up a Beanie Baby collection by themselves, without the help of the court.",
+     "start": 139.834,
+     "end": 149.486
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "start": 149.486,
+   "end": 175.923,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My take? Honestly, this judge is my hero. He didn't make a big ruling. He just made them do the most embarrassing possible version of the thing they couldn't do like adults.",
+     "start": 150.336,
+     "end": 160.787
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And both of them reportedly said the whole thing was embarrassing. Which, yes. That was the point.",
+     "start": 161.207,
+     "end": 166.788
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the reporter who wrote it up opened the article with this line, which I will never be over. Quote. Divorce is often hardest on the babies.",
+     "start": 167.208,
+     "end": 175.923
+    }
+   ]
+  }
+ ]
+}
