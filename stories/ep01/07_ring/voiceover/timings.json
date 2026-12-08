@@ -1,0 +1,210 @@
+{
+ "seconds": 203.966,
+ "shots": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 23.046,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, relationship drama. And a ring that cost about seventy thousand dollars.",
+     "start": 0.85,
+     "end": 5.861
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In twenty seventeen, a man in Massachusetts bought a diamond engagement ring, for about seventy thousand dollars. And that August, he proposed, at a golf resort on Cape Cod. She said yes.",
+     "start": 6.281,
+     "end": 18.924
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, a little while later, he saw some messages on her phone.",
+     "start": 19.344,
+     "end": 23.046
+    }
+   ]
+  },
+  {
+   "id": "texts",
+   "start": 23.046,
+   "end": 52.258,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They were to another man. And one of them said, more or less, that her fianc\u00e9 was going to be away in Connecticut for three days.",
+     "start": 23.896,
+     "end": 31.286
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And not long after, he ended the engagement. Reportedly, by voicemail.",
+     "start": 31.706,
+     "end": 36.049
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, I want to be really careful here, because a judge later looked at all of this, and found that the other man was a friend she'd known for more than forty years. And they were not in a romantic relationship.",
+     "start": 36.469,
+     "end": 48.633
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So whatever he thought was going on, the court said it wasn't.",
+     "start": 49.053,
+     "end": 52.258
+    }
+   ]
+  },
+  {
+   "id": "lawsuit",
+   "start": 52.258,
+   "end": 82.437,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In January twenty eighteen, he took her to court. He wanted the ring back, and the wedding bands.",
+     "start": 53.108,
+     "end": 58.528
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she counter-sued, because he'd promised to pay for some dental surgery for her, and then didn't.",
+     "start": 58.948,
+     "end": 64.571
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now here's the thing. Massachusetts had a rule about engagement rings, from a case way back in nineteen fifty-nine. The ring is a gift, but it's a gift on a condition. The wedding.",
+     "start": 64.991,
+     "end": 76.597
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And if the wedding doesn't happen, then who keeps the ring depends on who was at fault for the break-up.",
+     "start": 77.017,
+     "end": 82.437
+    }
+   ]
+  },
+  {
+   "id": "trial",
+   "start": 82.437,
+   "end": 111.8,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the trial judge had to decide who was at fault. And the judge found, it was him.",
+     "start": 83.287,
+     "end": 88.361
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The judge had found the friendship was innocent. So he'd ended the engagement over something that wasn't real. And under the old rule, that meant the person who broke it off, without a good reason, loses the ring.",
+     "start": 88.781,
+     "end": 101.004
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she got to keep the seventy thousand dollar ring. And she was awarded about forty-three thousand dollars for the dental work too.",
+     "start": 101.424,
+     "end": 108.804
+    },
+    {
+     "who": "NARRATOR",
+     "text": "As you can imagine, he did not accept that.",
+     "start": 109.224,
+     "end": 111.8
+    }
+   ]
+  },
+  {
+   "id": "appeals",
+   "start": 111.8,
+   "end": 163.424,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In twenty twenty-three, the state's Appeals Court reversed it. They said the evidence didn't really show he was at fault. Just ending an engagement doesn't make you the bad guy.",
+     "start": 112.65,
+     "end": 123.233
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then it went up to the highest court in Massachusetts, the Supreme Judicial Court.",
+     "start": 123.653,
+     "end": 128.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And in November twenty twenty-four, they did something bigger than just pick a side. They threw out the old rule.",
+     "start": 128.934,
+     "end": 135.283
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The court said it was joining what it called the modern trend, and would, quote, retire the concept of fault in this context.",
+     "start": 135.703,
+     "end": 143.105
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The new rule is simple. If the wedding doesn't happen, and the engagement ends, the engagement ring goes back to whoever bought it. Regardless of fault.",
+     "start": 143.525,
+     "end": 152.57
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Part of their reasoning was actually kind of sweet. The whole point of an engagement is to test whether you really want to get married. So you shouldn't be punished for deciding you don't.",
+     "start": 152.99,
+     "end": 163.424
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "start": 163.424,
+   "end": 173.252,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he got the ring back. And the wedding band.",
+     "start": 164.274,
+     "end": 166.741
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But, she kept the dental money, because he hadn't challenged that part on appeal. So it wasn't a total loss.",
+     "start": 167.161,
+     "end": 173.252
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "start": 173.252,
+   "end": 203.966,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My take? I actually think the new rule is the right one. Courts trying to work out who's to blame for a break-up is a nightmare. Nobody wins that.",
+     "start": 174.102,
+     "end": 182.787
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But it's a bit wild that the rule changed in a case where the judge who heard all the evidence found she hadn't done anything wrong.",
+     "start": 183.207,
+     "end": 190.524
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And if you take one thing from this story, it's this. If you're worried about a text on your partner's phone, maybe ask them about it, before you call it off by voicemail. Because that one voicemail turned into seven years in court.",
+     "start": 190.944,
+     "end": 203.966
+    }
+   ]
+  }
+ ]
+}

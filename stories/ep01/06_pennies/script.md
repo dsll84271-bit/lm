@@ -32,7 +32,7 @@ NARRATOR: It's permanently banned from breaking federal wage laws again. It had 
 NARRATOR: One of the department's regional officials put it like this. Quote. This case should serve as notice to employers that retaliation will not be tolerated.
 
 ### take
-NARRATOR: My take? This is one of my favourite stories ever. Because the boss tried to win with pettiness, and the worker won with paperwork.
+NARRATOR: My take? This is one of my favourite stories ever. Because the boss tried to win by being petty, and the worker won with paperwork.
 NARRATOR: He turned nine hundred and fifteen dollars into a federal case, that ended up getting eight other people paid too.
 NARRATOR: Now, I couldn't find anything saying whether all that money was actually handed over in the end. But the judgment is real, and so is the notice on the wall.
 NARRATOR: And somewhere out there, there's a guy with a nineteen thirty-seven penny, that probably still smells a little bit like engine oil.

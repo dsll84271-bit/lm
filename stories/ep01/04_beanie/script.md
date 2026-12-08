@@ -25,7 +25,7 @@ NARRATOR: She got first pick. And according to the Sun, Maple the Bear was the f
 NARRATOR: And then the courtroom was silent, for about three minutes, while the two of them took turns picking Beanie Babies. In total silence. In front of a judge, and the press.
 NARRATOR: Ten minutes after the hearing started, the judge adjourned it. And they picked up their babies, and left.
 NARRATOR: A photographer was there, and the photo of the two of them on the floor surrounded by toys is still going around the internet decades later. Snopes checked it, and it's real.
-NARRATOR: And her lawyer said the thing everyone was thinking. Quote. Two people should be able to divide up a Beanie Baby collection by themselves, without the help of the court.
+NARRATOR: And her attorney said the thing everyone was thinking. Quote. Two people should be able to divide up a Beanie Baby collection by themselves, without the help of the court.
 
 ### take
 NARRATOR: My take? Honestly, this judge is my hero. He didn't make a big ruling. He just made them do the most embarrassing possible version of the thing they couldn't do like adults.

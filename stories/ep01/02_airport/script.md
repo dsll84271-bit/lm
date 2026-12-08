@@ -21,7 +21,7 @@ NARRATOR: And then, and this is my favourite part, she also claimed back a ferry
 NARRATOR: Which tells you everything about where that relationship was at, by this point.
 
 ### hearing
-NARRATOR: So the question for the tribunal was pretty simple. Was there a contract? When he said yes, I'll drive you, yes, I'll mind the dogs, was that a legal promise?
+NARRATOR: So the question for the tribunal was pretty simple. Was there a contract? When he said yes, I'll drive you, yes, I'll look after the dogs, was that a legal promise?
 NARRATOR: He emailed to say he wouldn't be joining the hearing by phone. The referee rang him anyway. He didn't answer. Which, at this point, is kind of on brand.
 
 ### ruling

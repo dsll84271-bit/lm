@@ -19,7 +19,7 @@ NARRATOR: But that's kind of the deal on a family farm, right? You work for less
 ### letter
 NARRATOR: In two thousand and eight, he complained about his pay. And his dad wrote him a letter, with a line in it that has stuck with me ever since I read it.
 NARRATOR: His father wrote that he was, quote, somewhat saddened that you wish to be regarded as an ordinary employee, rather than a valued member of the family.
-NARRATOR: Oof.
+NARRATOR: Ouch.
 NARRATOR: And I can see both sides of that sentence. From the dad's side, a family farm runs on that feeling that you're all in it together. But from the son's side, he's being told that asking to be paid properly is a kind of betrayal.
 NARRATOR: Things did get better for a while. In twenty twelve, each son got his own farm partnership with the parents, with a share of the profits. And the court found that around then, the dad promised both sons they'd inherit equally.
 NARRATOR: But father and son kept clashing. About where the business was going, and how much control the son should have.
@@ -33,7 +33,7 @@ NARRATOR: Think about that for a second. You're nearly fifty. You've worked one 
 NARRATOR: So, he sued his parents.
 
 ### law
-NARRATOR: Quick bit of law, and I promise it's the interesting kind. In England there's a rule called proprietary estoppel.
+NARRATOR: Okay, a quick bit of law, and I promise it's the interesting kind. In England there's a rule called proprietary estoppel.
 NARRATOR: It basically says, if someone promises you something about their property, and you rely on that promise, and you give things up because of it, they can't just take it back when that would be unfair.
 NARRATOR: And the trial judge found that's what happened here. The dad had promised him a big enough stake in the farm to keep farming after his parents died. And he had given up decades of proper wages, relying on it.
 NARRATOR: So in twenty nineteen, the High Court ordered the parents to pay him now. Half the value of the dairy business, plus forty percent of the value of the farm, after tax. Before some adjustments, that came to roughly one point three million pounds.
