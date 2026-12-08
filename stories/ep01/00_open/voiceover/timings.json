@@ -1,0 +1,61 @@
+{
+ "seconds": 46.158,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 30.129,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In a little village in the south-west of France, there's a pond. It's been there for over a hundred years. And it's full of frogs.",
+     "start": 0.55,
+     "end": 7.538
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And every night in spring, those frogs sing. And an expert measured them, at sixty-three decibels. That's about as loud as a washing machine.",
+     "start": 7.858,
+     "end": 16.191
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the neighbours could not stand it. So they took the pond's owners, a retired couple, to court.",
+     "start": 16.511,
+     "end": 21.578
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the courts ended up putting that couple in a position where, whatever they did next, they were breaking the law.",
+     "start": 21.898,
+     "end": 27.541
+    },
+    {
+     "who": "NARRATOR",
+     "text": "We'll get to how that's even possible at the end.",
+     "start": 27.861,
+     "end": 30.129
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "start": 30.129,
+   "end": 46.158,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because every story in this video is real. Every single one of them ended up in front of a judge. And all the sources are in the description, if you want to check them yourself.",
+     "start": 30.679,
+     "end": 40.31
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So get comfy, and let's start a new world. Starting with a lottery ticket, and a twelve dollar receipt.",
+     "start": 40.63,
+     "end": 46.158
+    }
+   ]
+  }
+ ]
+}

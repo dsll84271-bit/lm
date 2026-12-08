@@ -1,0 +1,222 @@
+{
+ "seconds": 256.023,
+ "shots": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 27.063,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, so picture this. You work at a trucking company in British Columbia, in Canada, and you and a few of your coworkers have a little lottery thing going.",
+     "start": 0.55,
+     "end": 9.394
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nothing official. There's a group chat, people chip in, somebody goes and buys the tickets, and every week you all quietly imagine quitting on the same day.",
+     "start": 9.714,
+     "end": 18.708
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then one day you're scrolling, and you see one of the guys from work. Holding a giant cheque. For two million dollars.",
+     "start": 19.028,
+     "end": 25.566
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And nobody told you.",
+     "start": 25.886,
+     "end": 27.063
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "start": 27.063,
+   "end": 67.413,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, the guy at the centre of all this is a trucker from Surrey, just outside Vancouver. And he really, really likes the lottery.",
+     "start": 27.613,
+     "end": 35.024
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He told the court it all started years earlier, back in India, when he won a washing machine in a lottery. Which, honestly, is a great origin story. Most gambling habits don't come with a free appliance.",
+     "start": 35.344,
+     "end": 47.325
+    },
+    {
+     "who": "NARRATOR",
+     "text": "By the time of this story, he says he was spending around four hundred dollars a month on tickets. Four hundred. A month.",
+     "start": 47.645,
+     "end": 54.112
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And on top of his own tickets, from at least twenty twenty-one, he was part of this group at work. According to his coworkers, they pooled money for tickets on Mondays and Fridays, and a lot of it was organised through a WhatsApp group.",
+     "start": 54.432,
+     "end": 67.413
+    }
+   ]
+  },
+  {
+   "id": "win",
+   "start": 67.413,
+   "end": 99.136,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, on Monday the fifteenth of August, twenty twenty-two, he wins. The two million dollar jackpot, on a game called B C forty-nine.",
+     "start": 67.963,
+     "end": 76.191
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his coworkers find out several days later, the way you find out anything these days. A photo of him with the big novelty cheque goes up online.",
+     "start": 76.511,
+     "end": 85.253
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now put yourself in their shoes for a second. You've been chipping in for over a year, the guy who wins is in your pool, and your brain goes straight to one place. That was our ticket.",
+     "start": 85.573,
+     "end": 95.443
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Four of them sued him, in the Supreme Court of British Columbia.",
+     "start": 95.763,
+     "end": 99.136
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "start": 99.136,
+   "end": 146.956,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Their case had two parts. First, that he bought the winning ticket with the pool's money. And second, that even if he didn't, he was supposed to be buying tickets for the pool that day anyway, so the win should count as theirs.",
+     "start": 99.686,
+     "end": 112.221
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I get the logic. But there was a problem, and it's the problem with basically every office lottery pool ever. None of it was written down.",
+     "start": 112.541,
+     "end": 120.691
+    },
+    {
+     "who": "NARRATOR",
+     "text": "No rules. No list of who paid what. No \"this ticket belongs to the group\". Just vibes, and a group chat.",
+     "start": 121.011,
+     "end": 127.297
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when the court went through that group chat, from June twenty twenty-one to early August twenty twenty-two, there were only sixteen photos of tickets being bought for the group. Each one somewhere between forty and a hundred and forty dollars.",
+     "start": 127.617,
+     "end": 140.617
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the group buys were real. They just didn't happen that often, and when they did, they were a decent chunk of money.",
+     "start": 140.937,
+     "end": 146.956
+    }
+   ]
+  },
+  {
+   "id": "receipt",
+   "start": 146.956,
+   "end": 188.603,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that is where the twelve dollars comes in.",
+     "start": 147.506,
+     "end": 149.708
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The lottery corporation keeps records of what gets bought, and where. And on the day of the win, those records showed he spent a total of twelve dollars. At a Chevron gas station, in Langley.",
+     "start": 150.028,
+     "end": 160.89
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Twelve dollars. Not forty. Not a hundred and forty. Twelve.",
+     "start": 161.21,
+     "end": 164.684
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The judge found that just wasn't consistent with a group purchase. The group bought big. This looked like a guy grabbing a couple of tickets at a gas station, like he'd done a thousand times before, with his own four hundred a month.",
+     "start": 165.004,
+     "end": 177.807
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One of the coworkers also said he'd handed the trucker money a few days earlier. But the judge found his account was inconsistent, and had discrepancies. So that didn't save it either.",
+     "start": 178.127,
+     "end": 188.603
+    }
+   ]
+  },
+  {
+   "id": "ruling",
+   "start": 188.603,
+   "end": 210.171,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In January twenty twenty-five, Justice Bantourakis dismissed the claim. The court accepted that he was a regular player, who bought that ticket with his own money. It was his win.",
+     "start": 189.153,
+     "end": 199.623
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the judge wrote one line that I think about way more than I should. Quote. Winning the lottery should be a happy event. In this case, sadly, it has ruined relationships.",
+     "start": 199.943,
+     "end": 210.171
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "start": 210.171,
+   "end": 256.023,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, my take. Legally, I think the judge got it right. A twelve dollar gas station receipt is the most boring, most convincing piece of evidence I have ever heard of.",
+     "start": 210.721,
+     "end": 221.039
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I do feel for the coworkers a little bit. Because if someone had been in my work pool for a year, and then won two million on the side, and I found out from the internet? I'd feel a bit sick too, even if I was wrong.",
+     "start": 221.359,
+     "end": 233.82
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the real lesson here costs nothing. If you're in a lottery pool, write it down. Who's in, what they paid, and which tickets count. One note on your phone could have saved four friendships and one very long court case.",
+     "start": 234.14,
+     "end": 246.652
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Although, to be fair, if it had all been written down, he still would have won, and they still would have lost. So maybe the real lesson is: don't find out from a photo.",
+     "start": 246.972,
+     "end": 256.023
+    }
+   ]
+  }
+ ]
+}
