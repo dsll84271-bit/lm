@@ -1,0 +1,427 @@
+{
+ "seconds": 481.372,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 13.488,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're on a small fishing boat in Alaska. It's ten at night, but the sky is still bright. And a wall of water as tall as a ten storey building is racing straight at you, faster than a car on the highway.",
+     "start": 0.25,
+     "end": 12.988
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 13.488,
+   "end": 24.81,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This really happened, in nineteen fifty eight. There are three fishing boats in this bay tonight, with six people on board. And the wave will cross the whole bay in about four minutes.",
+     "start": 13.738,
+     "end": 24.31
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 24.81,
+   "end": 36.512,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before tonight is over, a piece of mountain will fall into the sea, the water will splash higher than the Empire State Building, and a boat will sail right over the treetops.",
+     "start": 25.06,
+     "end": 35.712
+    }
+   ]
+  },
+  {
+   "id": "bay",
+   "start": 36.512,
+   "end": 53.711,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Welcome to Lituya Bay. It's about seven miles long and shaped like a giant letter T. At the top, two glaciers pour down from the mountains. At the bottom, the way out to the ocean is narrow and shallow, almost closed off by a long strip of gravel.",
+     "start": 36.762,
+     "end": 53.311
+    }
+   ]
+  },
+  {
+   "id": "fault",
+   "start": 53.711,
+   "end": 69.119,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And right along the top of that T runs a crack in the Earth, called the Fairweather Fault. On one side is the Pacific plate. On the other, North America. They're slowly grinding past each other, and every so often, they slip.",
+     "start": 53.961,
+     "end": 68.719
+    }
+   ]
+  },
+  {
+   "id": "trims",
+   "start": 69.119,
+   "end": 86.448,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Look closely at the forest on the shore. There's a line where the big old trees stop and younger trees begin. Scientists later worked out what those lines mean. Giant waves have swept through this bay before. At least three times in the last hundred years or so.",
+     "start": 69.369,
+     "end": 85.848
+    }
+   ]
+  },
+  {
+   "id": "before",
+   "start": 86.448,
+   "end": 103.059,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In nineteen thirty six, four people fishing in the bay actually watched one happen. It splashed four hundred and ninety feet up the shore, and all four of them survived. And that time, there wasn't even an earthquake. Nobody knows for sure what started it.",
+     "start": 86.698,
+     "end": 102.459
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "start": 103.059,
+   "end": 116.054,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But tonight, nobody's thinking about that. You came into the bay at about eight o'clock, with your young son, to anchor for the night. Two other fishing boats are tied up near the entrance. It's calm, and quiet.",
+     "start": 103.309,
+     "end": 115.654
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "start": 116.054,
+   "end": 124.812,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It's July, this far north, so the sun barely sets. At a quarter past ten at night, it's still light enough to read a book on deck.",
+     "start": 116.304,
+     "end": 124.412
+    }
+   ]
+  },
+  {
+   "id": "quake",
+   "start": 124.812,
+   "end": 138.306,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the boat starts to shake. Hard. It's an earthquake, about magnitude eight. On the mountains all around you, avalanches of snow and rock come crashing down. It goes on for at least a minute.",
+     "start": 125.062,
+     "end": 137.906
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "start": 138.306,
+   "end": 155.882,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, at the top of the bay, something much bigger lets go. A slab of mountain, about half a mile wide, breaks off and falls thousands of feet, straight into the water. That's about as much rock as a dozen Great Pyramids. Far away, you hear a deafening crash.",
+     "start": 138.556,
+     "end": 155.282
+    }
+   ]
+  },
+  {
+   "id": "splash",
+   "start": 155.882,
+   "end": 172.108,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The water has nowhere to go but up. It shoots up the ridge on the other side, stripping away every tree, until it's seventeen hundred and twenty feet up the mountain. That's higher than the Empire State Building, even counting the antenna on top.",
+     "start": 156.132,
+     "end": 171.508
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "start": 172.108,
+   "end": 186.504,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The splash smashes into the glacier at the top of the inlet too, and tears about thirteen hundred feet of ice right off its front. From the boats near the entrance, it looks as if the whole glacier has jumped up into the air.",
+     "start": 172.358,
+     "end": 185.904
+    }
+   ]
+  },
+  {
+   "id": "runup",
+   "start": 186.504,
+   "end": 199.795,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now, that doesn't mean a wave seventeen hundred feet tall. Throw a bucket of water hard at a slide, and it shoots right up the slide. That's called run up. This time, the bucket was a mountain.",
+     "start": 186.754,
+     "end": 199.195
+    }
+   ]
+  },
+  {
+   "id": "wave",
+   "start": 199.795,
+   "end": 212.469,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But a real wave does form. It's about a hundred feet tall, and it's coming down the bay at over a hundred miles an hour, scraping the forest off both shores as it goes. Straight toward you.",
+     "start": 200.045,
+     "end": 212.069
+    }
+   ]
+  },
+  {
+   "id": "anchor",
+   "start": 212.469,
+   "end": 222.442,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You start the engine and try to pull up the anchor. It won't come up. It seems the earthquake has jammed it into the seabed. And the wave is getting closer.",
+     "start": 212.719,
+     "end": 222.042
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 222.442,
+   "end": 236.772,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So what do you do? You could turn and race for the way out, and try to outrun it. Or you could let out all your anchor chain, turn your boat around, and point it straight at the wave.",
+     "start": 222.692,
+     "end": 233.372
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You face the wave.",
+     "start": 234.772,
+     "end": 235.972
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "start": 236.772,
+   "end": 249.7,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The wave is moving far faster than any fishing boat could. So you point your bow right at it. The boat climbs the wall of water, up, and up. And then, bang. The anchor chain snaps.",
+     "start": 237.022,
+     "end": 249.1
+    }
+   ]
+  },
+  {
+   "id": "ride",
+   "start": 249.7,
+   "end": 263.589,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The wave carries you toward the shore, then back out into the middle of the bay. All around you, water is sloshing in every direction, full of broken trees. But your boat is still floating. And so are you.",
+     "start": 249.95,
+     "end": 263.189
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "start": 263.589,
+   "end": 276.322,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "For about half an hour, smaller waves keep slamming around the bay. You steer through them, carefully, out through the entrance and into the open sea. You and your son are shaken. But you're OK.",
+     "start": 263.839,
+     "end": 275.722
+    }
+   ]
+  },
+  {
+   "id": "spit",
+   "start": 276.322,
+   "end": 286.088,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Near the entrance, the wave picks up another fishing boat, and carries it backwards, right over the gravel spit, way above the treetops, and out to sea.",
+     "start": 276.572,
+     "end": 285.688
+    }
+   ]
+  },
+  {
+   "id": "skiff",
+   "start": 286.088,
+   "end": 295.82,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Their boat sinks. But the couple on board climb into their little rowing boat, and about two hours later, another fishing boat finds them and picks them up.",
+     "start": 286.338,
+     "end": 295.42
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "start": 295.82,
+   "end": 306.499,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The third boat, also near the entrance, was never found. The couple on board never came home. Of the six people in the bay that night, four survived.",
+     "start": 296.07,
+     "end": 305.499
+    }
+   ]
+  },
+  {
+   "id": "miller",
+   "start": 306.499,
+   "end": 322.0,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The next day, a geologist named Don Miller flew over the bay. He found the forest stripped from about four square miles of shore, and the scar running seventeen hundred and twenty feet up the ridge. At first, many scientists doubted him.",
+     "start": 306.749,
+     "end": 321.6
+    }
+   ]
+  },
+  {
+   "id": "lab",
+   "start": 322.0,
+   "end": 339.089,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So decades later, scientists in Switzerland built a model of the inlet, six hundred and seventy five times smaller than the real thing. They fired gravel into it, like the falling mountain. And the water splashed up to the same height. Miller was right.",
+     "start": 322.25,
+     "end": 338.689
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "start": 339.089,
+   "end": 359.81,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So what was it? Most tsunamis happen when an earthquake moves the sea floor, like tilting a whole bathtub. That wave is long and low, and it can cross an ocean. But this was a mega tsunami. Something huge fell in, like cannonballing into the bath. A gigantic splash, but it fades out much faster.",
+     "start": 339.339,
+     "end": 359.21
+    }
+   ]
+  },
+  {
+   "id": "factory",
+   "start": 359.81,
+   "end": 386.165,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And Lituya Bay is almost built to make them. Steep cliffs, carved by glaciers. Earthquakes. And a long, narrow bay that traps the water. It keeps happening in places like this. In twenty fifteen, a mountainside fell into an Alaskan fjord with nobody watching, and the water climbed six hundred feet. In twenty twenty three in Greenland, the water in a fjord sloshed back and forth for nine whole days.",
+     "start": 360.06,
+     "end": 385.565
+    }
+   ]
+  },
+  {
+   "id": "tracy",
+   "start": 386.165,
+   "end": 410.47,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this isn't just history. In August twenty twenty five, a landslide fell into another Alaskan fjord, called Tracy Arm. The water ran fifteen hundred and seventy eight feet up the wall. The second highest ever recorded. It happened at half past five in the morning, before the tour boats arrived. Three kayakers camping nearby lost their gear, and got home safe.",
+     "start": 386.415,
+     "end": 409.87
+    }
+   ]
+  },
+  {
+   "id": "warning",
+   "start": 410.47,
+   "end": 428.697,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Scientists say the glacier there had been shrinking, and that left the slope above it with less to hold it up. And here's the hopeful part. In the hours before the slide, instruments picked up tiny tremors, over and over. One day, signals like that could help warn people in time.",
+     "start": 410.72,
+     "end": 428.096
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 428.697,
+   "end": 444.305,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the man who faced the wave was Howard Ulrich, with his seven year old son, Sonny. The couple carried over the trees were Bill and Vivian Swanson. And the boat that never came home belonged to Orville and Mildred Wagner.",
+     "start": 428.947,
+     "end": 443.905
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "start": 444.305,
+   "end": 462.813,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Today, Lituya Bay is part of a national park. And the line where the wave tore away the forest is so clear, you can still see it from space. And in nearby Glacier Bay, park rangers keep a close eye on a slow moving slope that could one day make a big wave of its own.",
+     "start": 444.555,
+     "end": 462.213
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 462.813,
+   "end": 481.372,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. With that wave coming, would you have raced for the exit? Or turned around to face it? A, or B? Tell me in the comments. And next time, you're on top of a mountain, when the wind blows faster than anyone had ever measured.",
+     "start": 463.063,
+     "end": 478.372
+    }
+   ]
+  }
+ ]
+}

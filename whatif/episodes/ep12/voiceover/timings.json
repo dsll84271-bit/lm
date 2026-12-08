@@ -1,0 +1,388 @@
+{
+ "seconds": 455.619,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 12.323,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're fifteen hundred feet underground, in a cave made of salt. The lights just flickered, three times. That's the signal to get out. Because somewhere above you, a whole lake is pouring in.",
+     "start": 0.25,
+     "end": 11.823
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 12.323,
+   "end": 28.176,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This really happened, in Louisiana, in 1980. About fifty people are down in the mine. There's one lift to the surface. And in about three hours, a lake of around three billion gallons is going to drain into the ground.",
+     "start": 12.573,
+     "end": 27.676
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 28.176,
+   "end": 40.217,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before today is over, you'll see an oil rig swallowed by a whirlpool, eleven barges vanish, and a river run backwards over a waterfall that didn't exist this morning.",
+     "start": 28.426,
+     "end": 39.417
+    }
+   ]
+  },
+  {
+   "id": "dome",
+   "start": 40.217,
+   "end": 66.673,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "First, how is there a salt mine under a lake? Deep under Louisiana there's an ancient layer of salt, left behind by old seas. Salt is lighter than the rock on top of it, and under huge pressure it can slowly flow, like very thick toothpaste. So it squeezes upward, in a giant column more than a mile wide. That's called a salt dome. And where it pushes up the ground, you get a little hill. This one is called Jefferson Island.",
+     "start": 40.467,
+     "end": 66.273
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "start": 66.673,
+   "end": 91.587,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Inside that dome is where you work. The Diamond Crystal salt mine has been dug here since nineteen nineteen. The rooms are huge. About eighty feet high, taller than a seven storey building. Giant blocks of salt are left standing as pillars, to hold the roof up. The mine has levels, one under the other, like floors in a building. And you work on the deepest one, fifteen hundred feet down.",
+     "start": 66.923,
+     "end": 91.187
+    }
+   ]
+  },
+  {
+   "id": "lake",
+   "start": 91.587,
+   "end": 110.959,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And above part of the mine is Lake Pen-yur. It's wide, about a mile and a half across, but it's shallow. Only about ten feet deep, about as deep as a basketball hoop is high. People fish here. On the hill there's a famous old house with gardens, built in eighteen seventy for a well known actor.",
+     "start": 91.837,
+     "end": 110.559
+    }
+   ]
+  },
+  {
+   "id": "rig",
+   "start": 110.959,
+   "end": 125.687,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On Thursday, the twentieth of November, nineteen eighty, there's also an oil rig out on the lake. It's drilling for the oil company Texaco, near the edge of the salt dome, looking for oil. Seven men are working on it.",
+     "start": 111.209,
+     "end": 125.287
+    }
+   ]
+  },
+  {
+   "id": "stuck",
+   "start": 125.687,
+   "end": 138.907,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Early that morning, around half past four, the drill gets stuck, twelve hundred and twenty eight feet down. The crew tries to free it. Then they hear loud pops and bangs, coming from somewhere under the lake.",
+     "start": 125.937,
+     "end": 138.507
+    }
+   ]
+  },
+  {
+   "id": "shift",
+   "start": 138.907,
+   "end": 152.322,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, you're arriving for work. You ride the lift down, fifteen hundred feet, which takes a while. Down here it's always the same. No windows, no weather, no idea what's happening on the lake above you.",
+     "start": 139.157,
+     "end": 151.922
+    }
+   ]
+  },
+  {
+   "id": "tilt",
+   "start": 152.322,
+   "end": 168.857,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Up on the lake, a couple of hours after the drill got stuck, the rig starts to lean. The crew cuts the barges loose and gets off as fast as they can. And then the whole rig tips over and sinks out of sight. In a lake that's only ten feet deep.",
+     "start": 152.572,
+     "end": 168.257
+    }
+   ]
+  },
+  {
+   "id": "salt",
+   "start": 168.857,
+   "end": 193.378,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's what was happening. The drill had poked a hole into the roof of the mine, most likely into a room on the thirteen hundred foot level. And fresh lake water dissolves salt fast. A single litre of water can dissolve more than a third of a kilo of salt. So the water didn't just leak in. It ate the hole wider, and wider. A hole fourteen inches across turned into a giant drain.",
+     "start": 169.107,
+     "end": 192.778
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "start": 193.378,
+   "end": 203.733,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At about eight o'clock, a mine electrician on the thirteen hundred foot level sees water rushing in. Not a trickle. A flood. He raises the alarm.",
+     "start": 193.628,
+     "end": 203.333
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "start": 203.733,
+   "end": 211.916,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Down on your level, the lights flicker. Off and on, three times. Reports say that's the mine's signal. Get out, now.",
+     "start": 203.983,
+     "end": 211.316
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 211.916,
+   "end": 226.366,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So what do you do? It could be a power problem. Your job's almost done. You could finish it, then go and see what's wrong. Or you could drop everything right now, and head for the lift.",
+     "start": 212.166,
+     "end": 222.898
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You drop everything.",
+     "start": 224.298,
+     "end": 225.566
+    }
+   ]
+  },
+  {
+   "id": "truck",
+   "start": 226.366,
+   "end": 242.755,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That's the right call. Some miners at the far end of the deepest level might not have seen the signal. So a supervisor jumps into a truck and drives through the far tunnels, looking for anyone who hasn't heard. Headlights swing round a pillar, and he waves you in.",
+     "start": 226.616,
+     "end": 242.355
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "start": 242.755,
+   "end": 257.928,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At the bottom of the shaft, the miners wait in line. There's only one lift. It takes a few people at a time, all the way up, then all the way back down. Nobody pushes. Nobody panics. Then the gate opens, and it's your turn.",
+     "start": 243.005,
+     "end": 257.528
+    }
+   ]
+  },
+  {
+   "id": "up",
+   "start": 257.928,
+   "end": 263.215,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Fifteen hundred feet. A thousand. Five hundred. And then, daylight.",
+     "start": 258.178,
+     "end": 262.415
+    }
+   ]
+  },
+  {
+   "id": "whirl",
+   "start": 263.215,
+   "end": 272.262,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You step outside, and you can't believe your eyes. The lake is spinning. A giant whirlpool, pulling everything toward a hole in the middle.",
+     "start": 263.465,
+     "end": 271.862
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "start": 272.262,
+   "end": 289.059,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Why does it spin? Water heading for a drain is almost always turning a little bit. And as it squeezes into a smaller and smaller circle, it spins faster and faster. It's the same reason a figure skater spins faster when she pulls her arms in.",
+     "start": 272.512,
+     "end": 288.659
+    }
+   ]
+  },
+  {
+   "id": "swallow",
+   "start": 289.059,
+   "end": 308.672,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "One by one, the barges are dragged in. Eleven of them. Then a tugboat. Then the shore starts to collapse, trees and all. Sixty five acres of land slide in, including part of the famous gardens. Out on the lake, a fisherman and his nephew race their little boat to the shore, and make it.",
+     "start": 289.309,
+     "end": 308.272
+    }
+   ]
+  },
+  {
+   "id": "canal",
+   "start": 308.672,
+   "end": 328.286,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The lake has a canal that normally flows out to the sea. But now the lake is lower than the sea. So the canal runs backwards, and salty sea water pours into the crater, over a waterfall about a hundred and fifty feet high. The tallest waterfall Louisiana has ever had. It lasts a few days.",
+     "start": 308.922,
+     "end": 327.886
+    }
+   ]
+  },
+  {
+   "id": "empty",
+   "start": 328.286,
+   "end": 341.858,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In about three hours, the lake is gone. Around three billion gallons. That works out to about half an Olympic swimming pool, every single second, all draining into the mine you were standing in this morning.",
+     "start": 328.536,
+     "end": 341.258
+    }
+   ]
+  },
+  {
+   "id": "refill",
+   "start": 341.858,
+   "end": 358.198,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Within two days the canal has filled the lake back up, but now with salty sea water. And then something weird happens. Barges start popping back up to the surface, like corks. Nine of the eleven come back. The rig and the tugboat never do.",
+     "start": 342.108,
+     "end": 357.798
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "start": 358.198,
+   "end": 367.799,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the best part. Every miner got out. The seven men from the rig got out. The fisherman got out. Not one person was hurt.",
+     "start": 358.448,
+     "end": 367.199
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 367.799,
+   "end": 391.796,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So whose fault was it? You'll hear people say the rig drilled in the wrong place. But the official government report, in nineteen eighty one, said it would be extremely difficult to find the exact cause. Was the rig in the wrong spot? Or was the map of the mine wrong? With the mine full of water, nobody could go and check. The companies settled out of court, for more than forty million dollars.",
+     "start": 368.049,
+     "end": 391.396
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 391.796,
+   "end": 406.618,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your mine never reopens, and hundreds of people lose their jobs. And the lake? Most of it is shallow again. But where it fell in, there's now a hole about two hundred feet deep. It's the deepest lake in Louisiana.",
+     "start": 392.046,
+     "end": 406.018
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 406.618,
+   "end": 423.656,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the electrician who raised the alarm was Junius Gaddison. The supervisor who drove the far tunnels was Randy La Salle. Six people were given awards for bravery that day. And the fisherman on the lake that morning made it home with his nephew.",
+     "start": 406.868,
+     "end": 423.256
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "start": 423.656,
+   "end": 436.442,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Today the salt dome is still being used. Since nineteen ninety four, natural gas has been stored inside it, in giant caves dissolved out of the salt with water, on purpose this time.",
+     "start": 423.906,
+     "end": 435.842
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 436.442,
+   "end": 455.619,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. When the lights flickered, would you have finished the job first? A, or B? Tell me in the comments. And next time, a wave splashes higher up a mountain than the Empire State Building is tall. And you're in a fishing boat in the bay below.",
+     "start": 436.692,
+     "end": 452.619
+    }
+   ]
+  }
+ ]
+}
