@@ -520,8 +520,8 @@ const Piglets: View = ({frame, lay}) => {
 					<Piglet x={480 + Math.sin(frame * 0.07 + 2) * 30} y={1290} s={0.8} t={frame + 9} flip look={look} />
 					<Piglet x={340 + Math.sin(frame * 0.05 + 4) * 30} y={1250} s={0.62} t={frame + 4} look={look} />
 					{look > 0 ? (
-						<Txt x={300} y={1080} size={50} color="#fff" opacity={look} stroke="#000">
-							OINK
+						<Txt x={300} y={1070} size={72} color="#fff" opacity={look} stroke="#000">
+							OINK!
 						</Txt>
 					) : null}
 					<Figs
@@ -529,14 +529,17 @@ const Piglets: View = ({frame, lay}) => {
 						fronts={{
 							hero: (L) => (
 								<g transform={`translate(${L.hdL[0]} ${L.hdL[1] - 10})`}>
-									<rect x={-10} y={-90} width={100} height={130} rx={6} fill="#8A5A2A" />
-									<rect x={-2} y={-80} width={84} height={112} fill="#F6F2E6" />
-									<text x={40} y={-46} textAnchor="middle" fontFamily={CAP} fontWeight={800} fontSize={20} fill="#1B2733">
-										PIGLETS
-									</text>
-									<text x={40} y={-10} textAnchor="middle" fontFamily={CAP} fontWeight={800} fontSize={18} fill="#2E8F4A" opacity={look}>
-										HEALTHY
-									</text>
+									<rect x={-24} y={-96} width={128} height={140} rx={6} fill="#8A5A2A" />
+									<rect x={-16} y={-86} width={112} height={122} fill="#F6F2E6" />
+									{/* text is mirrored back when the figure faces left, so it always reads */}
+									<g transform={lay.figs.find((q) => q.id === 'hero')?.flip ? 'translate(80 0) scale(-1 1)' : undefined}>
+										<text x={40} y={-48} textAnchor="middle" fontFamily={CAP} fontWeight={800} fontSize={22} fill="#1B2733">
+											PIGLETS
+										</text>
+										<text x={40} y={-10} textAnchor="middle" fontFamily={CAP} fontWeight={800} fontSize={20} fill="#2E8F4A" opacity={look}>
+											HEALTHY
+										</text>
+									</g>
 								</g>
 							),
 						}}
