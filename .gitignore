@@ -14,3 +14,4 @@ youtube_token.json
 whatif/shorts/captions/
 whatif/renders/
 *.mov
+stories/*/deliver/*.zip
