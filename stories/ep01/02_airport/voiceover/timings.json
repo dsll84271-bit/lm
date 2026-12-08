@@ -1,5 +1,5 @@
 {
- "seconds": 173.651,
+ "seconds": 173.993,
  "shots": [
   {
    "id": "intro",
@@ -97,75 +97,75 @@
   {
    "id": "hearing",
    "start": 86.841,
-   "end": 106.82,
+   "end": 107.161,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "So the question for the tribunal was pretty simple. Was there a contract? When he said yes, I'll drive you, yes, I'll mind the dogs, was that a legal promise?",
+     "text": "So the question for the tribunal was pretty simple. Was there a contract? When he said yes, I'll drive you, yes, I'll look after the dogs, was that a legal promise?",
      "start": 87.691,
-     "end": 97.305
+     "end": 97.647
     },
     {
      "who": "NARRATOR",
      "text": "He emailed to say he wouldn't be joining the hearing by phone. The referee rang him anyway. He didn't answer. Which, at this point, is kind of on brand.",
-     "start": 97.725,
-     "end": 106.82
+     "start": 98.067,
+     "end": 107.161
     }
    ]
   },
   {
    "id": "ruling",
-   "start": 106.82,
-   "end": 143.07,
+   "start": 107.161,
+   "end": 143.411,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And in March twenty twenty-four, the tribunal dismissed her claim.",
-     "start": 107.67,
-     "end": 111.361
+     "start": 108.011,
+     "end": 111.702
     },
     {
      "who": "NARRATOR",
      "text": "The referee said this was the normal give and take of a relationship. People make social arrangements all the time, and those usually can't be enforced, unless they've done something that shows they meant to be legally bound.",
-     "start": 111.781,
-     "end": 125.177
+     "start": 112.122,
+     "end": 125.519
     },
     {
      "who": "NARRATOR",
      "text": "And then there's this line, which I love. Quote. Although a promise was made, it falls short of being a contract.",
-     "start": 125.597,
-     "end": 132.114
+     "start": 125.939,
+     "end": 132.455
     },
     {
      "who": "NARRATOR",
      "text": "Oh, and the decision says they were together \"until this dispute arose\". So the missed airport run did end the relationship. It just didn't end up costing him anything.",
-     "start": 132.534,
-     "end": 143.07
+     "start": 132.875,
+     "end": 143.411
     }
    ]
   },
   {
    "id": "take",
-   "start": 143.07,
-   "end": 173.651,
+   "start": 143.411,
+   "end": 173.993,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? She had every right to be furious. Imagine standing there with your bags packed, checking the time, and realising nobody's coming. That's awful.",
-     "start": 143.92,
-     "end": 153.372
+     "start": 144.261,
+     "end": 153.714
     },
     {
      "who": "NARRATOR",
      "text": "But I'm kind of glad the law works this way. Imagine if every broken promise in a relationship could go to court. Your honour, he said he'd do the dishes. The courts would never sleep again.",
-     "start": 153.792,
-     "end": 165.165
+     "start": 154.134,
+     "end": 165.506
     },
     {
      "who": "NARRATOR",
      "text": "The ferry ticket, though. Asking for his ferry ticket back is the pettiest, most understandable thing I've ever heard. And I respect it.",
-     "start": 165.585,
-     "end": 173.651
+     "start": 165.926,
+     "end": 173.993
     }
    ]
   }

@@ -111,11 +111,11 @@ full = np.concatenate(audio)
 tmp = OUT / "_narration.wav"
 sf.write(tmp, full, SR, subtype="PCM_16")
 mp3(tmp, OUT / "episode_narration.mp3", ["-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "44100"])
-# music version: bed looped, about 24 dB under the voice, ducked a little more while she speaks
+# music version: bed looped, about 17 dB under the voice, ducked a little more while she speaks
 total = len(full) / SR
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-stream_loop", "-1", "-i", str(BED), "-filter_complex",
     f"[0:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11,aformat=channel_layouts=stereo,asplit=2[v][sc];"
-    f"[1:a]aresample=48000,atrim=0:{total + 4:.2f},volume=-27dB,afade=t=in:d=3,afade=t=out:st={total + 1:.2f}:d=3[b];"
+    f"[1:a]aresample=48000,atrim=0:{total + 4:.2f},volume=-10dB,afade=t=in:d=3,afade=t=out:st={total + 1:.2f}:d=3[b];"
     f"[b][sc]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=900[bd];"
     f"[v][bd]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89",
     "-codec:a", "libmp3lame", "-b:a", "192k", str(OUT / "episode_with_music.mp3")], check=True)

@@ -1,5 +1,5 @@
 {
- "seconds": 352.429,
+ "seconds": 353.132,
  "shots": [
   {
    "id": "intro",
@@ -78,7 +78,7 @@
   {
    "id": "letter",
    "start": 92.487,
-   "end": 147.579,
+   "end": 147.582,
    "lines": [
     {
      "who": "NARRATOR",
@@ -94,187 +94,187 @@
     },
     {
      "who": "NARRATOR",
-     "text": "Oof.",
+     "text": "Ouch.",
      "start": 111.755,
-     "end": 112.381
+     "end": 112.384
     },
     {
      "who": "NARRATOR",
      "text": "And I can see both sides of that sentence. From the dad's side, a family farm runs on that feeling that you're all in it together. But from the son's side, he's being told that asking to be paid properly is a kind of betrayal.",
-     "start": 112.801,
-     "end": 126.803
+     "start": 112.804,
+     "end": 126.806
     },
     {
      "who": "NARRATOR",
      "text": "Things did get better for a while. In twenty twelve, each son got his own farm partnership with the parents, with a share of the profits. And the court found that around then, the dad promised both sons they'd inherit equally.",
-     "start": 127.223,
-     "end": 140.744
+     "start": 127.226,
+     "end": 140.747
     },
     {
      "who": "NARRATOR",
      "text": "But father and son kept clashing. About where the business was going, and how much control the son should have.",
-     "start": 141.164,
-     "end": 147.579
+     "start": 141.167,
+     "end": 147.582
     }
    ]
   },
   {
    "id": "fallout",
-   "start": 147.579,
-   "end": 185.653,
+   "start": 147.582,
+   "end": 185.655,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And then, it fell apart fast.",
-     "start": 148.429,
-     "end": 150.217
+     "start": 148.432,
+     "end": 150.22
     },
     {
      "who": "NARRATOR",
      "text": "In May twenty fourteen, the parents made new wills. The eldest son was cut out of the farm, apart from a right to keep living in his cottage.",
-     "start": 150.637,
-     "end": 159.257
+     "start": 150.64,
+     "end": 159.26
     },
     {
      "who": "NARRATOR",
      "text": "In April twenty fifteen, they dissolved his partnership, and gave him notice to leave the cottage. He and his family left the farm.",
-     "start": 159.677,
-     "end": 167.569
+     "start": 159.68,
+     "end": 167.572
     },
     {
      "who": "NARRATOR",
      "text": "And later wills cut him out completely.",
-     "start": 167.989,
-     "end": 170.075
+     "start": 167.992,
+     "end": 170.078
     },
     {
      "who": "NARRATOR",
      "text": "Think about that for a second. You're nearly fifty. You've worked one farm for your entire adult life. And now you don't have the job, you don't have the house, and you don't have the inheritance you were promised since you were a teenager.",
-     "start": 170.495,
-     "end": 183.76
+     "start": 170.498,
+     "end": 183.763
     },
     {
      "who": "NARRATOR",
      "text": "So, he sued his parents.",
-     "start": 184.18,
-     "end": 185.653
+     "start": 184.183,
+     "end": 185.655
     }
    ]
   },
   {
    "id": "law",
-   "start": 185.653,
-   "end": 241.785,
+   "start": 185.655,
+   "end": 242.488,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Quick bit of law, and I promise it's the interesting kind. In England there's a rule called proprietary estoppel.",
-     "start": 186.503,
-     "end": 193.639
+     "text": "Okay, a quick bit of law, and I promise it's the interesting kind. In England there's a rule called proprietary estoppel.",
+     "start": 186.505,
+     "end": 194.342
     },
     {
      "who": "NARRATOR",
      "text": "It basically says, if someone promises you something about their property, and you rely on that promise, and you give things up because of it, they can't just take it back when that would be unfair.",
-     "start": 194.059,
-     "end": 204.913
+     "start": 194.762,
+     "end": 205.616
     },
     {
      "who": "NARRATOR",
      "text": "And the trial judge found that's what happened here. The dad had promised him a big enough stake in the farm to keep farming after his parents died. And he had given up decades of proper wages, relying on it.",
-     "start": 205.333,
-     "end": 217.952
+     "start": 206.036,
+     "end": 218.655
     },
     {
      "who": "NARRATOR",
      "text": "So in twenty nineteen, the High Court ordered the parents to pay him now. Half the value of the dairy business, plus forty percent of the value of the farm, after tax. Before some adjustments, that came to roughly one point three million pounds.",
-     "start": 218.372,
-     "end": 233.403
+     "start": 219.075,
+     "end": 234.106
     },
     {
      "who": "NARRATOR",
      "text": "The parents said that would basically force them to sell the farm. So they appealed. And in twenty twenty, the Court of Appeal turned them down.",
-     "start": 233.823,
-     "end": 241.785
+     "start": 234.526,
+     "end": 242.488
     }
    ]
   },
   {
    "id": "supreme",
-   "start": 241.785,
-   "end": 311.429,
+   "start": 242.488,
+   "end": 312.132,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So it went all the way to the UK Supreme Court. And in October twenty twenty-two, five judges gave their decision.",
-     "start": 242.635,
-     "end": 249.678
+     "start": 243.338,
+     "end": 250.38
     },
     {
      "who": "NARRATOR",
      "text": "All five agreed the parents' appeal should succeed, at least partly. But they split three to two on what should actually happen.",
-     "start": 250.098,
-     "end": 257.346
+     "start": 250.8,
+     "end": 258.049
     },
     {
      "who": "NARRATOR",
      "text": "The majority said the son had been promised an inheritance. So it wasn't fair to give him all of it now, early, while his parents were still alive. But it wasn't fair to leave him with nothing, either.",
-     "start": 257.766,
-     "end": 268.752
+     "start": 258.469,
+     "end": 269.455
     },
     {
      "who": "NARRATOR",
      "text": "So the parents got a choice. Option one: put the farm into a trust for the children, and the parents keep living on it and using it for the rest of their lives. Or option two: pay him now, but with a discount, because he's getting the money years earlier than he ever would have.",
-     "start": 269.172,
-     "end": 285.214
+     "start": 269.875,
+     "end": 285.916
     },
     {
      "who": "NARRATOR",
      "text": "The two judges who disagreed would have done something completely different. They'd have just paid him back for the wages he missed out on. About six hundred and ten thousand pounds.",
-     "start": 285.634,
-     "end": 296.089
+     "start": 286.336,
+     "end": 296.792
     },
     {
      "who": "NARRATOR",
      "text": "And one of the judges summed up the whole thing, really well. Most people would think the son had been very unfairly treated by his father. But many would also think it strange, if the court made his father hand over a working share of the farm right now.",
-     "start": 296.509,
-     "end": 311.429
+     "start": 297.212,
+     "end": 312.132
     }
    ]
   },
   {
    "id": "take",
-   "start": 311.429,
-   "end": 352.429,
+   "start": 312.132,
+   "end": 353.132,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And honestly, that's the story. Both of those things are true, at the same time.",
-     "start": 312.279,
-     "end": 316.831
+     "start": 312.982,
+     "end": 317.534
     },
     {
      "who": "NARRATOR",
      "text": "We don't know which option the parents picked in the end, or how much he got. I looked, and I couldn't find it reported anywhere.",
-     "start": 317.251,
-     "end": 324.46
+     "start": 317.954,
+     "end": 325.163
     },
     {
      "who": "NARRATOR",
      "text": "So here's my take. I think the son was wronged. You don't let your kid spend thirty years building your business on low pay, promise him the farm, and then take it all back because you argued.",
-     "start": 324.88,
-     "end": 336.207
+     "start": 325.583,
+     "end": 336.91
     },
     {
      "who": "NARRATOR",
      "text": "But I also understand why a court wouldn't want to force older parents to sell the farm they've spent their whole lives on.",
-     "start": 336.627,
-     "end": 343.537
+     "start": 337.33,
+     "end": 344.24
     },
     {
      "who": "NARRATOR",
      "text": "So, I want to know what you think. Was he owed the farm, or just his wages? Tell me in the comments. Because I genuinely cannot decide.",
-     "start": 343.957,
-     "end": 352.429
+     "start": 344.66,
+     "end": 353.132
     }
    ]
   }

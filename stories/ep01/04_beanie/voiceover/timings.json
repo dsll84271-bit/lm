@@ -1,5 +1,5 @@
 {
- "seconds": 175.923,
+ "seconds": 176.03,
  "shots": [
   {
    "id": "intro",
@@ -91,7 +91,7 @@
   {
    "id": "floor",
    "start": 95.293,
-   "end": 149.486,
+   "end": 149.593,
    "lines": [
     {
      "who": "NARRATOR",
@@ -125,34 +125,34 @@
     },
     {
      "who": "NARRATOR",
-     "text": "And her lawyer said the thing everyone was thinking. Quote. Two people should be able to divide up a Beanie Baby collection by themselves, without the help of the court.",
+     "text": "And her attorney said the thing everyone was thinking. Quote. Two people should be able to divide up a Beanie Baby collection by themselves, without the help of the court.",
      "start": 139.834,
-     "end": 149.486
+     "end": 149.593
     }
    ]
   },
   {
    "id": "take",
-   "start": 149.486,
-   "end": 175.923,
+   "start": 149.593,
+   "end": 176.03,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? Honestly, this judge is my hero. He didn't make a big ruling. He just made them do the most embarrassing possible version of the thing they couldn't do like adults.",
-     "start": 150.336,
-     "end": 160.787
+     "start": 150.443,
+     "end": 160.894
     },
     {
      "who": "NARRATOR",
      "text": "And both of them reportedly said the whole thing was embarrassing. Which, yes. That was the point.",
-     "start": 161.207,
-     "end": 166.788
+     "start": 161.314,
+     "end": 166.895
     },
     {
      "who": "NARRATOR",
      "text": "And the reporter who wrote it up opened the article with this line, which I will never be over. Quote. Divorce is often hardest on the babies.",
-     "start": 167.208,
-     "end": 175.923
+     "start": 167.315,
+     "end": 176.03
     }
    ]
   }

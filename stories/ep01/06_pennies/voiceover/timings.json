@@ -1,5 +1,5 @@
 {
- "seconds": 220.705,
+ "seconds": 220.81,
  "shots": [
   {
    "id": "intro",
@@ -158,31 +158,31 @@
   {
    "id": "take",
    "start": 187.827,
-   "end": 220.705,
+   "end": 220.81,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "My take? This is one of my favourite stories ever. Because the boss tried to win with pettiness, and the worker won with paperwork.",
+     "text": "My take? This is one of my favourite stories ever. Because the boss tried to win by being petty, and the worker won with paperwork.",
      "start": 188.677,
-     "end": 196.187
+     "end": 196.292
     },
     {
      "who": "NARRATOR",
      "text": "He turned nine hundred and fifteen dollars into a federal case, that ended up getting eight other people paid too.",
-     "start": 196.607,
-     "end": 202.93
+     "start": 196.712,
+     "end": 203.035
     },
     {
      "who": "NARRATOR",
      "text": "Now, I couldn't find anything saying whether all that money was actually handed over in the end. But the judgment is real, and so is the notice on the wall.",
-     "start": 203.35,
-     "end": 212.981
+     "start": 203.455,
+     "end": 213.086
     },
     {
      "who": "NARRATOR",
      "text": "And somewhere out there, there's a guy with a nineteen thirty-seven penny, that probably still smells a little bit like engine oil.",
-     "start": 213.401,
-     "end": 220.705
+     "start": 213.506,
+     "end": 220.81
     }
    ]
   }

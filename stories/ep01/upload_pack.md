@@ -1,8 +1,17 @@
 # Episode 1: upload pack
 
+Runtime 35:28. Every story is checked against court rulings or news reports (see `research_notes/Messy true stories for gameplay/verified_*.md`).
+
+**Check before you post:** three stories rest on search summaries because the full articles were blocked on my network:
+- the album cover (Dallas): read the NBC or Courthouse News article;
+- the ring (Massachusetts): read the SJC opinion on Justia;
+- fired for not being fun (Paris): the "nearly half a million euros" ending comes from French legal press.
+
+Each story has its own MP3, so any one of them can be cut cleanly if a check fails.
+
 ## Title (pick one)
 1. **the MESSIEST true stories i could find (they all went to court) and minecraft** (recommended)
-2. almost 1 HOUR of REAL court stories that sound fake and minecraft to fall asleep to
+2. 35 minutes of REAL court stories that sound fake and minecraft to fall asleep to
 3. people really SUED over this?? true stories and minecraft to watch while you study
 
 ## Thumbnail
@@ -21,6 +30,17 @@ Who do you think was right in the farm story? Tell me in the comments.
 Every story here is retold in my own words from court rulings and news reports, with my own take at the end. Private people are not named. Sources are below.
 
 CHAPTERS
+0:00 The frog pond (teaser)
+0:51 The $12 receipt and the $2 million lottery win
+5:27 She sued him for missing the airport run
+8:22 The $125 album cover that cost $1.08 million
+11:51 Beanie Babies on the courtroom floor
+14:48 "One day my son, all this will be yours"
+20:43 91,500 oily pennies
+24:26 The $70,000 engagement ring
+27:51 Fired for not being fun
+30:59 The frog pond catch-22
+35:00 Who was right?
 
 SOURCES
 Cold open + frog pond (Grignols, France)
