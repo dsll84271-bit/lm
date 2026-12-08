@@ -1,0 +1,204 @@
+{
+ "seconds": 207.062,
+ "shots": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 23.209,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is the opposite of the last two. Because in this story, the people who started the fight, end up being the ones who lose. Big.",
+     "start": 0.85,
+     "end": 9.73
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In October twenty fourteen, a couple in Dallas, Texas, got married. They'd hired a wedding photographer, and they'd paid her about six thousand dollars.",
+     "start": 10.15,
+     "end": 19.549
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The wedding happens. Everything's fine. And then, the album.",
+     "start": 19.969,
+     "end": 23.209
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "start": 23.209,
+   "end": 56.66,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The photographer's order form said the album cover wasn't included in the package. It was an extra charge. A hundred and twenty-five dollars.",
+     "start": 24.059,
+     "end": 32.616
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Some early reports said a hundred and fifty, but the later coverage, and the trial, said a hundred and twenty-five.",
+     "start": 33.036,
+     "end": 39.722
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And look, I can see why the couple were annoyed. You've just spent six thousand dollars, and now there's another fee for the cover? That would irritate me too.",
+     "start": 40.142,
+     "end": 48.975
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one report, the photographer even offered to waive it.",
+     "start": 49.395,
+     "end": 53.285
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But by then, it had already gone way past the album.",
+     "start": 53.705,
+     "end": 56.66
+    }
+   ]
+  },
+  {
+   "id": "posts",
+   "start": 56.66,
+   "end": 89.46,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The couple went public. They gave an interview to a local TV station in Dallas, where they said she was holding their pictures hostage. They posted about her on social media, and on a blog.",
+     "start": 57.51,
+     "end": 69.072
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the reviews and the messages started piling up. And her business started to take a serious hit.",
+     "start": 69.492,
+     "end": 75.473
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And in one Facebook conversation, that was later quoted in the lawsuit, one of the newlyweds wrote that they were, quote, pretty sure her business is done.",
+     "start": 75.893,
+     "end": 85.037
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which is a very bad sentence to have in writing. When you're about to be sued.",
+     "start": 85.457,
+     "end": 89.46
+    }
+   ]
+  },
+  {
+   "id": "lawsuit",
+   "start": 89.46,
+   "end": 110.479,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because in twenty fifteen, she sued them. For defamation, business disparagement, and a few other things.",
+     "start": 90.31,
+     "end": 96.572
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The couple tried to get the case thrown out early, under a Texas law that's meant to protect people's free speech from lawsuits. And in August twenty sixteen, an appeals court in Dallas said no. The case could go ahead.",
+     "start": 96.992,
+     "end": 110.479
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 110.479,
+   "end": 159.078,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And in July twenty seventeen, it went to a jury.",
+     "start": 111.329,
+     "end": 114.429
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The jury found against the couple, by ten votes to two, for defamation, business disparagement, and civil conspiracy. And all twelve agreed they had acted with malice.",
+     "start": 114.849,
+     "end": 125.24
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then came the damages. Five hundred and twenty-five thousand dollars for her lost business. Two hundred and eighty thousand for the damage to her reputation. Seventy-five thousand for mental anguish. And two hundred thousand on top of that, as punishment.",
+     "start": 125.66,
+     "end": 141.857
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Add it all up, and that's one point oh eight million dollars.",
+     "start": 142.277,
+     "end": 145.499
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Over a one hundred and twenty-five dollar album cover.",
+     "start": 145.919,
+     "end": 149.152
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her lawyer said the verdict sends, quote, a message that freedom of speech does not mean freedom from consequences. And the couple's spokesperson said they were stunned.",
+     "start": 149.572,
+     "end": 159.078
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 159.078,
+   "end": 173.517,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now, I tried to find out what happened next. Whether they appealed, whether she ever got paid. And I couldn't find any reporting on it. One report at the time said it wasn't certain she'd ever see the money. So, we just don't know.",
+     "start": 159.928,
+     "end": 173.517
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "start": 173.517,
+   "end": 207.062,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's my take. Being annoyed about a surprise fee is fair. Leaving an honest bad review is fair. That's what reviews are for.",
+     "start": 174.367,
+     "end": 182.132
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But a jury looked at everything they said and did, and decided it went way past an honest bad review, into something done on purpose, to hurt her.",
+     "start": 182.552,
+     "end": 191.429
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the wild part is, the whole thing was over a hundred and twenty-five dollars, that she apparently offered to drop anyway.",
+     "start": 191.849,
+     "end": 198.963
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So if you ever feel the urge to go to war with a small business on the internet, maybe just remember this one. And pay for the cover.",
+     "start": 199.383,
+     "end": 207.062
+    }
+   ]
+  }
+ ]
+}
