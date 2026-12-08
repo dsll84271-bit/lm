@@ -49,7 +49,7 @@ def read_script(path: Path):
         if m:
             current["items"].append({"kind": m.group(1), "seconds": float(m.group(2))})
             continue
-        m = re.fullmatch(r"(NARRATOR|DEX|MUM):\s*(.+)", line)
+        m = re.fullmatch(r"([A-Z][A-Z0-9]*):\s*(.+)", line)
         if m:
             current["items"].append({"kind": "line", "who": m.group(1), "text": m.group(2).strip()})
     return shots
@@ -92,7 +92,7 @@ def main():
             if who == "_holds":
                 hold_scale = float(cfg)
                 continue
-            VOICES[who].update(cfg)
+            VOICES.setdefault(who, {"voice": "af_heart", "speed": 1.0, "pitch": 1.0, "lang": "en-us"}).update(cfg)
     if args.dry_run:
         for s in shots:
             print(f"### {s['id']}")

@@ -1,0 +1,193 @@
+{
+ "seconds": 73.12,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 2.628,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He drank a glass of bacteria. On purpose.",
+     "start": 0.08,
+     "end": 2.628
+    }
+   ]
+  },
+  {
+   "id": "dogma",
+   "start": 2.628,
+   "end": 8.539,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Back then, every doctor knew what caused stomach ulcers. Stress. Spicy food. Too much acid.",
+     "start": 2.708,
+     "end": 8.539
+    }
+   ]
+  },
+  {
+   "id": "spiral",
+   "start": 8.539,
+   "end": 17.027,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But in Perth, Australia, a pathologist kept finding the same tiny spiral bug in sick stomachs. And one young doctor believed him.",
+     "start": 8.619,
+     "end": 17.027
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "start": 17.027,
+   "end": 21.127,
+   "lines": [
+    {
+     "who": "DOCA",
+     "text": "Bacteria? In the stomach?",
+     "start": 17.107,
+     "end": 18.645
+    },
+    {
+     "who": "DOCB",
+     "text": "Nothing lives in that acid.",
+     "start": 18.765,
+     "end": 21.127
+    }
+   ]
+  },
+  {
+   "id": "thirty",
+   "start": 21.127,
+   "end": 27.386,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So they tried to grow it. Thirty samples. Nothing. Because the lab threw every dish away after two days.",
+     "start": 21.207,
+     "end": 27.386
+    }
+   ]
+  },
+  {
+   "id": "weekend",
+   "start": 27.386,
+   "end": 35.203,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then one dish got left from Thursday to Monday. And there it was. The bug was just slow, like dough that needs all night to rise.",
+     "start": 27.466,
+     "end": 35.203
+    }
+   ]
+  },
+  {
+   "id": "rejected",
+   "start": 35.203,
+   "end": 41.085,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They sent their work to Australia's stomach experts. Rejected. Rated in the bottom ten percent.",
+     "start": 35.283,
+     "end": 41.085
+    }
+   ]
+  },
+  {
+   "id": "piglets",
+   "start": 41.085,
+   "end": 43.353,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They tried to infect piglets. Nothing.",
+     "start": 41.165,
+     "end": 43.353
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "start": 43.353,
+   "end": 47.648,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he made himself the experiment, and swallowed a broth full of the bacteria.",
+     "start": 43.433,
+     "end": 47.648
+    }
+   ]
+  },
+  {
+   "id": "sick",
+   "start": 47.648,
+   "end": 53.349,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Three days later, nausea, and breath so bad his wife noticed. By day five, he was vomiting.",
+     "start": 47.728,
+     "end": 53.349
+    }
+   ]
+  },
+  {
+   "id": "scope",
+   "start": 53.349,
+   "end": 57.856,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "A camera down his throat showed his stomach red and swollen, and the bug living in it.",
+     "start": 53.429,
+     "end": 57.856
+    }
+   ]
+  },
+  {
+   "id": "right",
+   "start": 57.856,
+   "end": 62.843,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He was right. Today, ulcers caused by that bug are treated with antibiotics.",
+     "start": 57.936,
+     "end": 62.843
+    }
+   ]
+  },
+  {
+   "id": "nobel",
+   "start": 62.843,
+   "end": 67.437,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Twenty one years after that drink, he and the pathologist won the Nobel Prize.",
+     "start": 62.923,
+     "end": 67.437
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "start": 67.437,
+   "end": 73.12,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Barry Marshall and Robin Warren. And about half the people on Earth are carrying that bug right now.",
+     "start": 67.517,
+     "end": 73.12
+    }
+   ]
+  }
+ ]
+}
