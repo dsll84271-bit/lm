@@ -1,0 +1,166 @@
+{
+ "seconds": 141.667,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 18.781,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, let's lighten things up. Because this one is just, chaotic. And it was posted only a few days ago, on Wedding Shaming.",
+     "start": 0.85,
+     "end": 8.578
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone gets invited to a wedding. And it's a drive. Over an hour to get there.",
+     "start": 8.998,
+     "end": 13.635
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's at a golf course, there are about seventy guests, and it all starts off really nice.",
+     "start": 14.055,
+     "end": 18.781
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "start": 18.781,
+   "end": 39.106,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "There are snacks. There's cake. The couple cut the cake. Waiters are walking round with little bits of finger food.",
+     "start": 19.631,
+     "end": 26.147
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And everyone's mingling, chatting, having a lovely time. And I'm sure everyone's thinking the same thing. This is lovely. And dinner's going to be amazing.",
+     "start": 26.567,
+     "end": 35.897
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, at about six o'clock, the music stops.",
+     "start": 36.317,
+     "end": 39.106
+    }
+   ]
+  },
+  {
+   "id": "announce",
+   "start": 39.106,
+   "end": 70.775,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the bride and groom make an announcement.",
+     "start": 39.956,
+     "end": 42.014
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They're going to have dinner now. With their parents.",
+     "start": 42.434,
+     "end": 44.886
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And everyone else. Should leave. And sort out their own dinner.",
+     "start": 45.306,
+     "end": 48.644
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Seventy people. Who drove over an hour. Dressed up. Ate some cake and a few nibbles. And are now being sent home, hungry, at six p.m.",
+     "start": 49.064,
+     "end": 58.058
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Go find your own dinner! Bye! Thanks for coming!",
+     "start": 58.478,
+     "end": 61.273
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I'm sorry, but I'm crying. Picture seventy people in their nice wedding clothes, standing in a golf course car park, googling the nearest pizza place.",
+     "start": 61.693,
+     "end": 70.775
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 70.775,
+   "end": 105.924,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, but here's the twist. The poster edited the post to add one detail. This wedding was in the Netherlands.",
+     "start": 71.625,
+     "end": 78.431
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they said, apparently, over there, this kind of thing is normal.",
+     "start": 78.851,
+     "end": 82.317
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the comments got really interesting. Because some people who'd been to Dutch weddings said, yeah, that tracks. Snacks, cake, finger food coming round every so often. That's a thing.",
+     "start": 82.737,
+     "end": 94.119
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But other Dutch commenters said, no. Snacks, sure. But they had never, ever been told to leave and go find food somewhere else.",
+     "start": 94.539,
+     "end": 102.419
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So even the Dutch can't agree on whether this is a Dutch thing.",
+     "start": 102.839,
+     "end": 105.924
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 105.924,
+   "end": 141.667,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? I think this one is half culture, half communication. If you're only feeding your parents, fine. Your wedding, your budget. But put it on the invite! Say, the party ends at six! Then people can eat lunch, and plan their evening, and not drive home hungry and confused.",
+     "start": 106.774,
+     "end": 123.858
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nobody's caught in this one. Except maybe seventy people, by surprise, at six p.m.",
+     "start": 124.278,
+     "end": 130.082
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Would you be mad? Or is this genuinely fine? Tell me. Because I really can't decide.",
+     "start": 130.502,
+     "end": 135.494
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Now. Remember at the start, I said someone had been sleeping under a house? This is that one.",
+     "start": 135.914,
+     "end": 141.667
+    }
+   ]
+  }
+ ]
+}
