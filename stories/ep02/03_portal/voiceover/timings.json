@@ -1,0 +1,154 @@
+{
+ "seconds": 123.898,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 26.286,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, a quick one, to cleanse the palate. This one's from Malicious Compliance, which, if you don't know it, is a subreddit full of people who were told to do something stupid at work, and then did exactly that. Exactly that. To the letter.",
+     "start": 0.85,
+     "end": 15.812
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, our guy works in IT. He's a developer, and one of his jobs is looking after who has access to a company portal. Basically, who's allowed to log in.",
+     "start": 16.232,
+     "end": 26.286
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "start": 26.286,
+   "end": 43.176,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And his manager comes to him with a new rule. Clean up the list. If someone doesn't use the system every single day, take them off.",
+     "start": 27.136,
+     "end": 35.128
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Daily. Not weekly. Not, you know, sometimes. Daily.",
+     "start": 35.548,
+     "end": 38.801
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And our guy is thinking, okay, that's a bit much, but sure. You're the boss.",
+     "start": 39.221,
+     "end": 43.176
+    }
+   ]
+  },
+  {
+   "id": "sweep",
+   "start": 43.176,
+   "end": 67.767,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he goes through the list. Who logs in every day? Keep. Who doesn't? Gone.",
+     "start": 44.026,
+     "end": 48.53
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he does it properly. No favourites, no exceptions. Because the rule didn't have any exceptions.",
+     "start": 48.95,
+     "end": 54.851
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And, according to the write-ups, the sweep catches three people at the top. Senior people, who barely ever log in.",
+     "start": 55.271,
+     "end": 62.092
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one of them, is the manager.",
+     "start": 62.512,
+     "end": 64.276
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The manager who made the rule. Removed. By the rule.",
+     "start": 64.696,
+     "end": 67.767
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "start": 67.767,
+   "end": 99.849,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And of course, a little while later, the manager tries to log in. And can't.",
+     "start": 68.617,
+     "end": 73.11
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he goes to our guy, like, hey, can you add me back?",
+     "start": 73.53,
+     "end": 76.461
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And our guy, very politely, sends him the access request form.",
+     "start": 76.881,
+     "end": 80.731
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The official form. That you fill in, and wait. Like everyone else.",
+     "start": 81.151,
+     "end": 85.002
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the best part, the way it's been reported, is that the manager is the one who set up that process in the first place.",
+     "start": 85.422,
+     "end": 92.323
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he got deleted by his own rule, and then had to queue up through his own paperwork. That is a full circle. That is art.",
+     "start": 92.743,
+     "end": 99.849
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 99.849,
+   "end": 123.898,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? No notes. That is malicious compliance in its purest form. He didn't break anything. He didn't lie. He just did his job, exactly the way he was told to.",
+     "start": 100.699,
+     "end": 111.518
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to the manager, if you make a rule for everyone, it's for everyone. Including you. Especially you.",
+     "start": 111.938,
+     "end": 117.992
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, next one. And this is the one I've been waiting to tell you. Because it's the sister one.",
+     "start": 118.412,
+     "end": 123.898
+    }
+   ]
+  }
+ ]
+}
