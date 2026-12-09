@@ -1,5 +1,5 @@
 {
- "seconds": 190.936,
+ "seconds": 190.9,
  "shots": [
   {
    "id": "intro",
@@ -104,7 +104,7 @@
   {
    "id": "cassation",
    "start": 96.071,
-   "end": 138.497,
+   "end": 138.462,
    "lines": [
     {
      "who": "NARRATOR",
@@ -114,77 +114,77 @@
     },
     {
      "who": "NARRATOR",
-     "text": "Refusing to join in with the company's idea of fun, and criticising it, was him exercising a basic freedom. And in France, if you're fired even partly for exercising that kind of freedom, the dismissal can be void.",
+     "text": "In other words, saying no to the company's idea of fun, and criticising it, was him exercising a basic freedom. And in France, if you're fired even partly for exercising that kind of freedom, the dismissal can be void.",
      "start": 103.986,
-     "end": 118.867
+     "end": 118.831
     },
     {
      "who": "NARRATOR",
      "text": "The court said he couldn't be forced to take part in seminars and drinks that often ended in heavy drinking.",
-     "start": 119.287,
-     "end": 125.717
+     "start": 119.251,
+     "end": 125.681
     },
     {
      "who": "NARRATOR",
      "text": "And the company was ordered to pay him three thousand euros. That was most likely towards his legal costs. The bigger money question got sent back down to be decided again, by different judges.",
-     "start": 126.137,
-     "end": 138.497
+     "start": 126.101,
+     "end": 138.462
     }
    ]
   },
   {
    "id": "ending",
-   "start": 138.497,
-   "end": 168.345,
+   "start": 138.462,
+   "end": 168.31,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And this is the part that a lot of people never heard. According to French legal press, in January twenty twenty-four, the appeal court in Paris looked at it again.",
-     "start": 139.347,
-     "end": 149.262
+     "start": 139.312,
+     "end": 149.227
     },
     {
      "who": "NARRATOR",
      "text": "It declared his dismissal void, and ordered that he be given his job back. And the reported total? Close to half a million euros.",
-     "start": 149.682,
-     "end": 157.917
+     "start": 149.647,
+     "end": 157.881
     },
     {
      "who": "NARRATOR",
      "text": "Nine years after he was fired. For not wanting to go to drinks.",
-     "start": 158.337,
-     "end": 162.028
+     "start": 158.301,
+     "end": 161.992
     },
     {
      "who": "NARRATOR",
      "text": "The company's side, for what it's worth, has always been that he was let go for professional reasons.",
-     "start": 162.448,
-     "end": 168.345
+     "start": 162.412,
+     "end": 168.31
     }
    ]
   },
   {
    "id": "take",
-   "start": 168.345,
-   "end": 190.936,
+   "start": 168.31,
+   "end": 190.9,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? I think every introvert just felt something.",
-     "start": 169.195,
-     "end": 172.528
+     "start": 169.16,
+     "end": 172.492
     },
     {
      "who": "NARRATOR",
      "text": "Look, I like a work night out as much as anyone. But there's a difference between, come along if you want, and, your job depends on it.",
-     "start": 172.948,
-     "end": 181.055
+     "start": 172.912,
+     "end": 181.019
     },
     {
      "who": "NARRATOR",
      "text": "And the idea that you can be fired for being boring? I don't love that. Because boring, to some people, just means someone who goes home at a normal time.",
-     "start": 181.475,
-     "end": 190.936
+     "start": 181.439,
+     "end": 190.9
     }
    ]
   }

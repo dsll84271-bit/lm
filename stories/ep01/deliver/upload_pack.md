@@ -1,6 +1,6 @@
 # Episode 1: upload pack
 
-Runtime 35:28. Every story is checked against court rulings or news reports (see `research_notes/Messy true stories for gameplay/verified_*.md`).
+Channel: **bella spills** (@bellaspillz). Narrator voice: Kokoro af_bella. Runtime 36:28. Every story is checked against court rulings or news reports (see `research_notes/Messy true stories for gameplay/verified_*.md`).
 
 **Check before you post:** three stories rest on search summaries because the full articles were blocked on my network:
 - the album cover (Dallas): read the NBC or Courthouse News article;
@@ -11,7 +11,7 @@ Each story has its own MP3, so any one of them can be cut cleanly if a check fai
 
 ## Title (pick one)
 1. **the MESSIEST true stories i could find (they all went to court) and minecraft** (recommended)
-2. 35 minutes of REAL court stories that sound fake and minecraft to fall asleep to
+2. 36 minutes of REAL court stories that sound fake and minecraft to fall asleep to
 3. people really SUED over this?? true stories and minecraft to watch while you study
 
 ## Thumbnail
@@ -31,16 +31,16 @@ Every story here is retold in my own words from court rulings and news reports, 
 
 CHAPTERS
 0:00 The frog pond (teaser)
-0:51 The $12 receipt and the $2 million lottery win
-5:27 She sued him for missing the airport run
-8:22 The $125 album cover that cost $1.08 million
-11:51 Beanie Babies on the courtroom floor
-14:48 "One day my son, all this will be yours"
-20:43 91,500 oily pennies
-24:26 The $70,000 engagement ring
-27:51 Fired for not being fun
-30:59 The frog pond catch-22
-35:00 Who was right?
+0:52 The $12 receipt and the $2 million lottery win
+5:36 She sued him for missing the airport run
+8:36 The $125 album cover that cost $1.08 million
+12:11 Beanie Babies on the courtroom floor
+15:13 "One day my son, all this will be yours"
+21:19 91,500 oily pennies
+25:08 The $70,000 engagement ring
+28:40 Fired for not being fun
+31:52 The frog pond catch-22
+36:00 Who was right?
 
 SOURCES
 Cold open + frog pond (Grignols, France)

@@ -24,7 +24,7 @@ NARRATOR: So he took it to France's highest court.
 
 ### cassation
 NARRATOR: And in November twenty twenty-two, the Court of Cassation said, actually, it is about freedom of expression.
-NARRATOR: Refusing to join in with the company's idea of fun, and criticising it, was him exercising a basic freedom. And in France, if you're fired even partly for exercising that kind of freedom, the dismissal can be void.
+NARRATOR: In other words, saying no to the company's idea of fun, and criticising it, was him exercising a basic freedom. And in France, if you're fired even partly for exercising that kind of freedom, the dismissal can be void.
 NARRATOR: The court said he couldn't be forced to take part in seminars and drinks that often ended in heavy drinking.
 NARRATOR: And the company was ordered to pay him three thousand euros. That was most likely towards his legal costs. The bigger money question got sent back down to be decided again, by different judges.
 

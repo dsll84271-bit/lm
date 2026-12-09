@@ -1,226 +1,226 @@
 {
- "seconds": 239.475,
+ "seconds": 246.503,
  "shots": [
   {
    "id": "back",
    "start": 0.0,
-   "end": 25.838,
+   "end": 27.131,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Okay. Last one. Remember the frogs from the very start? Let's finish that.",
      "start": 0.85,
-     "end": 5.504
+     "end": 5.922
     },
     {
      "who": "NARRATOR",
      "text": "The village is called Grignols, in the Dordogne, in the south-west of France. And on a retired couple's land, there's a pond.",
-     "start": 5.924,
-     "end": 13.285
+     "start": 6.342,
+     "end": 14.251
     },
     {
      "who": "NARRATOR",
      "text": "The owner says it's more than a hundred years old. He told reporters his grandparents used to bring their cows there to drink.",
-     "start": 13.705,
-     "end": 20.713
+     "start": 14.671,
+     "end": 21.855
     },
     {
      "who": "NARRATOR",
      "text": "And the pond is full of frogs. Which, in spring, means it's full of frog noise.",
-     "start": 21.133,
-     "end": 25.838
+     "start": 22.275,
+     "end": 27.131
     }
    ]
   },
   {
    "id": "complaint",
-   "start": 25.838,
-   "end": 53.549,
+   "start": 27.131,
+   "end": 56.187,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Around twenty twelve, the neighbours started complaining. They said they could no longer stand the constant croaking.",
-     "start": 26.688,
-     "end": 33.084
+     "start": 27.981,
+     "end": 34.563
     },
     {
      "who": "NARRATOR",
      "text": "And at some point an expert measured it, at sixty-three decibels. About the same as a washing machine.",
-     "start": 33.504,
-     "end": 39.585
+     "start": 34.983,
+     "end": 41.416
     },
     {
      "who": "NARRATOR",
      "text": "The pond owner did not agree it was that bad. He said, the neighbours say there are hundreds of frogs, but there are maybe dozens. And they're never louder than a lawnmower.",
-     "start": 40.005,
-     "end": 49.927
+     "start": 41.836,
+     "end": 52.302
     },
     {
      "who": "NARRATOR",
      "text": "Which, to be honest, is not the defence he thought it was.",
-     "start": 50.347,
-     "end": 53.549
+     "start": 52.722,
+     "end": 56.187
     }
    ]
   },
   {
    "id": "courts",
-   "start": 53.549,
-   "end": 84.227,
+   "start": 56.187,
+   "end": 87.322,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So it went to court. And at first, in twenty fourteen, the neighbours lost.",
-     "start": 54.399,
-     "end": 58.671
+     "start": 57.037,
+     "end": 61.249
     },
     {
      "who": "NARRATOR",
      "text": "But they appealed. And in June twenty sixteen, the appeal court in Bordeaux reversed it. It said the noise was an abnormal nuisance for the neighbours. And it ordered the couple to fill in the pond, within four months. Or pay a hundred and fifty euros for every day they didn't.",
-     "start": 59.091,
-     "end": 75.7
+     "start": 61.669,
+     "end": 78.666
     },
     {
      "who": "NARRATOR",
      "text": "The couple went to France's highest court. And in December twenty seventeen, they lost there too.",
-     "start": 76.12,
-     "end": 81.65
+     "start": 79.086,
+     "end": 84.758
     },
     {
      "who": "NARRATOR",
      "text": "So that's it, right? Fill in the pond.",
-     "start": 82.07,
-     "end": 84.227
+     "start": 85.178,
+     "end": 87.322
     }
    ]
   },
   {
    "id": "catch",
-   "start": 84.227,
-   "end": 128.063,
+   "start": 87.322,
+   "end": 132.067,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Except, the frogs are protected.",
-     "start": 85.077,
-     "end": 86.978
+     "start": 88.172,
+     "end": 90.16
     },
     {
      "who": "NARRATOR",
      "text": "There were several protected species living in that pond. And in France, destroying the habitat of protected species can get you up to two years in prison, and a fine of a hundred and fifty thousand euros.",
-     "start": 87.398,
-     "end": 100.291
+     "start": 90.58,
+     "end": 103.592
     },
     {
      "who": "NARRATOR",
      "text": "So, think about where that leaves this couple. If they don't fill in the pond, they pay a hundred and fifty euros a day. If they do fill it in, they could be breaking the law, with a potential prison sentence.",
-     "start": 100.711,
-     "end": 112.415
+     "start": 104.012,
+     "end": 115.891
     },
     {
      "who": "NARRATOR",
      "text": "The owner put it perfectly. Quote. There have always been ponds in the countryside, but now we are being punished if we destroy it, and punished if we do not.",
-     "start": 112.835,
-     "end": 122.25
+     "start": 116.311,
+     "end": 125.933
     },
     {
      "who": "NARRATOR",
      "text": "And his wife said something I really love. Quote. The earth is the earth, and we do not touch.",
-     "start": 122.67,
-     "end": 128.063
+     "start": 126.353,
+     "end": 132.067
     }
    ]
   },
   {
    "id": "support",
-   "start": 128.063,
-   "end": 159.815,
+   "start": 132.067,
+   "end": 164.805,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And people were on their side. A petition to save the pond got over a hundred and fourteen thousand signatures by the end of twenty seventeen. And about a hundred and thirty-eight thousand by the middle of twenty eighteen.",
-     "start": 128.913,
-     "end": 142.151
+     "start": 132.917,
+     "end": 146.177
     },
     {
      "who": "NARRATOR",
      "text": "An environmental group, called SEPANSO, joined the fight. Their idea was, okay, if the pond has to go, at least let the frogs be moved somewhere else.",
-     "start": 142.571,
-     "end": 152.498
+     "start": 146.597,
+     "end": 157.123
     },
     {
      "who": "NARRATOR",
      "text": "But in December twenty nineteen, the court in Bordeaux ruled again. Fill in the pond. Without moving the frogs first.",
-     "start": 152.918,
-     "end": 159.815
+     "start": 157.543,
+     "end": 164.805
     }
    ]
   },
   {
    "id": "end",
-   "start": 159.815,
-   "end": 203.863,
+   "start": 164.805,
+   "end": 209.632,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And then, in December twenty twenty, an enforcement judge gave them ninety days to make the pond disappear. Still a hundred and fifty euros a day.",
-     "start": 160.665,
-     "end": 170.0
+     "start": 165.655,
+     "end": 174.95
     },
     {
      "who": "NARRATOR",
      "text": "SEPANSO took it all the way back up to France's highest court. And in March twenty twenty-one, that court upheld the order. Again.",
-     "start": 170.42,
-     "end": 178.806
+     "start": 175.37,
+     "end": 183.894
     },
     {
      "who": "NARRATOR",
      "text": "And so, according to French local radio, in March twenty twenty-one, the pond was drained. Early the next morning, naturalists from a nature group called Cistude Nature came and collected the frogs, and the other protected amphibians.",
-     "start": 179.226,
-     "end": 194.15
+     "start": 184.314,
+     "end": 199.581
     },
     {
      "who": "NARRATOR",
      "text": "And by that evening, a digger had filled it in.",
-     "start": 194.57,
-     "end": 197.006
+     "start": 200.001,
+     "end": 202.535
     },
     {
      "who": "NARRATOR",
      "text": "A pond that was there for over a hundred years. Gone in about two days. After about nine years in court.",
-     "start": 197.426,
-     "end": 203.863
+     "start": 202.955,
+     "end": 209.632
     }
    ]
   },
   {
    "id": "take",
-   "start": 203.863,
-   "end": 239.475,
+   "start": 209.632,
+   "end": 246.503,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? I have the most sympathy for the frogs, obviously. They did nothing wrong. They were just being frogs.",
-     "start": 204.713,
-     "end": 211.073
+     "start": 210.482,
+     "end": 217.611
     },
     {
      "who": "NARRATOR",
      "text": "But I also sort of get the neighbours. If you couldn't sleep every spring for years, you'd lose your mind too.",
-     "start": 211.493,
-     "end": 217.446
+     "start": 218.031,
+     "end": 224.223
     },
     {
      "who": "NARRATOR",
      "text": "The thing I can't get over is the catch twenty-two. Two parts of the law, pointing in opposite directions, at the same retired couple, who just wanted to keep a pond their grandparents' cows used to drink from.",
-     "start": 217.866,
-     "end": 230.586
+     "start": 224.643,
+     "end": 237.294
     },
     {
      "who": "NARRATOR",
      "text": "At least the frogs got moved out in the end. I like to think they found a new pond somewhere. Far, far away from anyone who needs their sleep.",
-     "start": 231.006,
-     "end": 239.475
+     "start": 237.714,
+     "end": 246.503
     }
    ]
   }
