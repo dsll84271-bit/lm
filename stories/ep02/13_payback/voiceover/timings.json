@@ -1,0 +1,228 @@
+{
+ "seconds": 174.294,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 25.148,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one. I'm warning you now, you're going to be angry. I was angry.",
+     "start": 0.85,
+     "end": 5.611
+    },
+    {
+     "who": "NARRATOR",
+     "text": "There's a young woman, she's in college. And she checks her credit score. And it's four hundred and ninety.",
+     "start": 6.031,
+     "end": 11.77
+    },
+    {
+     "who": "NARRATOR",
+     "text": "If you don't know credit scores, that's really, really bad. That's the kind of score where nobody will lend you anything. No car, no apartment, nothing.",
+     "start": 12.19,
+     "end": 20.888
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she has several accounts in collections. Accounts she never opened.",
+     "start": 21.308,
+     "end": 25.148
+    }
+   ]
+  },
+  {
+   "id": "trace",
+   "start": 25.148,
+   "end": 47.043,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she starts digging. And one of the accounts is for an electricity bill. So she rings the electric company, and asks, what address is this account for?",
+     "start": 25.998,
+     "end": 35.282
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they tell her.",
+     "start": 35.702,
+     "end": 36.658
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's her mum's address. Her mum's current address.",
+     "start": 37.078,
+     "end": 39.743
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it all leads back to the same place. Around thirty thousand dollars of debt, in her name. Opened by her own mother.",
+     "start": 40.163,
+     "end": 47.043
+    }
+   ]
+  },
+  {
+   "id": "confront",
+   "start": 47.043,
+   "end": 78.051,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she confronts her mum. And at first, her mum says she doesn't know anything about it.",
+     "start": 47.893,
+     "end": 52.75
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, when that doesn't work, she says this.",
+     "start": 53.17,
+     "end": 55.487
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The daughter owes it to her. For raising her.",
+     "start": 55.907,
+     "end": 58.269
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Payback. For raising you.",
+     "start": 58.689,
+     "end": 60.216
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like. That's the job! That's what being a parent is! You don't get to send your kid an invoice for their childhood, and then pay it yourself, with their name!",
+     "start": 60.636,
+     "end": 68.971
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to the coverage, the mum then said the daughter should just take the hit. Declare bankruptcy. Let it go. And definitely, don't report it.",
+     "start": 69.391,
+     "end": 78.051
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 78.051,
+   "end": 94.739,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is the bit where I really want to give her credit. Because this is so hard.",
+     "start": 78.901,
+     "end": 83.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's your mum. Everyone in the family is going to have an opinion. You're going to be the one who called the police on her own mother.",
+     "start": 83.934,
+     "end": 91.443
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she did it anyway. She filed a police report.",
+     "start": 91.863,
+     "end": 94.739
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "start": 94.739,
+   "end": 123.205,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then there was a follow-up.",
+     "start": 95.589,
+     "end": 97.097
+    },
+    {
+     "who": "NARRATOR",
+     "text": "According to the reports, her mum was on her way to work, and got pulled over. There was a warrant. And she was arrested.",
+     "start": 97.517,
+     "end": 104.556
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She spent a night in jail. And she was charged with four felony counts, linked to identity theft.",
+     "start": 104.976,
+     "end": 110.802
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Four. Felonies.",
+     "start": 111.222,
+     "end": 112.478
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she was released, but according to one report, she's been giving her daughter the cold shoulder.",
+     "start": 112.898,
+     "end": 117.965
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The cold shoulder. After that. As if the daughter is the one who did something wrong.",
+     "start": 118.385,
+     "end": 123.205
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "start": 123.205,
+   "end": 142.16,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the daughter went through every single account, and disputed them. And as the fake accounts came off, her score started to recover.",
+     "start": 124.055,
+     "end": 131.662
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, I'm so glad. Because the worst part of identity theft like this is it can follow you for years. And she's young. She deserves to start her life with her own name.",
+     "start": 132.082,
+     "end": 142.16
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 142.16,
+   "end": 174.294,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. The daughter did nothing wrong. Nothing. She found out her mother had been borrowing against her future, and she said no.",
+     "start": 143.01,
+     "end": 150.663
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And mum. If you're expecting payback for raising someone, you raised her, and she's paying you back with exactly what you taught her. Which, apparently, was to stand up for herself.",
+     "start": 151.083,
+     "end": 161.664
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You have been caught. Liar number eight. And I genuinely think you're tonight's winner. Sorry, mother-in-law with the hotel. You've been beaten.",
+     "start": 162.084,
+     "end": 170.099
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Let's end on something fun. Because I need it, after that.",
+     "start": 170.519,
+     "end": 174.294
+    }
+   ]
+  }
+ ]
+}
