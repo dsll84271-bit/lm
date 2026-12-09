@@ -1,0 +1,203 @@
+{
+ "seconds": 144.481,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 21.554,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Last story. And this one is pure joy.",
+     "start": 0.85,
+     "end": 3.745
+    },
+    {
+     "who": "NARRATOR",
+     "text": "There's a guy, he's a grad student. And he is getting spam calls. Constantly. Like, all the time.",
+     "start": 4.165,
+     "end": 10.18
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he works out where they're coming from. Way back, he'd signed up to a debt relief programme. And somehow, his number got passed around. And now, these people will not stop calling.",
+     "start": 10.6,
+     "end": 21.554
+    }
+   ]
+  },
+  {
+   "id": "tried",
+   "start": 21.554,
+   "end": 35.234,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he tries everything. He blocks the number. They call from another one. He tells them to stop. They don't.",
+     "start": 22.404,
+     "end": 28.717
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You know the feeling. You're in the middle of something, your phone buzzes, you get excited, and it's them. Again.",
+     "start": 29.137,
+     "end": 35.234
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "start": 35.234,
+   "end": 54.364,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he comes up with a plan. And it's beautiful.",
+     "start": 36.084,
+     "end": 38.734
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He calls them back.",
+     "start": 39.154,
+     "end": 40.321
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He rings their number. Someone at the call centre picks up, and starts their speech. And he just, mutes himself. Listens for five or ten seconds. And hangs up.",
+     "start": 40.741,
+     "end": 50.418
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then he calls again.",
+     "start": 50.838,
+     "end": 52.112
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And again.",
+     "start": 52.532,
+     "end": 53.238
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And again.",
+     "start": 53.658,
+     "end": 54.364
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "start": 54.364,
+   "end": 103.79,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Call ten. Different person picks up. Mute. Hang up.",
+     "start": 55.214,
+     "end": 58.385
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Call fifty. Mute. Hang up.",
+     "start": 58.805,
+     "end": 60.716
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He said he went through twenty or thirty different people, with all different accents, all working the phones at this call centre. Every single one of them picking up, and getting nothing. Just silence. And then a hang up.",
+     "start": 61.136,
+     "end": 73.976
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And after about a hundred and fifty calls, they start to work it out. They start hanging up on him, the second they answer.",
+     "start": 74.396,
+     "end": 81.359
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And does he stop? No. He does not stop.",
+     "start": 81.779,
+     "end": 84.208
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Call two hundred. Call two hundred and fifty.",
+     "start": 84.628,
+     "end": 87.384
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Call two hundred and sixty six.",
+     "start": 87.804,
+     "end": 89.783
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Two hundred and sixty six calls. In about thirty-five minutes, according to one write-up.",
+     "start": 90.203,
+     "end": 95.838
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Imagine being the person at the desk. Phone rings. Silence. Phone rings. Silence. Phone rings. And you just know.",
+     "start": 96.258,
+     "end": 103.79
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "start": 103.79,
+   "end": 128.087,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And eventually, it goes up the chain. Higher and higher, until it gets to someone in charge. And the way it's been reported, they wanted him to stop, about as badly as he'd wanted them to stop.",
+     "start": 104.64,
+     "end": 116.577
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, welcome to his world.",
+     "start": 116.997,
+     "end": 118.689
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the best bit. After all that, he said the calls stopped. No more spam. Not from them.",
+     "start": 119.109,
+     "end": 124.539
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Two hundred and sixty six calls. That's what it took.",
+     "start": 124.959,
+     "end": 128.087
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 128.087,
+   "end": 144.481,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. Perfect. Ten out of ten. Nobody got hurt, nobody got scammed, he just gave them a taste of their own medicine. In bulk.",
+     "start": 128.937,
+     "end": 137.921
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to the call centre, you've been caught. Not lying, just calling. Too much. And now you know how it feels.",
+     "start": 138.341,
+     "end": 144.481
+    }
+   ]
+  }
+ ]
+}
