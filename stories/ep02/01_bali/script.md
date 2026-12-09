@@ -22,7 +22,7 @@ NARRATOR: And here's the part that really got people. According to the post, tha
 NARRATOR: So, think about what that means. The emergency didn't interrupt the holiday. The holiday came first. The emergency came after. Which, if it's true, means the emergency was, let's say, scheduled.
 
 ### question
-NARRATOR: So the poster asks Reddit. What do I do? Do I tell HR? Or do I keep my head down and stay out of it?
+NARRATOR: So the poster asks Reddit. What do I do? Do I go to H.R.? Or do I keep my head down and stay out of it?
 NARRATOR: And the comments were split. Half of them were like, report it, immediately, you have been doing two jobs for this person. And the other half were like, stay out of it, you found it by accident, and if you're wrong about this, you're the one who looks terrible.
 NARRATOR: And I do get that second group. Because you don't know the full story. Maybe the trip got cancelled. Maybe there's an explanation.
 NARRATOR: But. Sixty hour weeks.

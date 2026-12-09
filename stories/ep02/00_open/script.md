@@ -1,4 +1,4 @@
-# Open: hello + tease
+# Hello
 * Keep the first minute clean. Tease points at story 9 (the house).
 
 ### hello

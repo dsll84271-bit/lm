@@ -1,5 +1,5 @@
 {
- "seconds": 141.667,
+ "seconds": 142.436,
  "shots": [
   {
    "id": "setup",
@@ -97,7 +97,7 @@
   {
    "id": "twist",
    "start": 70.775,
-   "end": 105.924,
+   "end": 106.693,
    "lines": [
     {
      "who": "NARRATOR",
@@ -113,52 +113,52 @@
     },
     {
      "who": "NARRATOR",
-     "text": "And then the comments got really interesting. Because some people who'd been to Dutch weddings said, yeah, that tracks. Snacks, cake, finger food coming round every so often. That's a thing.",
+     "text": "And then the comments got really interesting. Because some people who'd been to Dutch weddings said, yes, that sounds about right. Snacks, cake, finger food coming round every so often. That's a thing.",
      "start": 82.737,
-     "end": 94.119
+     "end": 94.887
     },
     {
      "who": "NARRATOR",
      "text": "But other Dutch commenters said, no. Snacks, sure. But they had never, ever been told to leave and go find food somewhere else.",
-     "start": 94.539,
-     "end": 102.419
+     "start": 95.307,
+     "end": 103.187
     },
     {
      "who": "NARRATOR",
      "text": "So even the Dutch can't agree on whether this is a Dutch thing.",
-     "start": 102.839,
-     "end": 105.924
+     "start": 103.607,
+     "end": 106.693
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 105.924,
-   "end": 141.667,
+   "start": 106.693,
+   "end": 142.436,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My verdict? I think this one is half culture, half communication. If you're only feeding your parents, fine. Your wedding, your budget. But put it on the invite! Say, the party ends at six! Then people can eat lunch, and plan their evening, and not drive home hungry and confused.",
-     "start": 106.774,
-     "end": 123.858
+     "start": 107.543,
+     "end": 124.627
     },
     {
      "who": "NARRATOR",
      "text": "Nobody's caught in this one. Except maybe seventy people, by surprise, at six p.m.",
-     "start": 124.278,
-     "end": 130.082
+     "start": 125.047,
+     "end": 130.85
     },
     {
      "who": "NARRATOR",
      "text": "Would you be mad? Or is this genuinely fine? Tell me. Because I really can't decide.",
-     "start": 130.502,
-     "end": 135.494
+     "start": 131.27,
+     "end": 136.263
     },
     {
      "who": "NARRATOR",
      "text": "Okay. Now. Remember at the start, I said someone had been sleeping under a house? This is that one.",
-     "start": 135.914,
-     "end": 141.667
+     "start": 136.683,
+     "end": 142.436
     }
    ]
   }

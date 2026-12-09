@@ -1,4 +1,4 @@
-# Story 10: the loyalty test
+# Story 12: the loyalty test
 * Sources: YourTango (24 May 2025), People via AOL, Bored Panda, Percolately. r/AmItheAsshole, posted by the groom's parent, c. May 2025.
 * Do NOT say the wedding was cancelled: only the parent's money was withdrawn. Messages described only as "flirty". Say "his parent" (outlets differ on mum vs parents).
 

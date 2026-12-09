@@ -1,4 +1,4 @@
-# Story 12: 266 calls
+# Story 14: 266 calls
 * Sources: Bored Panda (15 Apr 2025), Upworthy and Upworthy Scoop, Newsweek, inkl. ~17,000 upvotes. Likely r/pettyrevenge.
 * Username and age not used. Duration varies by outlet: "about thirty-five minutes, according to one write-up". Ending kept as "the calls stopped".
 

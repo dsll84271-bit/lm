@@ -1,5 +1,5 @@
 {
- "seconds": 155.595,
+ "seconds": 155.807,
  "shots": [
   {
    "id": "setup",
@@ -103,56 +103,56 @@
   {
    "id": "question",
    "start": 96.2,
-   "end": 127.653,
+   "end": 127.866,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "So the poster asks Reddit. What do I do? Do I tell HR? Or do I keep my head down and stay out of it?",
+     "text": "So the poster asks Reddit. What do I do? Do I go to H.R.? Or do I keep my head down and stay out of it?",
      "start": 97.05,
-     "end": 103.58
+     "end": 103.792
     },
     {
      "who": "NARRATOR",
      "text": "And the comments were split. Half of them were like, report it, immediately, you have been doing two jobs for this person. And the other half were like, stay out of it, you found it by accident, and if you're wrong about this, you're the one who looks terrible.",
-     "start": 104.0,
-     "end": 117.92
+     "start": 104.212,
+     "end": 118.132
     },
     {
      "who": "NARRATOR",
      "text": "And I do get that second group. Because you don't know the full story. Maybe the trip got cancelled. Maybe there's an explanation.",
-     "start": 118.34,
-     "end": 125.731
+     "start": 118.552,
+     "end": 125.944
     },
     {
      "who": "NARRATOR",
      "text": "But. Sixty hour weeks.",
-     "start": 126.151,
-     "end": 127.653
+     "start": 126.364,
+     "end": 127.866
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 127.653,
-   "end": 155.595,
+   "start": 127.866,
+   "end": 155.807,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Here's my verdict. I wouldn't storm into HR waving a screenshot. But I would absolutely stop working sixty hour weeks for someone who might be on a beach right now. Tell your manager you're drowning, and let the workload do the talking.",
-     "start": 128.503,
-     "end": 142.561
+     "start": 128.716,
+     "end": 142.773
     },
     {
      "who": "NARRATOR",
      "text": "And if you're the coworker, and you're watching this from a sun lounger, hi. You've been caught. And you are liar number one tonight.",
-     "start": 142.981,
-     "end": 150.134
+     "start": 143.193,
+     "end": 150.347
     },
     {
      "who": "NARRATOR",
      "text": "Would you report it? Tell me in the comments. Okay. Next one's a wedding. And it's a bad one.",
-     "start": 150.554,
-     "end": 155.595
+     "start": 150.767,
+     "end": 155.807
     }
    ]
   }

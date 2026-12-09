@@ -1,4 +1,4 @@
-# Story 2: mum's plus-one (thumbnail story)
+# Story 2: mum's plus-one
 * Sources: IOL / The Star (22 Oct 2024), People via Yahoo/AOL, Upworthy, Bored Panda. r/AmItheAsshole, groom aged 30, 1,000+ comments.
 * Both mum and ex left (AOL: he kicked mum out; Upworthy: family said "the ex clearly had to go" but mum should have stayed).
 * Outlet pseudonyms for ex and bride NOT used. "Second-guessing" line is single-outlet: hedged.

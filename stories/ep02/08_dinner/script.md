@@ -23,7 +23,7 @@ NARRATOR: I'm sorry, but I'm crying. Picture seventy people in their nice weddin
 ### twist
 NARRATOR: Okay, but here's the twist. The poster edited the post to add one detail. This wedding was in the Netherlands.
 NARRATOR: And they said, apparently, over there, this kind of thing is normal.
-NARRATOR: And then the comments got really interesting. Because some people who'd been to Dutch weddings said, yeah, that tracks. Snacks, cake, finger food coming round every so often. That's a thing.
+NARRATOR: And then the comments got really interesting. Because some people who'd been to Dutch weddings said, yes, that sounds about right. Snacks, cake, finger food coming round every so often. That's a thing.
 NARRATOR: But other Dutch commenters said, no. Snacks, sure. But they had never, ever been told to leave and go find food somewhere else.
 NARRATOR: So even the Dutch can't agree on whether this is a Dutch thing.
 
