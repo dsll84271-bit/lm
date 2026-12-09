@@ -46,8 +46,8 @@ note(290,410,10,'#fff3c4');note(420,380,12,'#fff3c4');note(170,450,9,'#fff3c4');
 // text
 ctx.textAlign='left';ctx.lineJoin='round';
 function word(t,x,y,size,fill){ctx.font=size+'px Fredoka';ctx.lineWidth=size*0.16;ctx.strokeStyle='#120a24';ctx.strokeText(t,x,y);ctx.fillStyle=fill;ctx.fillText(t,x,y);return ctx.measureText(t).width;}
-let x=50; x+=word('neighbors ',x,150,112,'#ffffff'); word('SUED',x,150,128,'#ff4d5e');
-x=50; x+=word('over ',x,290,112,'#ffffff'); word('FROGS',x,290,150,'#7dff6a');
+if(!location.hash.includes('plain')){let x=50; x+=word('neighbors ',x,150,112,'#ffffff'); word('SUED',x,150,128,'#ff4d5e');
+x=50; x+=word('over ',x,290,112,'#ffffff'); word('FROGS',x,290,150,'#7dff6a');}
 document.title='ready';
 });
 </script></body></html>
