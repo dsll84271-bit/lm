@@ -1,188 +1,188 @@
 {
- "seconds": 220.81,
+ "seconds": 227.637,
  "shots": [
   {
    "id": "intro",
    "start": 0.0,
-   "end": 34.659,
+   "end": 35.983,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Okay, something lighter. Well, lighter-ish. This one's workplace revenge. Except it's the boss getting revenge. And it does not go the way he planned.",
      "start": 0.85,
-     "end": 9.944
+     "end": 10.465
     },
     {
      "who": "NARRATOR",
      "text": "In late twenty twenty, a man quit his job at an auto repair shop, in Peachtree City, in Georgia. And his final paycheck never came.",
-     "start": 10.364,
-     "end": 19.175
+     "start": 10.885,
+     "end": 20.215
     },
     {
      "who": "NARRATOR",
      "text": "So, in January twenty twenty-one, he contacted the US Department of Labor. The federal one. And according to the lawsuit, someone from the department called the shop owner about the missing wages, and the owner said he wasn't going to pay.",
-     "start": 19.595,
-     "end": 34.659
+     "start": 20.635,
+     "end": 35.983
     }
    ]
   },
   {
    "id": "pennies",
-   "start": 34.659,
-   "end": 89.65,
+   "start": 35.983,
+   "end": 92.778,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then, in March twenty twenty-one, his final pay does show up. Nine hundred and fifteen dollars.",
-     "start": 35.509,
-     "end": 41.442
+     "start": 36.833,
+     "end": 42.994
     },
     {
      "who": "NARRATOR",
      "text": "In pennies. About ninety-one thousand five hundred of them. Dumped at his house.",
-     "start": 41.862,
-     "end": 46.554
+     "start": 43.414,
+     "end": 48.254
     },
     {
      "who": "NARRATOR",
      "text": "And they were covered in oil.",
-     "start": 46.974,
-     "end": 48.336
+     "start": 48.674,
+     "end": 49.972
     },
     {
      "who": "NARRATOR",
      "text": "And on top of the pile, there was a pay stub. Marked with an expletive.",
-     "start": 48.756,
-     "end": 52.698
+     "start": 50.392,
+     "end": 54.55
     },
     {
      "who": "NARRATOR",
      "text": "The Department of Labor later said the pennies were blocking and staining his driveway, and took him nearly seven hours to clear up.",
-     "start": 53.118,
-     "end": 60.414
+     "start": 54.97,
+     "end": 62.354
     },
     {
      "who": "NARRATOR",
      "text": "Seven hours. Of scooping greasy pennies. For money he was already owed.",
-     "start": 60.834,
-     "end": 65.289
+     "start": 62.774,
+     "end": 67.387
     },
     {
      "who": "NARRATOR",
      "text": "He told NPR it was, quote, a childish thing to do. And honestly, that is the most polite possible way to describe it.",
-     "start": 65.709,
-     "end": 73.764
+     "start": 67.807,
+     "end": 76.289
     },
     {
      "who": "NARRATOR",
      "text": "And when a local TV station asked the former boss, he said he didn't remember whether he'd dropped the pennies off or not. Which, sure.",
-     "start": 74.184,
-     "end": 82.225
+     "start": 76.709,
+     "end": 85.022
     },
     {
      "who": "NARRATOR",
      "text": "There is one nice detail, though. While he was going through them, he and his girlfriend found a penny from nineteen thirty-seven.",
-     "start": 82.645,
-     "end": 89.65
+     "start": 85.442,
+     "end": 92.778
     }
    ]
   },
   {
    "id": "lawsuit",
-   "start": 89.65,
-   "end": 139.435,
+   "start": 92.778,
+   "end": 144.128,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And this is where it turns. Because the boss probably thought this was the end of it. A petty little win.",
-     "start": 90.5,
-     "end": 96.31
+     "start": 93.628,
+     "end": 99.655
     },
     {
      "who": "NARRATOR",
      "text": "But remember who the worker had called? The federal Department of Labor. And under US law, contacting the Department of Labor is protected. You're not allowed to punish someone for it.",
-     "start": 96.73,
-     "end": 107.783
+     "start": 100.075,
+     "end": 111.536
     },
     {
      "who": "NARRATOR",
      "text": "So at the very end of twenty twenty-one, the Department of Labor sued the shop. For retaliation. And while they were looking, they also said the shop hadn't been paying its other workers properly for overtime. Straight pay for every hour, no matter how many hours they worked.",
-     "start": 108.203,
-     "end": 124.664
+     "start": 111.956,
+     "end": 128.615
     },
     {
      "who": "NARRATOR",
      "text": "The department also said the shop had put defamatory statements about the former employee on its website.",
-     "start": 125.084,
-     "end": 131.189
+     "start": 129.035,
+     "end": 135.335
     },
     {
      "who": "NARRATOR",
      "text": "One of the officials said, quote, by law, worker engagement with the U.S. Department of Labor is protected activity.",
-     "start": 131.609,
-     "end": 139.435
+     "start": 135.755,
+     "end": 144.128
     }
    ]
   },
   {
    "id": "judgment",
-   "start": 139.435,
-   "end": 187.827,
+   "start": 144.128,
+   "end": 193.475,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And in June twenty twenty-three, a federal judge in Georgia signed off on the outcome.",
-     "start": 140.285,
-     "end": 145.58
+     "start": 144.978,
+     "end": 150.336
     },
     {
      "who": "NARRATOR",
      "text": "The shop had to pay thirty-nine thousand, nine hundred and thirty-four dollars, to nine workers. Half was the wages they were owed, and the other half was an equal amount on top, as damages.",
-     "start": 146.0,
-     "end": 158.205
+     "start": 150.756,
+     "end": 163.424
     },
     {
      "who": "NARRATOR",
      "text": "It's permanently banned from breaking federal wage laws again. It had to take every photo of, and reference to, the former employee off its website, and never post about him again. And it had to put the court's judgment up in the shop, along with a government fact sheet about retaliation. Where all the staff could see it.",
-     "start": 158.625,
-     "end": 177.673
+     "start": 163.844,
+     "end": 183.233
     },
     {
      "who": "NARRATOR",
      "text": "One of the department's regional officials put it like this. Quote. This case should serve as notice to employers that retaliation will not be tolerated.",
-     "start": 178.093,
-     "end": 187.827
+     "start": 183.653,
+     "end": 193.475
     }
    ]
   },
   {
    "id": "take",
-   "start": 187.827,
-   "end": 220.81,
+   "start": 193.475,
+   "end": 227.637,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? This is one of my favourite stories ever. Because the boss tried to win by being petty, and the worker won with paperwork.",
-     "start": 188.677,
-     "end": 196.292
+     "start": 194.325,
+     "end": 202.453
     },
     {
      "who": "NARRATOR",
      "text": "He turned nine hundred and fifteen dollars into a federal case, that ended up getting eight other people paid too.",
-     "start": 196.712,
-     "end": 203.035
+     "start": 202.873,
+     "end": 209.381
     },
     {
      "who": "NARRATOR",
      "text": "Now, I couldn't find anything saying whether all that money was actually handed over in the end. But the judgment is real, and so is the notice on the wall.",
-     "start": 203.455,
-     "end": 213.086
+     "start": 209.801,
+     "end": 219.593
     },
     {
      "who": "NARRATOR",
      "text": "And somewhere out there, there's a guy with a nineteen thirty-seven penny, that probably still smells a little bit like engine oil.",
-     "start": 213.506,
-     "end": 220.81
+     "start": 220.013,
+     "end": 227.637
     }
    ]
   }

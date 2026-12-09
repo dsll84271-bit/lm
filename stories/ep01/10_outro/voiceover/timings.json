@@ -1,34 +1,34 @@
 {
- "seconds": 27.226,
+ "seconds": 28.056,
  "shots": [
   {
    "id": "outro",
    "start": 0.0,
-   "end": 27.226,
+   "end": 28.056,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And that's every story for today. Nine real cases, and every single one of them ended up in front of a judge.",
      "start": 0.85,
-     "end": 7.603
+     "end": 7.841
     },
     {
      "who": "NARRATOR",
      "text": "I'm still thinking about the farm one, though. Was the son owed the farm, or just his wages? Let me know in the comments, I'll be reading them.",
-     "start": 8.023,
-     "end": 16.032
+     "start": 8.261,
+     "end": 16.574
     },
     {
      "who": "NARRATOR",
      "text": "All the sources for every story are down in the description.",
-     "start": 16.452,
-     "end": 19.801
+     "start": 16.994,
+     "end": 20.374
     },
     {
      "who": "NARRATOR",
      "text": "And if you want more stories like this, there's plenty more where these came from. So I'll see you in the next one. Sleep well.",
-     "start": 20.221,
-     "end": 27.226
+     "start": 20.794,
+     "end": 28.056
     }
    ]
   }

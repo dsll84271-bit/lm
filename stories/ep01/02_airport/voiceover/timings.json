@@ -1,171 +1,171 @@
 {
- "seconds": 173.993,
+ "seconds": 178.744,
  "shots": [
   {
    "id": "intro",
    "start": 0.0,
-   "end": 31.047,
+   "end": 31.598,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Next one's from New Zealand. It's a short one, but I need you to know it exists.",
      "start": 0.85,
-     "end": 5.221
+     "end": 5.372
     },
     {
      "who": "NARRATOR",
      "text": "A woman had been with her partner for six and a half years. They'd lived together for a while, then moved into separate homes after his son moved back in with him. So, still together. Just two houses.",
-     "start": 5.641,
-     "end": 17.881
+     "start": 5.792,
+     "end": 18.228
     },
     {
      "who": "NARRATOR",
      "text": "She'd planned a trip to go to a concert with some friends. And he agreed to help out. He'd drive her to the airport, stay at her house while she was away, and look after her two dogs.",
-     "start": 18.301,
-     "end": 28.524
+     "start": 18.648,
+     "end": 29.043
     },
     {
      "who": "NARRATOR",
      "text": "Honestly? Standard partner stuff.",
-     "start": 28.944,
-     "end": 31.047
+     "start": 29.463,
+     "end": 31.598
     }
    ]
   },
   {
    "id": "morning",
-   "start": 31.047,
-   "end": 54.624,
+   "start": 31.598,
+   "end": 55.628,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The day before, she messages him. Pick me up between ten, and ten fifteen.",
-     "start": 31.897,
-     "end": 36.339
+     "start": 32.448,
+     "end": 37.076
     },
     {
      "who": "NARRATOR",
      "text": "Ten o'clock comes. Ten fifteen comes. No partner.",
-     "start": 36.759,
-     "end": 40.26
+     "start": 37.496,
+     "end": 41.06
     },
     {
      "who": "NARRATOR",
      "text": "And she misses her flight.",
-     "start": 40.68,
-     "end": 41.981
+     "start": 41.48,
+     "end": 42.718
     },
     {
      "who": "NARRATOR",
      "text": "So now she has to travel the next day instead, get a shuttle to the airport, and find somewhere for the dogs to go. Because the person who was supposed to be looking after them, is the person who didn't turn up.",
-     "start": 42.401,
-     "end": 54.624
+     "start": 43.138,
+     "end": 55.628
     }
    ]
   },
   {
    "id": "claim",
-   "start": 54.624,
-   "end": 86.841,
+   "start": 55.628,
+   "end": 89.135,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So she did what anyone would do. Which is, apparently, take him to the Disputes Tribunal. That's New Zealand's version of a small claims court.",
-     "start": 55.474,
-     "end": 64.203
+     "start": 56.478,
+     "end": 65.593
     },
     {
      "who": "NARRATOR",
      "text": "She claimed back the cost of travelling the next day, the shuttle, and the kennels for the dogs.",
-     "start": 64.623,
-     "end": 69.747
+     "start": 66.013,
+     "end": 71.567
     },
     {
      "who": "NARRATOR",
      "text": "And then, and this is my favourite part, she also claimed back a ferry ticket. His ferry ticket. That she had paid for. For a holiday they'd planned for that December, to go and visit her sons.",
-     "start": 70.167,
-     "end": 81.907
+     "start": 71.987,
+     "end": 84.129
     },
     {
      "who": "NARRATOR",
      "text": "Which tells you everything about where that relationship was at, by this point.",
-     "start": 82.327,
-     "end": 86.841
+     "start": 84.549,
+     "end": 89.135
     }
    ]
   },
   {
    "id": "hearing",
-   "start": 86.841,
-   "end": 107.161,
+   "start": 89.135,
+   "end": 110.033,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So the question for the tribunal was pretty simple. Was there a contract? When he said yes, I'll drive you, yes, I'll look after the dogs, was that a legal promise?",
-     "start": 87.691,
-     "end": 97.647
+     "start": 89.985,
+     "end": 100.308
     },
     {
      "who": "NARRATOR",
      "text": "He emailed to say he wouldn't be joining the hearing by phone. The referee rang him anyway. He didn't answer. Which, at this point, is kind of on brand.",
-     "start": 98.067,
-     "end": 107.161
+     "start": 100.728,
+     "end": 110.033
     }
    ]
   },
   {
    "id": "ruling",
-   "start": 107.161,
-   "end": 143.411,
+   "start": 110.033,
+   "end": 147.191,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And in March twenty twenty-four, the tribunal dismissed her claim.",
-     "start": 108.011,
-     "end": 111.702
+     "start": 110.883,
+     "end": 114.632
     },
     {
      "who": "NARRATOR",
      "text": "The referee said this was the normal give and take of a relationship. People make social arrangements all the time, and those usually can't be enforced, unless they've done something that shows they meant to be legally bound.",
-     "start": 112.122,
-     "end": 125.519
+     "start": 115.052,
+     "end": 128.684
     },
     {
      "who": "NARRATOR",
      "text": "And then there's this line, which I love. Quote. Although a promise was made, it falls short of being a contract.",
-     "start": 125.939,
-     "end": 132.455
+     "start": 129.104,
+     "end": 135.944
     },
     {
      "who": "NARRATOR",
      "text": "Oh, and the decision says they were together \"until this dispute arose\". So the missed airport run did end the relationship. It just didn't end up costing him anything.",
-     "start": 132.875,
-     "end": 143.411
+     "start": 136.364,
+     "end": 147.191
     }
    ]
   },
   {
    "id": "take",
-   "start": 143.411,
-   "end": 173.993,
+   "start": 147.191,
+   "end": 178.744,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My take? She had every right to be furious. Imagine standing there with your bags packed, checking the time, and realising nobody's coming. That's awful.",
-     "start": 144.261,
-     "end": 153.714
+     "start": 148.041,
+     "end": 157.93
     },
     {
      "who": "NARRATOR",
      "text": "But I'm kind of glad the law works this way. Imagine if every broken promise in a relationship could go to court. Your honour, he said he'd do the dishes. The courts would never sleep again.",
-     "start": 154.134,
-     "end": 165.506
+     "start": 158.35,
+     "end": 170.025
     },
     {
      "who": "NARRATOR",
      "text": "The ferry ticket, though. Asking for his ferry ticket back is the pettiest, most understandable thing I've ever heard. And I respect it.",
-     "start": 165.926,
-     "end": 173.993
+     "start": 170.445,
+     "end": 178.744
     }
    ]
   }
