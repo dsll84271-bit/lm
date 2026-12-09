@@ -1,0 +1,148 @@
+{
+ "seconds": 127.283,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 28.118,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, another short one. Another Malicious Compliance. And this one is so satisfying, because nobody had to do anything mean. The rule just ate itself.",
+     "start": 0.85,
+     "end": 10.581
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this person has a long term health condition. And part of their treatment means going into hospital regularly, for infusions. It's routine for them. They sit there, hooked up, for a few hours.",
+     "start": 11.001,
+     "end": 23.227
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And their manager doesn't know about any of this. Which is fine. That's private.",
+     "start": 23.647,
+     "end": 28.118
+    }
+   ]
+  },
+  {
+   "id": "meeting",
+   "start": 28.118,
+   "end": 48.437,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So one day they're in the hospital, mid treatment, and there's a team meeting. A short one. About fifteen minutes.",
+     "start": 28.968,
+     "end": 35.658
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they're a good employee, so they join it. From the hospital bed. With the camera off. Because, you know, they're in a hospital bed.",
+     "start": 36.078,
+     "end": 43.442
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They listen, the meeting ends, fine.",
+     "start": 43.862,
+     "end": 45.965
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Except the manager keeps them behind.",
+     "start": 46.385,
+     "end": 48.437
+    }
+   ]
+  },
+  {
+   "id": "scold",
+   "start": 48.437,
+   "end": 83.659,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the manager gives them a full telling off. Cameras on. That's the rule. Everyone has their camera on. It's unprofessional. Turn it on.",
+     "start": 49.287,
+     "end": 57.981
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And our poster goes, okay.",
+     "start": 58.401,
+     "end": 60.099
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And turns it on.",
+     "start": 60.519,
+     "end": 61.527
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And there they are. In a hospital bed. Hooked up to the drip, with the machines, and all the hospital stuff right there behind them.",
+     "start": 61.947,
+     "end": 69.567
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to the post, the manager just. Freezes. Completely thrown. You can practically hear them trying to find the words.",
+     "start": 69.987,
+     "end": 77.642
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the poster just says, calmly, that they're not really comfortable being on camera during treatment.",
+     "start": 78.062,
+     "end": 83.659
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 83.659,
+   "end": 104.124,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I love that. Because they didn't make a speech. They didn't say, how dare you. They didn't send an email to HR. They just did what they were told. And let the picture do the talking.",
+     "start": 84.509,
+     "end": 95.076
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the comments were full of people saying, same. People sharing their own stories of joining work calls from treatment chairs and hospital beds.",
+     "start": 95.496,
+     "end": 104.124
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 104.124,
+   "end": 127.283,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. If someone's camera is off, maybe there's a reason. And maybe that reason is none of your business, until you make it your business, and then you have to live with it.",
+     "start": 104.974,
+     "end": 114.844
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That manager learned something that day. And I hope they learned it fast.",
+     "start": 115.264,
+     "end": 119.014
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Next one. And this is my favourite villain of the night. Because this mother-in-law did something I've never heard of before.",
+     "start": 119.434,
+     "end": 127.283
+    }
+   ]
+  }
+ ]
+}
