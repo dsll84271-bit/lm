@@ -1,0 +1,222 @@
+{
+ "seconds": 190.001,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 20.441,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this one was posted on a subreddit called Am I Overreacting. And the woman posting is a bride. Well, a bride-to-be, at the time.",
+     "start": 0.85,
+     "end": 9.152
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her soon to be in-laws, his parents, come to stay. For about ten days, right before the wedding.",
+     "start": 9.572,
+     "end": 15.285
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Ten days. Before a wedding. With the in-laws in the house. I'm already stressed for her.",
+     "start": 15.705,
+     "end": 20.441
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "start": 20.441,
+   "end": 59.159,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And straight away, it's a lot. The couple are being pushed to add more guests. Thirty-eight extra people. Thirty-eight.",
+     "start": 21.291,
+     "end": 28.049
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's not, oh, can my cousin come. That's a whole other wedding.",
+     "start": 28.469,
+     "end": 32.041
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, red flag number one. The couple had made a wedding website. And according to the post, the mother-in-law and her daughter shared the login, with people the couple had decided not to invite.",
+     "start": 32.461,
+     "end": 44.362
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So people they'd chosen not to invite, could now see everything. The date, the venue, all of it.",
+     "start": 44.782,
+     "end": 50.744
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at this point, I'm thinking, okay, she's pushy. She's one of those. We've all heard of those.",
+     "start": 51.164,
+     "end": 56.489
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I was not ready for what she did next.",
+     "start": 56.909,
+     "end": 59.159
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "start": 59.159,
+   "end": 92.269,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The mother-in-law takes her son's phone. And she goes looking. And she finds the honeymoon booking. The hotel.",
+     "start": 60.009,
+     "end": 66.472
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then she rings the hotel.",
+     "start": 66.892,
+     "end": 68.427
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she pretends to be the bride.",
+     "start": 68.847,
+     "end": 70.559
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she cancels the honeymoon.",
+     "start": 70.979,
+     "end": 72.586
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I'm going to say that again. She phoned the hotel, pretended to be her son's fianc\u00e9e, and cancelled their honeymoon. Right before the wedding.",
+     "start": 73.006,
+     "end": 81.364
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like. That isn't meddling. That's an identity heist. That is a woman who found a phone, and made a plan, and said the bride's name out loud to a stranger, and kept a straight face.",
+     "start": 81.784,
+     "end": 92.269
+    }
+   ]
+  },
+  {
+   "id": "caught",
+   "start": 92.269,
+   "end": 129.79,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And of course, they find out. Because hotels tend to let you know when your honeymoon's been cancelled.",
+     "start": 93.119,
+     "end": 98.652
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when they confront her, she has a reason. Of course she does.",
+     "start": 99.072,
+     "end": 102.605
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It was a surprise.",
+     "start": 103.025,
+     "end": 104.195
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She was going to upgrade them. To a honeymoon suite. At an even better hotel. As a wedding gift.",
+     "start": 104.615,
+     "end": 110.743
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. So. If that's true. Why not just say, hey, I'd love to upgrade your honeymoon? Why do you need to cancel the original one, first, secretly, while pretending to be the bride?",
+     "start": 111.163,
+     "end": 122.108
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You don't do a surprise by cancelling someone's existing plans. That's not a surprise. That's sabotage, wearing a bow.",
+     "start": 122.528,
+     "end": 129.79
+    }
+   ]
+  },
+  {
+   "id": "verdict-reddit",
+   "start": 129.79,
+   "end": 137.642,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the bride asks Reddit, am I overreacting?",
+     "start": 130.64,
+     "end": 133.118
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Reddit said, no. No you are not. You are under-reacting, if anything.",
+     "start": 133.538,
+     "end": 137.642
+    }
+   ]
+  },
+  {
+   "id": "outcome",
+   "start": 137.642,
+   "end": 170.21,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she didn't under-react. Because in the end, the bride wrote, quote, we uninvited her. And frankly, I don't ever want to see her again.",
+     "start": 138.492,
+     "end": 146.378
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They uninvited the groom's mother. From the wedding. And honestly, after the website, and the thirty-eight guests, and the hotel call? I'm not even surprised. I'm only surprised it took that long.",
+     "start": 146.798,
+     "end": 158.689
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I'm guessing the groom backed her on this. Because it's pretty hard to uninvite his mum without him. So, if that's right, well done, sir. Some men in tonight's stories could learn from you.",
+     "start": 159.109,
+     "end": 170.21
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 170.21,
+   "end": 190.001,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. Not overreacting. If someone will impersonate you to cancel your honeymoon, they will do anything. Anything. And the wedding is the last place you want to find out what anything looks like.",
+     "start": 171.06,
+     "end": 183.364
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Mother-in-law, you have been caught. Liar number three. And I think you're my top villain of the night. But it's early.",
+     "start": 183.784,
+     "end": 190.001
+    }
+   ]
+  }
+ ]
+}
