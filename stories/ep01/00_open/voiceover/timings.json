@@ -1,59 +1,59 @@
 {
- "seconds": 49.462,
+ "seconds": 51.097,
  "shots": [
   {
    "id": "hook",
    "start": 0.0,
-   "end": 32.217,
+   "end": 33.485,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "In a little village in the south-west of France, there's a pond. It's been there for over a hundred years. And it's full of frogs.",
      "start": 0.85,
-     "end": 8.164
+     "end": 8.658
     },
     {
      "who": "NARRATOR",
      "text": "And every night in spring, those frogs sing. And an expert measured them, at sixty-three decibels. That's about as loud as a washing machine.",
-     "start": 8.584,
-     "end": 17.253
+     "start": 9.078,
+     "end": 18.153
     },
     {
      "who": "NARRATOR",
      "text": "And the neighbours could not stand it. So they took the pond's owners, a retired couple, to court.",
-     "start": 17.673,
-     "end": 23.107
+     "start": 18.573,
+     "end": 24.18
     },
     {
      "who": "NARRATOR",
      "text": "And the courts ended up putting that couple in a position where, whatever they did next, they were breaking the law.",
-     "start": 23.527,
-     "end": 29.491
+     "start": 24.6,
+     "end": 30.63
     },
     {
      "who": "NARRATOR",
      "text": "We'll get to how that's even possible at the end.",
-     "start": 29.911,
-     "end": 32.217
+     "start": 31.05,
+     "end": 33.485
     }
    ]
   },
   {
    "id": "promise",
-   "start": 32.217,
-   "end": 49.462,
+   "start": 33.485,
+   "end": 51.097,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Because every story in this video is real. Every single one of them ended up in front of a judge. And all the sources are in the description, if you want to check them yourself.",
-     "start": 33.067,
-     "end": 43.232
+     "start": 34.335,
+     "end": 44.63
     },
     {
      "who": "NARRATOR",
      "text": "So get comfy, and let's start a new world. Starting with a lottery ticket, and a twelve dollar receipt.",
-     "start": 43.652,
-     "end": 49.462
+     "start": 45.05,
+     "end": 51.097
     }
    ]
   }
