@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fredoka;src:url(file:///home/user/lm/whatif/public/fonts/Fredoka-Bold.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1280" height="720"></canvas><script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d'),W=1280,H=720;
+function rng(s){return()=>{s=(s*16807)%2147483647;return(s-1)/2147483646;}}
+const R=rng(11);
+const px=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(x,y,w,h);};
+document.fonts.load('100px Fredoka').then(()=>{
+// sky
+const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1b1440');g.addColorStop(0.6,'#4a2a6e');g.addColorStop(1,'#6a3a7a');
+ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+for(let i=0;i<90;i++){px(Math.floor(R()*W/5)*5,Math.floor(R()*H*0.55/5)*5,5,5,'rgba(255,255,255,'+(0.3+R()*0.6)+')');}
+// moon
+px(1080,60,100,100,'#fff3c4');px(1100,80,20,20,'#efe0a8');px(1140,110,25,25,'#efe0a8');
+// ground blocks
+const T=40;
+for(let x=0;x<W;x+=T)for(let y=500;y<H;y+=T){const s=T/8;for(let j=0;j<8;j++)for(let i=0;i<8;i++){const r=R();let c;
+ if(y===500&&j<3)c=r<0.5?'#4fa83f':(r<0.8?'#43963a':'#5fbd4c');else c=r<0.5?'#5e3d27':(r<0.85?'#4f331f':'#6e4a31');px(x+i*s,y+j*s,s,s,c);}}
+// house on the right (the neighbours)
+px(880,330,280,180,'#7a5a3a');for(let y=330;y<510;y+=20)px(880,y,280,2,'#5f452c');
+for(let k=0;k<8;k++)px(860+k*20,330-k*20,320-k*40,20,'#5b2b2b');
+px(930,380,70,70,'#ffd45c');px(963,380,4,70,'#5f452c');px(930,413,70,4,'#5f452c');
+px(1060,400,50,110,'#4a3220');
+// angry face in the window
+px(945,392,40,36,'#2a1a3a');px(935,428,60,22,'#2a1a3a');px(951,404,10,5,'#ff4d5e');px(969,404,10,5,'#ff4d5e');px(949,398,12,4,'#120a24');px(969,398,12,4,'#120a24');px(963,380,4,70,'#5f452c');px(930,413,70,4,'#5f452c');
+// pond
+const pond=[[60,560,620,30],[30,590,680,60],[60,650,620,40],[120,690,500,30]];
+pond.forEach(([x,y,w,h])=>px(x,y,w,h,'#2d5fb0'));
+for(let i=0;i<40;i++){px(60+Math.floor(R()*600/10)*10,570+Math.floor(R()*140/10)*10,30,5,'#5d8fe0');}
+// lily pads + frogs
+function frog(x,y,s){ // s = pixel size
+  const F=['..GG..GG..','.GWEGGWEG.','GGGGGGGGGG','GGMMMMMMGG','GGGGGGGGGG','.GG....GG.'];
+  const C={G:'#5fd35a',W:'#ffffff',E:'#111',M:'#c23a4a'};
+  F.forEach((row,j)=>[...row].forEach((ch,i)=>{if(ch!=='.')px(x+i*s,y+j*s,s,s,C[ch]);}));
+}
+function pad(x,y,w){px(x,y,w,16,'#2f8a3a');px(x+6,y-6,w-12,6,'#2f8a3a');}
+pad(110,628,130);frog(125,566,11);
+pad(320,592,140);frog(335,520,13);
+pad(520,640,110);frog(530,588,9);
+// music notes (croaking)
+function note(x,y,s,c){ // eighth note: head bottom-left, stem, flag
+  px(x,y+s*5,s*3,s*2,c); px(x+s*2,y,s,s*6,c); px(x+s*3,y+s,s,s,c); px(x+s*4,y+s*2,s,s*2,c);
+}
+note(290,410,10,'#fff3c4');note(420,380,12,'#fff3c4');note(170,450,9,'#fff3c4');note(590,470,8,'#fff3c4');
+// text
+ctx.textAlign='left';ctx.lineJoin='round';
+function word(t,x,y,size,fill){ctx.font=size+'px Fredoka';ctx.lineWidth=size*0.16;ctx.strokeStyle='#120a24';ctx.strokeText(t,x,y);ctx.fillStyle=fill;ctx.fillText(t,x,y);return ctx.measureText(t).width;}
+let x=50; x+=word('neighbors ',x,150,112,'#ffffff'); word('SUED',x,150,128,'#ff4d5e');
+x=50; x+=word('over ',x,290,112,'#ffffff'); word('FROGS',x,290,150,'#7dff6a');
+document.title='ready';
+});
+</script></body></html>
