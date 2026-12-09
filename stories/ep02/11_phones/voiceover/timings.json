@@ -1,0 +1,154 @@
+{
+ "seconds": 114.451,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 21.663,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This one's back on Malicious Compliance. And it's the perfect follow-up to the cameras one.",
+     "start": 0.85,
+     "end": 6.738
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's someone who works in IT support. And one day, their manager sees a coworker checking a text message. During work hours.",
+     "start": 7.158,
+     "end": 15.24
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the manager loses it. New rule. No phones during work hours. None. No exceptions.",
+     "start": 15.66,
+     "end": 21.663
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "start": 21.663,
+   "end": 44.669,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And our IT person goes, okay. No phones. Got it.",
+     "start": 22.513,
+     "end": 26.149
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they put their phone away. All day. Like they were told.",
+     "start": 26.569,
+     "end": 29.63
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And there's one little detail that makes this whole story. According to the write-ups, this manager worked from home a few days a week. And when something went wrong with the servers, how do you think he got hold of the team?",
+     "start": 30.05,
+     "end": 42.714
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's right. Their phones.",
+     "start": 43.134,
+     "end": 44.669
+    }
+   ]
+  },
+  {
+   "id": "crash",
+   "start": 44.669,
+   "end": 68.563,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, of course. One day. The server crashes.",
+     "start": 45.519,
+     "end": 48.438
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the manager is calling. And texting. And calling again.",
+     "start": 48.858,
+     "end": 52.305
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And nobody's answering. Because, no phones during work hours. No exceptions.",
+     "start": 52.725,
+     "end": 57.517
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at the end of the day, our IT person walks out to their car, takes their phone out, and there it is.",
+     "start": 57.937,
+     "end": 63.938
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Seventeen missed calls.",
+     "start": 64.358,
+     "end": 65.703
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the server had been down for about half an hour.",
+     "start": 66.123,
+     "end": 68.563
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 68.563,
+   "end": 96.627,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I want to say, I don't love it when stuff actually breaks. Somebody, somewhere, was having a bad day because of that server.",
+     "start": 69.413,
+     "end": 76.911
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But. Who made the rule? Who said no exceptions? Who decided that checking one text message was a crime?",
+     "start": 77.331,
+     "end": 83.758
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because if the rule had been, no scrolling during work, but obviously answer if it's urgent, that's fair. But that's not the rule he made. He made the rule with no exceptions. And then he needed an exception.",
+     "start": 84.178,
+     "end": 96.627
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 96.627,
+   "end": 114.451,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. If you say no exceptions, you'd better mean it. Because somebody, somewhere, is going to take you at your word.",
+     "start": 97.477,
+     "end": 104.535
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one commenter summed it up perfectly. Now this, is malicious compliance.",
+     "start": 104.955,
+     "end": 109.765
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one has two villains. And you get to decide who's worse.",
+     "start": 110.185,
+     "end": 114.451
+    }
+   ]
+  }
+ ]
+}
