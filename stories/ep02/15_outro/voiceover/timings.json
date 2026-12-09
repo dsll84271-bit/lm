@@ -1,0 +1,36 @@
+{
+ "seconds": 31.727,
+ "shots": [
+  {
+   "id": "outro",
+   "start": 0.0,
+   "end": 31.727,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that's every story for tonight. A fake emergency, a mum with a plus-one, a secret sister, a cancelled honeymoon, and a lot of people getting caught.",
+     "start": 0.85,
+     "end": 10.226
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I still can't decide on the Tinder one. Who was worse, him or her? Tell me in the comments, I'll be reading every single one.",
+     "start": 10.646,
+     "end": 18.091
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All the articles for every story are linked in the description, if you want to read more.",
+     "start": 18.511,
+     "end": 23.342
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And if you want more stories like this, subscribe, because there's plenty more where these came from. I'll see you in the next one. Sleep well.",
+     "start": 23.762,
+     "end": 31.727
+    }
+   ]
+  }
+ ]
+}
