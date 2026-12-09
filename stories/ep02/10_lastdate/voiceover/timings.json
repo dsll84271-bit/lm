@@ -1,0 +1,179 @@
+{
+ "seconds": 149.333,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 13.774,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, this woman has been married for about three years. And they've just had a baby.",
+     "start": 0.85,
+     "end": 5.409
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, you know, that's meant to be the happiest time. Tired, sure. But happy.",
+     "start": 5.829,
+     "end": 10.254
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her mother-in-law comes to visit. To see the baby.",
+     "start": 10.674,
+     "end": 13.774
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 13.774,
+   "end": 56.131,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And at some point during the visit, the mother-in-law tells her something. And, according to the write-ups, she seemed pretty pleased with herself while she was saying it.",
+     "start": 14.624,
+     "end": 23.314
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She tells her that a few days before the wedding, her son, the husband, went on one last date. With his ex.",
+     "start": 23.734,
+     "end": 29.777
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A last date. Days before his wedding.",
+     "start": 30.197,
+     "end": 32.504
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the reason, according to the post, was so he could make sure. Make sure he really wanted to go through with marrying her.",
+     "start": 32.924,
+     "end": 39.55
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, let me get this right. Days before the wedding, while the bride is doing seating plans, the groom is out with his ex. Doing, what, a test drive? A final check?",
+     "start": 39.97,
+     "end": 50.191
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she's only finding out now. Three years later. With a baby in her arms. From his mother.",
+     "start": 50.611,
+     "end": 56.131
+    }
+   ]
+  },
+  {
+   "id": "mum",
+   "start": 56.131,
+   "end": 78.375,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about the mum for a second? Because why? Why would you tell her that? Now?",
+     "start": 56.981,
+     "end": 61.663
+    },
+    {
+     "who": "NARRATOR",
+     "text": "There is no version of that conversation that helps anyone. The wedding's done. They're married. There's a baby. What was the goal?",
+     "start": 62.083,
+     "end": 69.475
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Either she thought it was a cute little story. Which, it is not. Or she knew exactly what it would do. And honestly, I don't know which one is worse.",
+     "start": 69.895,
+     "end": 78.375
+    }
+   ]
+  },
+  {
+   "id": "husband",
+   "start": 78.375,
+   "end": 108.175,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But the mum isn't the one who went on the date.",
+     "start": 79.225,
+     "end": 81.668
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because the real question, the one I think kept her up at night, is: what if the date had gone well?",
+     "start": 82.088,
+     "end": 87.432
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, he went to check. Which means, at that point, days before the wedding, he wasn't sure. And she's spent three years thinking he was sure.",
+     "start": 87.852,
+     "end": 95.822
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And people online were firmly on her side. Being upset about this is not overreacting. It's not about some old ex from years ago. It's about what was going on in his head, right before he said I do.",
+     "start": 96.242,
+     "end": 108.175
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "start": 108.175,
+   "end": 130.223,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she did post an update. And from what's been reported, the husband's side of it is that he never developed feelings for the ex. That nothing came of it.",
+     "start": 109.025,
+     "end": 117.78
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And maybe that's true. I hope it's true.",
+     "start": 118.2,
+     "end": 120.393
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I think the problem is, she had to find out from his mother. Not from him. And not three years ago, when it would've been her choice whether to still walk down that aisle.",
+     "start": 120.813,
+     "end": 130.223
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 130.223,
+   "end": 149.333,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. He's been caught. Liar number five. Not because he lied, exactly. But because he kept it quiet, for three years, and let her marry him without knowing.",
+     "start": 131.073,
+     "end": 140.933
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the mother-in-law? Not a liar. Just, a grenade, with a handbag.",
+     "start": 141.353,
+     "end": 145.312
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Something lighter. Because I need a breather, and so do you.",
+     "start": 145.732,
+     "end": 149.333
+    }
+   ]
+  }
+ ]
+}
