@@ -1,5 +1,5 @@
 {
- "seconds": 109.943,
+ "seconds": 110.71,
  "shots": [
   {
    "id": "setup",
@@ -60,63 +60,63 @@
   {
    "id": "hr",
    "start": 52.889,
-   "end": 75.092,
+   "end": 75.858,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "So it goes to H.R., and this is my favorite part. H.R. asks her to work out how much all those lunches cost, and she adds it up, and it comes to three hundred and forty dollars.",
+     "text": "So it goes to H.R., and this is my favorite part. The H.R. team asks her to work out how much all those lunches cost, and she adds it up, and it comes to three hundred and forty dollars.",
      "start": 53.289,
-     "end": 64.132
+     "end": 64.898
     },
     {
      "who": "NARRATOR",
      "text": "And the thief has to pay it back, all of it.",
-     "start": 64.332,
-     "end": 66.477
+     "start": 65.098,
+     "end": 67.243
     },
     {
      "who": "NARRATOR",
      "text": "And according to one write-up, they still sit next to each other at work, in total silence, which is maybe the most awkward desk in the entire building.",
-     "start": 66.677,
-     "end": 75.092
+     "start": 67.443,
+     "end": 75.858
     }
    ]
   },
   {
    "id": "think",
-   "start": 75.092,
-   "end": 95.957,
+   "start": 75.858,
+   "end": 96.723,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And I want to point out how long three months is. That's not one sandwich going missing, that's a whole season of somebody else's lunches. At some point you're not stealing a lunch, you've basically got a meal plan.",
-     "start": 75.492,
-     "end": 87.298
+     "start": 76.258,
+     "end": 88.064
     },
     {
      "who": "NARRATOR",
      "text": "And she must have known it was obvious. Same fridge, same person's food, every time. She just thought nobody would ever actually do anything about it.",
-     "start": 87.498,
-     "end": 95.957
+     "start": 88.264,
+     "end": 96.723
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 95.957,
-   "end": 109.943,
+   "start": 96.723,
+   "end": 110.71,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My verdict? Three months of lunches, three hundred and forty dollars, and one hidden phone. The receipt this time was the video, and you can't argue with a video.",
-     "start": 96.357,
-     "end": 105.209
+     "start": 97.123,
+     "end": 105.976
     },
     {
      "who": "NARRATOR",
      "text": "Lunch thief, you've been caught, and I hope it was worth three hundred and forty dollars.",
-     "start": 105.409,
-     "end": 109.943
+     "start": 106.176,
+     "end": 110.71
     }
    ]
   }

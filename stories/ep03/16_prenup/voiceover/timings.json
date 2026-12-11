@@ -1,135 +1,135 @@
 {
- "seconds": 117.936,
+ "seconds": 117.88,
  "shots": [
   {
    "id": "setup",
    "start": 0.0,
-   "end": 20.835,
+   "end": 20.898,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Okay, this one's about a prenup, and I promise you it's not boring, because the plot twist is ninety-two thousand dollars.",
      "start": 0.4,
-     "end": 7.328
+     "end": 7.327
     },
     {
      "who": "NARRATOR",
      "text": "So there's a guy in his thirties, he's worked really hard, and he's finally financially stable. No debt. And he's been engaged for more than three years, and the wedding's coming up.",
-     "start": 7.528,
-     "end": 17.605
+     "start": 7.527,
+     "end": 17.604
     },
     {
      "who": "NARRATOR",
      "text": "And he brings up a prenup, just to protect what he's built.",
-     "start": 17.805,
-     "end": 20.835
+     "start": 17.804,
+     "end": 20.898
     }
    ]
   },
   {
    "id": "insult",
-   "start": 20.835,
-   "end": 38.903,
+   "start": 20.898,
+   "end": 38.965,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And his fianc\u00e9e takes it as an insult. She acts like he's basically planning for divorce. And whenever money comes up after that, she gets weird, and vague, and changes the subject.",
-     "start": 21.235,
-     "end": 31.957
+     "start": 21.298,
+     "end": 32.02
     },
     {
      "who": "NARRATOR",
      "text": "And that's the red flag, right there. Because if you've got nothing to hide, a money conversation is just a conversation.",
-     "start": 32.157,
-     "end": 38.903
+     "start": 32.22,
+     "end": 38.965
     }
    ]
   },
   {
    "id": "debt",
-   "start": 38.903,
-   "end": 66.962,
+   "start": 38.965,
+   "end": 66.916,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So he asks her directly. And she admits it. She's got about ninety-two thousand dollars of credit card debt, mostly from lifestyle spending.",
-     "start": 39.303,
-     "end": 47.516
+     "start": 39.365,
+     "end": 47.578
     },
     {
      "who": "NARRATOR",
      "text": "Ninety-two thousand dollars, that she never mentioned, in more than three years of being engaged.",
-     "start": 47.716,
-     "end": 53.108
+     "start": 47.778,
+     "end": 53.171
     },
     {
      "who": "NARRATOR",
      "text": "And according to one write-up, her view was that his house and his money should be hers too, once they're married.",
-     "start": 53.308,
-     "end": 59.072
+     "start": 53.371,
+     "end": 59.134
     },
     {
      "who": "NARRATOR",
      "text": "So, let me get this right. The prenup was an insult, but quietly bringing ninety-two thousand dollars of debt into the marriage was fine?",
-     "start": 59.272,
-     "end": 66.962
+     "start": 59.334,
+     "end": 66.916
     }
    ]
   },
   {
    "id": "called",
-   "start": 66.962,
-   "end": 83.641,
+   "start": 66.916,
+   "end": 83.595,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And he called off the wedding, weeks before the date. And what he said was, I'm heartbroken, yeah, but I feel like I did the right thing.",
-     "start": 67.362,
-     "end": 74.582
+     "start": 67.316,
+     "end": 74.536
     },
     {
      "who": "NARRATOR",
      "text": "And the comments backed him, overwhelmingly. Because it's not really about the debt, people have debt. It's that she hid it, and fought the one thing that would have brought it out.",
-     "start": 74.782,
-     "end": 83.641
+     "start": 74.736,
+     "end": 83.595
     }
    ]
   },
   {
    "id": "think",
-   "start": 83.641,
-   "end": 105.749,
+   "start": 83.595,
+   "end": 105.702,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And I actually feel for him a bit here, because he's been with her for years, and he clearly loved her, and the wedding's weeks away. Calling it off then is so hard.",
-     "start": 84.041,
-     "end": 93.045
+     "start": 83.995,
+     "end": 92.998
     },
     {
      "who": "NARRATOR",
      "text": "But think about the alternative. He signs nothing, says nothing, they get married, and then the ninety-two thousand dollars becomes their problem, together, forever. He found out at the last possible moment it could still be fixed.",
-     "start": 93.245,
-     "end": 105.749
+     "start": 93.198,
+     "end": 105.702
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 105.749,
-   "end": 117.936,
+   "start": 105.702,
+   "end": 117.88,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My verdict? The prenup didn't ruin the wedding, the secret did. And the receipt was ninety-two thousand dollars of them.",
-     "start": 106.149,
-     "end": 112.847
+     "start": 106.102,
+     "end": 112.803
     },
     {
      "who": "NARRATOR",
      "text": "She's been caught, and honestly, that prenup did its job before anyone even signed it.",
-     "start": 113.047,
-     "end": 117.936
+     "start": 113.003,
+     "end": 117.88
     }
    ]
   }

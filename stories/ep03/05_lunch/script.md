@@ -14,7 +14,7 @@ NARRATOR: And when she's confronted, she gives an excuse that, according to the 
 NARRATOR: Like, oh, I'm sorry I stole your food for three months, but it just looked so good. That's not an apology, that's a restaurant review.
 
 ### hr
-NARRATOR: So it goes to H.R., and this is my favorite part. H.R. asks her to work out how much all those lunches cost, and she adds it up, and it comes to three hundred and forty dollars.
+NARRATOR: So it goes to H.R., and this is my favorite part. The H.R. team asks her to work out how much all those lunches cost, and she adds it up, and it comes to three hundred and forty dollars.
 NARRATOR: And the thief has to pay it back, all of it.
 NARRATOR: And according to one write-up, they still sit next to each other at work, in total silence, which is maybe the most awkward desk in the entire building.
 

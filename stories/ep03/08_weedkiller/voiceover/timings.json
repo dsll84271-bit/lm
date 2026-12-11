@@ -1,5 +1,5 @@
 {
- "seconds": 85.458,
+ "seconds": 86.079,
  "shots": [
   {
    "id": "setup",
@@ -79,26 +79,26 @@
   {
    "id": "think",
    "start": 64.876,
-   "end": 75.108,
+   "end": 75.281,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "And honestly, this is the energy I want from every H.O.A. story. No shouting, no lawyers, just reading the rules more carefully than the people who wrote them.",
+     "text": "And honestly, this is the energy I want from every H.O.A. story. No shouting, no arguing, just reading the rules more carefully than the people who wrote them.",
      "start": 65.276,
-     "end": 75.108
+     "end": 75.281
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 75.108,
-   "end": 85.458,
+   "start": 75.281,
+   "end": 86.079,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "My verdict? If you write a rule that only asks for a receipt, you're going to get a receipt. H.O.A., you've been out-receipted, by a six-dollar bottle of essential oils.",
-     "start": 75.508,
-     "end": 85.458
+     "text": "My verdict? If you write a rule that only asks for a receipt, you're going to get a receipt. H.O.A., you've been beaten by a receipt, for a six-dollar bottle of essential oils.",
+     "start": 75.681,
+     "end": 86.079
     }
    ]
   }

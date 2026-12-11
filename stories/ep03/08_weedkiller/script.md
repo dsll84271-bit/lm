@@ -18,7 +18,7 @@ NARRATOR: And the ground cover? Totally fine. Thriving, probably. Smelling lovel
 NARRATOR: And one commenter just said, I love what you did, which, same.
 
 ### think
-NARRATOR: And honestly, this is the energy I want from every H.O.A. story. No shouting, no lawyers, just reading the rules more carefully than the people who wrote them.
+NARRATOR: And honestly, this is the energy I want from every H.O.A. story. No shouting, no arguing, just reading the rules more carefully than the people who wrote them.
 
 ### verdict
-NARRATOR: My verdict? If you write a rule that only asks for a receipt, you're going to get a receipt. H.O.A., you've been out-receipted, by a six-dollar bottle of essential oils.
+NARRATOR: My verdict? If you write a rule that only asks for a receipt, you're going to get a receipt. H.O.A., you've been beaten by a receipt, for a six-dollar bottle of essential oils.
