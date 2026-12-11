@@ -63,6 +63,30 @@ def pitch_up(audio: np.ndarray, factor: float) -> np.ndarray:
     return np.interp(np.linspace(0, len(audio) - 1, n), np.arange(len(audio)), audio).astype(np.float32)
 
 
+def cap_pauses(audio, cap, thresh=0.012, hop=240):
+    """Shorten any quiet stretch inside a line to `cap` seconds (keeps half at each edge)."""
+    n = len(audio) // hop
+    if n < 3:
+        return audio
+    rms = np.sqrt(np.mean(audio[: n * hop].reshape(n, hop) ** 2, axis=1))
+    quiet = rms < thresh
+    keep = int(cap * RATE / hop)
+    out, last, i = [], 0, 0
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            if j - i > keep and i > 0 and j < n:
+                a, b = (i + keep // 2) * hop, (j - (keep - keep // 2)) * hop
+                out.append(audio[last:a]); last = b
+            i = j
+        else:
+            i += 1
+    out.append(audio[last:])
+    return np.concatenate(out)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("episode", type=Path)
@@ -78,6 +102,7 @@ def main():
     # "_holds" scales every [hold]/[pause] (0.5 = half as long). Faster pacing.
     say = {}
     gap_line, shot_edge, hold_scale = GAP_LINE, SHOT_EDGE, 1.0
+    max_pause = None  # "_maxpause": cap silences inside a line (seconds)
     if over.exists():
         for who, cfg in json.loads(over.read_text()).items():
             if who == "_say":
@@ -88,6 +113,9 @@ def main():
                 continue
             if who == "_edge":
                 shot_edge = float(cfg)
+                continue
+            if who == "_maxpause":
+                max_pause = float(cfg)
                 continue
             if who == "_holds":
                 hold_scale = float(cfg)
@@ -140,6 +168,8 @@ def main():
             loud = np.where(np.abs(audio) > 0.01)[0]
             if len(loud):
                 audio = audio[max(0, loud[0] - 600): loud[-1] + 2400]
+            if max_pause:
+                audio = cap_pauses(audio, max_pause)
             a = t
             pieces.append(audio)
             t += len(audio) / RATE
