@@ -1,0 +1,124 @@
+{
+ "seconds": 109.943,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.659,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's about the office fridge, which is the most dangerous place in any workplace, I'm convinced.",
+     "start": 0.4,
+     "end": 6.297
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a woman who brings her lunch to work every day, and for about three months, her lunch keeps disappearing. Not every day, but enough that she's going hungry and she's had enough.",
+     "start": 6.497,
+     "end": 16.223
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And you know that feeling, where you open the fridge and it's just gone, and you stand there doing the maths on who it could be.",
+     "start": 16.423,
+     "end": 22.659
+    }
+   ]
+  },
+  {
+   "id": "camera",
+   "start": 22.659,
+   "end": 52.889,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she sets up her phone near the break room, hidden, recording, and she waits.",
+     "start": 23.059,
+     "end": 27.391
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And sure enough, the footage shows exactly who it is. It's a coworker, walking in, opening the fridge, and taking her lunch, on camera.",
+     "start": 27.591,
+     "end": 35.236
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when she's confronted, she gives an excuse that, according to the write-ups, left everyone speechless. And one of the reposts was literally titled, should I take it as a compliment?",
+     "start": 35.436,
+     "end": 45.527
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, oh, I'm sorry I stole your food for three months, but it just looked so good. That's not an apology, that's a restaurant review.",
+     "start": 45.727,
+     "end": 52.889
+    }
+   ]
+  },
+  {
+   "id": "hr",
+   "start": 52.889,
+   "end": 75.092,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So it goes to H.R., and this is my favorite part. H.R. asks her to work out how much all those lunches cost, and she adds it up, and it comes to three hundred and forty dollars.",
+     "start": 53.289,
+     "end": 64.132
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the thief has to pay it back, all of it.",
+     "start": 64.332,
+     "end": 66.477
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, they still sit next to each other at work, in total silence, which is maybe the most awkward desk in the entire building.",
+     "start": 66.677,
+     "end": 75.092
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 75.092,
+   "end": 95.957,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I want to point out how long three months is. That's not one sandwich going missing, that's a whole season of somebody else's lunches. At some point you're not stealing a lunch, you've basically got a meal plan.",
+     "start": 75.492,
+     "end": 87.298
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she must have known it was obvious. Same fridge, same person's food, every time. She just thought nobody would ever actually do anything about it.",
+     "start": 87.498,
+     "end": 95.957
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 95.957,
+   "end": 109.943,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Three months of lunches, three hundred and forty dollars, and one hidden phone. The receipt this time was the video, and you can't argue with a video.",
+     "start": 96.357,
+     "end": 105.209
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Lunch thief, you've been caught, and I hope it was worth three hundred and forty dollars.",
+     "start": 105.409,
+     "end": 109.943
+    }
+   ]
+  }
+ ]
+}

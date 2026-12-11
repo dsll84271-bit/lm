@@ -1,0 +1,118 @@
+{
+ "seconds": 100.071,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.884,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, so this one was posted by a guest, a cousin of the couple, and it's about the groom's mom, and I promise you, the bride was not the only one in a veil that day.",
+     "start": 0.4,
+     "end": 9.493
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the wedding's going fine, everyone's sitting down, it's all lovely, and then the groom's mother arrives.",
+     "start": 9.693,
+     "end": 15.657
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she's in a white, floor-length gown. And a veil. At her son's wedding.",
+     "start": 15.857,
+     "end": 19.884
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "start": 19.884,
+   "end": 38.988,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she doesn't hide at the back, either. According to one summary of the post, she's up at the front, adjusting the bride's train, like she's part of the bridal party, or honestly, like she's the second bride.",
+     "start": 20.284,
+     "end": 31.893
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the groom, according to the write-ups, looked like he wanted the ground to swallow him whole. Which, same, I'd be under the table.",
+     "start": 32.093,
+     "end": 38.988
+    }
+   ]
+  },
+  {
+   "id": "excuse",
+   "start": 38.988,
+   "end": 68.129,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And of course somebody asks her about the dress, and according to one write-up, she jokes, oh don't worry, mine has more sleeves.",
+     "start": 39.388,
+     "end": 46.667
+    },
+    {
+     "who": "NARRATOR",
+     "text": "More sleeves! As if the problem was the sleeves. Like, oh, it's a white wedding gown with a veil, but don't worry, the arms are covered, so it's fine.",
+     "start": 46.867,
+     "end": 55.336
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then there's her official excuse, which is that it's tradition in our family, for the groom's mother to wear white.",
+     "start": 55.536,
+     "end": 61.632
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I've never heard of that tradition, and I don't think anyone at that wedding had either, and I'm pretty sure the bride hadn't.",
+     "start": 61.832,
+     "end": 68.129
+    }
+   ]
+  },
+  {
+   "id": "comments",
+   "start": 68.129,
+   "end": 86.089,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the comments were exactly what you'd think. Lots of people asking why nobody accidentally knocked a glass of red wine over her, which, I'm not saying do that, but I understand the feeling.",
+     "start": 68.529,
+     "end": 79.232
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And as far as I can tell, there was no big update, no karma, nothing. She just wore it, and everyone just had to watch.",
+     "start": 79.432,
+     "end": 86.089
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 86.089,
+   "end": 100.071,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? There's no tradition. There's no family custom. There's a woman who wanted to be looked at on a day that wasn't about her.",
+     "start": 86.489,
+     "end": 93.529
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the receipts here are every single photo from that wedding, forever. She's been caught, by every camera in the room.",
+     "start": 93.729,
+     "end": 100.071
+    }
+   ]
+  }
+ ]
+}

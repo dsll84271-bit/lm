@@ -1,0 +1,124 @@
+{
+ "seconds": 100.409,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 25.523,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, Malicious Compliance time, and this one is so petty, and so perfect.",
+     "start": 0.4,
+     "end": 4.901
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a guy who works as a recruiter at a staffing agency, and his manager insists on proofreading every single email that goes out to a client. Every one. And she wants to be copied in on all of them.",
+     "start": 5.101,
+     "end": 17.036
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, whenever a client said something nice about the team's work, she'd take the credit, because, well, she proofreads everything.",
+     "start": 17.236,
+     "end": 25.523
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "start": 25.523,
+   "end": 46.365,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So one day he writes an email to a client, and in it he mentions a candidate's past experience. Past, as in, the past.",
+     "start": 25.923,
+     "end": 33.615
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his manager makes him change it to passed experience. P, A, S, S, E, D. As in, passed the salt.",
+     "start": 33.815,
+     "end": 40.59
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he pushes back, and she argues with him, and she insists. Passed experience, it's correct, send it.",
+     "start": 40.79,
+     "end": 46.365
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "start": 46.365,
+   "end": 74.929,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he sends it, exactly as she wrote it, with her copied in.",
+     "start": 46.765,
+     "end": 50.026
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And here's the best part. The client is a company that hires people to work on printed material. Literally, words are their whole business.",
+     "start": 50.226,
+     "end": 58.126
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they reply, very politely, to let him know that the correct term is actually past experience.",
+     "start": 58.326,
+     "end": 64.193
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, according to one write-up, he hits reply all, and thanks the client for the correction, which, of course, made it very clear to everyone on that email exactly whose wording it was.",
+     "start": 64.393,
+     "end": 74.929
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 74.929,
+   "end": 87.864,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the next day, according to that same write-up, the manager announces that she won't be proofreading external emails anymore.",
+     "start": 75.329,
+     "end": 82.225
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Funny that. The moment the proofreading came with blame instead of credit, she was suddenly too busy.",
+     "start": 82.425,
+     "end": 87.864
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 87.864,
+   "end": 100.409,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? This is malicious compliance at its finest. He did exactly what he was told, and the client did the rest.",
+     "start": 88.264,
+     "end": 94.894
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Manager, you've been caught, and corrected, in writing, by the people who do words for a living.",
+     "start": 95.094,
+     "end": 100.409
+    }
+   ]
+  }
+ ]
+}

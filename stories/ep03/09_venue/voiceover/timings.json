@@ -1,0 +1,137 @@
+{
+ "seconds": 126.364,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 28.816,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, now this one. I've been waiting to tell you this one, because the villain is incredible, and the ending is so satisfying.",
+     "start": 0.4,
+     "end": 7.575
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a bride, she's thirty-one, and she and her fianc\u00e9 are planning a small, simple wedding. And his mother has opinions. She wants a hundred and fifty guests, she thinks the bride's dress is too plain, she's just constantly pushing for something bigger.",
+     "start": 7.775,
+     "end": 21.984
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then one night at dinner, the mother-in-law pulls out a check, for twenty-five thousand dollars, as a gift for the wedding.",
+     "start": 22.184,
+     "end": 28.816
+    }
+   ]
+  },
+  {
+   "id": "gift",
+   "start": 28.816,
+   "end": 50.836,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the bride's first instinct is no. Because she can smell it. When someone who wants a bigger wedding hands you twenty-five thousand dollars, that's not a gift, that's a down payment on getting their own way.",
+     "start": 29.216,
+     "end": 40.385
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But her fianc\u00e9's worried about upsetting his mom, and there's pressure, and eventually, she reluctantly accepts it.",
+     "start": 40.585,
+     "end": 46.882
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I want you to remember that she said no first, because she was so right.",
+     "start": 47.082,
+     "end": 50.836
+    }
+   ]
+  },
+  {
+   "id": "venue",
+   "start": 50.836,
+   "end": 75.787,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then comes the update. It turns out the mother-in-law had secretly hired her own wedding planner, and she'd gone and booked the couple's venue out from under them. The venue they'd chosen, she'd booked it herself, to force the bigger wedding she wanted.",
+     "start": 51.236,
+     "end": 64.799
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she didn't just want a say, she wanted the whole wedding, and she thought the twenty-five thousand dollars meant she'd bought it.",
+     "start": 64.999,
+     "end": 71.266
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's the part that gets me. She genuinely thought that check was a receipt for the wedding.",
+     "start": 71.466,
+     "end": 75.787
+    }
+   ]
+  },
+  {
+   "id": "groom",
+   "start": 75.787,
+   "end": 103.423,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is where the groom steps up, finally. He calls his mom and lays it all out. She's done with planning. Her planner's gone. Every vendor gets a password so she can't call them and change things. And if she interferes one more time, she's not coming to the wedding.",
+     "start": 76.187,
+     "end": 90.916
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, according to the update, the couple sent the twenty-five thousand dollars back. All of it.",
+     "start": 91.116,
+     "end": 96.529
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which is the most powerful thing they could have done, because now she can't say, but I paid for this. She didn't pay for anything.",
+     "start": 96.729,
+     "end": 103.423
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 103.423,
+   "end": 114.49,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I think what makes this one so satisfying is that the bride saw it coming from the very first moment, and everyone told her she was overthinking it. And she wasn't, she was just paying attention.",
+     "start": 103.823,
+     "end": 114.49
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 114.49,
+   "end": 126.364,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Mother-in-law, you've been caught. You tried to buy a wedding that wasn't yours, and they gave you a full refund.",
+     "start": 114.89,
+     "end": 121.56
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to the groom, it took you a minute, but you got there, and that's the most important thing.",
+     "start": 121.76,
+     "end": 126.364
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "seconds": 85.458,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 21.737,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, quick palate cleanser, and it's an H.O.A. story, because of course it is.",
+     "start": 0.4,
+     "end": 5.351
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a couple, and in their yard they've got this ground cover, a little low plant that they actually like. And their H.O.A. decides it's weeds, and it has to go.",
+     "start": 5.551,
+     "end": 15.012
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the H.O.A. doesn't just tell them to deal with it, they demand proof. Proof that the couple has treated the weeds.",
+     "start": 15.212,
+     "end": 21.737
+    }
+   ]
+  },
+  {
+   "id": "loophole",
+   "start": 21.737,
+   "end": 48.721,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the couple reads the rules really carefully, and here's the thing. The rules say they need proof of purchase that a treatment was applied. That's it. It doesn't say a lawn company, or a specific chemical, or that it has to actually work.",
+     "start": 22.137,
+     "end": 35.552
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So they go out and buy a homeopathic weed spray, basically a bottle of essential oils, for about six dollars.",
+     "start": 35.752,
+     "end": 42.442
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they spray it on the ground cover, exactly like the rules say, and they send the H.O.A. the receipt.",
+     "start": 42.642,
+     "end": 48.721
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 48.721,
+   "end": 64.876,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the H.O.A. drops it, because technically, they did everything that was asked. Treatment applied, proof of purchase provided, done.",
+     "start": 49.121,
+     "end": 56.869
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the ground cover? Totally fine. Thriving, probably. Smelling lovely.",
+     "start": 57.069,
+     "end": 61.396
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one commenter just said, I love what you did, which, same.",
+     "start": 61.596,
+     "end": 64.876
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 64.876,
+   "end": 75.108,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, this is the energy I want from every H.O.A. story. No shouting, no lawyers, just reading the rules more carefully than the people who wrote them.",
+     "start": 65.276,
+     "end": 75.108
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 75.108,
+   "end": 85.458,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you write a rule that only asks for a receipt, you're going to get a receipt. H.O.A., you've been out-receipted, by a six-dollar bottle of essential oils.",
+     "start": 75.508,
+     "end": 85.458
+    }
+   ]
+  }
+ ]
+}
