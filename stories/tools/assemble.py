@@ -12,14 +12,14 @@ Writes to EP/deliver/:
   script_with_timestamps.md the full script with the time each line starts
   chapters.txt              YouTube chapters
 """
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys
 from pathlib import Path
 import numpy as np
 import soundfile as sf
 
 EP, BED = Path(sys.argv[1]), Path(sys.argv[2])
 OUT = EP / "deliver"; (OUT / "stories").mkdir(parents=True, exist_ok=True)
-GAP = 1.6
+GAP = float(os.environ.get("GAP", "1.6"))  # silence between segments; ep03 uses 0.9
 TITLES = {}
 for seg in sorted(p for p in EP.iterdir() if re.match(r"\d\d_", p.name)):
     first = (seg / "script.md").read_text().splitlines()[0]
