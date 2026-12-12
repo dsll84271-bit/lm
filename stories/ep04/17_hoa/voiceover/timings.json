@@ -1,0 +1,131 @@
+{
+ "seconds": 103.77,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 15.141,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, we cannot have an episode without an H.O.A., and this one is a classic.",
+     "start": 0.4,
+     "end": 5.23
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a couple have security cameras on their house. Normal security cameras. And their H.O.A. board decides they don't like them, and orders them to take them down.",
+     "start": 5.43,
+     "end": 15.141
+    }
+   ]
+  },
+  {
+   "id": "comply",
+   "start": 15.141,
+   "end": 40.27,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the couple say, okay. We will. But we're going to follow every single step of the process to get there.",
+     "start": 15.541,
+     "end": 21.373
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So every letter gets a reply. Every reply asks a question. Every question needs an answer, in writing, through the proper channels. And they drag it out for about four months.",
+     "start": 21.573,
+     "end": 31.904
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, on the day of the hearing, they take the cameras down. So by the time the board gets to fine them, there's nothing to fine them for. They complied.",
+     "start": 32.104,
+     "end": 40.27
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "start": 40.27,
+   "end": 53.407,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And meanwhile, all those letters and all those replies had been going through the H.O.A.'s lawyers. And lawyers are not cheap.",
+     "start": 40.67,
+     "end": 48.399
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The board ended up with more than four thousand dollars in legal fees. Over some cameras.",
+     "start": 48.599,
+     "end": 53.407
+    }
+   ]
+  },
+  {
+   "id": "hidden",
+   "start": 53.407,
+   "end": 69.008,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the best part. The board didn't want anyone to know. So they hid the legal fees in the budget, under the name title searches.",
+     "start": 53.807,
+     "end": 61.224
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Title searches. And the other residents noticed.",
+     "start": 61.424,
+     "end": 64.193
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, several of those board members got voted out afterwards.",
+     "start": 64.393,
+     "end": 69.008
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 69.008,
+   "end": 87.317,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the thing about malicious compliance is, the H.O.A. could have stopped this at any point. They could have said, you know what, the cameras are fine. And it would have cost them nothing.",
+     "start": 69.408,
+     "end": 79.129
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But they kept going, and every letter, the lawyers' bill got bigger, and the couple just kept replying. Politely. Patiently. For four months.",
+     "start": 79.329,
+     "end": 87.317
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 87.317,
+   "end": 103.77,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? They took the cameras down, exactly as asked, and it still cost the board four grand and their jobs. That's how you comply.",
+     "start": 87.717,
+     "end": 95.681
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the board, a seven. Hiding four thousand dollars as title searches is honestly impressive in a terrible way.",
+     "start": 95.881,
+     "end": 103.77
+    }
+   ]
+  }
+ ]
+}

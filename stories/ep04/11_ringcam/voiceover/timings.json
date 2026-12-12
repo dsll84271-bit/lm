@@ -1,0 +1,131 @@
+{
+ "seconds": 97.879,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 13.528,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, quick question before this one. Who has a spare key to your house? Because after this story, you might want to check.",
+     "start": 0.4,
+     "end": 6.934
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a couple are away for the holidays. And they've got a Ring camera on the front door, which is about to be very useful.",
+     "start": 7.134,
+     "end": 13.528
+    }
+   ]
+  },
+  {
+   "id": "alert",
+   "start": 13.528,
+   "end": 31.393,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So her phone goes off. It's the Ring camera, and it's showing her mother-in-law, letting herself into the house.",
+     "start": 13.928,
+     "end": 19.479
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And this is about fifteen minutes before her husband's due home. The door was locked, so the mother-in-law has used the spare key. And there are no cameras inside, so once she's in, they've got no idea what she's doing.",
+     "start": 19.678,
+     "end": 31.393
+    }
+   ]
+  },
+  {
+   "id": "note",
+   "start": 31.393,
+   "end": 42.829,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And afterwards, the wife thinks something's gone. She'd left a note for her husband, and she thinks the note was taken.",
+     "start": 31.793,
+     "end": 37.904
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which is so specific, and so creepy. Why would you come into someone's house and take a note?",
+     "start": 38.104,
+     "end": 42.829
+    }
+   ]
+  },
+  {
+   "id": "cat",
+   "start": 42.829,
+   "end": 59.975,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So they ask the mother-in-law what she was doing there. And her excuse was, she came to let the cat out.",
+     "start": 43.229,
+     "end": 48.698
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The cat has a cat door. And food. The cat was completely fine. The cat literally lets itself out.",
+     "start": 48.898,
+     "end": 54.904
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the excuse doesn't work at all, and the wife's left wondering what the real reason was.",
+     "start": 55.104,
+     "end": 59.975
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 59.975,
+   "end": 81.757,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the fifteen minutes is the part I keep thinking about. Because it means she knew roughly when her son would get home, and she went in just before. So she wasn't planning to be seen.",
+     "start": 60.375,
+     "end": 69.575
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She didn't know about the camera. Or she forgot about it. Either way, the doorbell saw everything.",
+     "start": 69.775,
+     "end": 74.766
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And look, maybe there's an innocent explanation. Maybe. But if there was one, I think she'd have used it, instead of the cat.",
+     "start": 74.966,
+     "end": 81.757
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 81.757,
+   "end": 97.879,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If your excuse can be disproved by a cat flap, it's not a good excuse. And I'd be changing the locks.",
+     "start": 82.157,
+     "end": 88.973
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a seven. Letting yourself in is bad. Letting yourself in fifteen minutes before your son gets home, and blaming the cat, is a seven.",
+     "start": 89.173,
+     "end": 97.879
+    }
+   ]
+  }
+ ]
+}

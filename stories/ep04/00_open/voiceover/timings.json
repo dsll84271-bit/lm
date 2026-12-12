@@ -1,0 +1,42 @@
+{
+ "seconds": 35.853,
+ "shots": [
+  {
+   "id": "hello",
+   "start": 0.0,
+   "end": 35.853,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Hi, okay, get comfy, because tonight is all about one thing, and that thing is audacity. The sheer nerve of some people.",
+     "start": 0.4,
+     "end": 7.204
+    },
+    {
+     "who": "NARRATOR",
+     "text": "We've got a sister who was staying in a guest room for free, and secretly turned it into an Airbnb. A boyfriend whose entire online friend group turned out to be him. Every single one of them.",
+     "start": 7.404,
+     "end": 18.819
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And a wife who found out, four years in, that almost everything her husband had ever told her about himself was made up.",
+     "start": 19.019,
+     "end": 25.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And after every story, I'm giving the villain an audacity score out of ten, so you can tell me in the comments if I got it wrong.",
+     "start": 25.592,
+     "end": 32.489
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So grab a snack, put the game on, and let's get into it.",
+     "start": 32.689,
+     "end": 35.853
+    }
+   ]
+  }
+ ]
+}

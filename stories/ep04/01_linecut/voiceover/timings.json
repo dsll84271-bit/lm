@@ -1,0 +1,131 @@
+{
+ "seconds": 119.203,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.315,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, we're starting at the airport, because there is nothing that shows you who people really are like a long line.",
+     "start": 0.4,
+     "end": 6.472
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this guy's flying home from Tokyo, and the line to drop off bags is, in his words, painfully long. Everyone's tired, everyone's been standing there forever, and everyone's just quietly waiting their turn.",
+     "start": 6.672,
+     "end": 19.315
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "start": 19.315,
+   "end": 40.344,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then this man in his twenties walks up, and he does the oldest trick in the book. He starts chatting to someone near the front, all friendly, like they're old friends, and then he just slides in.",
+     "start": 19.715,
+     "end": 29.905
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when people behind him say, um, excuse me, the line's back there, he doesn't apologise. He starts bullying them. He's rude, he's loud, and he acts like they're the problem.",
+     "start": 30.105,
+     "end": 40.344
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "start": 40.344,
+   "end": 57.76,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But here's what I love. Nobody starts a fight. The people in line just wait, and the second an airline employee walks past, they calmly explain what happened.",
+     "start": 40.744,
+     "end": 49.827
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the people around them back them up, one after another. Yep, he cut. Yep, he was rude. The whole line basically became a jury.",
+     "start": 50.027,
+     "end": 57.76
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 57.76,
+   "end": 76.759,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the employee walks over and pulls him out of the line. Not to the back of the line. Out of it.",
+     "start": 58.16,
+     "end": 63.139
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, he was told he would not be flying that day. Another version says he was told to get on a different flight. Either way, he was not getting on this one.",
+     "start": 63.339,
+     "end": 72.682
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he tried to save maybe twenty minutes, and it cost him his whole flight.",
+     "start": 72.882,
+     "end": 76.759
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 76.759,
+   "end": 102.768,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, the part that gets me is the chatting. He didn't just push in, he pretended to know someone, so it would look normal. That's planned. That's a man who has done this before.",
+     "start": 77.159,
+     "end": 86.664
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the poor person he chatted to is standing there going, wait, I don't know you, and now I'm part of this.",
+     "start": 86.864,
+     "end": 92.806
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And if he'd just said sorry and gone to the back, none of it would've happened. It was the bullying that did it. The line was ready to forgive the cutting. It was not ready to be shouted at.",
+     "start": 93.006,
+     "end": 102.768
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 102.768,
+   "end": 119.203,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? This is the most satisfying kind of karma, because nobody had to yell. The line just did it together, very politely.",
+     "start": 103.168,
+     "end": 110.615
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a seven. Cutting the line is bad, but bullying people about it and then getting removed by the airline, that's a seven all day.",
+     "start": 110.815,
+     "end": 119.203
+    }
+   ]
+  }
+ ]
+}

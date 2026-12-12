@@ -1,0 +1,125 @@
+{
+ "seconds": 92.049,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 13.947,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, another one that went viral online, and another liar, because tonight is just full of them.",
+     "start": 0.4,
+     "end": 6.08
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman's boyfriend tells her he's a pre-med student at a university. Pre-med, so, planning to be a doctor. And she's proud of him.",
+     "start": 6.28,
+     "end": 13.947
+    }
+   ]
+  },
+  {
+   "id": "fake",
+   "start": 13.947,
+   "end": 33.375,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he doesn't just say it, he acts it. He sits in front of her pretending to write essays for his classes. He studies. He has a class schedule.",
+     "start": 14.347,
+     "end": 21.899
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at one point, she tells him her GPA, her grade average. And his is just a little bit better than hers. Like, a tiny bit better.",
+     "start": 22.099,
+     "end": 30.13
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And later, he admitted he made that up, just to beat her.",
+     "start": 30.33,
+     "end": 33.375
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 33.375,
+   "end": 56.726,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And eventually something feels off, so she looks him up in the university's student directory. And he's not there. There's no record of him at all.",
+     "start": 33.775,
+     "end": 41.33
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she calls him, and he admits it. The assignments were fake, the schedule was fake, and all those hours studying for pre-med classes, he was studying for nothing.",
+     "start": 41.53,
+     "end": 50.695
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He sat there pretending to do homework, for a degree he wasn't doing, at a university he didn't go to.",
+     "start": 50.895,
+     "end": 56.726
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 56.726,
+   "end": 62.306,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, she still loved him, but she ended it. Which honestly takes a lot.",
+     "start": 57.126,
+     "end": 62.306
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 62.306,
+   "end": 79.375,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the effort, honestly. He had to come up with assignments. He had to look busy. He had to pretend to be stressed about exams that didn't exist.",
+     "start": 62.706,
+     "end": 70.53
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the GPA thing is just so specific. She tells him her number, and his first thought is not, well done. It's, how do I make mine slightly higher?",
+     "start": 70.73,
+     "end": 79.375
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 79.375,
+   "end": 92.049,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He put more work into faking college than most people put into actually going.",
+     "start": 79.775,
+     "end": 85.027
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. And the made-up GPA, just to beat hers by a tiny bit, is the pettiest lie of the night.",
+     "start": 85.227,
+     "end": 92.049
+    }
+   ]
+  }
+ ]
+}

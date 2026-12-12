@@ -1,0 +1,143 @@
+{
+ "seconds": 118.809,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 17.961,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this is the big one in the middle, and honestly, it scared me a little.",
+     "start": 0.4,
+     "end": 4.344
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman has been with her husband for about four years. Married. A whole life together. And one day she finds out something that makes her post online the very same day.",
+     "start": 4.544,
+     "end": 14.104
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because she's just found out that her husband made up his entire life.",
+     "start": 14.304,
+     "end": 17.961
+    }
+   ]
+  },
+  {
+   "id": "lies",
+   "start": 17.961,
+   "end": 42.019,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I don't mean he lied about one big thing. According to one write-up, he'd lied about his family, his health, his money, his career, and pretty much everything else.",
+     "start": 18.361,
+     "end": 27.596
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So think about that. The stories he told about where he grew up, the people he said were his family, what he said he did for work, how much money he had. All of it, made up.",
+     "start": 27.796,
+     "end": 37.147
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She didn't just find out she'd been lied to. She found out she didn't actually know who she'd married.",
+     "start": 37.347,
+     "end": 42.019
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "start": 42.019,
+   "end": 69.409,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she asks the internet for legal advice. What do you even do, when the person you married turns out not to exist the way you thought?",
+     "start": 42.419,
+     "end": 49.651
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she does something I really didn't expect. She doesn't just get a divorce. She gets an annulment.",
+     "start": 49.851,
+     "end": 55.071
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, if you don't know, is basically the law saying this marriage shouldn't have happened in the first place, so it gets treated like it never counted.",
+     "start": 55.271,
+     "end": 63.033
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One of the headlines said she erased four years of deception with a legal hammer, which is honestly iconic.",
+     "start": 63.233,
+     "end": 69.409
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "start": 69.409,
+   "end": 83.554,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And about a year later, she posted an update, and went through some of the biggest lies he'd told.",
+     "start": 69.809,
+     "end": 74.797
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I haven't been able to read that whole update, so I'm not going to guess what was in it. But the fact there were enough lies to pick out the biggest ones tells you everything.",
+     "start": 74.997,
+     "end": 83.554
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 83.554,
+   "end": 102.751,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the thing I keep thinking about is how hard that must be to keep up. Lying about one thing is hard enough. But lying about your family means every holiday, every phone call, every time someone asks, how's your mum? You've got to remember the made-up answer.",
+     "start": 83.954,
+     "end": 98.17
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He did that for four years. Every day. That's not a slip, that's a full-time job.",
+     "start": 98.37,
+     "end": 102.751
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 102.751,
+   "end": 118.809,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Four years, and the law agreed with her that none of it counted. That's not a divorce, that's a delete button.",
+     "start": 103.151,
+     "end": 109.452
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. Our first ten of the night. Lying about one thing is bad. Lying about everything, to your wife, for four years, is a whole other level.",
+     "start": 109.652,
+     "end": 118.809
+    }
+   ]
+  }
+ ]
+}

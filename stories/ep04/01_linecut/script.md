@@ -4,7 +4,7 @@
 
 ### setup
 NARRATOR: Okay, we're starting at the airport, because there is nothing that shows you who people really are like a long line.
-NARRATOR: So this guy's flying home from Tokyo, and the bag drop line is, in his words, painfully long. Everyone's tired, everyone's been standing there forever, and everyone's just quietly waiting their turn.
+NARRATOR: So this guy's flying home from Tokyo, and the line to drop off bags is, in his words, painfully long. Everyone's tired, everyone's been standing there forever, and everyone's just quietly waiting their turn.
 
 ### cut
 NARRATOR: And then this man in his twenties walks up, and he does the oldest trick in the book. He starts chatting to someone near the front, all friendly, like they're old friends, and then he just slides in.

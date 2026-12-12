@@ -1,6 +1,6 @@
 # Episode 4 upload pack (bella spills)
 
-Audio: deliver/episode_with_music.mp3 (__LEN__, Heart voice, same as episodes 2 and 3, music bed ducked under the voice). Voice only: deliver/episode_narration.mp3. One file per story: deliver/per_story_files.zip. Captions: deliver/episode.srt.
+Audio: deliver/episode_with_music.mp3 (33:53, Heart voice, same as episodes 2 and 3, music bed ducked under the voice). Voice only: deliver/episode_narration.mp3. One file per story: deliver/per_story_files.zip. Captions: deliver/episode.srt.
 
 Same tight pacing as episode 3. New this time: every story ends with an "audacity score" out of ten, and the intro and outro ask viewers to argue with the scores in the comments (good for comment count).
 
@@ -13,9 +13,9 @@ After about a week, try title 2 if views stall.
 
 ## Thumbnail
 Put one quote on a Minecraft screenshot from your recording. Transparent overlays (1280×720) are in thumbnail/:
-- **A (use this one):** text_A_airbnb.png → “my sister AIRBNB’D my room” (story starts at __T02__). Matches title 1.
-- B: text_B_friends.png → “his friends were all HIM” (__T04__). Pair with title 2, or with title 1 so the title and thumbnail sell two different stories.
-- C: text_C_fake_life.png → “his ENTIRE life was FAKE” (__T10__). Pair with title 3 for the week-two test.
+- **A (use this one):** text_A_airbnb.png → “my sister AIRBNB’D my room” (story starts at 2:36). Matches title 1.
+- B: text_B_friends.png → “his friends were all HIM” (7:05). Pair with title 2, or with title 1 so the title and thumbnail sell two different stories.
+- C: text_C_fake_life.png → “his ENTIRE life was FAKE” (17:44). Pair with title 3 for the week-two test.
 
 Same tips as before: darken the background a little, keep the text big, and keep the bottom-right corner clear (YouTube's timestamp covers it).
 
@@ -24,7 +24,26 @@ a sister who secretly turned a free guest room into an Airbnb, a boyfriend whose
 
 who deserved a 10? tell me in the comments 💬
 
-__CHAPTERS__
+0:00 Hello
+0:36 the line cutter
+2:36 the guest room
+5:23 the mojito
+7:05 the friend group
+9:12 the cake vote
+11:01 the rent money
+12:54 two hours before
+14:40 CC me
+16:10 the best man
+17:44 the fake life
+19:43 the spare key
+21:22 the cash bar
+23:01 the bathroom lock
+24:33 the mugging
+26:16 the gold digger test
+28:15 the pre-med boyfriend
+29:48 the cameras
+31:32 the cheapest flight
+33:20 Outro
 
 Sources (each story is retold in my own words from the original post as reported by these outlets. Most are Reddit posts; a couple went viral off Reddit and are marked. I couldn't verify them independently, and neither could most of the outlets):
 

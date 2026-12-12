@@ -1,0 +1,124 @@
+{
+ "seconds": 88.798,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 18.784,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's a quick bit of office revenge, and it's so simple it's beautiful.",
+     "start": 0.4,
+     "end": 4.781
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a woman who works in client services, and she has a manager who micromanages everything. And one day the manager says, can you CC me on every client email?",
+     "start": 4.981,
+     "end": 14.976
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every one. Not the important ones. Every single client email.",
+     "start": 15.176,
+     "end": 18.784
+    }
+   ]
+  },
+  {
+   "id": "comply",
+   "start": 18.784,
+   "end": 39.73,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she says, sure. And she does exactly that.",
+     "start": 19.184,
+     "end": 21.798
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every email from every client, the manager is copied in. Including, and this is the good part, the emails where clients are complaining about the manager.",
+     "start": 21.998,
+     "end": 30.937
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Emails about her work ethic. Emails asking, hey, why didn't she turn up to our meeting? All of them, with the manager copied in, right there in the chain.",
+     "start": 31.137,
+     "end": 39.73
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 39.73,
+   "end": 54.383,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because she asked for it. Word for word, that's what she asked for.",
+     "start": 40.13,
+     "end": 43.416
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, within a few days, the manager starts replying to those emails with, let's take this offline.",
+     "start": 43.616,
+     "end": 50.741
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, sorry, but you're the one who asked to be online for all of it.",
+     "start": 50.941,
+     "end": 54.383
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 54.383,
+   "end": 76.612,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I love that she didn't have to do anything sneaky. She didn't forward anything, she didn't add anything, she just stopped protecting the manager from her own inbox.",
+     "start": 54.783,
+     "end": 63.803
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because I bet before that, she was handling those complaints quietly. Smoothing things over. And the manager had no idea, because she'd never had to see them.",
+     "start": 64.003,
+     "end": 72.639
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then she asked to see everything, and found out what everything looked like.",
+     "start": 72.839,
+     "end": 76.612
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 76.612,
+   "end": 88.798,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Never ask to see everything, unless you're ready to see everything.",
+     "start": 77.012,
+     "end": 81.173
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a five. Micromanaging is annoying, but getting exposed by your own rule is honestly enough punishment.",
+     "start": 81.373,
+     "end": 88.798
+    }
+   ]
+  }
+ ]
+}

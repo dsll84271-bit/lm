@@ -1,0 +1,112 @@
+{
+ "seconds": 92.81,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 16.295,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's a couple of years old, but it's still one of the most unbelievable wedding moves I've ever heard.",
+     "start": 0.4,
+     "end": 6.198
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So it's the reception, and it's time for the best man's speech. And everyone's ready for the usual, embarrassing stories about the groom, a few jokes, raise your glasses.",
+     "start": 6.398,
+     "end": 16.295
+    }
+   ]
+  },
+  {
+   "id": "speech",
+   "start": 16.295,
+   "end": 34.905,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And halfway through his speech, at somebody else's wedding, the best man proposes to his own girlfriend.",
+     "start": 16.695,
+     "end": 22.676
+    },
+    {
+     "who": "NARRATOR",
+     "text": "At the groom's wedding. During the speech that was supposed to be about the groom and his new wife.",
+     "start": 22.876,
+     "end": 27.77
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So everyone's attention, which is supposed to be on the couple who just got married, suddenly turns to him and his girlfriend.",
+     "start": 27.97,
+     "end": 34.905
+    }
+   ]
+  },
+  {
+   "id": "kicked",
+   "start": 34.905,
+   "end": 51.187,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the groom was not having it. He kicked the best man out of the wedding, halfway through. Best man to not even a guest, in about five minutes.",
+     "start": 35.305,
+     "end": 42.926
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, some of you are going to say kicking him out was a bit much, and I hear you. But for me, that's the one rule. You do not propose at someone else's wedding.",
+     "start": 43.126,
+     "end": 51.187
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 51.187,
+   "end": 80.187,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And think about the bride and groom. They've spent months planning, they've spent a fortune, and this is the one day that's meant to be about them. And now, at every anniversary, someone's going to say, oh, isn't that the wedding where the best man got engaged?",
+     "start": 51.587,
+     "end": 65.703
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He took their day and he made it his engagement story. Forever.",
+     "start": 65.903,
+     "end": 69.439
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the girlfriend, honestly, I feel a bit bad for her too. Because her engagement story is now, he proposed at his friend's wedding and then he got kicked out. Not exactly romantic.",
+     "start": 69.639,
+     "end": 80.187
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 80.187,
+   "end": 92.81,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He had one job, and it was literally to make a speech about someone else. He made it about himself.",
+     "start": 80.587,
+     "end": 86.659
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. Stealing the spotlight is one thing, but stealing it with a ring is something else.",
+     "start": 86.859,
+     "end": 92.81
+    }
+   ]
+  }
+ ]
+}
