@@ -1,0 +1,150 @@
+{
+ "seconds": 109.863,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 16.765,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is the kind of coincidence you couldn't write if you tried.",
+     "start": 0.4,
+     "end": 4.444
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a thirty-three-year-old woman gets new neighbours. And she's lovely about it, she helps the wife carry boxes in, because the husband's ill and can't help. They hit it off, and the wife invites her over for dinner.",
+     "start": 4.644,
+     "end": 16.765
+    }
+   ]
+  },
+  {
+   "id": "dinner",
+   "start": 16.765,
+   "end": 34.784,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she goes round, and the husband comes to the table, and she recognises him.",
+     "start": 17.165,
+     "end": 21.604
+    },
+    {
+     "who": "NARRATOR",
+     "text": "About a year earlier, she'd been on three dates with this man. Three. And then he'd suddenly ghosted her. Just disappeared, no explanation.",
+     "start": 21.804,
+     "end": 29.301
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And now he's sitting across the table from her, married, with his wife passing her the potatoes.",
+     "start": 29.501,
+     "end": 34.784
+    }
+   ]
+  },
+  {
+   "id": "tell",
+   "start": 34.784,
+   "end": 51.514,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she has to decide. Does she say something? And she does. She tells her new neighbour.",
+     "start": 35.184,
+     "end": 39.967
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the wife is really upset, and asks her to leave.",
+     "start": 40.167,
+     "end": 44.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the husband has an explanation ready. He says, oh, we dated four years ago. Before the wedding. So it doesn't count.",
+     "start": 44.714,
+     "end": 51.514
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "start": 51.514,
+   "end": 60.318,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Except it wasn't four years ago. It was one year ago. And she can prove it. So she shows the wife the evidence. The messages, the dates, all of it.",
+     "start": 51.914,
+     "end": 60.318
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 60.318,
+   "end": 76.569,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And a little while later, there's a knock at her door. It's the wife. And she says thank you.",
+     "start": 60.718,
+     "end": 65.28
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She'd kicked him out. And it turns out the woman next door wasn't the only one. He'd been dating other women while he was married, too.",
+     "start": 65.48,
+     "end": 72.403
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the ghosting wasn't random. He was ghosting because he had a wife at home.",
+     "start": 72.603,
+     "end": 76.569
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 76.569,
+   "end": 100.112,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, I love that the wife came back. Because the easy thing would've been to stay angry at the neighbour. She didn't. She checked, she believed the evidence, and she believed the woman next door over her own husband.",
+     "start": 76.969,
+     "end": 89.021
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about the four years thing? Because that's not a mistake, that's a plan. He knew exactly what to say, and he said it fast. Which makes me think it wasn't the first time he'd needed a story ready.",
+     "start": 89.221,
+     "end": 100.112
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 100.112,
+   "end": 109.863,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Imagine ghosting someone, and then moving in next door to them. The universe has jokes.",
+     "start": 100.512,
+     "end": 106.24
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. Four years ago, he said. It was one.",
+     "start": 106.44,
+     "end": 109.863
+    }
+   ]
+  }
+ ]
+}

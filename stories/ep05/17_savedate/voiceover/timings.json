@@ -1,0 +1,131 @@
+{
+ "seconds": 90.994,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 20.767,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, last one. It's only been covered by one outlet, but it's the perfect ending, because the couple win in the best way possible.",
+     "start": 0.4,
+     "end": 7.956
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So an engaged couple want a small wedding. Seventy people, close friends and family. That's it.",
+     "start": 8.156,
+     "end": 13.701
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the groom's dad asks for a copy of the save-the-date. And they think, oh, that's sweet, it's probably for his own mum.",
+     "start": 13.901,
+     "end": 20.767
+    }
+   ]
+  },
+  {
+   "id": "strangers",
+   "start": 20.767,
+   "end": 32.36,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It was not for his mum. He sent it to about twenty families. Families the couple had never met.",
+     "start": 21.167,
+     "end": 26.527
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the bride said she was genuinely stumped. Like, who are these people, and why are they coming to my wedding?",
+     "start": 26.727,
+     "end": 32.36
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "start": 32.36,
+   "end": 41.686,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the couple ask his parents to uninvite them. Which is fair. It's their wedding.",
+     "start": 32.76,
+     "end": 37.254
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his parents respond by taking back half the money they'd given for the wedding.",
+     "start": 37.454,
+     "end": 41.686
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 41.686,
+   "end": 57.067,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the couple pay back the other half. All of it. And they cancel the wedding, and they elope.",
+     "start": 42.086,
+     "end": 46.97
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they said they could finally do it how they wanted, without any outside pressure.",
+     "start": 47.17,
+     "end": 51.551
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one comment summed it up. Helping financially doesn't mean he gets a say about the guest list.",
+     "start": 51.751,
+     "end": 57.067
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 57.067,
+   "end": 79.035,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about the twenty families? Because imagine being one of them. You get a save-the-date in the post, from two people you've never met. You'd be like, who? Is this a scam?",
+     "start": 57.467,
+     "end": 67.434
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the money thing is what gets me. Taking back half the money because they didn't want strangers at their own wedding. That's not a gift, that's a deal. And the couple just said, no thanks, here's the rest of it back.",
+     "start": 67.634,
+     "end": 79.035
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 79.035,
+   "end": 90.994,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He wanted a bigger wedding, and he got the smallest wedding possible. Guest count, two.",
+     "start": 79.435,
+     "end": 84.791
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. Inviting twenty strangers, and then charging them for saying no, is a lot.",
+     "start": 84.991,
+     "end": 90.994
+    }
+   ]
+  }
+ ]
+}

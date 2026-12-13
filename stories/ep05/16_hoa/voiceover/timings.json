@@ -1,0 +1,113 @@
+{
+ "seconds": 88.298,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.591,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, you knew there'd be an H.O.A. story. This one's only been written up by one site, and it's my favourite kind, because nobody gets fined. The board does.",
+     "start": 0.4,
+     "end": 9.926
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a community of about sixty-four townhomes, and the same five people have been on the H.O.A. board for years. Fining everyone. For everything.",
+     "start": 10.126,
+     "end": 19.591
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "start": 19.591,
+   "end": 38.261,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So some neighbours decide to run against them. And the board tries to stop them, by saying they've got open violations, so they're not allowed to run.",
+     "start": 19.991,
+     "end": 28.536
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the neighbours fix everything, and send the proof by certified mail, with lists and photos. And even the H.O.A.'s own lawyer says, fine, they can run.",
+     "start": 28.736,
+     "end": 38.261
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "start": 38.261,
+   "end": 49.463,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then the vote happens. And apart from the five board members voting for themselves, the new candidates were voted in nearly unanimously.",
+     "start": 38.661,
+     "end": 46.453
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Five votes. That's all the old board got. Their own.",
+     "start": 46.653,
+     "end": 49.463
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 49.463,
+   "end": 58.717,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And according to one version of the story, the new board even went after the town over snow removal it should've been paying for, and won the community a settlement.",
+     "start": 49.863,
+     "end": 58.717
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 58.717,
+   "end": 75.698,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the part I love most is the certified mail. Because that's how you fight an H.O.A. You don't shout. You fix everything, you take photos, and you send it in a way they can't pretend they didn't get.",
+     "start": 59.117,
+     "end": 70.929
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they tried to use the rules to stop people running. And the rules are what let them run.",
+     "start": 71.129,
+     "end": 75.698
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 75.698,
+   "end": 88.298,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If the only people who vote for you are you, it might be time to step down.",
+     "start": 76.098,
+     "end": 81.013
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the old board, a seven. Blocking your neighbours from running is one thing. Losing with five votes is another.",
+     "start": 81.213,
+     "end": 88.298
+    }
+   ]
+  }
+ ]
+}

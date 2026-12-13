@@ -1,0 +1,100 @@
+{
+ "seconds": 54.951,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 13.394,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, a quick restaurant one, from just one site.",
+     "start": 0.4,
+     "end": 3.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a regular at a restaurant who's rude to the staff. Every time. And one day he comes in and wants to order food for twenty people.",
+     "start": 3.592,
+     "end": 11.382
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he says, I'll pay tomorrow.",
+     "start": 11.582,
+     "end": 13.394
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "start": 13.394,
+   "end": 17.346,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the waiter says no. Not for twenty people. You pay today.",
+     "start": 13.794,
+     "end": 17.346
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 17.346,
+   "end": 27.642,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he has to go to an ATM. And the nearest one is a forty-minute round trip.",
+     "start": 17.746,
+     "end": 22.434
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Forty minutes, there and back, because he thought being a regular meant he could run a tab for twenty.",
+     "start": 22.634,
+     "end": 27.642
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 27.642,
+   "end": 44.807,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine the drive? Twenty minutes there, twenty minutes back, and the whole time thinking about how he could've just paid. Or just been nice.",
+     "start": 28.042,
+     "end": 36.193
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the twenty people he was feeding? I hope they had a lovely time. They had no idea their dinner cost someone a forty-minute drive and a bit of pride.",
+     "start": 36.393,
+     "end": 44.807
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 44.807,
+   "end": 54.951,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you want to be trusted with a tab, maybe be nice to the people running it.",
+     "start": 45.207,
+     "end": 49.925
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six. Twenty dinners on credit, from the rudest man in the building.",
+     "start": 50.125,
+     "end": 54.951
+    }
+   ]
+  }
+ ]
+}

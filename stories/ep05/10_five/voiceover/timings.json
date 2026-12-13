@@ -1,0 +1,106 @@
+{
+ "seconds": 73.218,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 16.39,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, one office story, and it's short, and it's covered by just one site, but the number at the end is incredible.",
+     "start": 0.4,
+     "end": 7.17
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a woman at work who leaves at five o'clock. On the dot. Which is, you know, when her job ends.",
+     "start": 7.37,
+     "end": 12.841
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she gets told off for it. Berated, for leaving at five.",
+     "start": 13.041,
+     "end": 16.39
+    }
+   ]
+  },
+  {
+   "id": "comply",
+   "start": 16.39,
+   "end": 31.723,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she makes a decision. From now on, she'll work overtime. But only the overtime they actually ask for. Officially. In writing.",
+     "start": 16.79,
+     "end": 24.482
+    },
+    {
+     "who": "NARRATOR",
+     "text": "No more staying late to be nice. No more quietly fixing things after hours. If it's not requested, it doesn't happen.",
+     "start": 24.682,
+     "end": 31.723
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 31.723,
+   "end": 44.494,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the project's costs went up by a hundred and twenty thousand dollars.",
+     "start": 32.123,
+     "end": 35.708
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A hundred and twenty thousand. Which tells you exactly how much free work she'd been doing before somebody decided to yell at her about five o'clock.",
+     "start": 35.908,
+     "end": 44.494
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 44.494,
+   "end": 62.059,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is why I always say, the person who quietly stays late is holding up more than you think.",
+     "start": 44.894,
+     "end": 50.552
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because nobody notices the extra hour, or the thing that got fixed before anyone came in. They only notice when it stops happening. And by then, it's a hundred and twenty thousand dollar problem.",
+     "start": 50.752,
+     "end": 62.059
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 62.059,
+   "end": 73.218,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If one person leaving on time costs you a hundred and twenty grand, the problem was never her.",
+     "start": 62.459,
+     "end": 68.534
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a seven for the boss. Expensive way to learn what she was worth.",
+     "start": 68.734,
+     "end": 73.218
+    }
+   ]
+  }
+ ]
+}

@@ -19,7 +19,7 @@ NARRATOR: And he said, afterwards, that he couldn't even listen to music anymore
 
 ### think
 NARRATOR: And the five hundred listeners part is what makes it. If it had been a huge artist, he'd never have noticed. But it's so small, it's basically a fingerprint.
-NARRATOR: And she probably had no idea Wrapped was even keeping count. She thought she was just putting some music on. She was actually writing a report.
+NARRATOR: And she probably had no idea Spotify Wrapped was even keeping count. She thought she was just putting some music on. She was actually writing a report.
 NARRATOR: And can you imagine finding out from an animation? With the colours and the little music and the confetti. Your top artist of the year is, the reason your relationship is over.
 
 ### verdict

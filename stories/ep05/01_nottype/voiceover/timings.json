@@ -1,0 +1,137 @@
+{
+ "seconds": 101.913,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 21.237,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, we're starting with a wedding speech, and it is the worst one I have ever heard. And I've heard some bad ones.",
+     "start": 0.4,
+     "end": 6.631
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone's a guest at a really small wedding. Close family, close friends, everyone can hear everything. And it's time for the groom's speech.",
+     "start": 6.831,
+     "end": 15.028
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And you know how these go. Thank you all for coming, she's the love of my life, I'm the luckiest man in the world.",
+     "start": 15.228,
+     "end": 21.237
+    }
+   ]
+  },
+  {
+   "id": "speech",
+   "start": 21.237,
+   "end": 39.562,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And in the middle of his speech, in front of everyone, he says that his bride isn't his physical type.",
+     "start": 21.637,
+     "end": 26.899
+    },
+    {
+     "who": "NARRATOR",
+     "text": "At his wedding. About his wife. Who he'd married, like, an hour earlier.",
+     "start": 27.099,
+     "end": 30.858
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the guests just freeze. People start whispering, and the person who posted it said even they thought they'd misheard. Like, sorry, what did he just say?",
+     "start": 31.058,
+     "end": 39.562
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 39.562,
+   "end": 59.001,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And look, maybe he meant it as a compliment, in some weird way. Like, I didn't expect to fall for her. Maybe he was nervous.",
+     "start": 39.962,
+     "end": 46.75
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the poster said it perfectly. However nervous he was, that thought should have stayed in his brain.",
+     "start": 46.95,
+     "end": 52.18
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because think about the bride. Her wedding, her speech, her photos, and that's the line everyone's going to remember. Forever.",
+     "start": 52.38,
+     "end": 59.001
+    }
+   ]
+  },
+  {
+   "id": "guests",
+   "start": 59.001,
+   "end": 76.528,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine being a guest at that moment? You're holding your glass up, ready to say cheers, and you just slowly put it back down.",
+     "start": 59.401,
+     "end": 66.6
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And because it was such a small wedding, there was nowhere to hide. No big crowd to blend into, no loud music. Just everyone, looking at each other, then looking at the bride.",
+     "start": 66.8,
+     "end": 76.528
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 76.528,
+   "end": 87.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, in a later comment, the poster added one more detail. They are divorced now.",
+     "start": 76.928,
+     "end": 81.783
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, honestly, I'm not shocked. When the speech is that bad, the marriage was never going to be that good.",
+     "start": 81.983,
+     "end": 87.848
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 87.848,
+   "end": 101.913,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Some thoughts are meant to stay thoughts. Especially into a microphone, at your own wedding.",
+     "start": 88.248,
+     "end": 93.804
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. Not because he was cruel on purpose, but because he said it out loud, to a room, on the one day you really shouldn't.",
+     "start": 94.004,
+     "end": 101.913
+    }
+   ]
+  }
+ ]
+}

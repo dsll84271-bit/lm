@@ -1,0 +1,94 @@
+{
+ "seconds": 58.851,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 14.455,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's covered by just one site, but it's a perfect example of being careful what you ask for.",
+     "start": 0.4,
+     "end": 6.226
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone plants some bushes in their garden. Just bushes. And their neighbour comes out and starts yelling, because he says the bushes are on his land.",
+     "start": 6.426,
+     "end": 14.455
+    }
+   ]
+  },
+  {
+   "id": "survey",
+   "start": 14.455,
+   "end": 21.867,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he is so sure, that he pays for a surveyor to come out and prove it. About two thousand dollars, just to win the argument.",
+     "start": 14.855,
+     "end": 21.867
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 21.867,
+   "end": 31.68,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the surveyor measures everything, and it turns out he's the one who's been using land that isn't his.",
+     "start": 22.267,
+     "end": 27.578
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he paid two grand, to prove he was wrong, and he lost land doing it.",
+     "start": 27.778,
+     "end": 31.68
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 31.68,
+   "end": 50.014,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I want to know what that conversation was like when the surveyor told him. Like, so, good news and bad news. The good news is, we've found the boundary.",
+     "start": 32.08,
+     "end": 40.714
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the neighbour with the bushes didn't have to do anything. They didn't argue, they didn't pay for anything. They just planted some bushes, and waited for him to prove himself wrong.",
+     "start": 40.914,
+     "end": 50.014
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 50.014,
+   "end": 58.851,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Never pay to prove a point you haven't checked.",
+     "start": 50.414,
+     "end": 53.435
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six. Yelling about bushes is one thing. Paying to lose is another.",
+     "start": 53.635,
+     "end": 58.851
+    }
+   ]
+  }
+ ]
+}
