@@ -1,0 +1,36 @@
+{
+ "seconds": 33.903,
+ "shots": [
+  {
+   "id": "hello",
+   "start": 0.0,
+   "end": 33.903,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Hi, okay, get comfy, because tonight's stories are all about the moment someone found out something they can never unsee.",
+     "start": 0.4,
+     "end": 7.385
+    },
+    {
+     "who": "NARRATOR",
+     "text": "We've got a groom who stood up at his own wedding and told everyone his new wife isn't his type. A woman who went to dinner at her new neighbour's house, and recognised the husband. And a woman who had a dream about a box, went looking for it, and found it. And what was inside it changed everything.",
+     "start": 7.585,
+     "end": 23.685
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And like last time, every villain gets an audacity score out of ten. So if you think I got one wrong, tell me in the comments.",
+     "start": 23.885,
+     "end": 30.807
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Grab a snack, put the game on, and let's get into it.",
+     "start": 31.007,
+     "end": 33.903
+    }
+   ]
+  }
+ ]
+}

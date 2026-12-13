@@ -2,7 +2,7 @@
 * Sources: TwistedSifter only (Nov 2026), single outlet, flagged. May be an older post re-run. Snow-removal settlement: one version only, hedged.
 
 ### setup
-NARRATOR: Okay, you knew there'd be an H.O.A. story, and this one is my favourite kind, because nobody gets fined. The board does.
+NARRATOR: Okay, you knew there'd be an H.O.A. story. This one's only been written up by one site, and it's my favourite kind, because nobody gets fined. The board does.
 NARRATOR: So there's a community of about sixty-four townhomes, and the same five people have been on the H.O.A. board for years. Fining everyone. For everything.
 
 ### run

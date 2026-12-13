@@ -2,7 +2,7 @@
 * Sources: People, syndicated on AOL. Single outlet, flagged on air. Wedding-drama forum. Date unknown.
 
 ### setup
-NARRATOR: Okay, last one, and it's the perfect ending, because the couple win in the best way possible.
+NARRATOR: Okay, last one. It's only been covered by one outlet, but it's the perfect ending, because the couple win in the best way possible.
 NARRATOR: So an engaged couple want a small wedding. Seventy people, close friends and family. That's it.
 NARRATOR: And the groom's dad asks for a copy of the save-the-date. And they think, oh, that's sweet, it's probably for his own mum.
 
