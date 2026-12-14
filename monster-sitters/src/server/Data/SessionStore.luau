@@ -6,7 +6,7 @@
 	  { data = <SaveData>, meta = { lockedBy = jobId?, lockedAt = number,
 	                                 savedAt = number, saveCount = number } }
 
-	Guarantees (all covered by tests/specs/session.spec.luau):
+	Guarantees (all covered by tests/specs/data.spec.luau):
 	  * A server only loads a key after taking its lock, so two servers never
 	    hold the same player at once (prevents item duplication via rejoin).
 	  * A lock held by another *live* server is respected for up to

@@ -23,6 +23,7 @@ local KIND_COLORS: { [string]: Color3 } = {
 	warn = Color3.fromRGB(255, 225, 215),
 	rare = Color3.fromRGB(255, 240, 190),
 	party = Color3.fromRGB(255, 225, 245),
+	phase = Color3.fromRGB(232, 226, 255),
 }
 
 local MAX_TOASTS = 4
