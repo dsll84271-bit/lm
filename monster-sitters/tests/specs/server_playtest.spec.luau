@@ -207,6 +207,37 @@ return function(t)
 				expect((flat(root.Position) - flat(legit)).Magnitude).toBeLessThan(40)
 			end)
 
+			t.it("a baby that wants something turns to face the nearest sitter", function()
+				local target
+				for _ = 1, 100 do
+					for _, anchor in engine.Workspace.Daycare.Babies:GetChildren() do
+						if anchor:GetAttribute("State") == "Requesting" then
+							target = anchor
+						end
+					end
+					if target then
+						break
+					end
+					engine:advance(0.5)
+				end
+				expect(target).toBeTruthy()
+				-- Walk (legally) to a spot 12 studs from the baby.
+				local root = alice.Character.HumanoidRootPart
+				engine:run(15, 0.2, function(dt)
+					local goal = target.CFrame.Position
+					local delta = flat(goal - root.Position)
+					if delta.Magnitude > 12 then
+						local step = math.min(delta.Magnitude - 12, 16 * dt)
+						alice.Character:PivotTo(CFrame.new(root.Position + delta.Unit * step))
+					end
+				end)
+				if target:GetAttribute("State") ~= "Requesting" then
+					return -- served or tantrum meanwhile; facing only applies while asking
+				end
+				local toSitter = flat(root.Position - target.CFrame.Position).Unit
+				expect(target.CFrame.LookVector:Dot(toSitter)).toBeGreaterThan(0.9)
+			end)
+
 			t.it("grants a developer product exactly once per receipt", function()
 				local MarketplaceService = engine.game:GetService("MarketplaceService")
 				local receipt = { PlayerId = aliceId, ProductId = 999001, PurchaseId = "receipt-1" }

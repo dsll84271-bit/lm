@@ -432,6 +432,38 @@ end
 
 -- Movement ---------------------------------------------------------------------
 
+-- A baby asking for something turns (smoothly) towards the nearest sitter,
+-- so its face and need bubble read clearly from where players stand.
+local TURN_RATE = math.rad(240) -- radians per second
+
+local function faceNearestSitter(record: BabyRecord, dt: number)
+	local best: Vector3? = nil
+	local bestDistance = 40 -- only react to sitters within this range
+	for _, player in Players:GetPlayers() do
+		local root = PlayerService.rootPart(player)
+		if root then
+			local d = (root.Position - record.position).Magnitude
+			if d < bestDistance then
+				best, bestDistance = root.Position, d
+			end
+		end
+	end
+	if not best then
+		return
+	end
+	local delta = (best :: Vector3) - record.position
+	if delta.X * delta.X + delta.Z * delta.Z < 1 then
+		return
+	end
+	local want = math.atan2(-delta.X, -delta.Z)
+	local diff = (want - record.yaw + math.pi) % (2 * math.pi) - math.pi
+	local turn = math.clamp(diff, -TURN_RATE * dt, TURN_RATE * dt)
+	if math.abs(turn) > 1e-3 then
+		record.yaw += turn
+		placeAnchor(record)
+	end
+end
+
 local function move(record: BabyRecord, dt: number, t: number)
 	local brain = record.brain
 	local def = Species.byId[brain.species]
@@ -439,8 +471,11 @@ local function move(record: BabyRecord, dt: number, t: number)
 	if record.leaving then
 		record.target = layout.portal
 		speed = 12
-	elseif brain.state ~= "Idle" then
+	elseif brain.state == "Requesting" then
+		faceNearestSitter(record, dt)
 		return -- babies stand still while asking, napping, playing or stomping
+	elseif brain.state ~= "Idle" then
+		return
 	end
 
 	if not record.target then
