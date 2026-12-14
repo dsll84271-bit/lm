@@ -1,5 +1,5 @@
 {
- "seconds": 160.982,
+ "seconds": 161.078,
  "shots": [
   {
    "id": "setup",
@@ -48,82 +48,82 @@
   {
    "id": "fees",
    "start": 61.065,
-   "end": 82.82,
+   "end": 82.835,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And meanwhile, all those letters and all those replies had been going through the H.O.A.'s lawyers. And lawyers are not cheap.",
      "start": 61.765,
-     "end": 74.271
+     "end": 74.286
     },
     {
      "who": "NARRATOR",
      "text": "The board ended up with more than four thousand dollars in legal fees. Over some cameras.",
-     "start": 74.771,
-     "end": 82.82
+     "start": 74.786,
+     "end": 82.835
     }
    ]
   },
   {
    "id": "hidden",
-   "start": 82.82,
-   "end": 106.647,
+   "start": 82.835,
+   "end": 106.662,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And here's the best part. The board didn't want anyone to know. So they hid the legal fees in the budget, under the name title searches.",
-     "start": 83.52,
-     "end": 94.751
+     "start": 83.535,
+     "end": 94.766
     },
     {
      "who": "NARRATOR",
      "text": "Title searches. And the other residents noticed.",
-     "start": 95.251,
-     "end": 98.958
+     "start": 95.266,
+     "end": 98.973
     },
     {
      "who": "NARRATOR",
      "text": "And according to one write-up, several of those board members got voted out afterwards.",
-     "start": 99.458,
-     "end": 106.647
+     "start": 99.473,
+     "end": 106.662
     }
    ]
   },
   {
    "id": "think",
-   "start": 106.647,
-   "end": 134.929,
+   "start": 106.662,
+   "end": 135.025,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And the thing about malicious compliance is, the H.O.A. could have stopped this at any point. They could have said, you know what, the cameras are fine. And it would have cost them nothing.",
-     "start": 107.347,
-     "end": 122.6
+     "start": 107.362,
+     "end": 122.615
     },
     {
      "who": "NARRATOR",
      "text": "But they kept going, and every letter, the lawyers' bill got bigger, and the couple just kept replying. Politely. Patiently. For four months.",
-     "start": 123.1,
-     "end": 134.929
+     "start": 123.115,
+     "end": 135.025
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 134.929,
-   "end": 160.982,
+   "start": 135.025,
+   "end": 161.078,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "My verdict? They took the cameras down, exactly as asked, and it still cost the board four grand and their jobs. That's how you comply.",
-     "start": 135.629,
-     "end": 148.081
+     "start": 135.725,
+     "end": 148.178
     },
     {
      "who": "NARRATOR",
      "text": "Audacity score for the board, a seven. Hiding four thousand dollars as title searches is honestly impressive in a terrible way.",
-     "start": 148.581,
-     "end": 160.982
+     "start": 148.678,
+     "end": 161.078
     }
    ]
   }

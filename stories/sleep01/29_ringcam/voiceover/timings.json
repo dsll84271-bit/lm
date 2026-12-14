@@ -1,5 +1,5 @@
 {
- "seconds": 153.157,
+ "seconds": 153.666,
  "shots": [
   {
    "id": "setup",
@@ -111,19 +111,19 @@
   {
    "id": "verdict",
    "start": 128.61,
-   "end": 153.157,
+   "end": 153.666,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "My verdict? If your excuse can be disproved by a cat flap, it's not a good excuse. And I'd be changing the locks.",
+     "text": "My verdict? If your excuse can be disproved by a cat flap, it's not a good excuse. And I'd be changing the door locks.",
      "start": 129.31,
-     "end": 139.668
+     "end": 140.176
     },
     {
      "who": "NARRATOR",
      "text": "Audacity score, a seven. Letting yourself in is bad. Letting yourself in fifteen minutes before your son gets home, and blaming the cat, is a seven.",
-     "start": 140.168,
-     "end": 153.157
+     "start": 140.676,
+     "end": 153.666
     }
    ]
   }

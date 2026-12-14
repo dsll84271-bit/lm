@@ -4,7 +4,7 @@
 ### setup
 NARRATOR: Okay, this one starts with a package.
 NARRATOR: So a woman gets something in the mail. And it's from her ex's mom. Not her ex. His mom.
-NARRATOR: And inside, there's a wedding invitation. To her ex's wedding. And a dress. For her to wear. To his wedding.
+NARRATOR: And inside, there's a wedding invitation. To her ex's wedding. And there's a dress in there too, for her to wear. To his wedding.
 
 ### twist
 NARRATOR: And it gets worse. Because the woman he's marrying? He cheated on her with that woman. That's how they ended.

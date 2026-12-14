@@ -24,5 +24,5 @@ NARRATOR: She didn't know about the camera. Or she forgot about it. Either way, 
 NARRATOR: And look, maybe there's an innocent explanation. Maybe. But if there was one, I think she'd have used it, instead of the cat.
 
 ### verdict
-NARRATOR: My verdict? If your excuse can be disproved by a cat flap, it's not a good excuse. And I'd be changing the locks.
+NARRATOR: My verdict? If your excuse can be disproved by a cat flap, it's not a good excuse. And I'd be changing the door locks.
 NARRATOR: Audacity score, a seven. Letting yourself in is bad. Letting yourself in fifteen minutes before your son gets home, and blaming the cat, is a seven.
