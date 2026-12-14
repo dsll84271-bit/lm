@@ -1,6 +1,6 @@
 # Episode 6 upload pack (bella spills)
 
-Audio: deliver/episode_with_music.mp3 (__LEN__, Heart voice, same as episodes 2–5, music bed ducked under the voice). Voice only: deliver/episode_narration.mp3. One file per story: deliver/per_story_files.zip. Captions: deliver/episode.srt.
+Audio: deliver/episode_with_music.mp3 (26:53, Heart voice, same as episodes 2–5, music bed ducked under the voice). Voice only: deliver/episode_narration.mp3. One file per story: deliver/per_story_files.zip. Captions: deliver/episode.srt.
 
 18 stories. This time the brief was "the craziest Reddit stories of all time", so most are from 2015–2024 rather than this month. Every one was picked up by at least two news outlets, and where a detail comes from only one outlet, bella says so on air.
 
@@ -12,9 +12,9 @@ Audio: deliver/episode_with_music.mp3 (__LEN__, Heart voice, same as episodes 2�
 Title 1 is the freshest story (March 2026) and the clearest hook. Title 3 is the "use-case" style babyjamie1's biggest videos use. After about a week, switch to title 3 if views stall, so you can see which style works on your channel.
 
 ## Thumbnail (single-line style, same as episodes 4 and 5)
-- **A (use this one with title 2):** thumbnail_A_jaw.png → “there was a JAW in the floor” (story 1, starts at __T01__).
-- **B (use this one with title 1):** thumbnail_B_dress.png → “his mom sent me a DRESS” (__T02__).
-- C: thumbnail_C_other_family.png → “my husband has ANOTHER family” (__T06__). Use it with title 3, or for "Test & compare" against A.
+- **A (use this one with title 2):** thumbnail_A_jaw.png → “there was a JAW in the floor” (story 1, starts at 0:46).
+- **B (use this one with title 1):** thumbnail_B_dress.png → “his mom sent me a DRESS” (2:47).
+- C: thumbnail_C_other_family.png → “my husband has ANOTHER family” (8:56). Use it with title 3, or for "Test & compare" against A.
 
 If you have "Test & compare" on YouTube Studio, upload A, B and C together and let YouTube pick.
 
@@ -23,7 +23,26 @@ a dentist who found a human jaw in his parents' new floor, an ex's mom who maile
 
 which one was the craziest? tell me in the comments 💬
 
-__CHAPTERS__
+0:00 Hello
+0:46 the jaw in the floor
+2:47 the dress from his mom
+4:18 the groom in the bar
+5:52 the post-it notes
+7:35 the rent hike
+8:56 the other last name
+10:23 fifteen hundred a head
+11:53 stick to the script
+13:25 the iPad
+14:56 the photo from 11 years before
+16:07 the foreman
+17:22 the family betting pool
+18:33 the house in the attic
+19:58 the DNA kit
+21:15 the backup date
+22:25 the proposal at the wedding
+23:48 the fake key
+25:07 the twins next door
+26:22 Outro
 
 Sources (each story is retold in my own words from the original post as reported by these outlets. Outlets couldn't always verify the posts, and neither could I):
 

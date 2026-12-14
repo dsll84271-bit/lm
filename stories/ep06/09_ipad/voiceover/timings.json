@@ -1,0 +1,137 @@
+{
+ "seconds": 89.667,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 17.526,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. We're halfway, and this is the one. If you only remember one story from tonight, it's going to be this one.",
+     "start": 0.4,
+     "end": 6.599
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a young woman is engaged. And one night she borrows her fianc\u00e9's iPad, just to watch Netflix. Totally normal.",
+     "start": 6.799,
+     "end": 14.034
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And while she's on it, messages start popping up. From her mom.",
+     "start": 14.234,
+     "end": 17.526
+    }
+   ]
+  },
+  {
+   "id": "messages",
+   "start": 17.526,
+   "end": 34.455,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And at first you'd think, okay, maybe her mom's planning something. A surprise. Wedding stuff.",
+     "start": 17.926,
+     "end": 23.007
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It was not wedding stuff. The messages showed that her fianc\u00e9 and her own mother had been seeing each other, behind her back.",
+     "start": 23.207,
+     "end": 29.903
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that's already one of the worst things you could ever find out. But it's not the twist.",
+     "start": 30.103,
+     "end": 34.455
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 34.455,
+   "end": 47.555,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because she has a little brother. A little boy. And the messages showed that her little brother is her fianc\u00e9's son.",
+     "start": 34.855,
+     "end": 40.809
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Let that sink in. Her brother is her fianc\u00e9's child. And she'd been watching that little boy grow up, with no idea.",
+     "start": 41.009,
+     "end": 47.555
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 47.555,
+   "end": 68.491,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "I genuinely had to read this one three times. Because every single relationship in that family changed, all at once.",
+     "start": 47.955,
+     "end": 54.671
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the person I keep thinking about is the little boy. He did nothing. He's just a kid. And the two adults who should be protecting him built this whole thing on a lie.",
+     "start": 54.871,
+     "end": 63.711
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her mom. Her own mom. Knew the whole time her daughter was planning a wedding to him.",
+     "start": 63.911,
+     "end": 68.491
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 68.491,
+   "end": 79.351,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she did the only thing that made sense. She broke off the engagement.",
+     "start": 68.891,
+     "end": 72.78
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One of the headlines about this story called them \"two of the most disgusting humans,\" and I'm not going to argue with that.",
+     "start": 72.98,
+     "end": 79.351
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 79.351,
+   "end": 89.667,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? There's no word for what these two did. And I've been doing this for a while.",
+     "start": 79.751,
+     "end": 84.331
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. And honestly, if I could go higher, this is the one I'd do it for.",
+     "start": 84.531,
+     "end": 89.667
+    }
+   ]
+  }
+ ]
+}
