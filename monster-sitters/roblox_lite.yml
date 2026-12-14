@@ -1,0 +1,41 @@
+# Minimal Roblox globals for selene (the full roblox std needs a network fetch
+# that is unavailable in the cloud dev container). Values are typed as `any`.
+base: luau
+name: roblox_lite
+globals:
+  game: { any: true }
+  workspace: { any: true }
+  script: { any: true }
+  plugin: { any: true }
+  shared: { any: true }
+  Instance: { any: true }
+  Vector3: { any: true }
+  Vector2: { any: true }
+  CFrame: { any: true }
+  Color3: { any: true }
+  BrickColor: { any: true }
+  UDim: { any: true }
+  UDim2: { any: true }
+  Enum: { any: true }
+  Rect: { any: true }
+  Ray: { any: true }
+  RaycastParams: { any: true }
+  OverlapParams: { any: true }
+  TweenInfo: { any: true }
+  NumberSequence: { any: true }
+  NumberSequenceKeypoint: { any: true }
+  ColorSequence: { any: true }
+  ColorSequenceKeypoint: { any: true }
+  NumberRange: { any: true }
+  PhysicalProperties: { any: true }
+  Font: { any: true }
+  DateTime: { any: true }
+  Random: { any: true }
+  task: { any: true }
+  tick: { any: true }
+  time: { any: true }
+  warn: { any: true }
+  typeof: { any: true }
+  delay: { any: true }
+  spawn: { any: true }
+  wait: { any: true }

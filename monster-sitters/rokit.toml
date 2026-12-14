@@ -1,0 +1,7 @@
+# Toolchain pinned for the founder's machine (install with `rokit install`).
+# In the cloud dev container these were built from crates.io instead.
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
+lune = "lune-org/lune@0.11.2"
+stylua = "JohnnyMorganz/StyLua@2.7.0"
+selene = "Kampfkarren/selene@0.33.0"
