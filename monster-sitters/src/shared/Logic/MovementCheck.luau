@@ -5,6 +5,8 @@
 	exceeds what the player's (server-set) walk speed allows. Falling and
 	knockback are exempt. Repeated strikes inside a window => "correct"
 	(the caller teleports the character back to its last valid position).
+	A single jump far beyond the allowance (a teleport) is corrected at once;
+	otherwise an exploiter could teleport once and simply stand still.
 ]]
 
 local Tuning = require(script.Parent.Parent.Config.Tuning)
@@ -59,6 +61,11 @@ function MovementCheck.sample(
 	if horizontal <= allowed then
 		tracker.lastValid = position
 		return "ok"
+	end
+
+	if horizontal > allowed * m.TeleportFactor then
+		table.clear(tracker.strikes)
+		return "correct"
 	end
 
 	-- Drop strikes outside the window, then record this one.

@@ -107,12 +107,21 @@ return function(t)
 			end
 		end)
 
-		t.it("flags teleports and corrects after repeated strikes", function()
+		t.it("corrects a single teleport immediately", function()
 			local tr = MovementCheck.new()
 			MovementCheck.sample(tr, Vector3.new(0, 0, 0), 0, 16, 0)
-			expect(MovementCheck.sample(tr, Vector3.new(200, 0, 0), 0.5, 16, 0)).toBe("strike")
-			expect(MovementCheck.sample(tr, Vector3.new(400, 0, 0), 1.0, 16, 0)).toBe("strike")
-			expect(MovementCheck.sample(tr, Vector3.new(600, 0, 0), 1.5, 16, 0)).toBe("correct")
+			expect(MovementCheck.sample(tr, Vector3.new(200, 0, 0), 0.5, 16, 0)).toBe("correct")
+			expect(tr.lastValid).toBe(Vector3.new(0, 0, 0))
+		end)
+
+		t.it("flags speed hacks and corrects after repeated strikes", function()
+			local tr = MovementCheck.new()
+			MovementCheck.sample(tr, Vector3.new(0, 0, 0), 0, 16, 0)
+			-- 2.5x walk speed: over the allowance but not a teleport.
+			local step = 16 * 2.5 * 0.5
+			expect(MovementCheck.sample(tr, Vector3.new(step, 0, 0), 0.5, 16, 0)).toBe("strike")
+			expect(MovementCheck.sample(tr, Vector3.new(step * 2, 0, 0), 1.0, 16, 0)).toBe("strike")
+			expect(MovementCheck.sample(tr, Vector3.new(step * 3, 0, 0), 1.5, 16, 0)).toBe("correct")
 			expect(tr.lastValid).toBe(Vector3.new(0, 0, 0))
 		end)
 
@@ -125,9 +134,9 @@ return function(t)
 		t.it("strikes expire outside the window", function()
 			local tr = MovementCheck.new()
 			MovementCheck.sample(tr, Vector3.new(0, 0, 0), 0, 16, 0)
-			expect(MovementCheck.sample(tr, Vector3.new(100, 0, 0), 0.5, 16, 0)).toBe("strike")
-			MovementCheck.sample(tr, Vector3.new(100, 0, 0), 20, 16, 0)
-			expect(MovementCheck.sample(tr, Vector3.new(300, 0, 0), 20.5, 16, 0)).toBe("strike")
+			expect(MovementCheck.sample(tr, Vector3.new(40, 0, 0), 0.5, 16, 0)).toBe("strike")
+			MovementCheck.sample(tr, Vector3.new(40, 0, 0), 20, 16, 0)
+			expect(MovementCheck.sample(tr, Vector3.new(80, 0, 0), 20.5, 16, 0)).toBe("strike")
 		end)
 	end)
 

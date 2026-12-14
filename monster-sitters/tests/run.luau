@@ -107,6 +107,11 @@ local t = {
 	roblox = roblox,
 	expect = expect,
 	warnings = warnings,
+	-- Fresh fake-engine server (tests/lib/engine.luau) on the same build.
+	newEngine = function(options)
+		return require("./lib/engine").new(options)
+	end,
+	bot = require("./lib/bot"),
 }
 
 function t.describe(name: string, body: () -> ())

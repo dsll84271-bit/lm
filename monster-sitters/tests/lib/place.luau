@@ -11,13 +11,18 @@ local roblox = require("@lune/roblox")
 local luau = require("@lune/luau")
 local task = require("@lune/task")
 
-return function(placePath: string?)
+-- envOverrides replace globals seen by modules (the fake engine swaps in a
+-- virtual-time `task`, `os.clock`, `Random`...). options.skipBuild reuses an
+-- existing place file (for loading a second, fresh copy of the same build).
+return function(placePath: string?, envOverrides: { [string]: any }?, options: { skipBuild: boolean? }?)
 	local PLACE = placePath or "build/test.rbxl"
-	fs.writeDir("build")
-	local build = process.exec("rojo", { "build", "-o", PLACE })
-	if not build.ok then
-		print(build.stdout, build.stderr)
-		error("rojo build failed")
+	if not (options and options.skipBuild) then
+		fs.writeDir("build")
+		local build = process.exec("rojo", { "build", "-o", PLACE })
+		if not build.ok then
+			print(build.stdout, build.stderr)
+			error("rojo build failed")
+		end
 	end
 
 	local game = roblox.deserializePlace(fs.readFile(PLACE))
@@ -58,6 +63,9 @@ return function(placePath: string?)
 		task = task,
 		warn = captureWarn,
 	}
+	for key, value in envOverrides or {} do
+		baseEnv[key] = value
+	end
 
 	function requireInstance(instance)
 		if moduleCache[instance] ~= nil then
@@ -95,5 +103,14 @@ return function(placePath: string?)
 		requireInstance = requireInstance,
 		requirePath = requirePath,
 		warnings = warnings,
+		env = baseEnv,
+		runScript = function(instance)
+			-- Runs a Script/LocalScript's source with the same environment.
+			local env = { script = instance, require = requireInstance }
+			for key, value in baseEnv do
+				env[key] = value
+			end
+			return luau.load(instance.Source, { debugName = instance:GetFullName(), environment = env })
+		end,
 	}
 end

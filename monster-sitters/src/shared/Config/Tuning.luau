@@ -96,6 +96,7 @@ local Tuning = {
 		DistanceSlack = 6, -- studs of free slack per sample
 		SampleSeconds = 0.5,
 		StrikesToCorrect = 3,
+		TeleportFactor = 4, -- one sample this many times over the allowance is corrected at once
 		StrikeWindowSeconds = 10,
 		KnockbackGraceSeconds = 2,
 	},

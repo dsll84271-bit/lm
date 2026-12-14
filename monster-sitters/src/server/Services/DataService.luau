@@ -187,6 +187,7 @@ local function onPlayerAdded(player: Player)
 	}
 	syncNow(player)
 	DataService.Loaded:Fire(player, data)
+	Telemetry.funnel(player, Telemetry.Funnel.Joined)
 end
 
 local function onPlayerRemoving(player: Player)
