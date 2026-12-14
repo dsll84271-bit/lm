@@ -12,9 +12,10 @@ local Spawning = {}
 
 function Spawning.babyTarget(playerCount: number, shiftInDay: number): number
 	local p = Tuning.Population
+	-- Work scales with the number of sitters: each one brings PerPlayer babies,
+	-- and every later shift in the day adds PerShiftInDay more *per sitter*.
 	local raw = p.Base
-		+ p.PerPlayer * math.max(1, playerCount)
-		+ p.PerShiftInDay * math.max(0, shiftInDay - 1)
+		+ math.max(1, playerCount) * (p.PerPlayer + p.PerShiftInDay * math.max(0, shiftInDay - 1))
 	return math.clamp(math.floor(raw), p.Min, p.Max)
 end
 

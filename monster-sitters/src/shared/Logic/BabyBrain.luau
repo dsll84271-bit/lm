@@ -39,6 +39,7 @@ export type Baby = {
 	lastNeed: string?,
 	tantrums: number,
 	fulfilled: number,
+	lastTickAt: number,
 }
 
 export type Event = {
@@ -92,6 +93,7 @@ function BabyBrain.new(id: number, speciesId: string, shiny: boolean, now: numbe
 		lastNeed = nil,
 		tantrums = 0,
 		fulfilled = 0,
+		lastTickAt = now,
 	}
 end
 
@@ -106,6 +108,14 @@ end
 function BabyBrain.tick(baby: Baby, now: number, ctx: Context): { Event }
 	local events: { Event } = {}
 	local state = baby.state
+
+	-- Waiting is unpleasant: happiness drains while a request is open, so
+	-- quick service matters even when no tantrum happens.
+	local elapsed = math.max(0, now - baby.lastTickAt)
+	baby.lastTickAt = now
+	if state == "Requesting" then
+		baby.happiness = clampHappiness(baby.happiness - Tuning.Baby.WaitDrainPerSecond * elapsed)
+	end
 
 	if state == "Idle" then
 		if now >= baby.nextRequestAt then

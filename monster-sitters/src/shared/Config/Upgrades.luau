@@ -21,8 +21,8 @@ local Upgrades: { [string]: UpgradeDef } = {
 		icon = "👟",
 		description = "+1 walk speed per level",
 		maxLevel = 8,
-		baseCost = 40,
-		growth = 1.55,
+		baseCost = 50,
+		growth = 1.75,
 	},
 	GentleHands = {
 		id = "GentleHands",
@@ -30,8 +30,8 @@ local Upgrades: { [string]: UpgradeDef } = {
 		icon = "🙌",
 		description = "Soothe 8% faster per level",
 		maxLevel = 5,
-		baseCost = 60,
-		growth = 1.7,
+		baseCost = 80,
+		growth = 1.9,
 	},
 	Lullaby = {
 		id = "Lullaby",
@@ -39,8 +39,8 @@ local Upgrades: { [string]: UpgradeDef } = {
 		icon = "🎵",
 		description = "Each soothe calms tantrums 1s longer",
 		maxLevel = 5,
-		baseCost = 50,
-		growth = 1.65,
+		baseCost = 70,
+		growth = 1.85,
 	},
 	Charm = {
 		id = "Charm",
@@ -48,8 +48,8 @@ local Upgrades: { [string]: UpgradeDef } = {
 		icon = "💖",
 		description = "+10% coins per level",
 		maxLevel = 10,
-		baseCost = 90,
-		growth = 1.5,
+		baseCost = 120,
+		growth = 1.6,
 	},
 	BigPockets = {
 		id = "BigPockets",
@@ -57,7 +57,7 @@ local Upgrades: { [string]: UpgradeDef } = {
 		icon = "🎒",
 		description = "Carry 2 items at once",
 		maxLevel = 1,
-		baseCost = 450,
+		baseCost = 1500,
 		growth = 1,
 	},
 }

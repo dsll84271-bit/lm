@@ -17,17 +17,18 @@ local Tuning = {
 	},
 
 	Population = {
-		Base = 1,
-		PerPlayer = 1,
-		PerShiftInDay = 0.5,
+		Base = 0,
+		PerPlayer = 2, -- babies per sitter on shift 1
+		PerShiftInDay = 0.5, -- extra babies per sitter for each later shift in the day
 		Min = 2,
-		Max = 14,
+		Max = 20,
 	},
 
 	Baby = {
 		StartHappiness = 60,
-		FulfilHappiness = 20,
-		FastBonusHappiness = 10, -- when delivered in the first half of patience
+		FulfilHappiness = 12,
+		FastBonusHappiness = 8, -- when delivered in the first half of patience
+		WaitDrainPerSecond = 0.9, -- happiness lost per second while a request is open
 		TantrumHappinessPenalty = 30,
 		TantrumEndPenalty = 10, -- if the tantrum runs out without being soothed
 		StompInterval = 2,
@@ -44,12 +45,12 @@ local Tuning = {
 	Stars = { Three = 80, Two = 60, One = 40 },
 
 	Rewards = {
-		DeliverCoins = 6,
+		DeliverCoins = 4,
 		FastBonusMax = 0.5, -- up to +50% for an instant delivery
-		SootheCoins = 3,
-		ShiftBaseCoins = 15,
-		ShiftPerStarCoins = 10,
-		DayCompleteCoinsPerStar = 8,
+		SootheCoins = 2,
+		ShiftBaseCoins = 10,
+		ShiftPerStarCoins = 8,
+		DayCompleteCoinsPerStar = 6,
 		DeliverXP = 10,
 		SootheXP = 5,
 		ShiftPerStarXP = 20,

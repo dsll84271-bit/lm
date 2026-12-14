@@ -69,7 +69,10 @@ local function applyHold(prompt: ProximityPrompt)
 	end
 end
 
-local function makeBubble(parent: BasePart, size: number): (BillboardGui, Frame, UIStroke, TextLabel, Frame, Frame)
+local function makeBubble(
+	parent: BasePart,
+	size: number
+): (BillboardGui, Frame, UIStroke, TextLabel, Frame, Frame)
 	local gui = Ui.new("BillboardGui", {
 		Name = "NeedBubble",
 		Size = UDim2.fromOffset(70, 84),
@@ -123,7 +126,8 @@ local function attach(anchor: BasePart)
 	if type(id) ~= "number" or type(speciesId) ~= "string" then
 		return
 	end
-	local ok, monster = pcall(MonsterBuilder.build, speciesId, anchor:GetAttribute("Shiny") == true, anchor.CFrame)
+	local ok, monster =
+		pcall(MonsterBuilder.build, speciesId, anchor:GetAttribute("Shiny") == true, anchor.CFrame)
 	if not ok then
 		warn("[BabyRenderer] could not build", speciesId, monster)
 		return
@@ -245,7 +249,9 @@ local function update(dt: number)
 		v.bubble.Enabled = iconText ~= nil
 		if iconText then
 			v.icon.Text = iconText
-			v.bubbleCard.BackgroundColor3 = if state == "Tantrum" then Color3.fromRGB(255, 225, 220) else Ui.Colors.Paper
+			v.bubbleCard.BackgroundColor3 = if state == "Tantrum"
+				then Color3.fromRGB(255, 225, 220)
+				else Ui.Colors.Paper
 			if state ~= "Requesting" and state ~= "Tantrum" then
 				v.bubbleStroke.Color = Ui.Colors.Ink
 				v.bubbleStroke.Thickness = 3
@@ -254,7 +260,9 @@ local function update(dt: number)
 		v.barTrack.Visible = showBar
 		if showBar then
 			v.barFill.Size = UDim2.fromScale(fraction, 1)
-			v.barFill.BackgroundColor3 = if state == "Tantrum" then Ui.Colors.Coral else patienceColor(fraction)
+			v.barFill.BackgroundColor3 = if state == "Tantrum"
+				then Ui.Colors.Coral
+				else patienceColor(fraction)
 		end
 	end
 end

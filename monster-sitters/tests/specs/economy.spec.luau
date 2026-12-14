@@ -71,8 +71,10 @@ return function(t)
 
 		t.it("AFK players earn no shift payout; one task earns half", function()
 			expect(Economy.shiftPayout(3, 0, 1)).toBe(0)
-			expect(Economy.shiftPayout(3, 1, 1)).toBe(math.floor((15 + 30) * 0.5 + 0.5))
-			expect(Economy.shiftPayout(3, 5, 1)).toBe(45)
+			local r = Tuning.Rewards
+			local full = r.ShiftBaseCoins + 3 * r.ShiftPerStarCoins
+			expect(Economy.shiftPayout(3, 1, 1)).toBe(math.floor(full * 0.5 + 0.5))
+			expect(Economy.shiftPayout(3, 5, 1)).toBe(full)
 			expect(Economy.shiftXP(3, 0)).toBe(0)
 		end)
 

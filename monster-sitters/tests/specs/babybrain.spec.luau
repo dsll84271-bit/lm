@@ -64,6 +64,19 @@ return function(t)
 			expect(baby.fulfilled).toBe(1)
 		end)
 
+		t.it("waiting drains happiness; only while a request is open", function()
+			local c = ctx(21)
+			local baby = BabyBrain.new(1, "Mossling", false, 0, c.rng)
+			local idleStart = baby.happiness
+			run(baby, 0, baby.nextRequestAt - 0.2, c)
+			expect(baby.happiness).toBe(idleStart) -- idle babies do not drain
+			local _, now = run(baby, baby.nextRequestAt - 0.2, baby.nextRequestAt + 0.05, c)
+			expect(baby.state).toBe("Requesting")
+			local before = baby.happiness
+			run(baby, now, now + 10, c)
+			expect(baby.happiness).toBeCloseTo(before - Tuning.Baby.WaitDrainPerSecond * 10, 0.2)
+		end)
+
 		t.it("cannot be fed twice for one request (no double rewards)", function()
 			local c = ctx(5)
 			local baby = BabyBrain.new(1, "Blub", false, 0, c.rng)
@@ -81,10 +94,17 @@ return function(t)
 			local _, now = run(baby, 0, 7, c)
 			expect(baby.state).toBe("Requesting")
 			local deadline = baby.requestDeadline
-			local events = run(baby, now, deadline + 0.05, c)
+			local _, justBefore = run(baby, now, deadline - 0.15, c)
+			local before = baby.happiness
+			local events = run(baby, justBefore, deadline + 0.05, c)
 			expect(baby.state).toBe("Tantrum")
 			expect(table.find(events, "TantrumStarted")).toBeTruthy()
-			expect(baby.happiness).toBe(Tuning.Baby.StartHappiness - Tuning.Baby.TantrumHappinessPenalty)
+			-- Penalty on top of at most ~0.3s more waiting drain.
+			local drained = math.max(0, before - Tuning.Baby.WaitDrainPerSecond * 0.3)
+			expect(baby.happiness).toBeCloseTo(
+				math.max(0, drained - Tuning.Baby.TantrumHappinessPenalty),
+				Tuning.Baby.WaitDrainPerSecond * 0.3 + 1e-6
+			)
 			local tantrumEvents =
 				run(baby, deadline + 0.05, deadline + Species.byId.Pebble.tantrumSeconds + 0.3, c)
 			local stomps = 0

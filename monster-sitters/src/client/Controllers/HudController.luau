@@ -153,7 +153,13 @@ local function buildStats(parent: ScreenGui)
 	track.Parent = rank
 end
 
-local function sideButton(parent: Instance, text: string, hint: string, color: Color3, order: number): TextButton
+local function sideButton(
+	parent: Instance,
+	text: string,
+	hint: string,
+	color: Color3,
+	order: number
+): TextButton
 	local b = Ui.button({
 		Size = UDim2.fromOffset(64, 64),
 		BackgroundColor3 = color,
@@ -311,7 +317,14 @@ local function showResults(results: { [string]: any })
 		{ if results.dayComplete then "Day complete! 🎉" else "Shift complete!", 30 },
 		{ string.rep("⭐", stars) .. string.rep("☆", 3 - stars), 40 },
 		{ string.format("Happiness %d%%   ·   %d tasks", results.average or 0, results.tasks or 0), 20 },
-		{ string.format("+%s 🪙   ·   +%s XP", Ui.formatNumber(results.coins or 0), Ui.formatNumber(results.xp or 0)), 24 },
+		{
+			string.format(
+				"+%s 🪙   ·   +%s XP",
+				Ui.formatNumber(results.coins or 0),
+				Ui.formatNumber(results.xp or 0)
+			),
+			24,
+		},
 	}
 	if results.dayComplete and (results.dayBonus or 0) > 0 then
 		table.insert(lines, { string.format("Day bonus +%s 🪙", Ui.formatNumber(results.dayBonus)), 20 })

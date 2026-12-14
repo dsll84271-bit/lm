@@ -213,7 +213,8 @@ local features: { [string]: (Model, BasePart, number, Color3, Color3) -> () } = 
 	end,
 	BunnyEars = function(model, root, s, body, accent)
 		for side = -1, 1, 2 do
-			local ear = CFrame.new(side * s * 0.2, s * 0.62, s * 0.05) * CFrame.Angles(0, 0, math.rad(-side * 12))
+			local ear = CFrame.new(side * s * 0.2, s * 0.62, s * 0.05)
+				* CFrame.Angles(0, 0, math.rad(-side * 12))
 			ellipsoid(model, root, "Ear", Vector3.new(s * 0.16, s * 0.48, s * 0.12), ear, body)
 			-- Lightning-yellow tips.
 			ellipsoid(
@@ -236,8 +237,11 @@ local features: { [string]: (Model, BasePart, number, Color3, Color3) -> () } = 
 				root,
 				"Crystal" .. i,
 				Vector3.new(s * 0.1, h, s * 0.1),
-				CFrame.new(math.sin(angle) * s * 0.3, s * 0.42 + h * 0.3, s * 0.12 + math.abs(angle) * s * 0.05)
-					* CFrame.Angles(0, math.rad(45), angle),
+				CFrame.new(
+					math.sin(angle) * s * 0.3,
+					s * 0.42 + h * 0.3,
+					s * 0.12 + math.abs(angle) * s * 0.05
+				) * CFrame.Angles(0, math.rad(45), angle),
 				accent,
 				Enum.Material.Glass
 			)
