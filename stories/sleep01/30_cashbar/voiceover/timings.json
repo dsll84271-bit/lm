@@ -1,0 +1,125 @@
+{
+ "seconds": 155.487,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 23.535,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's a bit older, but I had to include it, because the villain is just so good.",
+     "start": 0.7,
+     "end": 8.048
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman goes to her friend's wedding, and there's a cash bar. So you're paying for your own drinks. Which, okay, that's fine, lots of weddings do that, weddings are expensive.",
+     "start": 8.548,
+     "end": 23.535
+    }
+   ]
+  },
+  {
+   "id": "free",
+   "start": 23.535,
+   "end": 46.595,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But according to one write-up, the bride had a relative who owned a liquor store, and they'd donated all of the alcohol. For free. As a gift.",
+     "start": 24.235,
+     "end": 36.313
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the only thing the bride had to pay for was the bartender. And she still charged every guest for every drink.",
+     "start": 36.813,
+     "end": 46.595
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "start": 46.595,
+   "end": 67.163,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she made about twenty thousand dollars. Off free drinks. At her own wedding.",
+     "start": 47.295,
+     "end": 54.056
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she used it to pay for a month-long honeymoon in Italy. A whole month. Paid for by her guests buying drinks that her family had given her.",
+     "start": 54.556,
+     "end": 67.163
+    }
+   ]
+  },
+  {
+   "id": "found",
+   "start": 67.163,
+   "end": 93.257,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the friend only finds out about two months later, apparently over coffee, when the bride's telling her all about the amazing trip.",
+     "start": 67.863,
+     "end": 79.277
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Reddit was pretty much on the friend's side. Although a few people did say she should have said it to the bride's face instead of posting about it, which, fair.",
+     "start": 79.777,
+     "end": 93.257
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 93.257,
+   "end": 134.527,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the relative who donated all the alcohol. Imagine giving someone that as a wedding gift, and then finding out your gift paid for their holiday. Through other people's wallets.",
+     "start": 93.957,
+     "end": 109.815
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And every guest who bought a drink thought they were helping cover the bar. They weren't. They were buying her a month in Italy, one drink at a time.",
+     "start": 110.315,
+     "end": 122.305
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the planning involved. Someone had to set prices. Someone had to tell the bartender to charge. She knew exactly what she was doing.",
+     "start": 122.805,
+     "end": 134.527
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 134.527,
+   "end": 155.487,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Charging for drinks is fine. Charging for drinks you got for free, and then going to Italy on it, is a business plan.",
+     "start": 135.227,
+     "end": 146.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. She and the Airbnb sister should meet. They'd get on so well.",
+     "start": 147.014,
+     "end": 155.487
+    }
+   ]
+  }
+ ]
+}

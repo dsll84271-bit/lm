@@ -1,0 +1,118 @@
+{
+ "seconds": 142.694,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 42.411,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one comes from just one write-up, so take it as the poster told it. But it is the most satisfying malicious compliance I've read in a while.",
+     "start": 0.7,
+     "end": 15.402
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone works in tech support. And they're good at their job. When a customer has a problem, they know how to fix it, fast.",
+     "start": 15.902,
+     "end": 26.346
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then management brings in a new rule. You stick to the script. No more using your own judgment. You log the problem, you pass it up the chain, and that's it. Even if you know the fix.",
+     "start": 26.846,
+     "end": 42.411
+    }
+   ]
+  },
+  {
+   "id": "outage",
+   "start": 42.411,
+   "end": 67.51,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So you can see where this is going.",
+     "start": 43.111,
+     "end": 45.435
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One day, a huge client's system goes down. And they call support. And the poster knows exactly how to fix it, quickly.",
+     "start": 45.935,
+     "end": 56.674
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the script says, log it, and pass it up. So that's what they did. Exactly what they were told. Word for word.",
+     "start": 57.174,
+     "end": 67.51
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 67.51,
+   "end": 94.76,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I love this so much, because they didn't break any rules. They followed the rules. Perfectly. That's the whole trick of malicious compliance. The rule does the damage, all by itself.",
+     "start": 68.21,
+     "end": 84.206
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, the client is sitting there with nothing working, while the fix is sitting in one person's head, not allowed out.",
+     "start": 84.706,
+     "end": 94.76
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 94.76,
+   "end": 124.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then the head of the client's company complained. To the company's leadership. Directly.",
+     "start": 95.46,
+     "end": 102.795
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And suddenly, everyone gets an email. Subject line, in capital letters, script policy update. And now staff can use their own judgment again, on urgent problems.",
+     "start": 103.295,
+     "end": 118.843
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the manager who came up with the rule? Put on a performance review.",
+     "start": 119.343,
+     "end": 124.848
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 124.848,
+   "end": 142.694,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you hire smart people, and then ban them from being smart, you get what you asked for.",
+     "start": 125.548,
+     "end": 133.719
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the manager, a seven. You wanted the script followed. It was. Enjoy.",
+     "start": 134.219,
+     "end": 142.694
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "seconds": 26.516,
+ "shots": [
+  {
+   "id": "outro",
+   "start": 0.0,
+   "end": 26.516,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that's every story for tonight. If you're still awake, thank you for staying with me the whole way.",
+     "start": 0.7,
+     "end": 8.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "If you have a favourite, tell me in the comments, because I read every single one. And all the articles are linked in the description.",
+     "start": 9.014,
+     "end": 19.98
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Subscribe if you want more nights like this. Goodnight, and sleep well.",
+     "start": 20.48,
+     "end": 26.516
+    }
+   ]
+  }
+ ]
+}

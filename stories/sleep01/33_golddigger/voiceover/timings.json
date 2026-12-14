@@ -1,0 +1,137 @@
+{
+ "seconds": 183.523,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 21.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one made me so angry I had to go for a walk.",
+     "start": 0.7,
+     "end": 6.237
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a twenty-four-year-old woman who's been with her fianc\u00e9, who's twenty-seven, for almost four years. They're engaged, they're planning a life together, everything's good.",
+     "start": 6.737,
+     "end": 21.848
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "start": 21.848,
+   "end": 67.248,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one day he tells her something. He says his family had been secretly testing her, for the last eleven months, to make sure she wasn't a gold digger.",
+     "start": 22.548,
+     "end": 35.385
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Eleven months. Almost a year.",
+     "start": 35.885,
+     "end": 38.658
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the way they did it was, they made it look like he was struggling with money, and like he might lose his job. So the whole time, she thought her fianc\u00e9 was in trouble, and she was worried about him, and supporting him through it.",
+     "start": 39.158,
+     "end": 56.981
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the whole time, his job was fine, and his money was fine. Nothing had changed. It was all a test.",
+     "start": 57.481,
+     "end": 67.248
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "start": 67.248,
+   "end": 93.563,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he tells her this like it's good news. Like, hey, great news, you were never a gold digger, my family's checked.",
+     "start": 67.948,
+     "end": 77.979
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But think about what she just found out. For almost a year, the people she's about to marry into were lying to her face, to see if she'd leave. And her fianc\u00e9 went along with it.",
+     "start": 78.479,
+     "end": 93.563
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 93.563,
+   "end": 122.695,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she asked Reddit if she was overreacting. And she wasn't. People were saying, this isn't about money, it's about trust, and about whether he'll ever stand up to his family.",
+     "start": 94.263,
+     "end": 108.474
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she posted updates. The write-ups don't completely agree on how it ended, but she's taking it very seriously, and she's thinking about calling off the engagement.",
+     "start": 108.974,
+     "end": 122.695
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 122.695,
+   "end": 161.631,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about what she did during those eleven months? She thought her fianc\u00e9 was in trouble, and she stayed. She supported him. She worried about him. That's exactly what you'd want in a partner.",
+     "start": 123.395,
+     "end": 139.347
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And instead of saying, wow, we're so lucky, the family's reaction was basically, great, she passed. Like it was an exam. Like she was applying for a job.",
+     "start": 139.847,
+     "end": 153.475
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he watched her worry about him, for almost a year, and he knew the whole time that it wasn't real.",
+     "start": 153.975,
+     "end": 161.631
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 161.631,
+   "end": 183.523,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you have to test someone for eleven months, the problem isn't her. It's your family. And honestly, she just found out what she'd be marrying into.",
+     "start": 162.331,
+     "end": 175.404
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. For the family, and for him, because he knew the whole time.",
+     "start": 175.904,
+     "end": 183.523
+    }
+   ]
+  }
+ ]
+}

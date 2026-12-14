@@ -1,0 +1,137 @@
+{
+ "seconds": 166.107,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.901,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is pretty recent.",
+     "start": 0.7,
+     "end": 3.808
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's told by a bridesmaid, she's twenty-six, and from the start of the wedding, the groom's family is a lot. According to her, his sisters are pulling faces in the photos and talking through the vows. The vows.",
+     "start": 4.308,
+     "end": 22.901
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "start": 22.901,
+   "end": 55.776,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then it's time to cut the cake. And the DJ gets on the mic and asks the whole room to vote. Should the groom smash the cake in the bride's face? Hands up for yes.",
+     "start": 23.601,
+     "end": 38.389
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the groom's entire family puts their hands up. All of them.",
+     "start": 38.889,
+     "end": 44.309
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And here's the thing, the bride and groom had never talked about this. It wasn't a plan, it wasn't a cute bit, nobody asked the bride.",
+     "start": 44.809,
+     "end": 55.776
+    }
+   ]
+  },
+  {
+   "id": "smash",
+   "start": 55.776,
+   "end": 83.559,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he does it. He listens to his family instead of his brand-new wife, and he smashes the cake into her face, in her wedding dress, in front of everyone.",
+     "start": 56.476,
+     "end": 69.436
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the bride runs off in tears.",
+     "start": 69.936,
+     "end": 72.444
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, imagine spending a year planning a day, and your husband of about an hour decides a room full of hands matters more than you.",
+     "start": 72.944,
+     "end": 83.559
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 83.559,
+   "end": 102.642,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now, nobody knows yet how the couple are handling it. But the comments had one piece of advice for the bride, over and over. Don't file the marriage paperwork yet.",
+     "start": 84.259,
+     "end": 99.117
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which is harsh, but I kind of get it.",
+     "start": 99.617,
+     "end": 102.642
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 102.642,
+   "end": 143.948,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, the DJ needs a talking-to as well. Who asks a room to vote on something like that, without asking the bride first? That's not hosting, that's chaos.",
+     "start": 103.342,
+     "end": 117.627
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the vote isn't really the point. The point is the groom had a choice. A whole room of people put their hands up, and there was exactly one person whose opinion actually mattered, and she wasn't asked.",
+     "start": 118.127,
+     "end": 135.493
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she didn't laugh it off. She ran off crying. So it wasn't a joke to her, and he must have seen that.",
+     "start": 135.993,
+     "end": 143.948
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 143.948,
+   "end": 166.107,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? The DJ started it, but the groom finished it. A vote doesn't make it okay when the person you're voting on didn't agree.",
+     "start": 144.648,
+     "end": 156.277
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a seven for the family, and an eight for the groom, because he's the one who actually did it.",
+     "start": 156.777,
+     "end": 166.107
+    }
+   ]
+  }
+ ]
+}

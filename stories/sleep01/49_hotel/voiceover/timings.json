@@ -1,0 +1,100 @@
+{
+ "seconds": 93.181,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 29.764,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, another quick one from just one site, and this is for everyone who's ever worked a front desk.",
+     "start": 0.7,
+     "end": 9.905
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a hotel guest who complains. Constantly. About everything. Every day there's something new.",
+     "start": 10.405,
+     "end": 19.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one front-desk worker handles all of it so well, that the guest actually praises her. He thinks she's great.",
+     "start": 19.892,
+     "end": 29.764
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "start": 29.764,
+   "end": 36.261,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But he still keeps complaining. And then he leaves his final reviews.",
+     "start": 30.464,
+     "end": 36.261
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 36.261,
+   "end": 48.716,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And those reviews are what get him banned from the hotel.",
+     "start": 36.961,
+     "end": 41.448
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the one person he liked there was the one person he never had to deal with again.",
+     "start": 41.948,
+     "end": 48.716
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 48.716,
+   "end": 79.291,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, I feel for that front-desk worker, because she was clearly very good at her job. She probably kept him calm for days. And then he went and undid all her hard work with his keyboard.",
+     "start": 49.416,
+     "end": 67.193
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And this is the thing about people who complain about everything. Eventually, the complaint becomes the reason they're not welcome anymore.",
+     "start": 67.693,
+     "end": 79.291
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 79.291,
+   "end": 93.181,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Being nice to one employee doesn't cancel out being awful to the whole hotel.",
+     "start": 79.991,
+     "end": 87.822
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a five. Mostly for the reviews.",
+     "start": 88.322,
+     "end": 93.181
+    }
+   ]
+  }
+ ]
+}

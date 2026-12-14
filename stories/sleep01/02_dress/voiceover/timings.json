@@ -1,0 +1,124 @@
+{
+ "seconds": 138.417,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.49,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one starts with a package.",
+     "start": 0.7,
+     "end": 3.85
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman gets something in the mail. And it's from her ex's mom. Not her ex. His mom.",
+     "start": 4.35,
+     "end": 12.221
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And inside, there's a wedding invitation. To her ex's wedding. And a dress. For her to wear. To his wedding.",
+     "start": 12.721,
+     "end": 22.49
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 22.49,
+   "end": 55.688,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it gets worse. Because the woman he's marrying? He cheated on her with that woman. That's how they ended.",
+     "start": 23.19,
+     "end": 31.258
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So his mom is inviting the ex he cheated on, to watch him marry the woman he cheated with, and she's even picked out her outfit.",
+     "start": 31.758,
+     "end": 41.923
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The poster put a photo online, with the title, \"The dress my ex's mom sent me to wear to his upcoming wedding.\" And the internet had a lot of questions.",
+     "start": 42.423,
+     "end": 55.688
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 55.688,
+   "end": 96.337,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, so do I. Because there are only two ways to read this.",
+     "start": 56.388,
+     "end": 62.602
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Either his mom wants drama. Like, she wants the ex in the front row, looking amazing, while her son says his vows.",
+     "start": 63.102,
+     "end": 73.455
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Or, and this is what a lot of commenters thought, his mom just likes the ex more than the bride. And she's not even hiding it.",
+     "start": 73.955,
+     "end": 85.315
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And either way, somewhere, a bride is planning her seating chart, while her future mother-in-law is mailing dresses to the ex.",
+     "start": 85.815,
+     "end": 96.337
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 96.337,
+   "end": 118.102,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So what did she do? She kept it simple. In her words, \"I have since respectfully declined the invitation and the dress.\"",
+     "start": 97.037,
+     "end": 106.935
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Respectfully. After all that, she said respectfully. That is a woman with more class than that entire family put together.",
+     "start": 107.435,
+     "end": 118.102
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 118.102,
+   "end": 138.417,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? You don't get to cheat on someone, and then have your mom dress her for the wedding.",
+     "start": 118.802,
+     "end": 126.05
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the mom, a nine. Because buying the outfit is the part that gets me. That's not an invitation, that's a costume.",
+     "start": 126.55,
+     "end": 138.417
+    }
+   ]
+  }
+ ]
+}

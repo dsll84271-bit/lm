@@ -1,0 +1,113 @@
+{
+ "seconds": 107.991,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 25.223,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, quick one, and this one's covered by just one site, but it's a perfect little bit of justice.",
+     "start": 0.7,
+     "end": 9.182
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a student who's legally emancipated. Which means, legally, she's an adult in charge of herself. There's no parent to sign things for her. She signs for herself.",
+     "start": 9.682,
+     "end": 25.223
+    }
+   ]
+  },
+  {
+   "id": "teacher",
+   "start": 25.223,
+   "end": 43.4,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And one teacher has a rule. Tests have to be signed by a parent. And she tells him, I don't have a parent who can sign this. Legally, it's me.",
+     "start": 25.923,
+     "end": 38.233
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he says, I don't care, I need a parent's signature.",
+     "start": 38.733,
+     "end": 43.4
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "start": 43.4,
+   "end": 56.219,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she takes the test, and she signs it herself. Right in front of him.",
+     "start": 44.1,
+     "end": 49.78
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because legally, that is a parent's signature. It's the only one there is.",
+     "start": 50.28,
+     "end": 56.219
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 56.219,
+   "end": 64.258,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And when it gets to the principal, the principal backs her up, and makes the teacher apologise.",
+     "start": 56.919,
+     "end": 64.258
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 64.258,
+   "end": 91.667,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine being the teacher, in that moment? Watching her sign it, and realising there is absolutely nothing you can do about it.",
+     "start": 64.958,
+     "end": 76.24
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because the whole point of the rule is that a responsible adult has seen the test. And she is the responsible adult. She just happens to be the one who took it as well.",
+     "start": 76.74,
+     "end": 91.667
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 91.667,
+   "end": 107.991,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? The rule said a parent signs. She is the parent. Rule followed.",
+     "start": 92.367,
+     "end": 99.339
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a five for the teacher. Not evil, just very, very sure of himself.",
+     "start": 99.839,
+     "end": 107.991
+    }
+   ]
+  }
+ ]
+}

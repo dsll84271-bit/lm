@@ -1,0 +1,113 @@
+{
+ "seconds": 139.683,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 24.466,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, back to mothers-in-law, because they really are the gift that keeps on giving.",
+     "start": 0.7,
+     "end": 7.57
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman's just had a baby, and she's on maternity leave. And her mother-in-law has a big achievement at work, and decides to celebrate with a family trip. Everyone, kids included, in May.",
+     "start": 8.07,
+     "end": 24.466
+    }
+   ]
+  },
+  {
+   "id": "dates",
+   "start": 24.466,
+   "end": 51.99,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she books it without checking anyone's dates. And according to one write-up, she picked that week on purpose, because it's just before the new mum's maternity leave ends. So she'd be free, right?",
+     "start": 25.166,
+     "end": 41.999
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But being on maternity leave doesn't mean you're on holiday. You've got a tiny baby. You're recovering. You're exhausted.",
+     "start": 42.499,
+     "end": 51.99
+    }
+   ]
+  },
+  {
+   "id": "husband",
+   "start": 51.99,
+   "end": 64.34,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she doesn't want to go. And her husband is very disappointed. In her. Not in his mum, for booking it without asking. In her.",
+     "start": 52.69,
+     "end": 64.34
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 64.34,
+   "end": 91.658,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So after a few days, she tells him, I'm not going. And she agreed with the comments that the real issue here is, she has a husband problem.",
+     "start": 65.04,
+     "end": 76.555
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the husband's brother and his wife didn't want to go either. So it wasn't just her. And now the family's thinking about a different trip altogether.",
+     "start": 77.055,
+     "end": 91.658
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 91.658,
+   "end": 122.15,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, booking a trip to celebrate yourself, and then making everyone else rearrange their lives for it, is such a specific kind of energy.",
+     "start": 92.358,
+     "end": 105.19
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the timing. Of all the weeks in the year, the one right before a new mum goes back to work. That's the week you'd want to spend at home, with your baby, getting ready. Not packing for someone else's party.",
+     "start": 105.69,
+     "end": 122.15
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 122.15,
+   "end": 139.683,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? You can't book someone's recovery week for them and call it a gift.",
+     "start": 122.85,
+     "end": 129.196
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six for the mother-in-law, and a seven for the husband, for being disappointed in the wrong person.",
+     "start": 129.696,
+     "end": 139.683
+    }
+   ]
+  }
+ ]
+}
