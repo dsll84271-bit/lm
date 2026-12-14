@@ -161,7 +161,13 @@ def main():
             spoken_text = it["text"]
             for w, r in say.items():
                 spoken_text = re.sub(rf"\b{re.escape(w)}\b", r, spoken_text)
-            audio, rate = kokoro.create(spoken_text, voice=v["voice"], speed=v["speed"], lang=v["lang"])
+            voice = v["voice"]
+            if "+" in voice or ":" in voice:
+                # Blend, e.g. "af_heart:0.6+af_bella:0.4" mixes two Kokoro voice styles.
+                parts = [p.split(":") for p in voice.split("+")]
+                voice = sum(kokoro.get_voice_style(p[0]) * float(p[1] if len(p) > 1 else 1)
+                            for p in parts)
+            audio, rate = kokoro.create(spoken_text, voice=voice, speed=v["speed"], lang=v["lang"])
             assert rate == RATE
             audio = pitch_up(np.asarray(audio, dtype=np.float32), v["pitch"])
             # Trim Kokoro's own leading and trailing quiet.
