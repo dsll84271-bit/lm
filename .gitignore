@@ -16,3 +16,4 @@ whatif/renders/
 *.mov
 stories/*/deliver/*.zip
 stories/*/*/vo.log
+.venv-qwen/
