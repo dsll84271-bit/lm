@@ -46,12 +46,16 @@
 
 ### Needs and items ✅
 
-| Need | Icon | Item | Station |
-|---|---|---|---|
-| Hungry | 🍽️ plus food icon | Species food: 🐟 Fish Snack, 🫐 Berries, 🍬 Rock Candy, 🌶️ Chili | Pantry bins (4) |
-| Sleepy | 💤 | 🛏️ Blanket | Blanket shelf |
-| Bored | 🎾 | ⚽ Ball | Toy chest |
-| Messy | 🫧 | 🧽 Sponge | Bath bucket |
+The bubble shows the icon of the item the baby wants.
+
+| Need | Item (bubble icon) | Station |
+|---|---|---|
+| Hungry | Species food: 🐟 Fish Snack, 🍓 Berries, 🍬 Rock Candy, 🌶️ Chili | Fish, Berry, Candy and Chili Bins |
+| Sleepy | 🛏️ Blankie | Blankie Shelf |
+| Bored | ⚽ Bouncy Ball | Toy Chest |
+| Messy | 🛁 Bubble Sponge | Bath Bucket |
+
+Icons use older emoji only: newer ones (such as 🪙) don't draw in Roblox, which a Studio test showed.
 
 - A baby has at most **one request at a time**. A patience bar under the bubble drains from green to red, and the baby turns to face the nearest sitter while it waits.
 - **Waiting drains happiness** (−0.9 per second while a request is open), so a fast sitter scores better than one who gets there eventually.
@@ -70,10 +74,10 @@ Stars come from the average happiness of the babies at shift end: ≥80 → ★�
 | Species | Look | Food | Personality (tuning) | Unlocks |
 |---|---|---|---|---|
 | **Blub** | Round blue water blob with one curl | 🐟 Fish | Clingy: requests often; small tantrum | Shift 1 |
-| **Mossling** | Green fuzzy pup with leaf ears | 🫐 Berries | Patient: long patience, loves naps | Shift 1 |
+| **Mossling** | Green fuzzy pup with leaf ears | 🍓 Berries | Patient: long patience, loves naps | Shift 1 |
 | **Pebble** | Grey rock toddler, tiny crown of pebbles | 🍬 Rock Candy | Slow to ask, **huge** tantrum radius | Shift 2 |
 | **Ember** | Orange fire pup with a flame tuft | 🌶️ Chili | Messy: wants baths (to cool down) | Shift 3 |
-| **Puff** | Pink‑white cloud baby | 🫐 Berries | Floaty, sleepy, very short tantrums | Shift 4 |
+| **Puff** | Pink‑white cloud baby | 🍓 Berries | Floaty, sleepy, very short tantrums | Shift 4 |
 | **Zap** | Yellow electric bunny | 🍬 Rock Candy | Bored a lot, impatient | Shift 5 |
 | **Glimmer** (rare) | Crystal baby | Random food each request | 3× bond; ~4% of arrivals from Shift 4 | Shift 4+ |
 

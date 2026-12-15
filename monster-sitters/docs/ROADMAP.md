@@ -7,7 +7,7 @@ Each milestone has a **gate**: the next one starts only when the gate is met. Da
 - One complete loop: needs → fetch → deliver → tantrum → soothe → shift results → upgrades → Journal, plus daily treat.
 - Server‑authoritative services, validated and rate‑limited remotes, session‑locked versioned saves, idempotent receipts, movement checks, server analytics funnel.
 - Procedural world and monsters; full client UI written.
-- 99 headless tests including a fake‑engine server playtest; economy simulator; Blender asset pipeline.
+- 100 headless tests including a fake‑engine server playtest; economy simulator; Blender asset pipeline.
 
 **Gate passed:** tests, lint and build are green. **Not passed:** no in‑engine run yet.
 

@@ -186,7 +186,7 @@ local function renderShop(page: Frame)
 			def.description
 		)
 		local affordable = cost ~= nil and (view.coins or 0) >= cost
-		local label = if cost then "🪙 " .. Ui.formatNumber(cost) else "MAX"
+		local label = if cost then "💰 " .. Ui.formatNumber(cost) else "MAX"
 		rowButton(r, label, affordable).Activated:Connect(function()
 			if busy then
 				return
@@ -338,7 +338,7 @@ local function renderJournal(page: Frame)
 			Position = UDim2.fromOffset(4, 136),
 			TextSize = 16,
 			Text = if known
-				then string.rep("💖", level) .. string.rep("🤍", Journal.maxLevel() - level)
+				then string.format("Bond %d/%d %s", level, Journal.maxLevel(), string.rep("💖", level))
 				else "Not met yet",
 			Parent = card,
 		})

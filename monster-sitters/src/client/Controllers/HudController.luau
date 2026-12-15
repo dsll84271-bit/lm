@@ -128,7 +128,7 @@ local function buildStats(parent: ScreenGui)
 		Position = UDim2.fromOffset(8, 0),
 		TextXAlignment = Enum.TextXAlignment.Left,
 		TextSize = 24,
-		Text = "🪙 0",
+		Text = "💰 0",
 		Parent = coins,
 	})
 	local rank = Ui.card({
@@ -319,7 +319,7 @@ local function showResults(results: { [string]: any })
 		{ string.format("Happiness %d%%   ·   %d tasks", results.average or 0, results.tasks or 0), 20 },
 		{
 			string.format(
-				"+%s 🪙   ·   +%s XP",
+				"+%s 💰   ·   +%s XP",
 				Ui.formatNumber(results.coins or 0),
 				Ui.formatNumber(results.xp or 0)
 			),
@@ -327,7 +327,7 @@ local function showResults(results: { [string]: any })
 		},
 	}
 	if results.dayComplete and (results.dayBonus or 0) > 0 then
-		table.insert(lines, { string.format("Day bonus +%s 🪙", Ui.formatNumber(results.dayBonus)), 20 })
+		table.insert(lines, { string.format("Day bonus +%s 💰", Ui.formatNumber(results.dayBonus)), 20 })
 	end
 	if type(results.bonds) == "table" then
 		local parts = {}
@@ -378,7 +378,7 @@ local function refreshView()
 	if not view then
 		return
 	end
-	coinsLabel.Text = "🪙 " .. Ui.formatNumber(view.coins or 0)
+	coinsLabel.Text = "💰 " .. Ui.formatNumber(view.coins or 0)
 	local rank, into, need = Economy.rankFromXP(view.xp or 0)
 	rankLabel.Text = "🏅 Rank " .. rank
 	xpFill.Size = UDim2.fromScale(if need > 0 then math.clamp(into / need, 0, 1) else 1, 1)

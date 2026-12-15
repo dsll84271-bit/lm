@@ -176,13 +176,13 @@ local function onCelebrate(babyId: any, kind: any, userId: any, coins: any)
 	elseif kind == "happy" then
 		burst(top, "💖", 4, size * 0.4)
 		if mine then
-			floater(top + Vector3.new(0, 1, 0), "+" .. tostring(coins) .. " 🪙", 14, 5, 1.4)
+			floater(top + Vector3.new(0, 1, 0), "+" .. tostring(coins) .. " 💰", 14, 5, 1.4)
 			play("happy", 0.5)
 		end
 	elseif kind == "soothe" then
 		burst(top, "🎵", 2, size * 0.4)
 		if mine then
-			floater(top, "+" .. tostring(coins) .. " 🪙", 12, 4, 1.1)
+			floater(top, "+" .. tostring(coins) .. " 💰", 12, 4, 1.1)
 		end
 	elseif kind == "calm" then
 		burst(top, "😌", 3, size * 0.4)

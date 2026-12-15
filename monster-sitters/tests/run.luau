@@ -112,6 +112,10 @@ local t = {
 		return require("./lib/engine").new(options)
 	end,
 	bot = require("./lib/bot"),
+	-- Read-only access to the source tree for static checks.
+	readFile = fs.readFile,
+	readDir = fs.readDir,
+	isDir = fs.isDir,
 }
 
 function t.describe(name: string, body: () -> ())

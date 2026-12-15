@@ -72,6 +72,34 @@ return function(t)
 		end)
 	end)
 
+	t.describe("Emoji", function()
+		-- A Studio test showed 🪙 (U+1FA99) drawing as nothing. Newer emoji are
+		-- not reliably in Roblox's emoji font, so the game only uses ones below
+		-- U+1F90C (Unicode 10 and older).
+		t.it("source uses only older emoji that Roblox draws", function()
+			local offenders = {}
+			local function scan(dir: string)
+				for _, name in t.readDir(dir) do
+					local path = dir .. "/" .. name
+					if t.isDir(path) then
+						scan(path)
+					elseif string.sub(name, -5) == ".luau" then
+						local line = 1
+						for _, code in utf8.codes(t.readFile(path)) do
+							if code == 10 then
+								line += 1
+							elseif code >= 0x1F90C and code <= 0x1FAFF then
+								table.insert(offenders, string.format("%s:%d U+%X", path, line, code))
+							end
+						end
+					end
+				end
+			end
+			scan("src")
+			expect(table.concat(offenders, ", ")).toBe("")
+		end)
+	end)
+
 	t.describe("Ui helpers", function()
 		t.it("formats coin counts with thousands separators", function()
 			expect(Ui.formatNumber(0)).toBe("0")

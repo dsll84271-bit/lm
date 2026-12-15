@@ -2,6 +2,15 @@
 
 Format: newest first. Versions follow `Tuning.Version`. Nothing has been released publicly.
 
+## [0.1.1] - 2026‑12‑15 (unreleased)
+
+### Fixed
+- The coin icon (🪙) drew as nothing in Roblox Studio. Coins now use 💰; the sponge uses 🛁; Journal bonds show "Bond 2/5 💖💖" instead of empty hearts (BUG‑008).
+- A test now fails if newer emoji that Roblox may not draw are added to the code.
+
+### Tested
+- First run in Roblox Studio by the founder: the game starts and the HUD, guide and babies appear.
+
 ## [0.1.0] - 2026‑12‑14 (unreleased prototype)
 
 ### Research and design

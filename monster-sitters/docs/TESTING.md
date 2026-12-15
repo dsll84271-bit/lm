@@ -1,6 +1,6 @@
 # Testing
 
-> **The honest summary:** the game logic and the real server scripts are tested headlessly, outside Roblox, with Lune and a fake engine. **Nothing has been run inside Roblox Studio or a live Roblox server yet**, because this development environment has no Studio and no Studio MCP connection. The client UI has been built and linted but never seen on a screen. The Studio checklist in §5 is the next step, and nothing should be published before it passes.
+> **The honest summary:** the game logic and the real server scripts are tested headlessly, outside Roblox, with Lune and a fake engine. **Studio has only been tried once:** on 15 Dec 2026 the founder opened the built place and pressed Play. One screenshot showed the game starting with the HUD, shift timer, Monster of the Day, guide beam, hint, stations and babies. It also showed one bug: the 🪙 coin emoji drew as nothing (BUG‑008, fixed). The rest of the Studio checklist in §5 hasn't been done, and nothing should be published before it passes. This development environment has no Studio of its own.
 
 ## 1. How to run
 
@@ -15,7 +15,7 @@ lune run tests/run.luau playtest        # only tests whose names contain "playte
 lune run tools/simulate_economy.luau 12 3   # balance simulation → docs/sim/economy_sim.md
 ```
 
-**Latest results (2026‑12‑14):** 99 passed, 0 failed. StyLua clean. Selene: 0 errors, 0 warnings. Rojo build OK.
+**Latest results (2026‑12‑15):** 100 passed, 0 failed. StyLua clean. Selene: 0 errors, 0 warnings. Rojo build OK.
 
 ## 2. What the tests cover
 
@@ -29,7 +29,7 @@ The runner builds the place with Rojo, loads it with Lune's `roblox` library and
 | `progression.spec` | 8 | Daily streak, double claims, missed days, clock rollback, Journal levels |
 | `security.spec` | 15 | Validators (types, NaN, infinity, strings, extra args), rate limiter (10,000‑request spam), movement checks (walking, falls, teleports, speed hacks, knockback grace, strike expiry), receipt ledger |
 | `spawning.spec` | 9 | Baby count formula, species unlocks, rarity rates over 10,000 rolls, featured species, bond multipliers, Glimmer needs, patience decay |
-| `visuals.spec` | 8 | MonsterBuilder builds every species (normal and shiny) as light, non‑colliding, welded models with the face at the front; moods; UI helpers; 44 px touch targets |
+| `visuals.spec` | 9 | MonsterBuilder builds every species (normal and shiny) as light, non‑colliding, welded models with the face at the front; moods; UI helpers; 44 px touch targets; only older emoji that Roblox draws |
 | `world.spec` | 5 | Every item has a station with a prompt; layout inside the walls; all parts anchored; part budget |
 | `server_playtest.spec` | 17 | See §3 |
 

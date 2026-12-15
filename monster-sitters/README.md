@@ -9,20 +9,20 @@ An original co‑op Roblox game. Baby monsters show what they need in big bubble
 
 ## Status
 
-**Prototype 0.1.0, not published.** The complete core loop is written in typed Luau and passes 99 headless tests, including a playtest that boots the real server scripts on a fake engine. **It hasn't been run inside Roblox Studio yet:** this development environment has no Studio. The Studio checklist in [docs/TESTING.md](docs/TESTING.md) §5 is the next step.
+**Prototype 0.1.0, not published.** The complete core loop is written in typed Luau and passes 100 headless tests, including a playtest that boots the real server scripts on a fake engine. **First Studio run (15 Dec 2026):** the game starts, and the HUD, guide beam, hints, stations and babies appear. The full Studio checklist in [docs/TESTING.md](docs/TESTING.md) §5 hasn't been done yet.
 
 ## Quick start (founder's machine)
 
 1. Install [Rokit](https://github.com/rojo-rbx/rokit), then run `rokit install` in this folder (it installs Rojo, Lune, StyLua and Selene at the pinned versions).
 2. Install the Rojo plugin in Roblox Studio.
-3. Run `rojo serve`, open a new Baseplate in Studio and click **Connect** in the Rojo plugin. Or build a place file with `rojo build -o MonsterSitters.rbxl` and open it.
+3. Run `rojo serve`, open a new Baseplate in Studio and click **Connect** in the Rojo plugin. Or build a place file with `rojo build -o MonsterSitters.rbxl` and double-click it to open it in Studio (no plugin needed).
 4. Press **Play**. Without API access, the Output says saves are in memory only. That's expected.
 5. Work through the checklist in [docs/TESTING.md](docs/TESTING.md) §5.
 
 ## Commands
 
 ```bash
-lune run tests/run.luau                     # 99 tests (builds the place first)
+lune run tests/run.luau                     # 100 tests (builds the place first)
 stylua --check src tests tools/*.luau && selene src
 lune run tools/simulate_economy.luau 12 3   # balance simulation
 lune run tools/export_scene.luau && python tools/blender/build_assets.py   # meshes and renders (needs bpy)
