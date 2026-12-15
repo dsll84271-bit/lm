@@ -20,3 +20,10 @@ Lesson: when a paragraph repeats the reference clip's own words, the clone can d
 - A_bestie: bright, animated, gossipy. Pitch moves a lot between paragraphs (229–314 Hz), so check for drift.
 - B_chill: soft, slightly husky, cozy. Steady (200–213 Hz).
 - C_drama: theatrical storyteller. Steady (296–314 Hz).
+
+Round 2 (`whatif/tools/bella_voices2.py`): one sentence at a time, 0.42 s between sentences, 0.85 s between beats.
+Target was the vidIQ clip the user liked (about 166 wpm, about 200 Hz, about 0.48 s pauses).
+- E_calm: 169 wpm, 190 Hz, steady (182–203). Closest to the target.
+- B_chill_slow: 166 wpm, 213 Hz, steady.
+- D_low: 165 wpm, 219 Hz (came out less low than described).
+Reference text for D and E (no "Haha"): "Okay, so I have to tell you about this, because honestly? I still can't believe it. Like, who does that? No, seriously. Get comfy, because this one is wild."
