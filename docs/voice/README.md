@@ -27,3 +27,8 @@ Target was the vidIQ clip the user liked (about 166 wpm, about 200 Hz, about 0.4
 - B_chill_slow: 166 wpm, 213 Hz, steady.
 - D_low: 165 wpm, 219 Hz (came out less low than described).
 Reference text for D and E (no "Haha"): "Okay, so I have to tell you about this, because honestly? I still can't believe it. Like, who does that? No, seriously. Get comfy, because this one is wild."
+
+**Chosen (16 Dec 2026): `bella_E_natural`** = voice E (`E_calm_ref.wav`) made with `whatif/tools/bella_voices3.py`
+(2–3 sentences per take, hand-set pauses per phrase with slight variation, two takes keeping the steadier one),
+then `stories/tools/humanize.sh` (room tone, mic warmth). Do NOT run `stories/tools/repause.py` on it:
+the user found the automatically reset pauses awful and preferred the original phrase pauses.
