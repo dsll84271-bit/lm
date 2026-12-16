@@ -1,0 +1,112 @@
+{
+ "seconds": 68.819,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.4,
+   "end": 16.282,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, so this woman is childfree. Like, very childfree. She knew she never wanted kids, she'd made sure of it, and her husband knew that going in.",
+     "start": 0.4,
+     "end": 7.808
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, pretty early into the marriage, she finds out.",
+     "start": 8.273,
+     "end": 11.197
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He has two kids.",
+     "start": 11.822,
+     "end": 13.015
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Two! That he never told her about.",
+     "start": 13.729,
+     "end": 15.497
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 16.282,
+   "end": 40.744,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I know what you're thinking. Okay, that's bad, but maybe he was scared to tell her. Fine.",
+     "start": 16.282,
+     "end": 21.988
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But no. It gets worse. Because now, he wants fifty fifty custody.",
+     "start": 22.379,
+     "end": 27.451
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the reason he wants custody? He can't afford the child support.",
+     "start": 28.068,
+     "end": 31.956
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So his money saving plan\u2026 is two kids she didn't know existed, moving in half the time.",
+     "start": 32.922,
+     "end": 37.934
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I'm sorry\u2026 what?",
+     "start": 38.936,
+     "end": 39.877
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 40.744,
+   "end": 55.732,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she tells him, straight up. If you do this, I'm divorcing you.",
+     "start": 40.744,
+     "end": 45.574
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, two of the write-ups stop right there, at her ultimatum. But one, Bored Panda's, says she later updated\u2026 and she was divorcing him.",
+     "start": 46.065,
+     "end": 55.129
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 55.732,
+   "end": 68.994,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score? Nine. Hiding two whole children is one thing. Using them as a money saving plan is a whole other thing.",
+     "start": 55.732,
+     "end": 63.376
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, after that, we need some revenge. And this one is very, very nerdy.",
+     "start": 63.893,
+     "end": 68.389
+    }
+   ]
+  }
+ ]
+}

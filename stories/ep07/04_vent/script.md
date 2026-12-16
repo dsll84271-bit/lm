@@ -8,7 +8,7 @@ NARRATOR: So this guest is staying at an Airbnb. And at some point, they look up
 NARRATOR: Not a reflection. Like, light. From inside the vent. {0.9}
 
 ### vent
-NARRATOR: So they drag a coffee table underneath, climb up, get out a multitool, and unscrews the vent cover. {0.5}
+NARRATOR: So they drag a coffee table underneath, climb up, get out a multitool, and unscrew the vent cover. {0.5}
 NARRATOR: And tucked into the slats, there's a tiny camera. {0.7}
 NARRATOR: With infrared lights on it. Which, if you don't know, is so it can see in the dark. {0.9}
 NARRATOR: And the listing? Never said a word about any camera. {0.8}
@@ -20,5 +20,5 @@ NARRATOR: Like, sir. That's what you're upset about? {0.9}
 NARRATOR: And a few years later, Airbnb banned indoor cameras altogether. So, good. {0.6}
 
 ### verdict
-NARRATOR: Audacity score for the host… ten. Complaining about the ceiling you hid a camera in is unreal. {0.6}
+NARRATOR: Audacity score for the host… ten. Complaining about the ceiling, when there was a camera in it, is unreal. {0.6}
 NARRATOR: Okay. This next one is sad. But it's beautiful. You'll see. {0.3}
