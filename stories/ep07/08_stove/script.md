@@ -2,7 +2,7 @@
 * Sources: Someecards, Bored Panda. Events c. 2014-15. The eviction beat is hedged ("the way the poster tells it").
 
 ### stove
-NARRATOR: So this tenant's stove is sparking. Every time they turn on a burner. Sparks. {0.6}
+NARRATOR: So this renter's stove is sparking. Every time they turn on a burner. Sparks. {0.6}
 NARRATOR: Because somebody repaired it with the wrong kind of wire. {0.5}
 NARRATOR: And the fix is about five hundred dollars. And the landlord says… no. {0.8}
 

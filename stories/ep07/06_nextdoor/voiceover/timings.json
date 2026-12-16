@@ -1,0 +1,112 @@
+{
+ "seconds": 62.326,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "suite",
+   "start": 0.4,
+   "end": 16.573,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the bride's dad does this really sweet thing. He books the newlyweds a hotel suite, for the night of the wedding.",
+     "start": 0.4,
+     "end": 6.474
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her mom asks\u2026 which room is it?",
+     "start": 6.838,
+     "end": 8.974
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You know. Just so she doesn't book that suite by mistake.",
+     "start": 9.499,
+     "end": 12.338
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Makes sense. Thoughtful, even.",
+     "start": 13.126,
+     "end": 15.941
+    }
+   ]
+  },
+  {
+   "id": "room",
+   "start": 16.573,
+   "end": 38.474,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then she books the room right next door.",
+     "start": 16.573,
+     "end": 18.63
+    },
+    {
+     "who": "NARRATOR",
+     "text": "For herself\u2026 her husband\u2026 and the bride's brother.",
+     "start": 19.675,
+     "end": 22.968
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The whole family. Right next door. On the newlyweds' first night.",
+     "start": 23.976,
+     "end": 27.892
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the bride calls the hotel, obviously, and the hotel says, sorry, we can't move her.",
+     "start": 28.783,
+     "end": 33.906
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, what is the plan here? Pop round for breakfast?",
+     "start": 34.747,
+     "end": 37.607
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 38.474,
+   "end": 48.722,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now, according to one write-up, she later updated that they went back to the hotel, and made sure Mom couldn't be next door after all.",
+     "start": 38.474,
+     "end": 45.703
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, honestly? Good.",
+     "start": 46.295,
+     "end": 48.022
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 48.722,
+   "end": 62.592,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score? Nine. Asking which room it is so you can avoid it, and then booking the one right next to it, is villain behavior.",
+     "start": 48.722,
+     "end": 57.955
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one is short. And it gave me actual chills.",
+     "start": 58.558,
+     "end": 61.896
+    }
+   ]
+  }
+ ]
+}
