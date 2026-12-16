@@ -1,0 +1,100 @@
+{
+ "seconds": 66.334,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "diary",
+   "start": 0.4,
+   "end": 20.418,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this woman's mother-in-law passes away, and she's helping clear out her things.",
+     "start": 0.4,
+     "end": 4.667
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she finds a diary. From the 1980s.",
+     "start": 5.14,
+     "end": 7.986
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she starts reading\u2026 and she finds out her mother-in-law had a daughter. Years before. That nobody knew about.",
+     "start": 8.509,
+     "end": 14.216
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Not her husband. Not anyone. She kept it hidden her whole life.",
+     "start": 15.113,
+     "end": 19.419
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 20.418,
+   "end": 33.879,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And now this woman is holding it. And she has to decide. Does she tell her husband he has another sister out there? Or does she put the diary back in the box?",
+     "start": 20.418,
+     "end": 29.324
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because once you say it, you can't unsay it.",
+     "start": 30.371,
+     "end": 33.176
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 33.879,
+   "end": 52.108,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that's where it ends, without a bow on it. She sat her husband and his sister down, handed them the diary\u2026 and that's the last we heard.",
+     "start": 33.879,
+     "end": 41.651
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One retelling adds the daughter came from a first marriage nobody knew about.",
+     "start": 42.313,
+     "end": 46.257
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So somewhere out there, there might be a woman with a whole family she's never met.",
+     "start": 46.966,
+     "end": 51.116
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 52.108,
+   "end": 66.593,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Creepy score? Seven. Not scary creepy. Just\u2026 sad creepy. How do you keep a whole person secret, for a whole lifetime?",
+     "start": 52.108,
+     "end": 61.156
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Enough sad. Let's do some chaos. Rotten eggs are involved.",
+     "start": 61.71,
+     "end": 65.903
+    }
+   ]
+  }
+ ]
+}

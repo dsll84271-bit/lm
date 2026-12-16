@@ -1,0 +1,106 @@
+{
+ "seconds": 73.86,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "song",
+   "start": 0.4,
+   "end": 26.892,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This mystery didn't start on Reddit. The clip surfaced online back in 2007. But Reddit is where the hunt lived, and a Redditor is the one who cracked it.",
+     "start": 0.4,
+     "end": 9.283
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, back in the eighties, somebody taped a song off the radio. Just a random song. And years later, it ends up online.",
+     "start": 9.904,
+     "end": 16.867
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And nobody knows what it is. No name. No band. Nothing.",
+     "start": 17.307,
+     "end": 21.689
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it becomes known as the most mysterious song on the internet.",
+     "start": 22.636,
+     "end": 26.086
+    }
+   ]
+  },
+  {
+   "id": "hunt",
+   "start": 26.892,
+   "end": 39.979,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "For well over a decade, people searched. A whole Reddit community, just for this one song.",
+     "start": 26.892,
+     "end": 33.011
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, a crowd of total strangers, all humming the same song at each other, going, have you heard this?",
+     "start": 33.583,
+     "end": 39.259
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 39.979,
+   "end": 61.496,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, in 2024, a Redditor finally found it. It's called Subways of Your Mind, by a band called Fex. A little band from Germany.",
+     "start": 39.979,
+     "end": 48.96
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Recorded in 1983.",
+     "start": 49.665,
+     "end": 51.518
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And here's the best part. The band had no idea. No idea the internet had been looking for their song.",
+     "start": 52.051,
+     "end": 57.735
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And now they want to put it out again.",
+     "start": 58.78,
+     "end": 60.558
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 61.496,
+   "end": 74.081,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Crazy score? Eight. Imagine finding out your old song is internet famous, forty years later. Iconic.",
+     "start": 61.496,
+     "end": 69.203
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Last one. And it's the one that stuck with me the most.",
+     "start": 69.793,
+     "end": 73.429
+    }
+   ]
+  }
+ ]
+}

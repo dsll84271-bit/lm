@@ -1,5 +1,5 @@
 {
- "seconds": 67.412,
+ "seconds": 67.462,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
@@ -30,81 +30,81 @@
   {
    "id": "vent",
    "start": 16.371,
-   "end": 35.596,
+   "end": 35.269,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "So they drag a coffee table underneath, climb up, get out a multitool, and unscrews the vent cover.",
+     "text": "So they drag a coffee table underneath, climb up, get out a multitool, and unscrew the vent cover.",
      "start": 16.371,
-     "end": 22.431
+     "end": 22.104
     },
     {
      "who": "NARRATOR",
      "text": "And tucked into the slats, there's a tiny camera.",
-     "start": 22.886,
-     "end": 25.685
+     "start": 22.56,
+     "end": 25.359
     },
     {
      "who": "NARRATOR",
      "text": "With infrared lights on it. Which, if you don't know, is so it can see in the dark.",
-     "start": 26.489,
-     "end": 30.918
+     "start": 26.162,
+     "end": 30.592
     },
     {
      "who": "NARRATOR",
      "text": "And the listing? Never said a word about any camera.",
-     "start": 31.786,
-     "end": 34.896
+     "start": 31.459,
+     "end": 34.569
     }
    ]
   },
   {
    "id": "ending",
-   "start": 35.596,
-   "end": 56.812,
+   "start": 35.269,
+   "end": 56.486,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So the guest got out, called for help, and asked Airbnb for their money back and the host banned.",
-     "start": 35.596,
-     "end": 41.273
+     "start": 35.269,
+     "end": 40.946
     },
     {
      "who": "NARRATOR",
      "text": "And the host's response? An angry message\u2026 about his ceiling. And a broken table.",
-     "start": 41.82,
-     "end": 46.673
+     "start": 41.493,
+     "end": 46.346
     },
     {
      "who": "NARRATOR",
      "text": "Like, sir. That's what you're upset about?",
-     "start": 47.621,
-     "end": 50.069
+     "start": 47.294,
+     "end": 49.742
     },
     {
      "who": "NARRATOR",
      "text": "And a few years later, Airbnb banned indoor cameras altogether. So, good.",
-     "start": 50.947,
-     "end": 56.246
+     "start": 50.62,
+     "end": 55.92
     }
    ]
   },
   {
    "id": "verdict",
-   "start": 56.812,
-   "end": 67.54,
+   "start": 56.486,
+   "end": 67.591,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Audacity score for the host\u2026 ten. Complaining about the ceiling you hid a camera in is unreal.",
-     "start": 56.812,
-     "end": 63.094
+     "text": "Audacity score for the host\u2026 ten. Complaining about the ceiling, when there was a camera in it, is unreal.",
+     "start": 56.486,
+     "end": 63.144
     },
     {
      "who": "NARRATOR",
      "text": "Okay. This next one is sad. But it's beautiful. You'll see.",
-     "start": 63.742,
-     "end": 66.981
+     "start": 63.792,
+     "end": 67.032
     }
    ]
   }
