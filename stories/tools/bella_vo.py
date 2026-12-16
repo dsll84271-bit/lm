@@ -101,7 +101,7 @@ def main():
                     seed = int(h[:6], 16)
                     best = take(text, seed)
                     tries = 1
-                    while (best[3] > 12 or best[0] > best[3]) and tries < 3:
+                    while (best[3] > 20 or best[0] > best[3]) and tries < 2:
                         nxt = take(text, seed + tries); tries += 1
                         if nxt[0] < best[0]: best = nxt
                     _, a, sr, off, wps = best
