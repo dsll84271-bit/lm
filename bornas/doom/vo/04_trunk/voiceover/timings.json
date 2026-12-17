@@ -1,0 +1,62 @@
+{
+ "seconds": 41.157,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "trunk",
+   "start": 0.4,
+   "end": 17.828,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Boris takes you in. And one day, going through your father's things, you find a trunk.",
+     "start": 0.4,
+     "end": 5.778
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother's trunk.",
+     "start": 6.377,
+     "end": 7.65
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Books of spells. Strange tools. Everything your father hid from you.",
+     "start": 8.534,
+     "end": 13.096
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Valeria begs you to leave it alone. You don't.",
+     "start": 13.753,
+     "end": 17.141
+    }
+   ]
+  },
+  {
+   "id": "genius",
+   "start": 17.828,
+   "end": 41.697,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You study magic at night, and science during the day. Soon you're inventing things nobody has ever seen.",
+     "start": 17.828,
+     "end": 24.605
+    },
+    {
+     "who": "NARRATOR",
+     "text": "When the soldiers finally catch you and put you in front of a firing squad\u2026 it turns out they're aiming at a robot. You built a copy of yourself.",
+     "start": 25.174,
+     "end": 33.276
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Stories about you travel all the way to America. And a university offers you a full scholarship.",
+     "start": 34.337,
+     "end": 40.726
+    }
+   ]
+  }
+ ]
+}

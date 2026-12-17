@@ -25,7 +25,7 @@ SEGS = [
         ("img", "intro_mask", "in_slow"),
         ("title", "intro_mask", "out"),
     ]),
-    ("01_latveria", ("Chapter 1", "The Wagon"), "AGE 0 · LATVERIA", [
+    ("01_latveria", ("Age 0", "The Wagon"), "AGE 0 · LATVERIA", [
         ("map", "latveria", None),
         ("img", "l_flee", "left"),
         ("img", "l_healer", "in", {"name": "WERNER · your father"}),
@@ -78,7 +78,7 @@ SEGS = [
         ("img", "h_leader", "in_slow"),
         ("text", "h_leader", "DOCTOR DOOM"),
     ]),
-    ("07_mask", ("Chapter 7", "The Mask"), "TIBET", [
+    ("07_mask", ("Tibet", "The Mask"), "TIBET", [
         ("img", "m_forge", "right"),
         ("img", "m_forge", "mask"),
         ("img", "m_reveal", "reveal", {"fade": 0.4}),
@@ -282,7 +282,7 @@ def build():
         assert len(lines) == len(shots), (seg, len(lines), len(shots))
         if card:
             sc.card(card[0], card[1], 0, CARD)
-            chapters.append((t, f"{card[0]} · {card[1]}"))
+            chapters.append((t, f"{card[1]} ({card[0]})"))
         elif si == 0:
             chapters.append((0.0, "Intro"))
         else:
@@ -365,7 +365,7 @@ INDEX = """<!doctype html>
       .mmain { display: block; font-weight: 900; font-size: 64px; letter-spacing: .06em; }
       .msub { display: block; font-weight: 600; font-size: 30px; opacity: .8; margin-top: 4px; }
       .card { position: absolute; inset: 0; background: #0d0b0a; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-      .ctop { color: var(--accent); font-weight: 800; font-size: 40px; letter-spacing: .3em; text-transform: uppercase; }
+      .ctop { color: var(--accent); font-weight: 800; font-size: 58px; letter-spacing: .3em; text-transform: uppercase; }
       .cbig { color: var(--ink); font-weight: 900; font-size: 120px; letter-spacing: .04em; text-transform: uppercase; margin-top: 18px; }
       .tag { position: absolute; left: 96px; top: 72px; background: var(--accent); color: #fff; font-weight: 900; font-size: 40px; letter-spacing: .08em; padding: 12px 26px; border-radius: 10px; }
       .name { position: absolute; left: 96px; bottom: 110px; background: rgba(13, 11, 10, .82); border-left: 10px solid var(--accent); color: var(--ink); padding: 16px 30px; border-radius: 6px; }

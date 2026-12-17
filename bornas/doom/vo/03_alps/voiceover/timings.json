@@ -1,0 +1,68 @@
+{
+ "seconds": 44.534,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "friend",
+   "start": 0.4,
+   "end": 19.893,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "By eleven, you have one real friend. A girl from your clan named Valeria.",
+     "start": 0.4,
+     "end": 5.394
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then the king's soldiers come for your father. The king's wife is dying, and he wants her cured.",
+     "start": 5.961,
+     "end": 12.331
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your father tries everything. But nobody can save her.",
+     "start": 12.912,
+     "end": 16.361
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the king orders your father's death.",
+     "start": 16.939,
+     "end": 19.092
+    }
+   ]
+  },
+  {
+   "id": "snow",
+   "start": 19.893,
+   "end": 45.089,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He grabs you and runs, up into the frozen mountains. The horse bolts. Night falls.",
+     "start": 19.893,
+     "end": 26.049
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your father wraps you in his own coat\u2026 and keeps nothing for himself.",
+     "start": 26.588,
+     "end": 30.784
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A man named Boris finds you both and carries you home. But your father never recovers.",
+     "start": 31.742,
+     "end": 37.825
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And standing there, eleven years old, you make a promise. The king will pay.",
+     "start": 38.853,
+     "end": 44.103
+    }
+   ]
+  }
+ ]
+}

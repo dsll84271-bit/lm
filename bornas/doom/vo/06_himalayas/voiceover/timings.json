@@ -1,0 +1,62 @@
+{
+ "seconds": 34.138,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "climb",
+   "start": 0.4,
+   "end": 20.689,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You leave America and keep moving. Until you hear about a secret order of monks, hidden high in the mountains of Tibet.",
+     "start": 0.4,
+     "end": 8.322
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You spend months climbing. You run out of food. You fight a yeti.",
+     "start": 8.754,
+     "end": 13.181
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Yes. A yeti.",
+     "start": 13.72,
+     "end": 15.513
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Finally, half frozen, you collapse at the doors of their temple.",
+     "start": 16.31,
+     "end": 19.901
+    }
+   ]
+  },
+  {
+   "id": "monks",
+   "start": 20.689,
+   "end": 35.101,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The monks nurse you back to health and teach you everything they know. Within five years, you know more than they do.",
+     "start": 20.689,
+     "end": 27.678
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So they make you their leader. And you tell them what to call you.",
+     "start": 28.265,
+     "end": 31.966
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Doctor Doom.",
+     "start": 32.806,
+     "end": 33.707
+    }
+   ]
+  }
+ ]
+}

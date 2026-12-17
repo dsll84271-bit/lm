@@ -16,7 +16,16 @@ This is the life of Victor von Doom, told as if it were yours: the demon deal, t
 If you'd listened to Reed that night, would there ever have been a Doctor Doom? Tell me in the comments, and tell me who should be born next.
 
 CHAPTERS
-%CHAPTERS%
+0:00 Intro
+0:19 The Wagon (Age 0)
+0:48 The Deal (Age 4)
+1:15 The Mountains (Age 11)
+2:02 The Trunk (Teenager)
+2:46 Reed Richards (New York)
+3:39 The Monks (Tibet)
+4:16 The Mask (Tibet)
+4:32 The Return (Latveria)
+5:08 Ending
 
 Sources (comics history, retold):
 • Fantastic Four Annual #2 (1964), "The Fantastic Origin of Doctor Doom"

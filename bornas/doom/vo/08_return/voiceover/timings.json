@@ -1,0 +1,56 @@
+{
+ "seconds": 34.316,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "war",
+   "start": 0.4,
+   "end": 20.6,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then you go home. With an army of robots, and a country full of people who hate their king.",
+     "start": 0.4,
+     "end": 5.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Village after village joins you. Even the king's own soldiers walk away from him.",
+     "start": 5.868,
+     "end": 10.61
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The king tries to escape through a secret tunnel. You're waiting for him.",
+     "start": 11.137,
+     "end": 15.245
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when it's over, you take his royal cloak\u2026 and his throne.",
+     "start": 16.277,
+     "end": 19.852
+    }
+   ]
+  },
+  {
+   "id": "throne",
+   "start": 20.6,
+   "end": 34.899,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You build your new capital in the town where your mother died. And you name it Doomstadt.",
+     "start": 20.6,
+     "end": 26.265
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Valeria comes to see you. She looks at the mask\u2026 and she's horrified. The boy she loved is gone.",
+     "start": 27.211,
+     "end": 33.886
+    }
+   ]
+  }
+ ]
+}

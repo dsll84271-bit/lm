@@ -1,0 +1,80 @@
+{
+ "seconds": 51.173,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "reed",
+   "start": 0.4,
+   "end": 26.385,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In New York, you meet another genius your age. His name is Reed Richards.",
+     "start": 0.4,
+     "end": 5.311
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He's curious about your work. He'd like to be friends. You want nothing to do with him.",
+     "start": 5.83,
+     "end": 10.871
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because you're secretly building a machine. One that can reach the place where your mother's soul is trapped.",
+     "start": 11.473,
+     "end": 17.427
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One night, Reed looks at your notes and tells you something's wrong. Your math is off.",
+     "start": 18.373,
+     "end": 23.701
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You throw him out.",
+     "start": 24.278,
+     "end": 25.362
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "start": 26.385,
+   "end": 51.813,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You turn the machine on. And for a few seconds, it works.",
+     "start": 26.385,
+     "end": 30.595
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You see her. Your mother. Begging you to turn back.",
+     "start": 31.116,
+     "end": 35.006
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then the machine explodes in your face.",
+     "start": 35.97,
+     "end": 38.545
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The scar it leaves is small. But when you look in the mirror, all you can see is a monster.",
+     "start": 39.714,
+     "end": 45.427
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The university expels you. And you blame one person for all of it. Reed.",
+     "start": 45.943,
+     "end": 50.742
+    }
+   ]
+  }
+ ]
+}
