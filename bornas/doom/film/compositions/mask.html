@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="mask" data-width="1920" data-height="1080" data-duration="20.715">
+        <div id="mask-c4" class="clip full " data-start="0.000" data-duration="1.800" data-track-index="5" style="z-index:5" ><div id="mask-cd1" class="card"><div id="mask-ct2" class="ctop">Chapter 7</div><div id="mask-cb3" class="cbig">The Mask</div></div></div>
+    <div id="mask-c6" class="clip full " data-start="1.800" data-duration="6.854" data-track-index="1" style="z-index:1" ><div id="mask-w5" class="cam"><img src="assets/img/m_forge.svg" alt="" class="plate"/></div></div>
+    <div id="mask-c8" class="clip full " data-start="8.654" data-duration="7.723" data-track-index="1" style="z-index:1" ><div id="mask-w7" class="cam"><img src="assets/img/m_forge.svg" alt="" class="plate"/></div></div>
+    <div id="mask-c10" class="clip full " data-start="16.377" data-duration="4.338" data-track-index="1" style="z-index:1" ><div id="mask-w9" class="cam"><img src="assets/img/m_reveal.svg" alt="" class="plate"/></div></div>
+    <div id="mask-c12" class="clip full " data-start="16.377" data-duration="0.450" data-track-index="3" style="z-index:3" ><div id="mask-f11" class="full black"></div></div>
+    <div id="mask-c14" class="clip full " data-start="1.800" data-duration="18.315" data-track-index="6" style="z-index:6" ><div id="mask-tg13" class="tag">TIBET</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#mask-ct2", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 0.150);
+    tl.fromTo("#mask-cb3", {opacity: 0, filter: "blur(10px)", scale: 1.12}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}, 0.300);
+    tl.to("#mask-cd1", {opacity: 0, duration: 0.22, ease: "power2.in"}, 1.550);
+    tl.fromTo("#mask-w5", {"x": 0, "y": -54.0, "scale": 1.1}, {...{"x": -192.0, "y": -54.0, "scale": 1.1}, duration: 6.854, ease: "power1.inOut"}, 1.800);
+    tl.fromTo("#mask-w7", {"x": -706.6, "y": -216.0, "scale": 1.4}, {...{"x": -1217.3, "y": -432.0, "scale": 1.8}, duration: 7.723, ease: "power1.inOut"}, 8.654);
+    tl.fromTo("#mask-w9", {"x": -576.0, "y": -13.0, "scale": 1.6}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 4.338, ease: "power1.inOut"}, 16.377);
+    tl.fromTo("#mask-f11", {opacity: 1}, {opacity: 0, duration: 0.4, ease: "power2.out"}, 16.377);
+    tl.fromTo("#mask-tg13", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 2.000);
+    window.__timelines["mask"] = tl;
+  </script>
+</template>

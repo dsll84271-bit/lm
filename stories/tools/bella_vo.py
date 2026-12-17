@@ -66,24 +66,34 @@ def spoken(text, say):
 def main():
     segs = [Path(p).resolve() for p in sys.argv[1:]]
     base = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
-    prompt = base.create_voice_clone_prompt(ref_audio=str(REF), ref_text=REF_TEXT)
-    ra, rsr = sf.read(REF, dtype="float32"); target = med_pitch(ra, rsr)
+    voices = {}
+
+    def voice(ref, ref_text):  # each reference voice is prepared once
+        if ref not in voices:
+            ra, rsr = sf.read(ref, dtype="float32")
+            voices[ref] = (base.create_voice_clone_prompt(ref_audio=str(ref), ref_text=ref_text), med_pitch(ra, rsr))
+        return voices[ref]
     t0 = time.time()
+
+    state = {}
 
     def take(text, seed):
         torch.manual_seed(seed)
-        wavs, sr = base.generate_voice_clone(text=text, language="English", voice_clone_prompt=prompt)
+        wavs, sr = base.generate_voice_clone(text=text, language="English", voice_clone_prompt=state['prompt'])
         a = np.asarray(wavs[0], np.float32)
         loud = np.where(np.abs(a) > 0.01)[0]
         if len(loud): a = a[max(0, loud[0] - 500): loud[-1] + 1500]
         wps = len(text.split()) / max(len(a) / sr, 0.1)
-        off = abs(med_pitch(a, sr) - target)
+        off = abs(med_pitch(a, sr) - state['target'])
         pace = max(0.0, 1.9 - wps, wps - 3.9)  # her pace is about 2.8 words a second
         return off + 60 * pace, a, sr, off, wps
 
     for seg in segs:
         cfg = json.loads((seg / "voice.json").read_text()) if (seg / "voice.json").exists() else {}
         say = cfg.get("_say", {})
+        # bella by default; another channel's narrator via "_ref" (a WAV under the repo) and "_ref_text"
+        ref = ROOT / cfg["_ref"] if cfg.get("_ref") else REF
+        state['prompt'], state['target'] = voice(ref, cfg.get("_ref_text", REF_TEXT))
         shots = parse(seg)
         vo = seg / "voiceover"; cache = vo / "phrases"; cache.mkdir(parents=True, exist_ok=True)
         rng = random.Random(seg.name)

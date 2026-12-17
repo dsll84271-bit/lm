@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="deal" data-width="1920" data-height="1080" data-duration="32.669">
+        <div id="deal-c4" class="clip full " data-start="0.000" data-duration="1.800" data-track-index="5" style="z-index:5" ><div id="deal-cd1" class="card"><div id="deal-ct2" class="ctop">Age 4</div><div id="deal-cb3" class="cbig">The Deal</div></div></div>
+    <div id="deal-c6" class="clip full " data-start="1.800" data-duration="8.777" data-track-index="1" style="z-index:1" ><div id="deal-w5" class="cam"><img src="assets/img/d_deal.svg" alt="" class="plate"/></div></div>
+    <div id="deal-c8" class="clip full " data-start="10.577" data-duration="6.754" data-track-index="1" style="z-index:1" ><div id="deal-w7" class="cam"><img src="assets/img/d_hunt.svg" alt="" class="plate"/></div></div>
+    <div id="deal-c10" class="clip full " data-start="17.331" data-duration="2.338" data-track-index="1" style="z-index:1" ><div id="deal-w9" class="cam"><img src="assets/img/d_window.svg" alt="" class="plate"/></div></div>
+    <div id="deal-c12" class="clip full " data-start="17.331" data-duration="0.650" data-track-index="3" style="z-index:3" ><div id="deal-f11" class="full black"></div></div>
+    <div id="deal-c14" class="clip full " data-start="19.669" data-duration="6.569" data-track-index="1" style="z-index:1" ><div id="deal-w13" class="cam"><img src="assets/img/d_promise.svg" alt="" class="plate"/></div></div>
+    <div id="deal-c16" class="clip full " data-start="26.238" data-duration="6.431" data-track-index="1" style="z-index:1" ><div id="deal-w15" class="cam"><img src="assets/img/d_hide.svg" alt="" class="plate"/></div></div>
+    <div id="deal-c18" class="clip full " data-start="1.800" data-duration="30.269" data-track-index="6" style="z-index:6" ><div id="deal-tg17" class="tag">AGE 4 · LATVERIA</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#deal-ct2", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 0.150);
+    tl.fromTo("#deal-cb3", {opacity: 0, filter: "blur(10px)", scale: 1.12}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}, 0.300);
+    tl.to("#deal-cd1", {opacity: 0, duration: 0.22, ease: "power2.in"}, 1.550);
+    tl.fromTo("#deal-w5", {"x": 0, "y": -21.6, "scale": 1.04}, {...{"x": -345.6, "y": -33.5, "scale": 1.18}, duration: 8.777, ease: "power1.inOut"}, 1.800);
+    tl.fromTo("#deal-w7", {"x": -192.0, "y": -54.0, "scale": 1.1}, {...{"x": 0, "y": -54.0, "scale": 1.1}, duration: 6.754, ease: "power1.inOut"}, 10.577);
+    tl.fromTo("#deal-w9", {"x": -19.2, "y": -10.8, "scale": 1.02}, {...{"x": -115.2, "y": 0, "scale": 1.12}, duration: 2.338, ease: "power1.inOut"}, 17.331);
+    tl.fromTo("#deal-f11", {opacity: 1}, {opacity: 0, duration: 0.6, ease: "power2.out"}, 17.331);
+    tl.fromTo("#deal-w13", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 6.569, ease: "power1.inOut"}, 19.669);
+    tl.fromTo("#deal-w15", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 6.431, ease: "power1.inOut"}, 26.238);
+    tl.fromTo("#deal-tg17", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 2.000);
+    window.__timelines["deal"] = tl;
+  </script>
+</template>

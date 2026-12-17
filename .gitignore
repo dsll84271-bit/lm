@@ -18,3 +18,7 @@ stories/*/deliver/*.zip
 stories/*/*/vo.log
 .venv-qwen/
 stories/*/vo_*.log
+bornas/**/vo_*.log
+bornas/doom/film/.hyperframes/
+bornas/doom/film/node_modules/
+bornas/doom/film/renders/

@@ -1,0 +1,37 @@
+{
+ "seconds": 19.299,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.4,
+   "end": 19.829,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're born in the back of a wagon, in a country most people can't find on a map.",
+     "start": 0.4,
+     "end": 5.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother can do things nobody can explain. Your father can heal almost anyone.",
+     "start": 5.902,
+     "end": 11.096
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one day, the whole world will know you by a mask.",
+     "start": 11.659,
+     "end": 14.749
+    },
+    {
+     "who": "NARRATOR",
+     "text": "This is what it's like to be born as Victor von Doom.",
+     "start": 15.544,
+     "end": 18.868
+    }
+   ]
+  }
+ ]
+}

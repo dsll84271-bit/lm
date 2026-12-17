@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080" data-duration="19.899">
+        <div id="intro-c2" class="clip full " data-start="0.000" data-duration="5.647" data-track-index="1" style="z-index:1" ><div id="intro-w1" class="cam"><img src="assets/img/intro_wagon.svg" alt="" class="plate"/></div></div>
+    <div id="intro-c4" class="clip full " data-start="5.647" data-duration="5.731" data-track-index="1" style="z-index:1" ><div id="intro-w3" class="cam"><img src="assets/img/intro_parents.svg" alt="" class="plate"/></div></div>
+    <div id="intro-c6" class="clip full " data-start="11.378" data-duration="3.769" data-track-index="1" style="z-index:1" ><div id="intro-w5" class="cam"><img src="assets/img/intro_mask.svg" alt="" class="plate"/></div></div>
+    <div id="intro-c8" class="clip full " data-start="15.146" data-duration="4.753" data-track-index="1" style="z-index:1" ><div id="intro-w7" class="cam"><img src="assets/img/intro_mask.svg" alt="" class="plate"/></div></div>
+    <div id="intro-c10" class="clip full " data-start="15.447" data-duration="4.453" data-track-index="4" style="z-index:4" ><div id="intro-tx9" class="title"><div class="t1">What if you were born as</div><div class="t2">DOCTOR DOOM?</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#intro-w1", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 5.647, ease: "power1.inOut"}, 0.000);
+    tl.fromTo("#intro-w3", {"x": 0, "y": -54.0, "scale": 1.1}, {...{"x": -192.0, "y": -54.0, "scale": 1.1}, duration: 5.731, ease: "power1.inOut"}, 5.647);
+    tl.fromTo("#intro-w5", {"x": -19.2, "y": -10.8, "scale": 1.02}, {...{"x": -115.2, "y": 0, "scale": 1.12}, duration: 3.769, ease: "power1.inOut"}, 11.378);
+    tl.fromTo("#intro-w7", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 4.753, ease: "power1.inOut"}, 15.146);
+    tl.fromTo("#intro-tx9", {opacity: 0, filter: "blur(10px)", scale: 1.08}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.45, ease: "expo.out"}, 15.447);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

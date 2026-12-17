@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root { --ground: #0d0b0a; --ink: #f4e9d3; --accent: #c8102e; --green: #2f6b3f; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); font-family: Montserrat, sans-serif; }
+      .full { position: absolute; inset: 0; }
+      .black { background: #000; }
+      .white { background: #fff8e6; }
+      .cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+      .plate { display: block; width: 1920px; height: 1080px; }
+      .sea { background: #22344f; }
+      .world { position: absolute; left: 0; top: 0; width: 2752.766px; height: 1537.631px; transform-origin: 0 0; }
+      .mapimg, .mapov { position: absolute; left: 0; top: 0; width: 2752.766px; height: 1537.631px; }
+      .maplabel { position: absolute; left: 50%; top: 600px; transform: translateX(-50%); text-align: center; color: var(--ink);
+        background: rgba(13, 11, 10, .78); padding: 18px 40px 20px; border-radius: 14px; border: 3px solid var(--accent); }
+      .mmain { display: block; font-weight: 900; font-size: 64px; letter-spacing: .06em; }
+      .msub { display: block; font-weight: 600; font-size: 30px; opacity: .8; margin-top: 4px; }
+      .card { position: absolute; inset: 0; background: #0d0b0a; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .ctop { color: var(--accent); font-weight: 800; font-size: 40px; letter-spacing: .3em; text-transform: uppercase; }
+      .cbig { color: var(--ink); font-weight: 900; font-size: 120px; letter-spacing: .04em; text-transform: uppercase; margin-top: 18px; }
+      .tag { position: absolute; left: 96px; top: 72px; background: var(--accent); color: #fff; font-weight: 900; font-size: 40px; letter-spacing: .08em; padding: 12px 26px; border-radius: 10px; }
+      .name { position: absolute; left: 96px; bottom: 110px; background: rgba(13, 11, 10, .82); border-left: 10px solid var(--accent); color: var(--ink); padding: 16px 30px; border-radius: 6px; }
+      .name.right { left: auto; right: 96px; border-left: 0; border-right: 10px solid var(--accent); text-align: right; }
+      .nmain { display: block; font-weight: 900; font-size: 56px; letter-spacing: .05em; }
+      .nsub { display: block; font-weight: 600; font-size: 30px; opacity: .85; }
+      .bigtext { position: absolute; left: 0; right: 0; bottom: 130px; text-align: center; color: #fff; font-weight: 900; font-size: 150px; letter-spacing: .06em;
+        text-shadow: 0 6px 0 #000, 0 0 40px rgba(47, 107, 63, .9); }
+      .title { position: absolute; left: 0; right: 0; bottom: 0; padding: 220px 0 120px; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-align: center; color: #fff; }
+      .title .t1 { font-weight: 700; font-size: 64px; text-shadow: 0 4px 0 #000; }
+      .title .t2 { font-weight: 900; font-size: 150px; color: #fff; letter-spacing: .04em; text-shadow: 0 7px 0 #000, 0 0 50px rgba(200, 16, 46, .8); }
+      .title .t3 { font-weight: 700; font-size: 48px; color: var(--ink); margin-top: 10px; text-shadow: 0 4px 0 #000; }
+      .endt .t1 { font-size: 96px; font-weight: 900; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="376.161" data-width="1920" data-height="1080">
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0.000" data-duration="19.899" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="latveria" data-composition-id="latveria" data-composition-src="compositions/latveria.html" data-start="19.899" data-duration="28.292" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="deal" data-composition-id="deal" data-composition-src="compositions/deal.html" data-start="48.191" data-duration="32.669" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="alps" data-composition-id="alps" data-composition-src="compositions/alps.html" data-start="80.861" data-duration="50.554" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="trunk" data-composition-id="trunk" data-composition-src="compositions/trunk.html" data-start="131.414" data-duration="47.915" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="university" data-composition-id="university" data-composition-src="compositions/university.html" data-start="179.330" data-duration="61.769" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="himalayas" data-composition-id="himalayas" data-composition-src="compositions/himalayas.html" data-start="241.099" data-duration="41.962" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="mask" data-composition-id="mask" data-composition-src="compositions/mask.html" data-start="283.061" data-duration="20.715" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="return" data-composition-id="return" data-composition-src="compositions/return.html" data-start="303.776" data-duration="43.954" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ending" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="347.730" data-duration="28.431" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="vo-intro" class="clip" src="assets/audio/00_intro.wav" data-start="0.000" data-duration="19.299" data-track-index="2" data-volume="1"></audio>
+      <audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="376.161" data-track-index="3" data-volume="0.14"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

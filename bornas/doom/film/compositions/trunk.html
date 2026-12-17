@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="trunk" data-width="1920" data-height="1080" data-duration="47.915">
+        <div id="trunk-c4" class="clip full " data-start="0.000" data-duration="1.800" data-track-index="5" style="z-index:5" ><div id="trunk-cd1" class="card"><div id="trunk-ct2" class="ctop">Teenager</div><div id="trunk-cb3" class="cbig">The Trunk</div></div></div>
+    <div id="trunk-c6" class="clip full " data-start="1.800" data-duration="6.804" data-track-index="1" style="z-index:1" ><div id="trunk-w5" class="cam"><img src="assets/img/t_trunk.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c8" class="clip full " data-start="8.604" data-duration="1.804" data-track-index="1" style="z-index:1" ><div id="trunk-w7" class="cam"><img src="assets/img/t_trunk.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c10" class="clip full " data-start="10.408" data-duration="4.931" data-track-index="1" style="z-index:1" ><div id="trunk-w9" class="cam"><img src="assets/img/t_trunk.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c12" class="clip full " data-start="15.338" data-duration="4.162" data-track-index="1" style="z-index:1" ><div id="trunk-w11" class="cam"><img src="assets/img/t_valeria.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c14" class="clip full " data-start="19.500" data-duration="7.623" data-track-index="1" style="z-index:1" ><div id="trunk-w13" class="cam"><img src="assets/img/t_genius.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c16" class="clip full " data-start="27.123" data-duration="5.952" data-track-index="1" style="z-index:1" ><div id="trunk-w15" class="cam"><img src="assets/img/t_squad.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c18" class="clip full " data-start="33.075" data-duration="5.952" data-track-index="1" style="z-index:1" ><div id="trunk-w17" class="cam"><img src="assets/img/t_squad.svg" alt="" class="plate"/></div></div>
+    <div id="trunk-c23" class="clip full sea" data-start="39.027" data-duration="8.888" data-track-index="1" style="z-index:1" ><div id="trunk-mw19" class="world"><img src="assets/img/world.svg" alt="" class="mapimg"/><svg class="mapov" viewBox="0 0 2752.766 1537.631"><path id="trunk-r20" d="M1434.8,408.4 Q1069.7,276.9 704.5,441.2" pathLength="100" fill="none" stroke="#c8102e" stroke-width="5" stroke-linecap="round" stroke-dasharray="100 120" stroke-dashoffset="110"/><circle cx="1434.8" cy="408.4" r="6" fill="#c8102e"/><g id="trunk-p21" transform="translate(704.5,441.2)"><g class="pinb"><circle r="15" fill="#c8102e" stroke="#1b1410" stroke-width="3"/><circle r="5" fill="#f4e9d3"/></g></g></svg></div></div>
+    <div id="trunk-c24" class="clip full " data-start="41.117" data-duration="6.798" data-track-index="4" style="z-index:4" ><div id="trunk-ml22" class="maplabel"><span class="mmain">NEW YORK</span><span class="msub">USA</span></div></div>
+    <div id="trunk-c26" class="clip full " data-start="1.800" data-duration="45.515" data-track-index="6" style="z-index:6" ><div id="trunk-tg25" class="tag">TEENAGER · LATVERIA</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#trunk-ct2", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 0.150);
+    tl.fromTo("#trunk-cb3", {opacity: 0, filter: "blur(10px)", scale: 1.12}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}, 0.300);
+    tl.to("#trunk-cd1", {opacity: 0, duration: 0.22, ease: "power2.in"}, 1.550);
+    tl.fromTo("#trunk-w5", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 6.804, ease: "power1.inOut"}, 1.800);
+    tl.fromTo("#trunk-w7", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 1.804, ease: "power1.inOut"}, 8.604);
+    tl.fromTo("#trunk-w9", {"x": -384.0, "y": -246.2, "scale": 1.4}, {...{"x": -672.0, "y": -469.8, "scale": 1.7}, duration: 4.931, ease: "power1.inOut"}, 10.408);
+    tl.fromTo("#trunk-w11", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 4.162, ease: "power1.inOut"}, 15.338);
+    tl.fromTo("#trunk-w13", {"x": 0, "y": -54.0, "scale": 1.1}, {...{"x": -192.0, "y": -54.0, "scale": 1.1}, duration: 7.623, ease: "power1.inOut"}, 19.500);
+    tl.fromTo("#trunk-w15", {"x": -192.0, "y": -54.0, "scale": 1.1}, {...{"x": 0, "y": -54.0, "scale": 1.1}, duration: 5.952, ease: "power1.inOut"}, 27.123);
+    tl.fromTo("#trunk-w17", {"x": -576.0, "y": -232.2, "scale": 1.3}, {...{"x": -1152.0, "y": -324.0, "scale": 1.6}, duration: 5.952, ease: "power1.inOut"}, 33.075);
+    tl.fromTo("#trunk-mw19", {"x": -2196.5, "y": -358.4, "scale": 2.2}, {...{"x": -591.5, "y": -141.5, "scale": 1.45}, duration: 2.20, ease: "power2.inOut"}, 39.027);
+    tl.to("#trunk-mw19", {...{"x": -684.6, "y": -182.4, "scale": 1.537}, duration: 6.69, ease: "none"}, 41.227);
+    tl.fromTo("#trunk-r20", {attr: {"stroke-dashoffset": 110}}, {attr: {"stroke-dashoffset": 0}, duration: 1.98, ease: "power1.inOut"}, 39.203);
+    tl.fromTo("#trunk-p21 .pinb", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2.2)", transformOrigin: "50% 50%"}, 41.117);
+    tl.fromTo("#trunk-ml22", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out"}, 41.117);
+    tl.fromTo("#trunk-tg25", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 2.000);
+    window.__timelines["trunk"] = tl;
+  </script>
+</template>

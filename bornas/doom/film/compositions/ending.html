@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="ending" data-width="1920" data-height="1080" data-duration="28.431">
+        <div id="ending-c2" class="clip full " data-start="0.000" data-duration="2.558" data-track-index="1" style="z-index:1" ><div id="ending-w1" class="cam"><img src="assets/img/d_window.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c4" class="clip full " data-start="2.558" data-duration="2.558" data-track-index="1" style="z-index:1" ><div id="ending-w3" class="cam"><img src="assets/img/a_vow.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c6" class="clip full " data-start="5.115" data-duration="2.558" data-track-index="1" style="z-index:1" ><div id="ending-w5" class="cam"><img src="assets/img/u_mirror.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c8" class="clip full " data-start="7.673" data-duration="5.750" data-track-index="1" style="z-index:1" ><div id="ending-w7" class="cam"><img src="assets/img/e_balcony.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c10" class="clip full " data-start="13.423" data-duration="8.158" data-track-index="1" style="z-index:1" ><div id="ending-w9" class="cam"><img src="assets/img/e_question.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c12" class="clip full " data-start="21.581" data-duration="6.850" data-track-index="1" style="z-index:1" ><div id="ending-w11" class="cam"><img src="assets/img/m_reveal.svg" alt="" class="plate"/></div></div>
+    <div id="ending-c14" class="clip full " data-start="21.981" data-duration="6.450" data-track-index="4" style="z-index:4" ><div id="ending-tx13" class="title endt"><div class="t1">Who should be born next?</div><div class="t3">Tell me in the comments</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#ending-w1", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 2.558, ease: "power1.inOut"}, 0.000);
+    tl.fromTo("#ending-w3", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 2.558, ease: "power1.inOut"}, 2.558);
+    tl.fromTo("#ending-w5", {"x": 0, "y": -18.9, "scale": 1.15}, {...{"x": -768.0, "y": -34.6, "scale": 1.4}, duration: 2.558, ease: "power1.inOut"}, 5.115);
+    tl.fromTo("#ending-w7", {"x": -19.2, "y": -10.8, "scale": 1.02}, {...{"x": -115.2, "y": 0, "scale": 1.12}, duration: 5.750, ease: "power1.inOut"}, 7.673);
+    tl.fromTo("#ending-w9", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 8.158, ease: "power1.inOut"}, 13.423);
+    tl.fromTo("#ending-w11", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 6.850, ease: "power1.inOut"}, 21.581);
+    tl.fromTo("#ending-tx13", {opacity: 0, filter: "blur(10px)", scale: 1.08}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.45, ease: "expo.out"}, 21.981);
+    window.__timelines["ending"] = tl;
+  </script>
+</template>

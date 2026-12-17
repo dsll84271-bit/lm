@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="himalayas" data-width="1920" data-height="1080" data-duration="41.962">
+        <div id="himalayas-c4" class="clip full " data-start="0.000" data-duration="1.800" data-track-index="5" style="z-index:5" ><div id="himalayas-cd1" class="card"><div id="himalayas-ct2" class="ctop">Tibet</div><div id="himalayas-cb3" class="cbig">The Monks</div></div></div>
+    <div id="himalayas-c9" class="clip full sea" data-start="1.800" data-duration="9.112" data-track-index="1" style="z-index:1" ><div id="himalayas-mw5" class="world"><img src="assets/img/world.svg" alt="" class="mapimg"/><svg class="mapov" viewBox="0 0 2752.766 1537.631"><path id="himalayas-r6" d="M704.5,441.2 Q1316.3,221.0 1928.0,526.9" pathLength="100" fill="none" stroke="#c8102e" stroke-width="5" stroke-linecap="round" stroke-dasharray="100 120" stroke-dashoffset="110"/><circle cx="704.5" cy="441.2" r="6" fill="#c8102e"/><g id="himalayas-p7" transform="translate(1928.0,526.9)"><g class="pinb"><circle r="15" fill="#c8102e" stroke="#1b1410" stroke-width="3"/><circle r="5" fill="#f4e9d3"/></g></g></svg></div></div>
+    <div id="himalayas-c10" class="clip full " data-start="3.890" data-duration="7.022" data-track-index="4" style="z-index:4" ><div id="himalayas-ml8" class="maplabel"><span class="mmain">TIBET</span><span class="msub">the Himalayas</span></div></div>
+    <div id="himalayas-c12" class="clip full " data-start="10.912" data-duration="5.550" data-track-index="1" style="z-index:1" ><div id="himalayas-w11" class="cam"><img src="assets/img/h_climb.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c14" class="clip full " data-start="16.462" data-duration="1.904" data-track-index="1" style="z-index:1" ><div id="himalayas-w13" class="cam"><img src="assets/img/h_climb.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c16" class="clip full " data-start="18.365" data-duration="5.031" data-track-index="1" style="z-index:1" ><div id="himalayas-w15" class="cam"><img src="assets/img/h_temple.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c18" class="clip full " data-start="23.396" data-duration="9.112" data-track-index="1" style="z-index:1" ><div id="himalayas-w17" class="cam"><img src="assets/img/h_monks.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c20" class="clip full " data-start="32.508" data-duration="6.085" data-track-index="1" style="z-index:1" ><div id="himalayas-w19" class="cam"><img src="assets/img/h_leader.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c22" class="clip full " data-start="38.592" data-duration="3.369" data-track-index="1" style="z-index:1" ><div id="himalayas-w21" class="cam"><img src="assets/img/h_leader.svg" alt="" class="plate"/></div></div>
+    <div id="himalayas-c24" class="clip full " data-start="38.742" data-duration="3.219" data-track-index="4" style="z-index:4" ><div id="himalayas-tx23" class="bigtext">DOCTOR DOOM</div></div>
+    <div id="himalayas-c26" class="clip full " data-start="1.800" data-duration="39.562" data-track-index="6" style="z-index:6" ><div id="himalayas-tg25" class="tag">TIBET</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#himalayas-ct2", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 0.150);
+    tl.fromTo("#himalayas-cb3", {opacity: 0, filter: "blur(10px)", scale: 1.12}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}, 0.300);
+    tl.to("#himalayas-cd1", {opacity: 0, duration: 0.22, ease: "power2.in"}, 1.550);
+    tl.fromTo("#himalayas-mw5", {"x": -167.3, "y": -166.0, "scale": 1.6}, {...{"x": -290.2, "y": 46.0, "scale": 0.95}, duration: 2.20, ease: "power2.inOut"}, 1.800);
+    tl.to("#himalayas-mw5", {...{"x": -365.2, "y": 16.4, "scale": 1.007}, duration: 6.91, ease: "none"}, 4.000);
+    tl.fromTo("#himalayas-r6", {attr: {"stroke-dashoffset": 110}}, {attr: {"stroke-dashoffset": 0}, duration: 1.98, ease: "power1.inOut"}, 1.976);
+    tl.fromTo("#himalayas-p7 .pinb", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2.2)", transformOrigin: "50% 50%"}, 3.890);
+    tl.fromTo("#himalayas-ml8", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.out"}, 3.890);
+    tl.fromTo("#himalayas-w11", {"x": -192.0, "y": -54.0, "scale": 1.1}, {...{"x": 0, "y": -54.0, "scale": 1.1}, duration: 5.550, ease: "power1.inOut"}, 10.912);
+    tl.fromTo("#himalayas-w13", {"x": -576.0, "y": -91.8, "scale": 1.3}, {...{"x": -1248.0, "y": -208.4, "scale": 1.65}, duration: 1.904, ease: "power1.inOut"}, 16.462);
+    tl.fromTo("#himalayas-w15", {"x": -134.4, "y": -14.0, "scale": 1.14}, {...{"x": 0, "y": 0, "scale": 1.0}, duration: 5.031, ease: "power1.inOut"}, 18.365);
+    tl.fromTo("#himalayas-w17", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 9.112, ease: "power1.inOut"}, 23.396);
+    tl.fromTo("#himalayas-w19", {"x": -19.2, "y": -10.8, "scale": 1.02}, {...{"x": -115.2, "y": 0, "scale": 1.12}, duration: 6.085, ease: "power1.inOut"}, 32.508);
+    tl.fromTo("#himalayas-w21", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 3.369, ease: "power1.inOut"}, 38.592);
+    tl.fromTo("#himalayas-tx23", {opacity: 0, filter: "blur(10px)", scale: 1.08}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.45, ease: "expo.out"}, 38.742);
+    tl.fromTo("#himalayas-tg25", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 2.000);
+    window.__timelines["himalayas"] = tl;
+  </script>
+</template>
