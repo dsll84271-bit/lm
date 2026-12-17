@@ -1,0 +1,92 @@
+{
+ "seconds": 68.86,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "world",
+   "start": 0.4,
+   "end": 28.691,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But you're still Doctor Doom.",
+     "start": 0.4,
+     "end": 2.158
+    },
+    {
+     "who": "NARRATOR",
+     "text": "When Doctor Strange lends you his title, Sorcerer Supreme, you promise to give it back. You never do.",
+     "start": 2.976,
+     "end": 9.774
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then, in a single day, every leader on Earth swears loyalty to you. The whole planet becomes United Latveria.",
+     "start": 10.391,
+     "end": 18.106
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You promise to end all war, and give everyone healthcare and school.",
+     "start": 18.744,
+     "end": 23.139
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The heroes come for you. All of them. And you win.",
+     "start": 23.925,
+     "end": 27.578
+    }
+   ]
+  },
+  {
+   "id": "last",
+   "start": 28.691,
+   "end": 70.12,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But your last spell goes wrong. And it hits the one person you'd never want to hurt.",
+     "start": 28.691,
+     "end": 34.175
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Reed's daughter. Your goddaughter. You named her yourself. Valeria, the same name as the girl you loved.",
+     "start": 34.855,
+     "end": 42.632
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nobody can bring her back. So you make one last deal. Your life, for hers.",
+     "start": 43.605,
+     "end": 49.068
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In your final moments, you go to the one person you hated most. Reed.",
+     "start": 50.251,
+     "end": 54.767
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You ask if she's alright. He says yes. And you tell him it was worth it.",
+     "start": 55.411,
+     "end": 60.572
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your last words to him: take good care of my world.",
+     "start": 61.412,
+     "end": 65.26
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All that's left is your mask.",
+     "start": 66.494,
+     "end": 68.429
+    }
+   ]
+  }
+ ]
+}
