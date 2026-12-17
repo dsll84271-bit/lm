@@ -85,7 +85,7 @@ def robot(x, y, s=1, eyes_col="#ff4d3a"):
     b += rect(-130, -160, 260, 250, "#6f777c", 26) + rect(-60, -110, 120, 80, "#2f6b3f", 10)
     b += rect(-190, -150, 60, 210, "#8d9499", 26) + rect(130, -150, 60, 210, "#8d9499", 26)
     b += rect(-110, 90, 80, 200, "#5a6166", 16) + rect(30, 90, 80, 200, "#5a6166", 16)
-    return g(b, x, y, s)
+    return prop_fig(g(b, x, y, s), "march", s)
 
 
 def yeti(x, y, s=1):
@@ -95,7 +95,7 @@ def yeti(x, y, s=1):
     b += f'<ellipse cx="-45" cy="-180" rx="16" ry="20" fill="{INK}"/><ellipse cx="45" cy="-180" rx="16" ry="20" fill="{INK}"/>'
     b += path("M-60,-120 L60,-120 L45,-95 L-45,-95 Z", "#fff")
     b += path("M-260,-40 Q-420,60 -380,260 L-310,250 Q-320,100 -220,40 Z", "#eef3f7") + path("M260,-40 Q420,60 380,260 L310,250 Q320,100 220,40 Z", "#eef3f7")
-    return g(b, x, y, s)
+    return prop_fig(g(b, x, y, s), "breathe", s)
 
 
 def machine(x, y, s=1, on=False):
@@ -119,7 +119,7 @@ def spirit_mother(x, y, s=1):
     b += ell(0, -110, 85, 95, "#e7f6ff", 'opacity=".95"') + eyes(0, -100, 32, 11, "sad") + mouth(0, -50, 22, "sad")
     b += path("M-90,-150 Q-120,60 -70,200 L-40,0 Z", "#20151a", 'opacity=".7"') + path("M90,-150 Q120,60 70,200 L40,0 Z", "#20151a", 'opacity=".7"')
     b += path("M-150,60 Q-260,0 -320,-80 L-290,-100 Q-230,-30 -140,10 Z", "#bfe7ff", 'opacity=".85"')
-    return g(b, x, y, s)
+    return prop_fig(g(b, x, y, s), "float", s)
 
 
 def demon_hand(x, y, s=1, rot=0):
@@ -130,7 +130,7 @@ def demon_hand(x, y, s=1, rot=0):
 def demon_shadow(x, y, s=1):
     b = path("M-500,700 Q-520,100 -300,-100 L-360,-420 L-180,-180 Q0,-260 180,-180 L360,-420 L300,-100 Q520,100 500,700 Z", "#6e0f16", 'opacity=".85"')
     b += path("M-150,-40 L-60,-10 L-150,10 Z", "#ffcc33") + path("M150,-40 L60,-10 L150,10 Z", "#ffcc33")
-    return g(b, x, y, s)
+    return prop_fig(g(b, x, y, s), "loom", s)
 
 
 def chalkboard(x, y, s=1):
@@ -318,7 +318,7 @@ def mephisto(x, y, s=1):
     b += path("M-140,-400 Q-300,-520 -260,-720 Q-200,-560 -90,-470 Z", "#2a1012") + path("M140,-400 Q300,-520 260,-720 Q200,-560 90,-470 Z", "#2a1012")
     b += path("M-95,-250 L-20,-215 L-95,-200 Z", "#ffcc33") + path("M95,-250 L20,-215 L95,-200 Z", "#ffcc33")
     b += path("M-60,-90 Q0,-50 60,-90 Q0,-70 -60,-90 Z", "#fff") + line(-110, -300, -20, -260, 10) + line(110, -300, 20, -260, 10)
-    return g(b, x, y, s)
+    return prop_fig(g(b, x, y, s), "loom", s)
 
 
 def hellscape(seed=4):

@@ -25,12 +25,58 @@ ACT = {   # drawing -> {figure index: {"dir": -1|0|1, "speed": k, "act": name}};
     "f_capture": {1: {"float": 14}},                      # Sue drifts inside the bubble
     "em_valeria": {1: {"drift": (60, 0)}},               # Doom steps toward the child
     "em_reed": {1: {"drift": (-40, 0)}},
-    "mo_offer": {1: {"drift": (-30, 0)}},
     "a_coat": {0: {"drift": (45, 0)}},                    # Boris steps toward Victor with the coat
     "d_promise": {0: {"drift": (-40, 0)}},
     "u_machine": {0: {"drift": (50, 0)}},
     "u_portal": {0: {"fling": (-22, 0, -5)}},             # recoils from what he sees
 }
+
+# ---- acted beats: keyframes timed to the narration ----
+# a key is (at, pose, dur, ease): `at` < 1 is a fraction of the shot, else seconds; pose uses the kit's
+# angles ({"armR": (upper, fore), "lean": deg, "head": deg}); the first key (at 0) sets the start pose.
+ST = {"armL": (-12, -6), "armR": (12, 6)}
+DOWN = {"armL": (-8, -3), "armR": (8, 3)}
+def K(*keys):
+    return {"keys": list(keys)}
+
+ACTING = {
+    "a_vow": {0: K((0, {**DOWN, "head": 7, "lean": 2}, .01, "none"),
+                   (.48, {"armR": (160, 175), "head": 0, "lean": -2}, .35, "power3.out"),
+                   (.8, {"armR": (168, 178), "lean": -3}, .15, "power2.out"), (.86, {"armR": (160, 175)}, .3, "power2.inOut"))},
+    "a_order": {0: K((0, {**ST, "head": 0}, .01, "none"), (.22, {"armR": (92, 90), "lean": -3, "head": -4}, .22, "power4.out"))},
+    "a_coat": {0: K((0, {"armR": (25, 40)}, .01, "none"), (.15, {"armR": (70, 80), "lean": -3}, 1.6, "sine.inOut")),
+               1: K((0, {"head": 0}, .01, "none"), (.55, {"head": -6}, .6, "sine.inOut"))},
+    "d_promise": {0: K((0, {"armR": (20, 28)}, .01, "none"), (.1, {"armR": (70, 80)}, 1.4, "sine.inOut")),
+                  1: K((0, {"head": 0}, .01, "none"), (.62, {"head": 6}, .25, "sine.inOut"), (.68, {"head": -1}, .25, "sine.inOut"),
+                       (.74, {"head": 5}, .25, "sine.inOut"), (.8, {"head": 0}, .3, "sine.inOut"))},
+    "t_valeria": {1: K((0, {"armR": (30, 40)}, .01, "none"), (.05, {"armR": (75, 85), "lean": -3}, .5, "power2.out"),
+                       (.35, {"armR": (45, 55)}, .5, "sine.inOut"), (.5, {"armR": (80, 90), "lean": -4}, .45, "power2.out")),
+                  0: K((0, {"head": 0}, .01, "none"), (.7, {"head": 8}, .5, "power2.out"))},
+    "u_notes": lambda d: ({1: K((0, {**DOWN, "head": 0}, .01, "none"), (.6, {"head": -7, "lean": -2}, .3, "power2.out"))} if d > 4 else
+                          {1: K((0, {**DOWN}, .01, "none"), (.05, {"armR": (95, 88), "lean": -5, "head": -4}, .2, "power4.out")),
+                           0: {"drift": (-60, 0)}}),
+    "h_leader": lambda d: ({0: K((0, ST, .01, "none"), (.3, {"armL": (-60, -70), "armR": (60, 70)}, 1.4, "sine.inOut"))} if d > 4 else
+                           {0: K((0, {"armL": (-60, -70), "armR": (60, 70)}, .01, "none"),
+                                 (.12, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .35, "power3.out"))}),
+    "r_tunnel": {0: {"speed": .35}, 1: K((0, ST, .01, "none"), (.45, {"armR": (92, 90), "head": -3}, .35, "power3.out"))},
+    "r_valeria": {0: K((0, {**DOWN, "lean": 0}, .01, "none"), (.22, {"armL": (-25, 150), "armR": (25, -150), "lean": 4, "head": 5}, .45, "power2.out")),
+                  1: K((0, {"head": 0}, .01, "none"), (.18, {"head": -4}, .8, "sine.inOut"))},
+    "mo_offer": {0: K((0, ST, .01, "none"), (.12, {"armR": (92, 90), "lean": -2}, .3, "power3.out")),
+                 1: K((0, {"head": 0, "lean": 0}, .01, "none"), (.4, {"head": 8, "lean": 4}, .4, "power2.out")), },
+    "em_title": {1: K((0, {"armL": (-60, -70), "armR": (60, 70)}, .01, "none"), (.35, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .6, "power2.out"))},
+    "em_heroes": {0: K((0, {"armL": (-70, -100), "armR": (70, 100)}, .01, "none"), (.5, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .3, "power3.out"))},
+    "em_valeria": {0: {}, 1: {"drift": (60, 0), **K((0, {**DOWN, "head": 0}, .01, "none"), (.25, {"armR": (70, 80), "head": 9, "lean": 3}, 3.2, "sine.inOut"))}},
+    "em_deal": {0: K((0, ST, .01, "none"), (.3, {"armL": (-60, -70), "armR": (60, 70), "lean": 0}, 1.6, "sine.inOut"))},
+    "em_promise": {0: K((0, ST, .01, "none"), (.1, {"armL": (-60, -70), "armR": (60, 70)}, 1.2, "sine.inOut"))},
+    "em_reed": {0: K((0, {"head": 0, "lean": 0}, .01, "none"), (.2, {"head": 7, "lean": 3}, 2.5, "sine.inOut"), (.75, {"head": 2}, 1.0, "sine.inOut")),
+                1: {"drift": (-40, 0), **K((0, {"armR": (25, 35)}, .01, "none"), (.25, {"armR": (70, 80)}, 1.8, "sine.inOut"))}},
+}
+for _n, _a in ACTING.items():
+    if callable(_a) or _n not in ACT:
+        ACT[_n] = _a
+    else:
+        for _i, _o in _a.items():
+            ACT[_n].setdefault(_i, {}).update(_o)
 
 
 def svg_angles(P):
@@ -102,8 +148,14 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
     js = []
     t1 = t0 + dur
     over = ACT.get(name, {})
-    for i, m in enumerate(figs):
-        r = random.Random(zlib.crc32(f"{name}|{seed_key}|{i}".encode()))
+    if callable(over):
+        over = over(dur)
+    ci = -1   # ACT indexes count characters only (props are numbered apart)
+    for n_, m in enumerate(figs):
+        if m.get("kind") != "prop":
+            ci += 1
+        i = ci if m.get("kind") != "prop" else 100 + n_
+        r = random.Random(zlib.crc32(f"{name}|{seed_key}|{n_}".encode()))
         rig = Rig(m, prefix, js)
         o = over.get(i, {})
         pn = o.get("act", m.get("pose_name"))
@@ -111,10 +163,36 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
         props = m.get("props")
         s = m.get("s", 1)
         face = 1 if not m.get("flip") else -1
+        if m.get("kind") == "prop":
+            mo, k = m.get("motion"), 0
+            ph = r.uniform(0, .6)
+            if mo == "march":   # stomping in place, out of step with its neighbours
+                t, st = t0 + ph, .42
+                while t < t1 - .1:
+                    h = min(st, t1 - t)
+                    rig.move((0, 0 if k % 2 else -14 * s), (0, -14 * s if k % 2 else 0), t, h, "power1.inOut" if k % 2 else "power2.in"); t += h; k += 1
+            elif mo in ("float", "breathe", "loom"):
+                a, per = {"float": (16, 1.7), "breathe": (6, 1.4), "loom": (9, 2.2)}[mo]
+                t = t0 + ph
+                while t < t1 - .2:
+                    h = min(per, t1 - t)
+                    rig.move((0, a * s if k % 2 else -a * s), (0, -a * s if k % 2 else a * s), t, h, "sine.inOut"); t += h; k += 1
+            continue
+        keys = o.get("keys") or []
+        kj = {j for _, p, _, _ in keys for j in p}
+        for at, p, d_, ease in keys:   # acted beats
+            ta = t0 + (at * dur if at < 1 else at) if at > 0 else t0
+            rig.pose(p, ta, d_, ease)
+            for j in ("lean", "head"):
+                if j in p:
+                    rig.rot(j, -p[j] if j == "head" else p[j], ta, d_, ease)
         # breathing: the torso sways around the waist
-        osc(rig, "lean", 0, r.uniform(.6, 1.0), t0 + r.uniform(0, .6), t1, r.uniform(2.6, 3.4), r.randint(0, 1))
+        if "lean" in kj:
+            pass
+        else:
+          osc(rig, "lean", 0, r.uniform(.6, 1.0), t0 + r.uniform(0, .6), t1, r.uniform(2.6, 3.4), r.randint(0, 1))
         # glances: the head turns a little and back
-        t = t0 + r.uniform(.4, 1.4)
+        t = t0 + r.uniform(.4, 1.4) if "head" not in kj else t1
         while t < t1 - 1.2:
             a = r.choice((-1, 1)) * r.uniform(2.5, 5.5)
             rig.rot("head", a, t, r.uniform(.5, .8)); t += r.uniform(1.0, 2.2)
@@ -152,6 +230,8 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
             dx, dy = o["drift"]
             rig.move((0, 0), (dx * s, dy * s), t0 + .3, dur - .4, "sine.inOut")
         if not P:
+            continue
+        if keys:   # acted: keep the arms where the keys put them, with a tiny settle sway
             continue
         A = svg_angles(P)
         arms_free = not props

@@ -120,22 +120,29 @@ def clang(d=1.6):
 
 
 def hiss(d=2.2):
+    """Steam off hot metal: a soft breathy rush (band-limited, no fizz), a few low sizzles."""
     t = t_(d)
-    x = hp(noise(d), 3000) * (np.minimum(t / .05, 1) * np.exp(-t * 1.2))
-    pops = (RNG.random(len(t)) > .9993) * RNG.uniform(.3, 1, len(t)) * np.exp(-t * 1.5)
-    x += hp(np.convolve(pops, np.exp(-np.arange(200) / 30), "same"), 1500) * 2
-    return norm(x, .55)
+    env = np.minimum(t / .12, 1) * np.exp(-t * 1.6)
+    x = bp(noise(d), 700, 4200) * env + lp(noise(d), 600) * env * .6
+    k = max(2, int(d * 3))
+    for at in RNG.uniform(0, d * .6, k):   # a few sizzle bursts, rounded off
+        i = int(at * SR); n = int(.08 * SR)
+        if i + n < len(x):
+            x[i:i + n] += lp(noise(.08), 3000) * np.hanning(n) * RNG.uniform(.3, .7) * env[i]
+    return fade(norm(lp(x, 5000), .45), .01, .3)
 
 
 def shimmer(d=2.2):
+    """Magic: soft bell-like partials that bloom in (smooth onsets, no clicks), in a warm room."""
     t = t_(d); x = np.zeros_like(t)
-    for k in range(14):
-        f = RNG.uniform(1800, 6000) * (1 + t * .08)
+    for k in range(10):
+        f = RNG.uniform(700, 2600) * (1 + t * .05)
         ph = RNG.uniform(0, 6); start = RNG.uniform(0, d * .5)
-        e = np.exp(-np.maximum(t - start, 0) * RNG.uniform(1.5, 3)) * (t > start)
+        tt = np.maximum(t - start, 0)
+        e = (1 - np.exp(-tt / .04)) * np.exp(-tt * RNG.uniform(1.4, 2.6))
         x += np.sin(2 * np.pi * np.cumsum(f) / SR + ph) * e * RNG.uniform(.3, 1)
     x *= np.minimum(t / .15, 1)
-    return norm(verb(x, 1.5, .45, 800), .4)
+    return fade(norm(lp(verb(x, 1.5, .4, 400), 6000), .4), .01, .4)
 
 
 def rumble(d=3.5):
@@ -158,16 +165,21 @@ def heartbeat(d=2.4, beats=2, gap=1.05):
 def wind(d):
     t = t_(d); x = noise(d)
     lfo = .55 + .45 * np.sin(2 * np.pi * .23 * t + 1) * np.sin(2 * np.pi * .07 * t)
-    y = bp(x, 250, 900) * lfo + bp(x, 1200, 2600) * lfo ** 3 * .3
-    return fade(norm(y, .5), .8, 1.0)
+    y = bp(x, 180, 700, 3) * lfo + bp(x, 700, 1400) * lfo ** 3 * .15
+    return fade(norm(lp(y, 2000), .5), .8, 1.0)
 
 
 def crackle(d):
+    """A fire: a low warm roar that breathes, with a few soft knocks of wood (no fizz)."""
     t = t_(d)
-    pops = (RNG.random(len(t)) > .9985) * RNG.uniform(.2, 1, len(t))
-    x = hp(np.convolve(pops, np.exp(-np.arange(300) / 40), "same"), 900) * 3
-    x += lp(noise(d), 400) * .25
-    return fade(norm(x, .5), .5, .8)
+    flick = lp(RNG.standard_normal(len(t)), 2.5, 2)
+    flick = .75 + .25 * flick / (np.max(np.abs(flick)) or 1)
+    x = bp(noise(d), 70, 450, 3) * flick * 1.4
+    for at in RNG.uniform(0, d, int(d * 2.5)):    # ~2.5 soft pops a second
+        i = int(at * SR); n = int(.025 * SR)
+        if i + n < len(x):
+            x[i:i + n] += lp(noise(.025), 1800) * np.exp(-np.arange(n) / (.004 * SR)) * RNG.uniform(.4, 1.2)
+    return fade(norm(lp(x, 2500), .5), .5, .8)
 
 
 def drone(d):  # hell / cosmic: a low uneasy pad
@@ -181,7 +193,7 @@ SOUNDS = {"whoosh": whoosh, "boom": boom, "braam": braam, "volley": volley, "sho
           "shimmer": shimmer, "rumble": rumble, "heartbeat": heartbeat}
 BEDS = {"wind": wind, "crackle": crackle, "drone": drone}
 # mix trims (dB), set from measured levels against the narration (voice RMS about -15 dBFS)
-TRIM = {"shimmer": 8, "whoosh": 4, "clang": 5, "hiss": 3, "crackle": 8, "drone": -3}
+TRIM = {"shimmer": 4, "whoosh": 4, "clang": 5, "hiss": 0, "crackle": -5, "drone": -3}
 
 
 def render(ev, out):

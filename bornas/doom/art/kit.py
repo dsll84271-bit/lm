@@ -205,6 +205,13 @@ def new_fig(kind, r, pose, flip, light):
     return m
 
 
+def prop_fig(body, motion, s=1):
+    """An unrigged thing that still moves as a whole (march, float, breathe, loom): one translatable group."""
+    m = new_fig("prop", 1, None, False, -1)
+    m["motion"], m["s"] = motion, s
+    return f'<g id="{m["pid"]}-pos">{body}</g>'
+
+
 def joint(m, name, a, c, inner):
     m["ang"][name], m["piv"][name] = round(a, 2), (round(c[0], 1), round(c[1], 1))
     return f'<g id="{m["pid"]}-{name}" transform="rotate({a:.2f}, {c[0]:.1f}, {c[1]:.1f})">{inner}</g>'
