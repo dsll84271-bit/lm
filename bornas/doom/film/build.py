@@ -101,7 +101,7 @@ SEGS = [
         ("img", "f_villain", "in_slow"),
     ]),
     ("10_mother", ("Once a year", "Your Mother"), "HELL", [
-        ("img", "mo_hell", "push_right", {"name": "MEPHISTO", "side": "right"}),
+        ("img", "mo_hell", "push_right", {"name": "MEPHISTO"}),
         ("img", "mo_lose", "out"),
         ("img", "mo_strange", "in", {"name": "DOCTOR STRANGE · Sorcerer Supreme", "side": "right"}),
         ("img", "mo_find", "in_slow"),
@@ -524,12 +524,12 @@ def build():
         a0, a1 = max(0, ls - .12), le + .25
         tw = align([lines[cline]], json.loads(wf.read_text()))[0]
         dur = (a1 - a0) + 0.9
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(VO / cseg / "voiceover" / "voiceover.wav"), "-ss", f"{a0:.3f}", "-t", f"{a1 - a0:.3f}",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{a1 - a0:.3f}", "-i", str(VO / cseg / "voiceover" / "voiceover.wav"),
                         "-af", "afade=t=out:st=%.3f:d=0.15" % (a1 - a0 - .15), str(aud / "cold.wav")], check=True)
         sc = Scene("cold")
         cuts = [0.0] + [tw[i][1] - a0 - .05 for i, _, _ in cshots[1:]] + [dur]
         for k, (_, name, move) in enumerate(cshots):
-            sc.img(name, move, cuts[k], cuts[k + 1] - cuts[k], {"flash": k == 0})
+            sc.img(name, move, cuts[k], cuts[k + 1] - cuts[k], {})
             sfx.append([cuts[k], "whoosh" if k else "braam", 0, -9 if k else -3])
         sc.clip('<div class="full black"></div>', dur - .25, .25, 5)
         (comp / "cold.html").write_text(sc.write(dur))

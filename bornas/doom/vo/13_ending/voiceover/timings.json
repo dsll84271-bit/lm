@@ -1,11 +1,11 @@
 {
- "seconds": 24.629,
+ "seconds": 33.264,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "end",
    "start": 0.4,
-   "end": 24.878,
+   "end": 33.418,
    "lines": [
     {
      "who": "NARRATOR",
@@ -15,21 +15,27 @@
     },
     {
      "who": "NARRATOR",
-     "text": "And you got everything you swore you would. A crown. A country. Revenge.",
+     "text": "You became a king. A god. The ruler of the whole world.",
      "start": 8.172,
-     "end": 13.779
+     "end": 12.866
     },
     {
      "who": "NARRATOR",
-     "text": "But here's the question. If you'd listened to Reed that night\u2026 would there ever have been a Doctor Doom?",
-     "start": 14.493,
-     "end": 19.961
+     "text": "And in the end, you gave it all away to save a child. The way your father gave you his coat.",
+     "start": 13.802,
+     "end": 20.576
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So here's the question. If you'd listened to Reed that night\u2026 would there ever have been a Doctor Doom?",
+     "start": 21.675,
+     "end": 27.804
     },
     {
      "who": "NARRATOR",
      "text": "Tell me in the comments. And tell me who should be born next.",
-     "start": 20.741,
-     "end": 24.198
+     "start": 28.64,
+     "end": 32.833
     }
    ]
   }
