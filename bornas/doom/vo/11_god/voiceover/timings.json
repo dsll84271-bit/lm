@@ -1,0 +1,67 @@
+{
+ "seconds": 49.964,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "god",
+   "start": 0.4,
+   "end": 50.74,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Years later, every universe in existence begins to die.",
+     "start": 0.4,
+     "end": 4.005
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at the very end, you steal the power of the beings who built them all. The Beyonders.",
+     "start": 4.64,
+     "end": 10.446
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Out of the pieces, you build a brand new world. Battleworld. And you rule it as a god.",
+     "start": 11.134,
+     "end": 16.94
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You even take Sue as your wife, and raise her children as your own.",
+     "start": 17.925,
+     "end": 22.442
+    },
+    {
+     "who": "NARRATOR",
+     "text": "For eight years, nobody remembers there was ever another world.",
+     "start": 23.243,
+     "end": 26.984
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then Reed Richards comes back.",
+     "start": 27.764,
+     "end": 29.777
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your final fight comes down to one question. Could Reed have done better with your power?",
+     "start": 30.917,
+     "end": 36.837
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And for the first time in your life, you admit it. Yes.",
+     "start": 37.75,
+     "end": 41.621
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Reed takes the power, rebuilds everything, and does one more thing. He heals your face.",
+     "start": 42.988,
+     "end": 49.533
+    }
+   ]
+  }
+ ]
+}
