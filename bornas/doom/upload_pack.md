@@ -17,15 +17,19 @@ If you'd listened to Reed that night, would there ever have been a Doctor Doom? 
 
 CHAPTERS
 0:00 Intro
-0:19 The Wagon (Age 0)
-0:48 The Deal (Age 4)
-1:15 The Mountains (Age 11)
-2:02 The Trunk (Teenager)
-2:46 Reed Richards (New York)
-3:39 The Monks (Tibet)
-4:16 The Mask (Tibet)
-4:32 The Return (Latveria)
-5:08 Ending
+0:28 The Wagon (Age 0)
+0:56 The Deal (Age 4)
+1:25 The Mountains (Age 11)
+2:12 The Trunk (Teenager)
+2:57 Reed Richards (New York)
+3:52 The Monks (Tibet)
+4:30 The Mask (Tibet)
+4:48 The Return (Latveria)
+5:26 The Fantastic Four (New York)
+6:07 Your Mother (Once a year)
+6:50 God Emperor (Years later)
+7:42 Emperor Doom (Earth)
+8:53 Ending
 
 Sources (comics history, retold):
 • Fantastic Four Annual #2 (1964), "The Fantastic Origin of Doctor Doom"
