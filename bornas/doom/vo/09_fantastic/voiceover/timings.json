@@ -1,11 +1,11 @@
 {
- "seconds": 38.478,
+ "seconds": 38.047,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "rivals",
    "start": 0.4,
-   "end": 39.004,
+   "end": 38.573,
    "lines": [
     {
      "who": "NARRATOR",
@@ -35,13 +35,13 @@
      "who": "NARRATOR",
      "text": "They trick you. They beat you. And they keep beating you, for years.",
      "start": 26.903,
-     "end": 31.887
+     "end": 31.456
     },
     {
      "who": "NARRATOR",
      "text": "You become the most famous villain on Earth. But nobody knows what you do once a year.",
-     "start": 32.563,
-     "end": 38.047
+     "start": 32.132,
+     "end": 37.616
     }
    ]
   }

@@ -20,6 +20,8 @@ FORGE = "07_mask"          # this chapter is the fully animated forge sequence (
 SCRATCH = sys.argv[1] if len(sys.argv) > 1 else None
 sys.path.insert(0, str(HERE))
 import life  # noqa: E402
+# narration polish: tame harsh/fizzy sibilants and the brittle top of the 24 kHz TTS, then resample cleanly
+VOFX = "deesser=i=0.42:m=0.5:f=0.5:s=o,highshelf=f=6500:g=-2:w=0.7,aresample=48000:resampler=soxr"
 FIGS = {}       # drawing -> rigged figures (from scenes.py)
 FGSVG = {}      # drawing -> foreground layer svg (inlined so its joints can move)
 
@@ -542,7 +544,7 @@ def build():
         tw = align([lines[cline]], json.loads(wf.read_text()))[0]
         dur = (a1 - a0) + 0.9
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-t", f"{a1 - a0:.3f}", "-i", str(VO / cseg / "voiceover" / "voiceover.wav"),
-                        "-af", "afade=t=out:st=%.3f:d=0.15" % (a1 - a0 - .15), str(aud / "cold.wav")], check=True)
+                        "-af", VOFX + ",afade=t=out:st=%.3f:d=0.15" % (a1 - a0 - .15), "-ar", "48000", str(aud / "cold.wav")], check=True)
         sc = Scene("cold")
         cuts = [0.0] + [tw[i][1] - a0 - .05 for i, _, _ in cshots[1:]] + [dur]
         for k, (_, name, move) in enumerate(cshots):
@@ -617,7 +619,7 @@ def build():
         hosts.append(f'<div id="{sid}" data-composition-id="{sid}" data-composition-src="compositions/{sid}.html" data-start="{t:.3f}" data-duration="{dur:.3f}" data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>')
         wav = VO / seg / "voiceover" / "voiceover.wav"
         if voiced and wav.exists():
-            shutil.copy(wav, aud / f"{seg}.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", VOFX, "-ar", "48000", str(aud / f"{seg}.wav")], check=True)
             audios.append(f'<audio id="vo-{sid}" class="clip" src="assets/audio/{seg}.wav" data-start="{t + lead:.3f}" data-duration="{secs:.3f}" data-track-index="2" data-volume="1"></audio>')
         wf = VO / seg / "voiceover" / "words.json"
         words = json.loads(wf.read_text()) if (voiced and wf.exists() and wf.stat().st_mtime >= wav.stat().st_mtime) else []
