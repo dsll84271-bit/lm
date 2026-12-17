@@ -1,5 +1,5 @@
 {
- "seconds": 41.157,
+ "seconds": 42.409,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
@@ -36,7 +36,7 @@
   {
    "id": "genius",
    "start": 17.828,
-   "end": 41.697,
+   "end": 42.949,
    "lines": [
     {
      "who": "NARRATOR",
@@ -48,13 +48,13 @@
      "who": "NARRATOR",
      "text": "When the soldiers finally catch you and put you in front of a firing squad\u2026 it turns out they're aiming at a robot. You built a copy of yourself.",
      "start": 25.174,
-     "end": 33.276
+     "end": 34.529
     },
     {
      "who": "NARRATOR",
      "text": "Stories about you travel all the way to America. And a university offers you a full scholarship.",
-     "start": 34.337,
-     "end": 40.726
+     "start": 35.589,
+     "end": 41.978
     }
    ]
   }

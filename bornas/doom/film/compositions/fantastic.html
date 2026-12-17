@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0b0a; }
+  </style>
+  <div id="root" data-composition-id="fantastic" data-width="1920" data-height="1080" data-duration="43.469">
+        <div id="fantastic-c4" class="clip full " data-start="0.000" data-duration="1.800" data-track-index="5" style="z-index:5" ><div id="fantastic-cd1" class="card"><div id="fantastic-ct2" class="ctop">New York</div><div id="fantastic-cb3" class="cbig">The Fantastic Four</div></div></div>
+    <div id="fantastic-c8" class="clip full " data-start="1.800" data-duration="8.392" data-track-index="1" style="z-index:1" ><div id="fantastic-w5" class="cam"><div id="fantastic-k7" class="full"><img src="assets/img/f_rocket_bg.svg" alt="" class="plate"/><div id="fantastic-fg6" class="full fgw"><img src="assets/img/f_rocket_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c12" class="clip full " data-start="10.192" data-duration="4.596" data-track-index="1" style="z-index:1" ><div id="fantastic-w9" class="cam"><div id="fantastic-k11" class="full"><img src="assets/img/f_four_bg.svg" alt="" class="plate"/><div id="fantastic-fg10" class="full fgw"><img src="assets/img/f_four_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c16" class="clip full " data-start="14.788" data-duration="6.135" data-track-index="1" style="z-index:1" ><div id="fantastic-w13" class="cam"><div id="fantastic-k15" class="full"><img src="assets/img/f_capture_bg.svg" alt="" class="plate"/><div id="fantastic-fg14" class="full fgw"><img src="assets/img/f_capture_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c18" class="clip full " data-start="15.288" data-duration="3.600" data-track-index="4" style="z-index:4" ><div id="fantastic-n17" class="name right"><span class="nmain">SUE STORM</span><span class="nsub">the Invisible Girl</span></div></div>
+    <div id="fantastic-c22" class="clip full " data-start="20.923" data-duration="7.958" data-track-index="1" style="z-index:1" ><div id="fantastic-w19" class="cam"><div id="fantastic-k21" class="full"><img src="assets/img/f_pirate_bg.svg" alt="" class="plate"/><div id="fantastic-fg20" class="full fgw"><img src="assets/img/f_pirate_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c26" class="clip full " data-start="28.881" data-duration="5.700" data-track-index="1" style="z-index:1" ><div id="fantastic-w23" class="cam"><div id="fantastic-k25" class="full"><img src="assets/img/f_beaten_bg.svg" alt="" class="plate"/><div id="fantastic-fg24" class="full fgw"><img src="assets/img/f_beaten_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c30" class="clip full " data-start="34.581" data-duration="8.888" data-track-index="1" style="z-index:1" ><div id="fantastic-w27" class="cam"><div id="fantastic-k29" class="full"><img src="assets/img/f_villain_bg.svg" alt="" class="plate"/><div id="fantastic-fg28" class="full fgw"><img src="assets/img/f_villain_fg.svg" alt="" class="plate"/></div></div></div></div>
+    <div id="fantastic-c32" class="clip full " data-start="1.800" data-duration="41.069" data-track-index="6" style="z-index:6" ><div id="fantastic-tg31" class="tag">NEW YORK</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#fantastic-ct2", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 0.150);
+    tl.fromTo("#fantastic-cb3", {opacity: 0, filter: "blur(10px)", scale: 1.12}, {opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}, 0.300);
+    tl.to("#fantastic-cd1", {opacity: 0, duration: 0.22, ease: "power2.in"}, 1.550);
+    tl.fromTo("#fantastic-w5", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 8.392, ease: "power1.inOut"}, 1.800);
+    tl.fromTo("#fantastic-fg6", {x: 0, scale: 1}, {x: -27.4, scale: 1.0600, duration: 8.392, ease: "power1.inOut", transformOrigin: "50% 96%"}, 1.800);
+    tl.fromTo("#fantastic-w9", {"x": 0, "y": -54.0, "scale": 1.1}, {...{"x": -192.0, "y": -54.0, "scale": 1.1}, duration: 4.596, ease: "power1.inOut"}, 10.192);
+    tl.fromTo("#fantastic-fg10", {x: 0, scale: 1}, {x: -52.4, scale: 1.0150, duration: 4.596, ease: "power1.inOut", transformOrigin: "50% 96%"}, 10.192);
+    tl.fromTo("#fantastic-w13", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 6.135, ease: "power1.inOut"}, 14.788);
+    tl.fromTo("#fantastic-fg14", {x: 0, scale: 1}, {x: -27.4, scale: 1.0600, duration: 6.135, ease: "power1.inOut", transformOrigin: "50% 96%"}, 14.788);
+    tl.fromTo("#fantastic-n17", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}, 15.288);
+    tl.to("#fantastic-n17", {opacity: 0, filter: "blur(6px)", duration: 0.18, ease: "power2.in"}, 18.638);
+    tl.fromTo("#fantastic-w19", {"x": -192.0, "y": -54.0, "scale": 1.1}, {...{"x": 0, "y": -54.0, "scale": 1.1}, duration: 7.958, ease: "power1.inOut"}, 20.923);
+    tl.fromTo("#fantastic-fg20", {x: 0, scale: 1}, {x: 52.4, scale: 1.0150, duration: 7.958, ease: "power1.inOut", transformOrigin: "50% 96%"}, 20.923);
+    tl.fromTo("#fantastic-w23", {"x": 0, "y": 0, "scale": 1.0}, {...{"x": -96.0, "y": 0, "scale": 1.1}, duration: 5.700, ease: "power1.inOut"}, 28.881);
+    tl.fromTo("#fantastic-fg24", {x: 0, scale: 1}, {x: -27.4, scale: 1.0600, duration: 5.700, ease: "power1.inOut", transformOrigin: "50% 96%"}, 28.881);
+    tl.fromTo("#fantastic-w27", {"x": -19.2, "y": -10.8, "scale": 1.02}, {...{"x": -115.2, "y": 0, "scale": 1.12}, duration: 8.888, ease: "power1.inOut"}, 34.581);
+    tl.fromTo("#fantastic-fg28", {x: 0, scale: 1}, {x: -26.9, scale: 1.0591, duration: 8.888, ease: "power1.inOut", transformOrigin: "50% 96%"}, 34.581);
+    tl.fromTo("#fantastic-tg31", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 2.000);
+    window.__timelines["fantastic"] = tl;
+  </script>
+</template>

@@ -1,11 +1,11 @@
 {
- "seconds": 44.534,
+ "seconds": 44.959,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "friend",
    "start": 0.4,
-   "end": 19.893,
+   "end": 19.998,
    "lines": [
     {
      "who": "NARRATOR",
@@ -29,38 +29,38 @@
      "who": "NARRATOR",
      "text": "So the king orders your father's death.",
      "start": 16.939,
-     "end": 19.092
+     "end": 19.197
     }
    ]
   },
   {
    "id": "snow",
-   "start": 19.893,
-   "end": 45.089,
+   "start": 19.998,
+   "end": 45.514,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He grabs you and runs, up into the frozen mountains. The horse bolts. Night falls.",
-     "start": 19.893,
-     "end": 26.049
+     "start": 19.998,
+     "end": 26.154
     },
     {
      "who": "NARRATOR",
      "text": "And your father wraps you in his own coat\u2026 and keeps nothing for himself.",
-     "start": 26.588,
-     "end": 30.784
+     "start": 26.693,
+     "end": 31.209
     },
     {
      "who": "NARRATOR",
      "text": "A man named Boris finds you both and carries you home. But your father never recovers.",
-     "start": 31.742,
-     "end": 37.825
+     "start": 32.167,
+     "end": 38.25
     },
     {
      "who": "NARRATOR",
      "text": "And standing there, eleven years old, you make a promise. The king will pay.",
-     "start": 38.853,
-     "end": 44.103
+     "start": 39.278,
+     "end": 44.528
     }
    ]
   }
