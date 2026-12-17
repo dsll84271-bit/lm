@@ -1,3 +1,37 @@
+# Review: What if you were born as Doctor Doom? v3 (9:31, 1920×1080, 30 fps)
+
+## What changed from v2 (9:28, rated 8/10)
+- **Characters are rigged puppets.** Every figure is drawn with jointed shoulders, elbows, hips, knees, head and waist (`art/kit.py`). Faces have shaded skin, brows and eyes that blink. Doom's mask has a brow ridge, nose plate, seams, grille, rivets and scratches. The cloak has folds, and the pauldrons are built from plates. 147 rigged figures across 78 drawings.
+- **Every figure moves** (`film/life.py`). They breathe, glance and blink. Walkers and runners use a real stride cycle and move across the frame. Cast, raise, point, fist, climb, reach and hammer poses each have their own motion loop. Doom's eye glow and hand magic pulse.
+- **Custom motion on key beats:** the blast throws Victor back and spins him; Sue drifts inside her bubble; Victor recoils from the portal; Boris, Doom and Victor step toward the person they're talking to.
+- **Chapter 07 (The Mask)** is the forge sequence from the approved sample:
+  - the hammer is solved to land exactly on the glowing slab
+  - the monk lifts the mask from the coals with tongs
+  - the mask cools with steam
+  - a detailed Doom bust whose eyes light up
+- **Backgrounds:**
+  - mountains with shadow faces, ridge lines and haze
+  - hills with grass tufts; two-tone pines
+  - wagons with planks and glowing windows
+  - houses, castles with stone courses and lit windows, the city, the temple and the ground
+  - film grain, a key light and a floor shadow on every shot
+
+## Measured vs looked at
+- `check`: 0 errors. Warnings kept:
+  - rounding-level tween overlaps from the joint loops
+  - dense tracks and large files (one file per chapter)
+- All 78 drawings were viewed on contact sheets.
+- The new motion beats were snapshot-checked. The portal recoil went off-frame, so I reduced it.
+- After the render, 24 frames across the film were viewed.
+- Loudness: −13.1 LUFS integrated, −1.0 dBTP peak.
+
+## Weakest spots
+- The motion is procedural loops, not keyframed acting. Outside the forge sequence and a few key beats, figures sway, blink and walk but don't act out the lines.
+- Some scenes are still static props with no figures: the ghost, the robot army and the rocket.
+- Voice and sound effects are unchanged from v2.
+
+---
+
 # Review: What if you were born as Doctor Doom? v2 (9:28, 1920×1080, 30 fps)
 
 ## What changed from v1 (5:34)
