@@ -1,5 +1,5 @@
 {
- "seconds": 34.138,
+ "seconds": 35.586,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
@@ -36,25 +36,25 @@
   {
    "id": "monks",
    "start": 20.689,
-   "end": 35.101,
+   "end": 36.55,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The monks nurse you back to health and teach you everything they know. Within five years, you know more than they do.",
      "start": 20.689,
-     "end": 27.678
+     "end": 27.786
     },
     {
      "who": "NARRATOR",
      "text": "So they make you their leader. And you tell them what to call you.",
-     "start": 28.265,
-     "end": 31.966
+     "start": 28.373,
+     "end": 32.889
     },
     {
      "who": "NARRATOR",
      "text": "Doctor Doom.",
-     "start": 32.806,
-     "end": 33.707
+     "start": 34.255,
+     "end": 35.155
     }
    ]
   }

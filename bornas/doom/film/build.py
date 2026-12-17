@@ -165,9 +165,13 @@ SFX = {
 for k in "l_magic h_monks g_steal em_title mo_free g_heal u_portal mo_strange intro_parents".split():
     SFX.setdefault(k, [(.3, "shimmer", -15)])
 SFX[("t_trunk", "out")] = [(.3, "shimmer", -17)]
-BED = {"snow": ("wind", -17)}
-for k in FIRE: BED[k] = ("crackle", -21)
-for k in "mo_hell mo_lose mo_find mo_offer mo_disgust mo_worth mo_free g_dying g_steal g_battleworld em_deal".split(): BED[k] = ("drone", -19)
+# the score follows the story; 12_emperor turns to elegy at its 6th line (the last spell)
+MOOD = {"00": "warm", "01": "warm", "02": "warm", "03": "warm", "04": "mystery", "05": "mystery", "06": "rise", "07": "rise",
+        "08": "rise", "09": "dark", "10": "dark", "11": "epic", "12": "epic", "13": "elegy"}
+MOOD_TURN = ("12_emperor", 5, "elegy")
+BED = {"snow": ("wind", -5)}
+for k in FIRE: BED[k] = ("crackle", -9)
+for k in "mo_hell mo_lose mo_find mo_offer mo_disgust mo_worth mo_free g_dying g_steal g_battleworld em_deal".split(): BED[k] = ("drone", -9)
 
 # camera moves: (scale0, fx0, fy0) -> (scale1, fx1, fy1), focus as fractions of the frame
 MOVES = {
@@ -426,18 +430,28 @@ def align(lines, words):
 
 
 def chunks(tw, maxw=5):
-    out, cur = [], []
+    """split at punctuation into phrases, then cut long phrases into even pieces; tiny phrases join a neighbour"""
+    phrases, cur = [], []
     for t in tw:
         cur.append(t)
-        end_p = t[0][-1] in ".,?!…:"
-        if len(cur) >= maxw or (end_p and len(cur) >= 2) or (t[0][-1] in ".?!" and cur):
-            out.append(cur); cur = []
-    if cur:
-        if out and len(cur) == 1 and len(out[-1]) < maxw + 1:
-            out[-1] += cur
+        if t[0][-1] in ".,?!…:;":
+            phrases.append(cur); cur = []
+    if cur: phrases.append(cur)
+    out = []
+    for ph in phrases:
+        k = -(-len(ph) // maxw)
+        base, extra = divmod(len(ph), k)
+        i = 0
+        for j in range(k):
+            n = base + (1 if j < extra else 0)
+            out.append(ph[i:i + n]); i += n
+    merged = []
+    for c in out:
+        if merged and (len(c) == 1 or len(merged[-1]) == 1) and len(merged[-1]) + len(c) <= maxw:
+            merged[-1] = merged[-1] + c
         else:
-            out.append(cur)
-    return out
+            merged.append(c)
+    return merged
 
 
 class Captions(Scene):
@@ -493,7 +507,7 @@ def build():
     for n in used:
         split_svg(n, full, img)
     hosts, audios, t, all_voiced, srt, chapters = [], [], 0.0, True, [], []
-    sfx, cap_words, hide = [], [], []
+    sfx, cap_words, hide, moods = [], [], [], []
 
     def shot_sfx(name, move, at, dur):
         for off, kind, gain in SFX.get((name, move), SFX.get(name, [])):
@@ -522,6 +536,7 @@ def build():
         hosts.append(f'<div id="cold" data-composition-id="cold" data-composition-src="compositions/cold.html" data-start="0" data-duration="{dur:.3f}" data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>')
         audios.append(f'<audio id="vo-cold" class="clip" src="assets/audio/cold.wav" data-start="0" data-duration="{a1 - a0:.3f}" data-track-index="2" data-volume="1"></audio>')
         cap_words.append([(tok, s - a0, e - a0) for tok, s, e in tw])
+        moods.append((0.0, "epic"))
         srt.append((ls - a0, le - a0, text))
         t = dur
     chapters.append((0.0, "Intro"))
@@ -540,6 +555,9 @@ def build():
             sfx.append([t, "whoosh", 0, -11])
         elif si:
             chapters.append((t, "Ending"))
+        moods.append((t, MOOD[seg[:2]]))
+        if seg == MOOD_TURN[0]:
+            moods.append((t + lead + lines[MOOD_TURN[1]][0] - 1.0, MOOD_TURN[2]))
         bounds = [lead]
         for i in range(len(lines) - 1):
             bounds.append(lead + (lines[i][1] + lines[i + 1][0]) / 2)
@@ -590,12 +608,23 @@ def build():
     cp.add(cap_words, hide)
     (comp / "captions.html").write_text(cp.write(total))
     hosts.append(f'<div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{total:.3f}" data-track-index="4" data-track-kind="captions" data-width="{W}" data-height="{H}" style="z-index:10"></div>')
-    # music bed
+    # music: one through-composed score, sections cut to the story
+    secs_list = []
+    for k, (mt, style) in enumerate(moods):
+        nxt = moods[k + 1][0] if k + 1 < len(moods) else total
+        if secs_list and secs_list[-1][0] == style:
+            secs_list[-1][1] += nxt - mt
+        else:
+            secs_list.append([style, nxt - mt])
+    spec = HERE / ".score_sections.json"
+    score = aud / "score.wav"
+    if not score.exists() or not spec.exists() or json.loads(spec.read_text()) != json.loads(json.dumps(secs_list)):
+        spec.write_text(json.dumps(secs_list))
+        subprocess.run([str(ROOT / "whatif" / ".venv" / "bin" / "python"), str(DOOM / "music.py"), str(score), str(spec)], check=True)
     bed = aud / "bed.wav"
-    if (aud / "bed_raw.wav").exists():
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(aud / "bed_raw.wav"), "-t", f"{total:.2f}",
-                        "-af", f"afade=t=in:d=2,afade=t=out:st={total - 4:.2f}:d=4", "-ar", "48000", str(bed)], check=True)
-        audios.append(f'<audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="{total:.3f}" data-track-index="3" data-volume="0.14"></audio>')
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(score), "-af", f"apad,afade=t=in:d=1.5,afade=t=out:st={total - 4:.2f}:d=4",
+                    "-t", f"{total:.2f}", "-ar", "48000", str(bed)], check=True)
+    audios.append(f'<audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="{total:.3f}" data-track-index="3" data-volume="0.14"></audio>')
     # sound effects, synthesised into one track
     ev = HERE / ".sfx_events.json"
     ev.write_text(json.dumps({"total": total, "events": sfx}))

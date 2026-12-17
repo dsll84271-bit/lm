@@ -180,6 +180,8 @@ def drone(d):  # hell / cosmic: a low uneasy pad
 SOUNDS = {"whoosh": whoosh, "boom": boom, "braam": braam, "volley": volley, "shot": shot, "clang": clang, "hiss": hiss,
           "shimmer": shimmer, "rumble": rumble, "heartbeat": heartbeat}
 BEDS = {"wind": wind, "crackle": crackle, "drone": drone}
+# mix trims (dB), set from measured levels against the narration (voice RMS about -15 dBFS)
+TRIM = {"shimmer": 8, "whoosh": 4, "clang": 5, "hiss": 3, "crackle": 8, "drone": -3}
 
 
 def render(ev, out):
@@ -193,7 +195,7 @@ def render(ev, out):
             if kind not in cache:
                 cache[kind] = SOUNDS[kind]()
             x = cache[kind]
-        x = x * 10 ** (gain / 20)
+        x = x * 10 ** ((gain + TRIM.get(kind, 0)) / 20)
         i = int(t0 * SR)
         n = min(len(x), len(mix) - i)
         if n > 0:
