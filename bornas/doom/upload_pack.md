@@ -26,8 +26,8 @@ CHAPTERS
 4:30 The Mask (Tibet)
 4:51 The Return (Latveria)
 5:29 The Fantastic Four (New York)
-6:10 Your Mother (Once a year)
-6:53 God Emperor (Years later)
+6:09 Your Mother (Once a year)
+6:52 God Emperor (Years later)
 7:45 Emperor Doom (Earth)
 8:56 Ending
 
