@@ -1,0 +1,61 @@
+{
+ "seconds": 40.589,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hell",
+   "start": 0.4,
+   "end": 41.271,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Once a year, you go to fight the devil himself, Mephisto. For your mother's soul.",
+     "start": 0.4,
+     "end": 5.835
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And once a year, you lose.",
+     "start": 6.457,
+     "end": 8.392
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Until one year, you bring help. Doctor Strange, the Sorcerer Supreme. He owes you a favor.",
+     "start": 9.721,
+     "end": 15.845
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Together, you go down into Hell. And you find her.",
+     "start": 16.397,
+     "end": 19.627
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But your plan only works one way. You offer Strange to take her place.",
+     "start": 20.548,
+     "end": 25.372
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your mother is so disgusted by what her son has become, she's too pure to stay in Hell.",
+     "start": 26.012,
+     "end": 32.141
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She's free. And the last thing she ever feels for you is hate.",
+     "start": 33.058,
+     "end": 37.252
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You decide it was worth it.",
+     "start": 38.222,
+     "end": 40.158
+    }
+   ]
+  }
+ ]
+}
