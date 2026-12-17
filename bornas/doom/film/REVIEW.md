@@ -1,3 +1,44 @@
+# Review: What if you were born as Doctor Doom? v4 (9:30, 1920×1080, 30 fps)
+
+## The fizz: what it was and what changed
+Found by measurement, not by ear:
+- **Fire bed (every torch, forge and Hell scene):** the old crackle was about 70 high-passed pops a second at +8 dB, which reads as frying or fizzing.
+  - Now a low, breathing roar with about 2.5 soft wood knocks a second.
+  - Energy above 3 kHz in fire scenes went from about −27 dB to −71 dB.
+- **Snow wind:** the hissy 1.2–2.6 kHz band is gone. Above 3 kHz it went from −33 dB to −68 dB.
+- **Steam hiss on the mask:** now a band-limited breathy rush with rounded sizzles. It was white noise above 3 kHz.
+- **Magic shimmer:** the 14 high sines with clicky onsets, at +8 dB, are now softer bell partials that bloom in, at +4 dB.
+- **Narration:**
+  - every chapter is de-essed (s-sound peaks about 7 dB lower)
+  - a 2 dB high shelf cut above 6.5 kHz
+  - resampled 24 → 48 kHz with soxr
+  - the noisiest take ("They trick you. They beat you…", 3.5 standard deviations above the median) was re-voiced and checked with whisper
+- **Checked and cleared:**
+  - the rubberband slow-downs add no measurable noise
+  - the room-tone bed is low-passed at 3 kHz
+  - the score has no high-frequency content
+
+## Acting
+- **Key beats are keyframed to the narration:**
+  - the vow fist on "The king will pay"
+  - the king's point on "orders your father's death"
+  - Valeria's hands to her face on "horrified"
+  - "Doctor Doom" arms thrown up
+  - "You throw him out"
+  - Doom's slow reach to Valeria
+  - the arms opening for the deal and the promise
+  - the heads bowing at Reed
+  - Boris offering the coat
+  - the father's promise and Victor's nod
+  - Strange recoiling
+- **Props move too:** the robot army stomps out of step, Mom's spirit floats, the yeti breathes, Mephisto and the demon loom.
+
+## Measured
+- `check`: 0 errors.
+- Acted beats were snapshot-checked.
+
+---
+
 # Review: What if you were born as Doctor Doom? v3 (9:31, 1920×1080, 30 fps)
 
 ## What changed from v2 (9:28, rated 8/10)
