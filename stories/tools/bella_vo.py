@@ -28,6 +28,14 @@ REF_TEXT = ("Okay, so I have to tell you about this, because honestly? I still c
 EDGE = 0.4  # silence at the start and end of each segment
 
 
+def stretch(a, sr, factor):
+    """Make a phrase longer by 1/factor (factor < 1 slows it), pitch kept, with ffmpeg's rubberband."""
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "pipe:0",
+                        "-af", f"rubberband=tempo={factor:.4f}:pitchq=quality", "-f", "f32le", "pipe:1"],
+                       input=a.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(p.stdout, np.float32).copy()
+
+
 def med_pitch(a, sr):
     n = int(sr * 0.04); out = []
     for i in range(0, len(a) - n, n):
@@ -85,7 +93,8 @@ def main():
         if len(loud): a = a[max(0, loud[0] - 500): loud[-1] + 1500]
         wps = len(text.split()) / max(len(a) / sr, 0.1)
         off = abs(med_pitch(a, sr) - state['target'])
-        pace = max(0.0, 1.9 - wps, wps - 3.9)  # her pace is about 2.8 words a second
+        lo, hi = state['pace']
+        pace = max(0.0, lo - wps, wps - hi)  # bella's window is 1.9-3.9 words a second (her pace is about 2.8)
         return off + 60 * pace, a, sr, off, wps
 
     for seg in segs:
@@ -94,6 +103,8 @@ def main():
         # bella by default; another channel's narrator via "_ref" (a WAV under the repo) and "_ref_text"
         ref = ROOT / cfg["_ref"] if cfg.get("_ref") else REF
         state['prompt'], state['target'] = voice(ref, cfg.get("_ref_text", REF_TEXT))
+        state['pace'] = tuple(cfg.get("_pace", (1.9, 3.9)))
+        max_wps = cfg.get("_max_wps")  # a line still faster than this is slowed (pitch kept) when assembled
         shots = parse(seg)
         vo = seg / "voiceover"; cache = vo / "phrases"; cache.mkdir(parents=True, exist_ok=True)
         rng = random.Random(seg.name)
@@ -111,11 +122,14 @@ def main():
                     seed = int(h[:6], 16)
                     best = take(text, seed)
                     tries = 1
-                    while (best[3] > 20 or best[0] > best[3]) and tries < 2:
+                    while (best[3] > 20 or best[0] > best[3]) and tries < cfg.get("_takes", 2):
                         nxt = take(text, seed + tries); tries += 1
                         if nxt[0] < best[0]: best = nxt
                     _, a, sr, off, wps = best
                     sf.write(f, a, sr); note = f"{tries} take(s), pitch off {off:.0f} Hz, {wps:.1f} w/s"
+                wps = len(text.split()) / (len(a) / sr)
+                if max_wps and wps > max_wps:
+                    a = stretch(a, sr, max_wps / wps); note += f", slowed {wps:.1f}->{max_wps} w/s"
                 k += 1
                 print(f"{seg.name} {k}/{n} {time.time() - t0:.0f}s {note}", flush=True)
                 lines.append({"who": "NARRATOR", "text": ln["text"], "start": round(t, 3), "end": round(t + len(a) / sr, 3)})
