@@ -307,7 +307,7 @@ def shot_a(cam):
     b += FG_MARK + msvg + vsvg
     am, av = Anim(m), Anim(v)
     strikes = []
-    t = .55
+    t = T_A + .55
     while t + .7 < T_B - .1:
         am.pose(UP, t, .38, "power2.out")
         am.pose(HIT, t + .46, .16, "power3.in")
@@ -316,9 +316,9 @@ def shot_a(cam):
         b += sparks(f"a-s{len(strikes)}", round(hx), round(hy), hit, 16, len(strikes))
         js(f'tl.fromTo("#am-mask-glow", {{attr: {{r: 420}}}}, {{attr: {{r: 260}}, duration: .35, ease: "power2.out", immediateRender: false}}, {hit:.3f});')
         t += .78
-    av.breathe(0, T_B, 1.0, 2.8)
-    av.blink(1.9); av.blink(4.4)
-    av.pose({"head": -2}, 2.6, 1.2, "sine.inOut")
+    av.breathe(T_A, T_B, 1.0, 2.8)
+    av.blink(T_A + 1.9); av.blink(T_A + 4.4)
+    av.pose({"head": -2}, T_A + 2.6, 1.2, "sine.inOut")
     b += embers(pid, T_A, T_B, 24, 4)
     b += f'<rect width="{SW}" height="{SH}" fill="url(#vign)"/>'
     light_flicker("a-light", T_A, T_B, seed=11)
@@ -557,6 +557,33 @@ def build():
     if not (HERE / "meta.json").exists():
         (HERE / "meta.json").write_text(json.dumps({"id": "doom-sample", "name": "doom-sample"}))
     print(f"sample {END}s, strikes {len(strikes)}, tweens {len(JS)}")
+
+
+def film_parts(off, end):
+    """The forge sequence for the full film: (html, js lines, sfx events) with every time shifted by off,
+    ending at `end`, and every id prefixed so it cannot clash with the rest of the film."""
+    import re
+    global T_A, T_B, T_C, T_D, END, JS
+    T_A, T_B, T_C, T_D, END = off, 6.25 + off, 13.2 + off, 15.85 + off, end
+    JS = []
+    EYES.clear()
+    a, strikes = shot_a("camA")
+    b, t_pull, w0 = shot_b("camB")
+    c, on = shot_c("camC")
+    d, ign = shot_d("camD")
+    clips = [clip("shotA", "camA", a, T_A, T_B), clip("shotB", "camB", b, T_B, T_C), clip("shotC", "camC", c, T_C, T_D), clip("shotD", "camD", d, T_D, END)]
+    clips.append(f'<div id="flash" class="clip full" data-start="{T_D:.3f}" data-duration="0.5" data-track-index="5" style="z-index:5;background:#fff3d0"></div>')
+    js(f'tl.fromTo("#flash", {{opacity: 1}}, {{opacity: 0, duration: .45, ease: "power2.in", immediateRender: false}}, {T_D:.3f});')
+    clips.append(f'<div id="fadeout" class="clip full" data-start="{END - .6:.3f}" data-duration=".6" data-track-index="6" style="z-index:6;background:#000"></div>')
+    js(f'tl.fromTo("#fadeout", {{opacity: 0}}, {{opacity: 1, duration: .5, ease: "power1.in", immediateRender: false}}, {END - .6:.3f});')
+    ev = [[h, "clang", 0, -10] for h in strikes] + [[T_A, "crackle", T_C - T_A, -4], [t_pull + .3, "hiss", 0, -16], [w0 + 2.0, "shimmer", 0, -20],
+          [on, "hiss", 0, -6], [T_D, "boom", 0, -16], [ign, "braam", 0, -4]]
+    html = "\n".join(clips)
+    ids = set(re.findall(r'id="([^"]+)"', html))
+    html = re.sub(r'id="([^"]+)"', r'id="fx-\1"', html)
+    html = re.sub(r'url\(#([^)]+)\)', r'url(#fx-\1)', html)
+    lines = [re.sub(r'"#([A-Za-z][\w-]*)', lambda mm: f'"#fx-{mm.group(1)}' if mm.group(1) in ids else mm.group(0), j) for j in JS]
+    return html, lines, ev
 
 
 PAGE = """<!doctype html>

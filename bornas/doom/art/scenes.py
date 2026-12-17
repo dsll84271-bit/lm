@@ -46,13 +46,18 @@ def book(x, y, s=1, glow=True):
 
 def castle(x, y, s=1, col="#5b5f6b", banner=None, lit=True):
     b = rect(-420, -260, 840, 360, col) + rect(-520, -420, 200, 520, col) + rect(320, -420, 200, 520, col) + rect(-110, -560, 220, 660, col)
+    for x0, y0, w, h in ((-420, -260, 840, 360), (-520, -420, 200, 520), (320, -420, 200, 520), (-110, -560, 220, 660)):
+        b += flat(f"M{x0 + w * .72},{y0 + 4} L{x0 + w - 4},{y0 + 4} L{x0 + w - 4},{y0 + h - 4} L{x0 + w * .72},{y0 + h - 4} Z", shade(col, .78), .8)
+        for k_, yy in enumerate(range(y0 + 45, y0 + h - 10, 45)):
+            b += f'<path d="M{x0 + 6},{yy} L{x0 + w - 6},{yy}" stroke="{shade(col, .72)}" stroke-width="4" opacity=".7"/>'
+            b += "".join(f'<path d="M{xx},{yy - 45} L{xx},{yy}" stroke="{shade(col, .72)}" stroke-width="4" opacity=".6"/>' for xx in range(x0 + 30 + (k_ % 2) * 30, x0 + w - 10, 60))
     for cx, top, w in ((-420, -420, 200), (420, -420, 200), (0, -560, 220)):
         b += path(f"M{cx - w / 2 - 20},{top} L{cx},{top - 180} L{cx + w / 2 + 20},{top} Z", "#2c3a2f")
     for cx in (-300, -150, 150, 300):
         b += path(f"M{cx - 40},-260 L{cx - 40},-300 L{cx + 40},-300 L{cx + 40},-260 Z", col)
     if lit:
         for wx, wy in ((-420, -320), (420, -320), (0, -460), (-220, -150), (220, -150), (0, -300)):
-            b += rect(wx - 25, wy, 50, 75, "#ffd36b", 25)
+            b += f'<circle cx="{wx}" cy="{wy + 38}" r="70" fill="#ffd36b" opacity=".16"/>' + rect(wx - 25, wy, 50, 75, "#ffd36b", 25) + line(wx, wy + 6, wx, wy + 75, 4)
     b += path("M-90,100 L-90,-40 Q0,-130 90,-40 L90,100 Z", "#2a1d18")
     if banner:
         b += line(0, -740, 0, -900, 8) + path("M0,-900 L170,-870 L0,-830 Z", banner)
@@ -60,8 +65,17 @@ def castle(x, y, s=1, col="#5b5f6b", banner=None, lit=True):
 
 
 def house(x, y, s=1, wall="#c9b28f", roof="#8a3b2a", lit=True):
-    b = rect(-140, -150, 280, 200, wall) + path("M-170,-150 L0,-300 L170,-150 Z", roof)
-    b += rect(-35, -60, 70, 110, "#4a2a16") + (rect(-110, -120, 55, 55, "#ffd36b", 6) + rect(55, -120, 55, 55, "#ffd36b", 6) if lit else "")
+    b = rect(-140, -150, 280, 200, wall)
+    b += flat("M60,-146 L136,-146 L136,46 L80,46 Z", shade(wall, .8), .85)
+    b += "".join(f'<path d="M-136,{yy} L136,{yy}" stroke="{shade(wall, .82)}" stroke-width="4"/>' for yy in (-100, -50, 0))
+    b += path("M-170,-150 L0,-300 L170,-150 Z", roof)
+    b += flat("M0,-296 L166,-152 L60,-152 Z", shade(roof, .75), .85)
+    b += "".join(f'<path d="M{-140 + i * 28},-160 L{-70 + i * 14},-230" stroke="{shade(roof, .7)}" stroke-width="4"/>' for i in range(4))
+    b += rect(-35, -60, 70, 110, "#4a2a16") + f'<circle cx="20" cy="0" r="5" fill="#c9a24a"/>'
+    if lit:
+        b += '<circle cx="-82" cy="-92" r="60" fill="#ffd36b" opacity=".22"/><circle cx="82" cy="-92" r="60" fill="#ffd36b" opacity=".22"/>'
+        b += rect(-110, -120, 55, 55, "#ffd36b", 6) + rect(55, -120, 55, 55, "#ffd36b", 6)
+        b += line(-82, -120, -82, -65, 4) + line(82, -120, 82, -65, 4)
     return g(b, x, y, s)
 
 
@@ -135,9 +149,14 @@ def explosion(x, y, s=1):
 
 
 def temple(x, y, s=1):
-    b = rect(-500, -300, 1000, 400, "#a8402a") + path("M-620,-300 L0,-560 L620,-300 Z", "#d9a441") + path("M-560,-560 L0,-760 L560,-560 L460,-560 L0,-700 L-460,-560 Z", "#d9a441")
+    b = rect(-500, -300, 1000, 400, "#a8402a")
+    b += flat("M220,-296 L496,-296 L496,96 L260,96 Z", "#7a2a1d", .55)
+    b += path("M-620,-300 L0,-560 L620,-300 Z", "#d9a441") + flat("M0,-556 L616,-302 L200,-302 Z", "#b8862f", .85)
+    b += path("M-560,-560 L0,-760 L560,-560 L460,-560 L0,-700 L-460,-560 Z", "#d9a441")
+    b += "".join(f'<path d="M{-560 + i * 80},-310 L{-300 + i * 40},-420" stroke="#b8862f" stroke-width="5"/>' for i in range(14))
     b += rect(-140, -180, 280, 280, "#4a2a16", 8) + line(0, -180, 0, 100, 6) + ell(-40, -40, 12, 12, "#c9a24a") + ell(40, -40, 12, 12, "#c9a24a")
     b += "".join(rect(px, -300, 50, 400, "#7a2a1d") for px in (-420, -280, 230, 370))
+    b += "".join(f'<circle cx="{px}" cy="-250" r="26" fill="#ffd36b" opacity=".85" stroke="{INK}" stroke-width="5"/>' for px in (-350, 300))
     return g(b, x, y, s)
 
 
@@ -167,8 +186,13 @@ def throne(x, y, s=1):
 
 
 def ground(y, col):
-    return rect(-20, y, W + 40, H - y + 20, col, 0)
-
+    r = __import__("random").Random(int(y))
+    out = rect(-20, y, W + 40, H - y + 20, col, 0)
+    out += f'<rect x="-20" y="{y}" width="{W + 40}" height="18" fill="{tint(col, .25)}" opacity=".55"/>'
+    for _ in range(40):
+        px, py = r.uniform(0, W), r.uniform(y + 30, H)
+        out += f'<ellipse cx="{px:.0f}" cy="{py:.0f}" rx="{r.uniform(8, 22):.0f}" ry="{r.uniform(4, 9):.0f}" fill="{shade(col, .75)}" opacity=".6"/>'
+    return out
 
 
 FG = "<!--FG-->"  # everything after this marker is the foreground layer (moves more: parallax)
@@ -363,11 +387,19 @@ def city(y, col="#2b3640", seed=7, lit=True):
     while x < W + 40:
         w, h = r.uniform(120, 260), r.uniform(200, 620)
         out += rect(x, y - h, w, h + 400, col)
+        out += f'<rect x="{x + w * .68:.0f}" y="{y - h + 4:.0f}" width="{w * .3:.0f}" height="{h + 390:.0f}" fill="{shade(col, .72)}" opacity=".8"/>'
+        out += f'<rect x="{x - 6:.0f}" y="{y - h - 14:.0f}" width="{w + 12:.0f}" height="18" fill="{shade(col, .8)}" stroke="{INK}" stroke-width="5"/>'
+        if r.random() < .35:
+            out += f'<rect x="{x + w * .2:.0f}" y="{y - h - 60:.0f}" width="{w * .22:.0f}" height="48" fill="{shade(col, .85)}" stroke="{INK}" stroke-width="5"/>'
+        if r.random() < .25:
+            out += f'<line x1="{x + w * .7:.0f}" y1="{y - h - 14:.0f}" x2="{x + w * .7:.0f}" y2="{y - h - 110:.0f}" stroke="{INK}" stroke-width="5"/><circle cx="{x + w * .7:.0f}" cy="{y - h - 112:.0f}" r="6" fill="#ff5a4a"/>'
         if lit:
             for wy in range(int(y - h + 30), int(y - 30), 70):
                 for wx in range(int(x + 25), int(x + w - 40), 60):
                     if r.random() < .5:
-                        out += f'<rect x="{wx}" y="{wy}" width="26" height="34" fill="#ffd36b" opacity=".85"/>'
+                        out += f'<rect x="{wx - 6}" y="{wy - 6}" width="38" height="46" fill="#ffd36b" opacity=".12"/><rect x="{wx}" y="{wy}" width="26" height="34" fill="#ffd36b" opacity=".85"/>'
+                    else:
+                        out += f'<rect x="{wx}" y="{wy}" width="26" height="34" fill="{shade(col, .6)}" opacity=".8"/>'
         x += w + r.uniform(0, 20)
     return out
 
@@ -781,6 +813,12 @@ def make():
 if __name__ == "__main__":
     out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
     S = make()
+    import json
+    nfig = 0
     for k, v in S.items():
         (out / f"{k}.svg").write_text(v)
-    print(len(S), "drawings")
+        fg = v.split(FG, 1)[1] if FG in v else ""
+        figs = [f for f in getattr(v, "figs", []) if f'id="{f["pid"]}-pos"' in fg]   # only figures in the animated layer
+        (out / f"{k}.json").write_text(json.dumps(figs))
+        nfig += len(figs)
+    print(len(S), "drawings,", nfig, "rigged figures")

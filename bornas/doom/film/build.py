@@ -15,7 +15,21 @@ FG = "<!--FG-->"
 W, H = 1920, 1080
 CARD = 1.8      # chapter card before a segment's narration
 TAIL = 0.6      # breath after each segment
+TAILX = {"07_mask": 3.5}   # the mask chapter holds on Doom's eyes lighting up
+FORGE = "07_mask"          # this chapter is the fully animated forge sequence (sample/build_sample.py)
 SCRATCH = sys.argv[1] if len(sys.argv) > 1 else None
+sys.path.insert(0, str(HERE))
+import life  # noqa: E402
+FIGS = {}       # drawing -> rigged figures (from scenes.py)
+FGSVG = {}      # drawing -> foreground layer svg (inlined so its joints can move)
+
+
+def inline_fg(name, prefix):
+    """The drawing's foreground layer as inline SVG, every id made unique to this shot."""
+    s = FGSVG[name].replace("@@", prefix + "-")
+    for i in sorted(set(re.findall(r'id="([^"]+)"', s)) - {x for x in re.findall(r'id="([^"]+)"', s) if x.startswith(prefix + "-")}):
+        s = s.replace(f'id="{i}"', f'id="{prefix}-{i}"').replace(f"url(#{i})", f"url(#{prefix}-{i})")
+    return s.replace("<svg ", '<svg class="plate" ', 1)
 
 # ---------- the shot list: one entry per narration line ----------
 # a shot: (kind, arg, move) ; kind img|map|title|text ; move names below ; a list splits the line evenly
@@ -259,8 +273,9 @@ class Scene:
         A, B = img_cam(*a), img_cam(*b)
         inner = (f'<div id="{wid}" class="cam"><div id="{kid}" class="full">'
                  f'<img src="assets/img/{name}_bg.svg" alt="" class="plate"/>'
-                 f'<div id="{fid}" class="full fgw"><img src="assets/img/{name}_fg.svg" alt="" class="plate"/></div></div></div>')
+                 f'<div id="{fid}" class="full fgw">{inline_fg(name, kid)}</div></div></div>')
         self.clip(inner, t0, dur, 1)
+        self.js += life.animate(FIGS.get(name, []), kid + "-", t0, dur, name, f"{self.sid}{t0:.2f}")
         ease = "none" if move == "shake" else "power1.inOut"
         self.js.append(f'tl.fromTo("#{wid}", {json.dumps(A)}, {{...{json.dumps(B)}, duration: {dur:.3f}, ease: "{ease}"}}, {t0:.3f});')
         # the characters move a little more than the world behind them
@@ -506,6 +521,8 @@ def build():
     used |= {c[1] for c in COLD[2]}
     for n in used:
         split_svg(n, full, img)
+        FGSVG[n] = (img / f"{n}_fg.svg").read_text()
+        FIGS[n] = json.loads((full / f"{n}.json").read_text())
     hosts, audios, t, all_voiced, srt, chapters = [], [], 0.0, True, [], []
     sfx, cap_words, hide, moods = [], [], [], []
 
@@ -547,7 +564,7 @@ def build():
         sid = seg.split("_", 1)[1]
         sc = Scene(sid)
         lead = CARD if card else 0.0
-        dur = lead + secs + TAIL
+        dur = lead + secs + TAILX.get(seg, TAIL)
         assert len(lines) == len(shots), (seg, len(lines), len(shots))
         if card:
             sc.card(card[0], card[1], 0, CARD)
@@ -562,6 +579,13 @@ def build():
         for i in range(len(lines) - 1):
             bounds.append(lead + (lines[i][1] + lines[i + 1][0]) / 2)
         bounds.append(dur)
+        if seg == FORGE:
+            sys.path.insert(0, str(DOOM / "sample"))
+            import build_sample as bs
+            fx_html, fx_js, fx_ev = bs.film_parts(lead - bs.V, dur)
+            sc.html.append(fx_html); sc.js += fx_js
+            sfx += [[t + e[0], e[1], e[2], e[3]] for e in fx_ev]
+            shots = []
         for i, sh in enumerate(shots):
             a, b = bounds[i], bounds[i + 1]
             parts = sh if isinstance(sh, list) else [sh]
