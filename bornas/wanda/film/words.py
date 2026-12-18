@@ -1,6 +1,6 @@
 """Word timings for the captions: whisper (faster-whisper, local) on each voiced segment.
 
-  HF_HUB_OFFLINE=1 whatif/.venv/bin/python bornas/doom/film/words.py
+  HF_HUB_OFFLINE=1 whatif/.venv/bin/python bornas/wanda/film/words.py
 Writes vo/<seg>/voiceover/words.json = [[word, start, end], ...]; skips segments already done
 for the current voiceover.wav. Display text comes from the script; whisper only gives the times.
 """
