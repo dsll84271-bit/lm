@@ -663,7 +663,7 @@ def make():
     S["u_swallow"] = svg(b)
 
     b = wall("#1a2a22") + floor(1100, "#3a2a22", "#2a1e18", 3) + FG + glow(1200, 600, 600, "#2f6b3f", .14)
-    b += doom(1200, doom_y(1330, 1.1), 1.1, full=True, pose="fist", glow=True)
+    b += doom(1200, doom_y(1330, .86), .86, full=True, pose="fist", glow=True)
     S["u_doomwants"] = svg(b)
 
     b = sky("#120814", "#3a0a22", "u4") + FG + glow(1200, 520, 600, HEX, .2) + hex_wisps(1200, 420, 7, 300, seed=17)
@@ -679,7 +679,7 @@ def make():
     S["u_hug"] = svg(b)
 
     b = sky("#0a1a10", "#2f6b3f", "u7") + city(1250, "#0a1a10", 23) + glow(1200, 600, 700, "#c8ff5a", .2) + rays(1200, 560, 11, 1300, "#c8ff5a", 9) + FG
-    b += doom(1200, doom_y(1330, 1.15), 1.15, full=True, pose="raise", glow=True)
+    b += doom(1200, doom_y(1330, .8), .8, full=True, pose="raise", glow=True)
     S["u_godlike"] = svg(b)
 
     b = sky("#3a1a14", "#8a3a2a", "u8") + rubble(1180, 11) + FG + explosion(1900, 500, .8)

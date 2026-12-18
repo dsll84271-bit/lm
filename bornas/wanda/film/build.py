@@ -520,7 +520,7 @@ class Scene:
                 self.js.append(f'tl.to("#{lid} li:nth-child({i + 1})", {{scale: 1, duration: .3, ease: "power2.inOut", transformOrigin: "0% 50%"}}, {ta + .2:.3f});')
                 ev.append((ta, "pop", -20))
             self.clip(f'<div id="{lid}" class="ledger{" lft" if spec.get("side") == "left" else ""}"><div class="lh">{LEDGER_TITLE}</div><ol>{"".join(items)}</ol></div>', t0, end - t0, 6)
-            sx_ = -760 if spec.get("side") == "left" else 760
+            sx_ = -860 if spec.get("side") == "left" else 860
             self.js.append(f'tl.fromTo("#{lid}", {{x: {sx_}, rotation: 8}}, {{x: 0, rotation: 2.5, duration: .45, ease: "back.out(1.4)"}}, {t0:.3f});')
             self.js.append(f'tl.to("#{lid}", {{x: {sx_}, rotation: 8, duration: .3, ease: "power2.in"}}, {end - .32:.3f});')
             ev.append((t0, "whoosh", -20))
@@ -1017,13 +1017,13 @@ INDEX = """<!doctype html>
         text-shadow: 0 0 1px #111, 3px 3px 0 #111, -3px 3px 0 #111, 3px -3px 0 #111, -3px -3px 0 #111, 0 4px 0 #111, 0 6px 10px rgba(0,0,0,.5); }
       .ntm { display: block; font-size: 64px; }
       .nts { display: block; font-size: 36px; color: #ffd84a; margin-top: 6px; }
-      .ledger { position: absolute; right: 90px; top: 110px; width: 620px; padding: 30px 40px 34px 70px; background: #f6efdc; color: #1b1410; border-radius: 6px;
+      .ledger { position: absolute; right: 90px; top: 110px; width: 720px; padding: 30px 40px 34px 70px; background: #f6efdc; color: #1b1410; border-radius: 6px;
         box-shadow: 0 18px 40px rgba(0,0,0,.45); transform-origin: 50% 0%;
         background-image: repeating-linear-gradient(transparent 0 61px, #b9cfe0 61px 63px), linear-gradient(90deg, transparent 52px, #e4a5a5 52px 55px, transparent 55px); background-position: 0 72px, 0 0; }
       .ledger.lft { right: auto; left: 90px; }
-      .lh { font-family: Typewriter, monospace; font-size: 38px; letter-spacing: .04em; color: #1b1410; border-bottom: 4px solid #c8102e; padding-bottom: 8px; margin-bottom: 8px; }
+      .lh { font-family: Typewriter, monospace; font-size: 34px; white-space: nowrap; letter-spacing: .04em; color: #1b1410; border-bottom: 4px solid #c8102e; padding-bottom: 8px; margin-bottom: 8px; }
       .ledger ol { list-style: none; }
-      .ledger li { font-family: Marker, sans-serif; font-size: 58px; line-height: 63px; transform-origin: 0 50%; }
+      .ledger li { display: flex; gap: 14px; align-items: baseline; font-family: Marker, sans-serif; font-size: 54px; line-height: 63px; transform-origin: 0 50%; }
       .lnum { font-family: Typewriter, monospace; font-size: 34px; color: #6b5a4a; }
       .ltx { display: inline-block; }
       .stamp { position: absolute; left: 760px; top: 770px; padding: 14px 40px; border: 12px solid #c8102e; border-radius: 16px; color: #c8102e; font-weight: 900; font-size: 128px;
