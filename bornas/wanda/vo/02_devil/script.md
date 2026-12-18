@@ -14,7 +14,7 @@ NARRATOR: He believes you and your brother are missing pieces of his soul. {0.3}
 NARRATOR: So he walks into your nursery, and takes you. {0.6}
 
 ### truth
-NARRATOR: Your mother tears the world apart looking for you. And Agatha finally tells her the truth. {0.35}
+NARRATOR: Your mother fights to get you back. And Agatha finally tells her the truth. {0.35}
 NARRATOR: Your mother didn't make you out of nothing. She made you out of two lost pieces of Mephisto. The devil himself. {0.5}
 NARRATOR: And the devil wants them back. {0.35}
 NARRATOR: Mephisto pulls you in. And you, and your brother… are gone. {0.7}

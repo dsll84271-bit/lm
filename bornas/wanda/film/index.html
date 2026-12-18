@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root { --ground: #0d0b0a; --ink: #f4e9d3; --accent: #c8102e; --green: #2f6b3f; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--ground); font-family: Montserrat, sans-serif; }
+      .full { position: absolute; inset: 0; }
+      .black { background: #000; }
+      .white { background: #fff8e6; }
+      .cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+      .plate { display: block; width: 1920px; height: 1080px; }
+      .sea { background: #22344f; }
+      .world { position: absolute; left: 0; top: 0; width: 2752.766px; height: 1537.631px; transform-origin: 0 0; }
+      .mapimg, .mapov { position: absolute; left: 0; top: 0; width: 2752.766px; height: 1537.631px; }
+      .maplabel { position: absolute; left: 50%; top: 600px; transform: translateX(-50%); text-align: center; color: var(--ink);
+        background: rgba(13, 11, 10, .78); padding: 18px 40px 20px; border-radius: 14px; border: 3px solid var(--accent); }
+      .mmain { display: block; font-weight: 900; font-size: 64px; letter-spacing: .06em; }
+      .msub { display: block; font-weight: 600; font-size: 30px; opacity: .8; margin-top: 4px; }
+      .card { position: absolute; inset: 0; background: #0d0b0a; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .ctop { color: var(--accent); font-weight: 800; font-size: 58px; letter-spacing: .3em; text-transform: uppercase; }
+      .cbig { color: var(--ink); font-weight: 900; font-size: 120px; letter-spacing: .04em; text-transform: uppercase; margin-top: 18px; }
+      .tag { position: absolute; left: 96px; top: 72px; background: var(--accent); color: #fff; font-weight: 900; font-size: 40px; letter-spacing: .08em; padding: 12px 26px; border-radius: 10px; }
+      .name { position: absolute; left: 96px; top: 158px; background: rgba(13, 11, 10, .82); border-left: 10px solid var(--accent); color: var(--ink); padding: 16px 30px; border-radius: 6px; }
+      .name.right { left: auto; right: 96px; top: 72px; border-left: 0; border-right: 10px solid var(--accent); text-align: right; }
+      .nmain { display: block; font-weight: 900; font-size: 56px; letter-spacing: .05em; }
+      .nsub { display: block; font-weight: 600; font-size: 30px; opacity: .85; }
+      .bigtext { position: absolute; left: 0; right: 0; bottom: 130px; text-align: center; color: #fff; font-weight: 900; font-size: 150px; letter-spacing: .06em;
+        text-shadow: 0 6px 0 #000, 0 0 40px rgba(47, 107, 63, .9); }
+      .title { position: absolute; left: 0; right: 0; bottom: 0; padding: 220px 0 120px; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-align: center; color: #fff; }
+      .title .t1 { font-weight: 700; font-size: 64px; text-shadow: 0 4px 0 #000; }
+      .title .t2 { font-weight: 900; font-size: 150px; color: #fff; letter-spacing: .04em; text-shadow: 0 7px 0 #000, 0 0 50px rgba(200, 16, 46, .8); }
+      .title .t3 { font-weight: 700; font-size: 48px; color: var(--ink); margin-top: 10px; text-shadow: 0 4px 0 #000; }
+      .endt .t1 { font-size: 96px; font-weight: 900; }
+      .fgw { transform-origin: 50% 96%; }
+      .ptl { pointer-events: none; }
+      .pt { position: absolute; left: 0; top: 0; border-radius: 50%; }
+      .snow { background: #fff; }
+      .ember { background: #ffb347; box-shadow: 0 0 10px 3px rgba(255, 120, 40, .8); }
+      .spark { background: #fffbe8; box-shadow: 0 0 12px 4px rgba(255, 230, 150, .85); opacity: 0; }
+      .spark.hx { background: #ffd6e0; box-shadow: 0 0 12px 4px rgba(255, 45, 85, .85); }
+      .spark.bl { background: #e6f4ff; box-shadow: 0 0 12px 4px rgba(88, 180, 255, .85); }
+      .flick { background: radial-gradient(ellipse at 50% 70%, rgba(255, 150, 60, .16), rgba(255, 120, 40, .05) 55%, transparent 75%); }
+      .cap { position: absolute; left: 160px; right: 160px; bottom: 92px; text-align: center; font-weight: 900; font-size: 66px; line-height: 1.12; letter-spacing: .01em; color: #fff;
+        text-shadow: 0 5px 0 #000, 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 0 22px rgba(0, 0, 0, .6); }
+      .cw { display: inline-block; }
+      @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-display: block; }
+      @font-face { font-family: "Typewriter"; src: url("assets/fonts/typewriter.woff2") format("woff2"); font-display: block; }
+      .ntsvg { position: absolute; left: 0; top: 0; overflow: visible; }
+      .note { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; font-family: Marker, sans-serif; color: #fff; line-height: 1;
+        text-shadow: 0 0 1px #111, 3px 3px 0 #111, -3px 3px 0 #111, 3px -3px 0 #111, -3px -3px 0 #111, 0 4px 0 #111, 0 6px 10px rgba(0,0,0,.5); }
+      .ntm { display: block; font-size: 64px; }
+      .nts { display: block; font-size: 36px; color: #ffd84a; margin-top: 6px; }
+      .ledger { position: absolute; right: 90px; top: 110px; width: 620px; padding: 30px 40px 34px 70px; background: #f6efdc; color: #1b1410; border-radius: 6px;
+        box-shadow: 0 18px 40px rgba(0,0,0,.45); transform-origin: 50% 0%;
+        background-image: repeating-linear-gradient(transparent 0 61px, #b9cfe0 61px 63px), linear-gradient(90deg, transparent 52px, #e4a5a5 52px 55px, transparent 55px); background-position: 0 72px, 0 0; }
+      .ledger.lft { right: auto; left: 90px; }
+      .lh { font-family: Typewriter, monospace; font-size: 38px; letter-spacing: .04em; color: #1b1410; border-bottom: 4px solid #c8102e; padding-bottom: 8px; margin-bottom: 8px; }
+      .ledger ol { list-style: none; }
+      .ledger li { font-family: Marker, sans-serif; font-size: 58px; line-height: 63px; transform-origin: 0 50%; }
+      .lnum { font-family: Typewriter, monospace; font-size: 34px; color: #6b5a4a; }
+      .ltx { display: inline-block; }
+      .stamp { position: absolute; left: 760px; top: 770px; padding: 14px 40px; border: 12px solid #c8102e; border-radius: 16px; color: #c8102e; font-weight: 900; font-size: 128px;
+        letter-spacing: .1em; background: rgba(246, 239, 220, .12); text-shadow: 0 0 2px rgba(200,16,46,.6); }
+      .score { position: absolute; right: 90px; top: 96px; background: #ffd84a; color: #1b1410; padding: 18px 30px; border-radius: 14px; border: 6px solid #1b1410; box-shadow: 8px 8px 0 #1b1410; }
+      .srow { display: flex; justify-content: space-between; gap: 40px; font-weight: 900; font-size: 46px; letter-spacing: .04em; }
+      .srow b { font-size: 64px; min-width: 80px; text-align: right; }
+      .srow.doom { color: #2f6b3f; border-top: 4px solid #1b1410; margin-top: 4px; padding-top: 4px; }
+      .ticket { position: absolute; left: 90px; bottom: 90px; background: #f6efdc; color: #1b1410; padding: 22px 44px 24px; border-radius: 10px; border: 4px dashed #c8102e;
+        box-shadow: 0 0 0 10px #f6efdc, 0 18px 40px 10px rgba(0,0,0,.45); text-align: center; }
+      .tk1 { font-family: Typewriter, monospace; font-size: 30px; letter-spacing: .3em; color: #c8102e; }
+      .tk2 { font-family: Marker, sans-serif; font-size: 56px; margin-top: 4px; }
+      .tk3 { font-weight: 800; font-size: 28px; letter-spacing: .06em; margin-top: 4px; opacity: .8; }
+      .rew { position: absolute; inset: 0; background: rgba(10, 14, 30, .32); overflow: hidden; }
+      .rewtx { position: absolute; left: 100px; top: 80px; font-family: Typewriter, monospace; font-size: 96px; color: #fff; text-shadow: 4px 4px 0 #000; letter-spacing: .06em; }
+      .band { position: absolute; left: 0; right: 0; height: 42px; background: linear-gradient(transparent, rgba(255,255,255,.55) 45%, rgba(255,255,255,.2) 60%, transparent); }
+      .kin { position: absolute; left: 160px; right: 160px; bottom: 110px; text-align: center; color: #fff; font-weight: 900; font-size: 130px; line-height: 1.05; letter-spacing: .03em;
+        text-shadow: 0 7px 0 #000, 4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000, 0 0 40px rgba(0,0,0,.6); }
+      .kin.sm { font-size: 104px; }
+      .kin.top { bottom: auto; top: 110px; }
+      .kw { display: inline-block; }
+      .kl { color: #ff4a5e; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="783.632" data-width="1920" data-height="1080">
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0.000" data-duration="31.417" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="wish" data-composition-id="wish" data-composition-src="compositions/wish.html" data-start="31.417" data-duration="67.196" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="devil" data-composition-id="devil" data-composition-src="compositions/devil.html" data-start="98.613" data-duration="95.100" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reborn" data-composition-id="reborn" data-composition-src="compositions/reborn.html" data-start="193.713" data-duration="38.942" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="lightning" data-composition-id="lightning" data-composition-src="compositions/lightning.html" data-start="232.655" data-duration="59.469" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="break" data-composition-id="break" data-composition-src="compositions/break.html" data-start="292.125" data-duration="58.450" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="young" data-composition-id="young" data-composition-src="compositions/young.html" data-start="350.575" data-duration="47.304" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="tommy" data-composition-id="tommy" data-composition-src="compositions/tommy.html" data-start="397.879" data-duration="44.638" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="search" data-composition-id="search" data-composition-src="compositions/search.html" data-start="442.517" data-duration="42.504" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="crusade" data-composition-id="crusade" data-composition-src="compositions/crusade.html" data-start="485.021" data-duration="88.273" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reunion" data-composition-id="reunion" data-composition-src="compositions/reunion.html" data-start="573.294" data-duration="61.442" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="emperor" data-composition-id="emperor" data-composition-src="compositions/emperor.html" data-start="634.736" data-duration="58.435" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="road" data-composition-id="road" data-composition-src="compositions/road.html" data-start="693.171" data-duration="53.685" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ending" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="746.855" data-duration="36.777" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="vo-intro" class="clip" src="assets/audio/00_intro.wav" data-start="0.000" data-duration="30.817" data-track-index="2" data-volume="1"></audio>
+      <audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="783.632" data-track-index="3" data-volume="0.14"></audio>
+      <audio id="sfx" class="clip" src="assets/audio/sfx.wav" data-start="0" data-duration="783.632" data-track-index="5" data-volume="0.55"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

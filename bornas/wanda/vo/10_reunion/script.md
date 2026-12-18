@@ -1,4 +1,4 @@
-# Age 18: She remembers
+# Young adult: She remembers
 
 ### truth
 NARRATOR: Bit by bit, you find out what really happened. {0.35}
@@ -10,7 +10,7 @@ NARRATOR: And Doom never stopped wanting that power for himself. {0.6}
 NARRATOR: Then, her memories come flooding back. {0.4}
 NARRATOR: She looks at you. Then at Tommy. And this time, she knows. {0.5}
 NARRATOR: You're hers. You always were. {0.8}
-NARRATOR: But Doom makes his move. He steals the power for himself, and becomes almost a god. {0.35}
+NARRATOR: But Doom makes his move. He steals the power for himself, and becomes almost unstoppable. {0.35}
 NARRATOR: It takes heroes from every team on Earth to stop him. And it costs your team everything. The Young Avengers break apart. {0.5}
-NARRATOR: Your mother promises to spend the rest of her life fixing what she broke. {0.35}
-NARRATOR: Starting with the two boys she lost. {0.8}
+NARRATOR: Your mother vows to spend the rest of her life making up for what she broke. {0.35}
+NARRATOR: And this time, she remembers your name. {0.8}

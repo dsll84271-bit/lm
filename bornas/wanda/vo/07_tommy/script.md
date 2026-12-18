@@ -1,4 +1,4 @@
-# Age 16: Your brother
+# Teenager: Your brother
 
 ### facility
 NARRATOR: On a mission in New Jersey, your team breaks into a secret facility for super-powered kids. {0.35}
@@ -8,7 +8,7 @@ NARRATOR: His name is Tommy Shepherd. He's cocky, he's loud, and he's the fastes
 NARRATOR: He calls himself Speed. {0.5}
 
 ### twins
-NARRATOR: Same face. Same birthday. Two strangers raised by two different families. {0.35}
+NARRATOR: Same face. Two strangers, raised by two different families. {0.35}
 NARRATOR: And then it clicks. The Scarlet Witch's lost twins. Billy and Tommy. {0.4}
 NARRATOR: That's you. That's him. {0.4}
 NARRATOR: Your favorite hero isn't just your hero. {0.3}

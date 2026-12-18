@@ -1,4 +1,4 @@
-"""Builds the HyperFrames project for "What if you were born as Doctor Doom?".
+"""Builds the HyperFrames project for "What if Wanda was your mom?".
 
   python3 build.py            -> index.html + compositions/*.html (+ copies drawings/audio into assets/)
 Timing comes from each segment's voiceover/timings.json; a segment not voiced yet gets estimated
@@ -15,8 +15,8 @@ FG = "<!--FG-->"
 W, H = 1920, 1080
 CARD = 1.8      # chapter card before a segment's narration
 TAIL = 0.6      # breath after each segment
-TAILX = {"07_mask": 3.5}   # the mask chapter holds on Doom's eyes lighting up
-FORGE = "07_mask"          # this chapter is the fully animated forge sequence (sample/build_sample.py)
+TAILX = {"07_tommy": 1.0, "09_crusade": 1.0, "12_road": 1.4}   # a beat to land the big reveals
+FORGE = None
 SCRATCH = sys.argv[1] if len(sys.argv) > 1 else None
 sys.path.insert(0, str(HERE))
 import life  # noqa: E402
@@ -35,185 +35,209 @@ def inline_fg(name, prefix):
 
 # ---------- the shot list: one entry per narration line ----------
 # a shot: (kind, arg, move) ; kind img|map|title|text ; move names below ; a list splits the line evenly
-LOST = ["mom", "dad", "your face", "mom. again."]   # the running ledger of things you lose
+LOST = ["your nursery", "your whole first life", "your mom's memory of you", "your god-power"]   # the running ledger of what was taken
+LEDGER_TITLE = "THINGS THEY TOOK FROM YOU"
 L = lambda n, at, **k: {"k": "ledger", "n": n, "at": at, **k}
+KT = lambda text, **k: {"pop": [{"k": "kinetic", "text": text, **k}]}
+ST_ = lambda text, at: {"pop": [{"k": "stamp", "text": text, "at": at}]}
+N = lambda a, b, who=0, **k: {"note": (a, b), "who": who, **k}
 SEGS = [
     ("00_intro", None, None, [
-        [("img", "r_throne", "punch", {"nocut": True}), ("img", "r_doombots", "in", {"nocut": True})],
-        ("img", "mo_hell", "push_right"),
-        [("img", "g_battleworld", "in"), ("img", "em_world", "out")],
-        [("img", "mo_name", "in_slow"), ("img", "a_friend", "in")],
-        ("img", "intro_wagon", "in", {"pop": [{"k": "rew", "at": 0}]}),
-        ("title", "intro_mask", "out"),
+        ("img", "h_devil", "in", {"nocut": True}),
+        ("img", "h_crib", "push_right"),
+        ("img", "h_twomoms", "out"),
+        [("img", "h_engaged", "in"), ("img", "c_stranger", "in_slow2")],
+        ("img", "h_house", "in", {"pop": [{"k": "rew", "at": 0}]}),
+        ("title", "h_title", "out"),
     ]),
-    ("01_latveria", ("Age 0", "The Wagon"), "AGE 0 · LATVERIA", [
-        ("map", "latveria", None),
-        ("img", "l_flee", "left"),
-        ("img", "intro_parents", "right"),
-        ("img", "l_healer", "in", {"note": ("werner", "your dad"), "who": 0}),
-        ("img", "l_magic", "in_slow", {"note": ("cynthia", "your mom"), "who": 0}),
-        ("img", "l_tinker", "in", {"note": ("that's you", ""), "who": 0}),
+    ("01_wish", ("Before you exist", "The Wish"), "BEFORE YOU EXIST · NEW JERSEY", [
+        ("img", "w_witch", "in", N("wanda maximoff", "your mom")),
+        ("img", "w_vision", "in_slow", N("the vision", "your dad")),
+        ("img", "h_house", "right"),
+        ("img", "w_wedding_home", "right"),
+        ("img", "w_machine", "in_slow"),
+        ("img", "w_agatha", "in", N("agatha harkness", "a witch")),
+        ("img", "w_agatha", "right"),
+        ("img", "w_wish", "in_slow"),
+        ("img", "w_twins", "in"),
+        ("img", "w_twins", "in_slow2", KT("TWICE.")),
+        ("img", "w_twins", "out"),
+        ("img", "w_glass", "in_slow"),
     ]),
-    ("02_deal", ("Age 4", "The Deal"), "AGE 4 · LATVERIA", [
-        ("img", "d_deal", "push_right"),
-        ("img", "d_hunt", "left"),
-        ("img", "d_window", "in_slow", {"fade": 0.6}),
-        ("img", "d_window", "out", {"pop": [L(1, "mother")]}),
-        ("img", "d_promise", "in"),
-        ("img", "d_hide", "out"),
+    ("02_devil", ("Age 1", "Taken"), "AGE 1 · NEW JERSEY", [
+        ("img", "d_perfect", "right"),
+        ("img", "d_gone", "in_slow"),
+        ("img", "d_apart", "left"),
+        ("img", "d_white", "in_slow"),
+        ("img", "d_thief", "in_slow"),
+        ("img", "d_deal", "push_right", N("master pandemonium", "")),
+        ("img", "d_pandemonium", "punch"),
+        ("img", "d_pandemonium", "in"),
+        ("img", "d_take", "in", {"pop": [L(1, "takes")]}),
+        ("img", "d_truth", "in"),
+        ("img", "d_mephisto", "in", N("mephisto", "the devil", 0)),
+        ("img", "h_devil", "push_right"),
+        ("img", "d_fade", "in_slow", {"pop": [L(2, "gone")]}),
+        ("img", "d_erase", "in", {"pop": [L(3, "erases")]}),
+        ("img", "d_morning", "out"),
     ]),
-    ("03_alps", ("Age 11", "The Mountains"), "AGE 11 · LATVERIA", [
-        ("img", "a_friend", "in", {"note": ("valeria", ""), "who": 1}),
-        ("img", "a_guards", "left"),
-        ("img", "a_sickbed", "right"),
-        ("img", "a_order", "punch"),
-        ("img", "a_snow", "left"),
-        ("img", "a_coat", "in_slow"),
-        ("img", "a_boris", "right", {"note": ("boris", ""), "who": 0}),
-        ("img", "a_vow", "in", {"pop": [L(2, "two", hold=2.4)]}),
-        ("img", "a_vow", "push_face", {"pop": [{"k": "kinetic", "text": "THE KING WILL PAY."}]}),
+    ("03_reborn", ("Born again", "Billy Kaplan"), "AGE 0 · NEW YORK CITY", [
+        ("img", "r_city", "right"),
+        [("img", "r_kaplans", "in", N("jeff kaplan", "heart doctor", 1)), ("img", "r_kaplans", "in_slow2", N("rebecca kaplan", "psychologist", 0))],
+        ("img", "r_kaplans", "in_slow", N("that's you", "", 0)),
+        ("img", "r_survive", "in_slow"),
+        ("img", "r_nerd", "in"),
+        ("img", "r_poster", "right"),
+        ("img", "r_poster", "in"),
     ]),
-    ("04_trunk", ("Teenager", "The Trunk"), "TEENAGER · LATVERIA", [
-        ("img", "t_trunk", "out"),
-        ("img", "t_trunk", "in"),
-        ("img", "t_trunk", "books"),
-        ("img", "t_valeria", "in"),
-        ("img", "t_love", "in_slow"),
-        ("img", "t_genius", "right"),
-        [("img", "t_squad", "left"), ("img", "t_squad", "robot")],
-        ("map", "america", None),
+    ("04_lightning", ("Teenager", "The Woman in Red"), "TEENAGER · NEW YORK", [
+        ("img", "l_bully", "in"),
+        ("img", "l_ground", "in_slow"),
+        ("img", "l_healer", "right"),
+        ("img", "l_healer", "in"),
+        ("img", "l_stand", "in"),
+        ("img", "l_gone", "in_slow"),
+        ("img", "l_healer", "in_slow2"),
+        ("img", "l_between", "left"),
+        ("img", "l_bolt", "shake", {"flash": True}),
+        ("img", "l_scared", "out"),
+        ("img", "l_practice", "in_slow"),
+        ("img", "l_fly", "in"),
+        ("img", "l_practice", "desk"),
     ]),
-    ("05_university", ("New York", "Reed Richards"), "COLLEGE · NEW YORK", [
-        ("img", "u_reed", "in", {"note": ("reed richards", ""), "who": 1}),
-        ("img", "u_reed", "right", {"lead": 1}),
-        ("img", "u_reed", "left"),
-        ("img", "u_machine", "in_slow"),
-        ("img", "u_notes", "left"),
-        ("img", "u_notes", "victor_angry"),
-        ("img", "u_machine", "punch_machine"),
-        ("img", "u_portal", "in_slow"),
-        ("img", "u_boom", "shake", {"flash": True}),
-        ("img", "u_mirror", "mirror"),
-        ("img", "u_mirror", "out", {"pop": [L(3, "face")]}),
-        ("img", "u_expelled", "left", {"pop": [{"k": "stamp", "text": "EXPELLED", "at": "expels"}]}),
+    ("05_break", ("Meanwhile", "The Avengers Fall"), "MEANWHILE · AVENGERS MANSION", [
+        ("img", "b_pool", "right"),
+        ("img", "b_pool", "in", N("the wasp", "an avenger", 1)),
+        ("img", "b_crack", "punch"),
+        ("img", "b_memories", "in_slow"),
+        ("img", "b_memories", "out"),
+        [("img", "b_mansion", "shake", {"flash": True}), ("img", "b_vision", "in")],
+        ("img", "b_rewrite", "out"),
+        ("img", "b_words", "in_slow"),
+        ("text", "b_words", "in_slow2", {"text": "NO MORE MUTANTS."}),
+        [("img", "b_mday", "left"), ("img", "b_vanish", "in_slow")],
+        ("img", "d_gone", "in_slow"),
     ]),
-    ("06_himalayas", ("Tibet", "The Monks"), "TIBET", [
-        ("map", "tibet", None),
-        ("img", "h_climb", "left"),
-        ("img", "h_climb", "yeti"),
-        ("img", "h_temple", "out"),
-        ("img", "h_monks", "in"),
-        ("img", "h_leader", "in_slow"),
-        ("text", "h_leader", "in", {"text": "DOCTOR DOOM"}),
+    ("06_young", ("Teenager", "Young Avengers"), "TEENAGER · NEW YORK", [
+        ("img", "y_protocol", "in_slow"),
+        ("img", "y_ironlad", "in", N("iron lad", "from the future")),
+        ("img", "y_list", "in_slow", N("that's you", "", 0)),
+        ("img", "y_team", "right"),
+        ("img", "y_name", "in", KT("WICCAN.")),
+        ("img", "y_teddy", "in", N("teddy altman", "hulkling")),
+        ("img", "y_together", "in_slow"),
     ]),
-    ("07_mask", ("Tibet", "The Mask"), "TIBET", [
-        ("img", "m_forge", "right"),
-        ("img", "m_forge", "mask"),
-        [("img", "m_puton", "in"), ("img", "m_reveal", "reveal", {"fade": 0.3})],
+    ("07_tommy", ("Teenager", "Your Brother"), "TEENAGER · NEW JERSEY", [
+        ("img", "t_breakin", "left"),
+        ("img", "t_blur", "right"),
+        ("img", "t_face", "punch"),
+        ("img", "t_face", "in", N("tommy shepherd", "")),
+        ("img", "t_speed", "in", KT("SPEED.")),
+        ("img", "t_mirror", "out"),
+        ("img", "t_click", "in_slow"),
+        ("img", "t_mirror", "in"),
+        ("img", "t_mom", "in"),
+        ("img", "t_mom", "in_slow2", KT("SHE'S YOUR MOM.")),
     ]),
-    ("08_return", ("Latveria", "The Return"), "LATVERIA", [
-        [("map", "home", None), ("img", "r_army", "left")],
-        ("img", "r_join", "in", {"pop": [{"k": "ticket", "at": .6}]}),
-        ("img", "r_tunnel", "push_right"),
-        ("img", "r_throne", "in_slow"),
-        ("img", "r_doombots", "in"),
-        ("img", "r_doomstadt", "out"),
-        ("img", "r_utopia", "right"),
-        ("img", "r_statue", "in"),
-        ("img", "r_valeria", "left"),
+    ("08_search", ("Teenager", "The Man Who Took You"), "TEENAGER · NEW JERSEY", [
+        ("img", "s_town", "left"),
+        ("img", "s_old", "in_slow", N("master pandemonium", "retired")),
+        ("img", "s_advice", "in"),
+        ("img", "s_old", "in"),
+        ("img", "s_listen", "in_slow"),
+        ("img", "s_family", "right", {"pop": [{"k": "ticket", "at": .6}]}),
+        ("img", "s_stop", "in_slow"),
     ]),
-    ("09_fantastic", ("New York", "The Fantastic Four"), "NEW YORK", [
-        ("img", "f_rocket", "in"),
-        ("img", "f_four", "right"),
-        ("img", "f_capture", "in", {"note": ("sue storm", "the invisible girl"), "who": 1}),
-        ("img", "f_pirate", "left"),
-        ("img", "f_beaten", "in", {"pop": [{"k": "score", "at": "beat"}]}),
-        ("img", "f_villain", "in_slow"),
+    ("09_crusade", ("Young adult", "The Children's Crusade"), "YOUNG ADULT · EUROPE", [
+        ("img", "c_lose", "shake", {"flash": True}),
+        ("img", "c_avengers", "left"),
+        ("img", "c_run", "right"),
+        ("img", "c_magneto", "in", N("magneto", "")),
+        ("img", "c_grandpa", "in"),
+        ("img", "c_grandpa", "out", ST_("NOT RELATED", "related")),
+        ("img", "c_pietro", "left", N("quicksilver", "your uncle")),
+        ("img", "c_grab", "right"),
+        [("map", "wundagore", None), ("img", "c_wundagore", "in_slow")],
+        ("img", "c_fake", "in"),
+        ("img", "c_robot", "punch", ST_("DOOMBOT", "robot")),
+        [("map", "latveria", None), ("img", "c_latveria", "in")],
+        ("img", "c_disguise", "in", N("that's you", "in disguise")),
+        ("img", "c_dress", "in_slow"),
+        ("img", "c_doom", "in", N("doctor doom", "her fiancé", 1)),
+        ("img", "c_stranger", "in"),
+        ("img", "c_stranger", "in_slow2"),
     ]),
-    ("10_mother", ("Once a year", "Your Mother"), "HELL", [
-        ("img", "mo_hell", "push_right", {"note": ("mephisto", "the devil"), "who": 0}),
-        ("img", "mo_lose", "out"),
-        ("img", "mo_strange", "in", {"note": ("doctor strange", ""), "who": 1}),
-        ("img", "mo_find", "in_slow"),
-        ("img", "mo_offer", "left"),
-        ("img", "mo_disgust", "in_slow"),
-        ("img", "mo_free", "out"),
-        ("img", "mo_free", "in", {"pop": [L(4, "twice")]}),
-        ("img", "mo_worth", "in_slow", {"pop": [{"k": "kinetic", "text": "WORTH IT."}]}),
-        ("img", "mo_baby", "in"),
-        ("img", "mo_save", "in_slow"),
-        ("img", "mo_name", "in"),
-        ("img", "mo_name", "in_slow2", {"pop": [{"k": "kinetic", "text": "VALERIA.", "top": True}]}),
+    ("10_reunion", ("Young adult", "She Remembers"), "YOUNG ADULT · LATVERIA", [
+        ("img", "c_dress", "out"),
+        ("img", "u_lifeforce", "in_slow"),
+        ("img", "u_swallow", "in"),
+        ("img", "u_doomwants", "in_slow"),
+        ("img", "u_flood", "punch"),
+        ("img", "u_knows", "in"),
+        ("img", "u_hug", "in_slow", KT("YOU ALWAYS WERE.")),
+        ("img", "u_godlike", "out", {"flash": True}),
+        [("img", "u_battle", "shake"), ("img", "u_apart", "in_slow")],
+        ("img", "u_vow", "in"),
+        ("img", "u_name", "in_slow"),
     ]),
-    ("11_god", ("Years later", "God Emperor"), "BATTLEWORLD", [
-        ("img", "g_dying", "in_slow"),
-        ("img", "g_steal", "in"),
-        ("img", "g_battleworld", "out"),
-        ("img", "g_family", "right"),
-        ("img", "g_forget", "left"),
-        ("img", "g_reed", "in"),
-        ("img", "g_question", "in"),
-        [("img", "g_admit", "in_slow"), ("text", "g_admit", "in_slow2", {"text": "YES."})],
-        ("img", "g_heal", "in_slow"),
+    ("11_emperor", ("Adult", "Prince of the Stars"), "ADULT · THE KREE-SKRULL EMPIRE", [
+        ("img", "e_power", "in_slow"),
+        ("img", "e_god", "out"),
+        ("img", "e_god", "in", KT("BASICALLY, A GOD.")),
+        ("img", "e_heir", "in"),
+        ("img", "e_emperor", "out", N("teddy", "emperor")),
+        ("img", "e_propose", "in"),
+        ("img", "e_wedding", "in_slow"),
+        ("img", "e_tommy", "in", N("tommy", "your twin", 5)),
+        ("img", "e_poison", "left"),
+        ("img", "e_adrift", "in_slow"),
+        ("img", "e_stranded", "in"),
     ]),
-    ("12_emperor", ("Earth", "Emperor Doom"), "UNITED LATVERIA", [
-        ("img", "r_throne", "in_slow"),
-        ("img", "em_ironman", "in", {"note": ("iron man", "(sort of)"), "who": 0}),
-        ("img", "em_distrust", "left"),
-        ("img", "em_title", "right"),
-        ("img", "em_world", "in_slow"),
-        ("img", "em_promise", "in"),
-        ("img", "em_heroes", "out"),
-        ("img", "em_spell", "shake", {"flash": True}),
-        ("img", "em_valeria", "in_slow", {"note": ("valeria", "your goddaughter"), "who": 0}),
-        ("img", "em_deal", "in_slow"),
-        ("img", "em_reed", "in", {"lead": 1}),
-        ("img", "em_reed", "right", {"lead": 1}),
-        ("img", "em_fade", "in_slow", {"pop": [{"k": "kinetic", "text": "TAKE GOOD CARE OF MY WORLD."}]}),
-        ("img", "em_mask", "in_slow", {"fade": 0.5}),
+    ("12_road", ("Adult", "The Witches' Road"), "ADULT · EARTH", [
+        ("img", "o_crash", "shake", {"flash": True}),
+        ("img", "o_hurt", "in", {"pop": [L(4, "gone")]}),
+        ("img", "o_yaga", "in", N("baba yaga", "")),
+        ("img", "o_road", "in_slow"),
+        ("img", "o_mother", "in"),
+        ("img", "o_supreme", "punch", N("sorcerer supreme", "your mom")),
+        ("img", "o_made", "in_slow"),
+        [("img", "t_mom", "in"), ("img", "c_stranger", "in")],
+        ("img", "o_beside", "in_slow"),
     ]),
     ("13_ending", None, None, [
-        [("img", "d_window", "in", {"pop": [L(4, None, hl=["mother", "father", "face"], hold=0, side="left")]}), ("img", "a_vow", "in"), ("img", "u_mirror", "mirror")],
-        [("img", "r_throne", "in"), ("img", "g_battleworld", "in"), ("img", "em_world", "out")],
-        ("img", "a_coat", "in_slow"),
-        ("img", "e_question", "out"),
-        ("end", "m_reveal", None),
+        ("img", "z_recap", "in_slow"),
+        [("img", "d_take", "in", {"pop": [L(4, None, hl=["stolen", "born", "forgotten"], hold=0, side="left")]}), ("img", "d_morning", "in"), ("img", "r_kaplans", "in")],
+        [("img", "t_mirror", "in"), ("img", "e_wedding", "in"), ("img", "c_doom", "in")],
+        ("img", "z_question", "out"),
+        ("end", "z_end", None),
     ]),
 ]
 
-# flash-forward cold open: the ending's "You became a king. A god. The ruler of the whole world."
-COLD = None   # v5: the hook (00_intro) replaces the flash-forward cold open
+COLD = None   # the hook (00_intro) opens the film
 
 # life inside the shots
 PFX = {}
-for k in "a_snow a_coat a_boris a_vow h_climb h_temple".split(): PFX[k] = "snow"
-for k in "m_forge m_puton mo_hell mo_lose mo_find mo_offer mo_worth mo_disgust em_heroes u_boom em_spell".split(): PFX[k] = "embers"
-for k in "l_magic intro_parents h_monks g_steal em_fade mo_free g_heal t_trunk u_portal mo_strange em_title em_deal g_battleworld em_mask d_deal".split(): PFX[k] = "sparkle"
-for k in "mo_save mo_name".split(): PFX[k] = "sparkle"
-FIRE = set("t_love d_hunt a_guards r_tunnel d_window m_forge m_puton mo_hell mo_lose mo_find mo_offer mo_disgust mo_worth em_heroes".split())
-# sound on visible actions: drawing -> [(offset s, kind, gain dB)] ; (drawing, move) overrides
+for k in "h_devil d_mephisto d_deal b_mansion o_crash u_battle".split(): PFX[k] = "embers"
+for k in "w_witch w_wish h_title b_crack b_rewrite b_words u_flood o_supreme o_mother l_healer z_recap d_erase".split(): PFX[k] = "hex"
+for k in "c_lose e_power e_god l_practice l_fly y_name".split(): PFX[k] = "blue"
+for k in "w_twins w_glass u_hug u_lifeforce u_swallow e_wedding o_road o_beside z_end r_survive y_protocol".split(): PFX[k] = "sparkle"
+FIRE = set()
 SFX = {
-    "u_boom": [(0, "boom", -1)], "em_spell": [(0, "boom", -3)],
-    ("t_squad", "robot"): [(.35, "volley", -5)],
-    ("m_forge", "right"): [(.5, "clang", -11), (1.25, "clang", -12), (2.0, "clang", -11)],
-    ("m_forge", "mask"): [(.2, "hiss", -14)], "m_puton": [(.15, "hiss", -9)], "m_reveal": [(0, "braam", -5)],
-    "em_mask": [(0, "braam", -7)], "d_deal": [(0, "rumble", -9), (.4, "shimmer", -15)], "mo_hell": [(0, "rumble", -8), (.3, "shimmer", -15)],
-    "mo_lose": [(0, "rumble", -10)], "g_dying": [(0, "rumble", -11)], "em_valeria": [(.4, "heartbeat", -6)], "em_deal": [(.2, "heartbeat", -11), (.6, "shimmer", -16)],
+    "b_mansion": [(0, "boom", -2)], "o_crash": [(0, "boom", -2)], "l_bolt": [(0, "boom", -8), (.1, "shimmer", -12)], "c_lose": [(0, "rumble", -6), (.2, "shimmer", -12)],
+    "u_godlike": [(0, "braam", -5)], "u_battle": [(.1, "boom", -9)], "h_devil": [(0, "rumble", -8), (.3, "shimmer", -15)], "d_mephisto": [(0, "rumble", -8)],
+    "d_thief": [(.2, "heartbeat", -10)], "d_pandemonium": [(0, "braam", -8)], "d_take": [(.3, "heartbeat", -9)], "d_fade": [(.2, "shimmer", -13)],
+    "d_erase": [(.3, "shimmer", -12)], "b_crack": [(0, "braam", -6)], "c_robot": [(0, "clang", -10)], "t_blur": [(0, "whoosh", -8)], "t_speed": [(0, "whoosh", -9)],
+    "c_pietro": [(.1, "whoosh", -9)], "c_grab": [(0, "whoosh", -7)], "e_poison": [(.3, "heartbeat", -10)], "u_hug": [(.3, "shimmer", -12)],
+    "w_wish": [(.2, "shimmer", -11)], "w_twins": [(.2, "shimmer", -15)], "o_supreme": [(0, "braam", -7)], "u_lifeforce": [(0, "rumble", -9), (.4, "shimmer", -13)],
+    "l_healer": [(.4, "shimmer", -14)], "e_power": [(.2, "shimmer", -12)], "y_protocol": [(.2, "shimmer", -14)], "h_title": [(0, "shimmer", -12)],
 }
-for k in "l_magic h_monks g_steal em_title mo_free g_heal u_portal mo_strange intro_parents".split():
-    SFX.setdefault(k, [(.3, "shimmer", -15)])
-SFX[("t_trunk", "out")] = [(.3, "shimmer", -17)]
-SFX["mo_save"] = [(.2, "shimmer", -12)]
-SFX["mo_baby"] = [(.3, "heartbeat", -12)]
-SFX["r_doombots"] = [(.25, "clang", -19), (.75, "clang", -20)]
-SFX["em_ironman"] = [(.2, "clang", -17)]
-# the score follows the story; 12_emperor turns to elegy at its 8th line (the last spell)
-MOOD = {"00": "warm", "01": "warm", "02": "warm", "03": "warm", "04": "mystery", "05": "mystery", "06": "rise", "07": "rise",
-        "08": "rise", "09": "dark", "10": "dark", "11": "epic", "12": "epic", "13": "elegy"}
-MOOD_TURN = ("12_emperor", 7, "elegy")
-BED = {"snow": ("wind", -5)}
-for k in FIRE: BED[k] = ("crackle", -9)
-for k in "mo_hell mo_lose mo_find mo_offer mo_disgust mo_worth mo_free g_dying g_steal g_battleworld em_deal".split(): BED[k] = ("drone", -9)
+# the score follows the story
+MOOD = {"00": "mystery", "01": "warm", "02": "dark", "03": "warm", "04": "mystery", "05": "dark", "06": "rise", "07": "rise",
+        "08": "mystery", "09": "dark", "10": "epic", "11": "epic", "12": "rise", "13": "elegy"}
+MOOD_TURN = ("10_reunion", 4, "warm")
+BED = {}
+for k in "h_devil d_mephisto d_fade u_lifeforce u_swallow e_god e_adrift e_stranded o_yaga".split(): BED[k] = ("drone", -10)
+for k in "o_road o_mother o_made o_beside".split(): BED[k] = ("wind", -14)
 
 # camera moves: (scale0, fx0, fy0) -> (scale1, fx1, fy1), focus as fractions of the frame
 MOVES = {
@@ -224,29 +248,19 @@ MOVES = {
     "right": ((1.1, .42, .5), (1.1, .58, .5)),
     "push_right": ((1.04, .45, .5), (1.18, .62, .45)),
     "punch": ((1.0, .5, .45), (1.35, .5, .3)),
-    "push_face": ((1.05, .4, .45), (1.5, .37, .38)),
-    "books": ((1.4, .5, .52), (1.7, .5, .55)),
-    "robot": ((1.3, .82, .55), (1.6, .87, .5)),
-    "victor_angry": ((1.35, .72, .45), (1.6, .73, .4)),
-    "punch_machine": ((1.1, .5, .45), (1.45, .5, .4)),
     "shake": ((1.05, .5, .5), (1.2, .5, .5)),
-    "mirror": ((1.15, .4, .45), (1.4, .72, .38)),
-    "yeti": ((1.3, .7, .45), (1.65, .77, .42)),
-    "mask": ((1.4, .62, .5), (1.8, .63, .5)),
-    "reveal": ((1.6, .5, .32), (1.0, .5, .5)),
     "in_slow2": ((1.12, .5, .42), (1.2, .5, .38)),
+    "desk": ((1.3, .66, .78), (1.6, .72, .86)),
 }
 
 # ---------- the map (equirectangular, viewBox of assets/img/world.svg) ----------
 MW, MH = 2752.766, 1537.631
 X = lambda lon: 7.6466 * (lon + 180) - 106
 Y = lambda lat: 416 - 7.65 * (lat - 44)
-PLACES = {"LAT": (X(21.5), Y(45.0)), "NY": (X(-74.0), Y(40.7)), "TIB": (X(86.0), Y(29.5))}
+PLACES = {"NY": (X(-74.0), Y(40.7)), "WUN": (X(19.5), Y(43.3)), "LAT": (X(23.0), Y(46.2))}
 MAPS = {  # route, camera from -> to (zoom, cx, cy), the pin that lands, its label
-    "latveria": (None, (0.75, 1376, 700), (3.2, PLACES["LAT"][0], PLACES["LAT"][1] + 20), "LAT", "LATVERIA", "a fictional country"),
-    "america": (("LAT", "NY"), (2.2, PLACES["LAT"][0], PLACES["LAT"][1]), (1.45, 1070, 470), "NY", "NEW YORK", "USA"),
-    "tibet": (("NY", "TIB"), (1.6, PLACES["NY"][0], PLACES["NY"][1]), (0.95, 1316, 520), "TIB", "TIBET", "the Himalayas"),
-    "home": (("TIB", "LAT"), (2.0, PLACES["TIB"][0], PLACES["TIB"][1]), (2.2, 1680, 470), "LAT", "LATVERIA", "home"),
+    "wundagore": (("NY", "WUN"), (1.5, PLACES["NY"][0], PLACES["NY"][1]), (2.0, 1500, 470), "WUN", "MOUNT WUNDAGORE", "where she grew up"),
+    "latveria": (("WUN", "LAT"), (3.0, PLACES["WUN"][0], PLACES["WUN"][1]), (3.4, PLACES["LAT"][0] - 10, PLACES["LAT"][1] + 10), "LAT", "LATVERIA", "doom's country"),
 }
 
 
@@ -286,7 +300,7 @@ def img_cam(scale, fx, fy):  # the drawing is W x H; place focus (fx, fy) at the
 DW, DH = 2400, 1350   # drawing size
 BOX = json.loads((HERE / "boxes.json").read_text()) if (HERE / "boxes.json").exists() else {}
 CUTTABLE = {"in", "in_slow", "out", "left", "right", "push_right", "in_slow2"}
-NOCUT = {"e_question"}   # drawings that must play as one framing (e_question is a split screen)
+NOCUT = {"z_question", "h_twomoms", "t_mirror"}   # split screens play as one framing
 
 
 def _over(name, dur):
@@ -505,7 +519,7 @@ class Scene:
                 self.js.append(f'tl.fromTo("#{lid} li:nth-child({i + 1})", {{color: "#1b1410", scale: 1}}, {{color: "#c8102e", scale: 1.12, duration: .16, ease: "power2.out", transformOrigin: "0% 50%"}}, {ta:.3f});')
                 self.js.append(f'tl.to("#{lid} li:nth-child({i + 1})", {{scale: 1, duration: .3, ease: "power2.inOut", transformOrigin: "0% 50%"}}, {ta + .2:.3f});')
                 ev.append((ta, "pop", -20))
-            self.clip(f'<div id="{lid}" class="ledger{" lft" if spec.get("side") == "left" else ""}"><div class="lh">THINGS YOU\'VE LOST</div><ol>{"".join(items)}</ol></div>', t0, end - t0, 6)
+            self.clip(f'<div id="{lid}" class="ledger{" lft" if spec.get("side") == "left" else ""}"><div class="lh">{LEDGER_TITLE}</div><ol>{"".join(items)}</ol></div>', t0, end - t0, 6)
             sx_ = -760 if spec.get("side") == "left" else 760
             self.js.append(f'tl.fromTo("#{lid}", {{x: {sx_}, rotation: 8}}, {{x: 0, rotation: 2.5, duration: .45, ease: "back.out(1.4)"}}, {t0:.3f});')
             self.js.append(f'tl.to("#{lid}", {{x: {sx_}, rotation: 8, duration: .3, ease: "power2.in"}}, {end - .32:.3f});')
@@ -527,7 +541,7 @@ class Scene:
         elif k == "ticket":
             tid = self.uid("tk")
             end = min(shot_end + 2.5, at + 4.6)
-            self.clip(f'<div id="{tid}" class="ticket"><div class="tk1">QUICK QUESTION</div><div class="tk2">who should be born next?</div>'
+            self.clip(f'<div id="{tid}" class="ticket"><div class="tk1">QUICK QUESTION</div><div class="tk2">who should be your mom next?</div>'
                       f'<div class="tk3">tell me in the comments &#8595;</div></div>', at, end - at, 6)
             self.js.append(f'tl.fromTo("#{tid}", {{opacity: 0, y: 160, rotation: -9}}, {{opacity: 1, y: 0, rotation: -3, duration: .45, ease: "back.out(1.6)"}}, {at:.3f});')
             self.js.append(f'tl.to("#{tid}", {{opacity: 0, y: 160, duration: .3, ease: "power2.in"}}, {end - .32:.3f});')
@@ -597,7 +611,7 @@ class Scene:
         else:  # sparkle: points of light that drift up and twinkle
             for i in range(28):
                 x0, y0, sz = r.uniform(80, 1840), r.uniform(80, 1000), r.uniform(4, 9)
-                dots.append(f'<i class="pt spark" style="width:{sz:.0f}px;height:{sz:.0f}px"></i>')
+                dots.append(f'<i class="pt spark{ {"hex": " hx", "blue": " bl"}.get(kind, "")}" style="width:{sz:.0f}px;height:{sz:.0f}px"></i>')
                 tw.append((i, {"x": round(x0), "y": round(y0)}, {"x": round(x0 + r.uniform(-30, 30)), "y": round(y0 - r.uniform(30, 90))}))
                 per = r.uniform(.5, 1.1); reps = max(1, int(dur / per) - 1)
                 self.js.append(f'tl.fromTo("#{pid} i:nth-child({i + 1})", {{opacity: 0}}, {{opacity: 1, duration: {per / 2:.2f}, repeat: {reps}, yoyo: true, ease: "sine.inOut"}}, {t0 + r.uniform(0, .6):.3f});')
@@ -887,7 +901,7 @@ def build():
                     if MAPS[arg][0]: sfx.append([t + pa + .1, "whoosh", 0, -14])
                 elif kind == "title":
                     sc.img(arg, move, pa, pd, {})
-                    sc.overlay_text('<div class="t1">What if you were born as</div><div class="t2">DOCTOR DOOM?</div>', pa + .3, pd - .3, "title")
+                    sc.overlay_text('<div class="t1">What if</div><div class="t2">WANDA WAS YOUR MOM?</div>', pa + .3, pd - .3, "title")
                     sfx.append([t + pa + .3, "braam", 0, -6]); hide.append((t + pa, t + pa + pd))
                 elif kind == "text":
                     sc.img(arg, move, pa, pd, {})
@@ -895,7 +909,7 @@ def build():
                     sfx.append([t + pa + .15, "braam", 0, -5]); hide.append((t + pa, t + pa + pd))
                 elif kind == "end":
                     sc.img(arg, "out", pa, pd, {})
-                    sc.overlay_text('<div class="t1">Who should be born next?</div><div class="t3">Tell me in the comments</div>', pa + .4, pd - .4, "title endt")
+                    sc.overlay_text('<div class="t1">Who should be your mom next?</div><div class="t3">Tell me in the comments</div>', pa + .4, pd - .4, "title endt")
                     hide.append((t + pa, t + pa + pd))
         if tagtxt:
             sc.tag(tagtxt, lead, secs)
@@ -941,7 +955,7 @@ def build():
         h, r = divmod(x, 3600); m, s = divmod(r, 60)
         return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
     (DOOM / "deliver").mkdir(exist_ok=True)
-    (DOOM / "deliver" / "doom.srt").write_text("".join(f"{i + 1}\n{ts(a)} --> {ts(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))
+    (DOOM / "deliver" / "wanda.srt").write_text("".join(f"{i + 1}\n{ts(a)} --> {ts(b)}\n{x}\n\n" for i, (a, b, x) in enumerate(srt)))
     (DOOM / "deliver" / "chapters.txt").write_text("".join(f"{int(a // 60)}:{int(a % 60):02d} {n}\n" for a, n in chapters))
     print(f"total {total:.1f}s  voiced={all_voiced}  scenes={len(hosts)}  sfx={len(sfx)}")
 
@@ -990,6 +1004,8 @@ INDEX = """<!doctype html>
       .snow { background: #fff; }
       .ember { background: #ffb347; box-shadow: 0 0 10px 3px rgba(255, 120, 40, .8); }
       .spark { background: #fffbe8; box-shadow: 0 0 12px 4px rgba(255, 230, 150, .85); opacity: 0; }
+      .spark.hx { background: #ffd6e0; box-shadow: 0 0 12px 4px rgba(255, 45, 85, .85); }
+      .spark.bl { background: #e6f4ff; box-shadow: 0 0 12px 4px rgba(88, 180, 255, .85); }
       .flick { background: radial-gradient(ellipse at 50% 70%, rgba(255, 150, 60, .16), rgba(255, 120, 40, .05) 55%, transparent 75%); }
       .cap { position: absolute; left: 160px; right: 160px; bottom: 92px; text-align: center; font-weight: 900; font-size: 66px; line-height: 1.12; letter-spacing: .01em; color: #fff;
         text-shadow: 0 5px 0 #000, 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 0 22px rgba(0, 0, 0, .6); }

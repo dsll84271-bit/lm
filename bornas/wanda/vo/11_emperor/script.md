@@ -1,8 +1,8 @@
-# Age 21: Prince of the stars
+# Adult: Prince of the stars
 
 ### prophecy
 NARRATOR: The older you get, the more powerful you become. {0.35}
-NARRATOR: A prophecy says one day you'll be the Demiurge. A being with the power to create entire realities. {0.4}
+NARRATOR: A prophecy says one day you'll be the Demiurge. A being so powerful, it could rewrite the rules of magic itself. {0.4}
 NARRATOR: Basically, a god. {0.5}
 
 ### wedding
@@ -13,6 +13,6 @@ NARRATOR: The wedding mixes Jewish tradition with alien ceremony. You become the
 NARRATOR: And somewhere in the crowd, your brother Tommy is watching. {0.6}
 
 ### poison
-NARRATOR: But empires have enemies. At a summit of galactic leaders, someone poisons everyone in the room. {0.35}
+NARRATOR: But empires have enemies. At a summit of galactic leaders, someone poisons the entire council. {0.35}
 NARRATOR: You and Teddy vanish. The whole galaxy thinks you're dead. {0.4}
 NARRATOR: You're not. You're stranded. Somewhere out in deep space. {0.6}

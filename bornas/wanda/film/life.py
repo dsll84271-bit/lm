@@ -13,22 +13,20 @@ Overrides per drawing (ACT) change direction, speed or the action for one figure
 import random, zlib
 
 ACT = {   # drawing -> {figure index: {"dir": -1|0|1, "speed": k, "act": name}}; dir 0 walks toward the camera
-    "a_friend": {0: {"dir": 0}, 1: {"dir": 0}},
-    "a_snow": {0: {"speed": .55}, 1: {"speed": .8}},
-    "d_hunt": {0: {"dir": 0}, 1: {"dir": 0}},
-    "g_forget": {i: {"dir": 0} for i in range(1, 7)},
-    "r_tunnel": {0: {"speed": .35}},
-    "u_expelled": {0: {"speed": .7}},
-    "r_join": {1: {"dir": 0}},
-    "g_family": {2: {"dir": 0}},
-    "u_boom": {0: {"fling": (-170, -90, -28)}},          # thrown back by the blast, tumbling
-    "f_capture": {1: {"float": 14}},                      # Sue drifts inside the bubble
-    "em_valeria": {1: {"drift": (60, 0)}},               # Doom steps toward the child
-    "em_reed": {1: {"drift": (-40, 0)}},
-    "a_coat": {0: {"drift": (45, 0)}},                    # Boris steps toward Victor with the coat
-    "d_promise": {0: {"drift": (-40, 0)}},
-    "u_machine": {0: {"drift": (50, 0)}},
-    "u_portal": {0: {"fling": (-22, 0, -5)}},             # recoils from what he sees
+    "d_take": {0: {"drift": (-70, 0)}},                   # Pandemonium leaves with the babies
+    "l_healer": {1: {"drift": (-40, 0)}},                 # the woman in red kneels toward you
+    "c_fake": {0: {}, 1: {"drift": (90, 0)}},            # you walk toward her
+    "l_bolt": {1: {"fling": (170, -90, 28)}},             # the bully is thrown back
+    "u_swallow": {0: {"float": 16}},
+    "l_fly": {0: {"float": 18}},
+    "e_god": {0: {"float": 10}},
+    "e_stranded": {0: {"float": 12}, 1: {"float": 9}},
+    "u_hug": {1: {"drift": (50, 0)}, 2: {"drift": (-50, 0)}},
+    "o_beside": {0: {"speed": .55}, 1: {"speed": .55}},
+    "o_road": {0: {"speed": .5}},
+    "t_breakin": {i: {"speed": .7} for i in range(4)},
+    "c_run": {i: {"speed": 1.1} for i in range(3)},
+    "s_town": {0: {"speed": .6}, 1: {"speed": .6}},
 }
 
 def _merge(acting, faces):
@@ -43,76 +41,89 @@ def _merge(acting, faces):
 # angles ({"armR": (upper, fore), "lean": deg, "head": deg}); the first key (at 0) sets the start pose.
 ST = {"armL": (-12, -6), "armR": (12, 6)}
 DOWN = {"armL": (-8, -3), "armR": (8, 3)}
+CAST = {"armL": (-70, -100), "armR": (70, 100)}
+UP = {"armL": (-150, -165), "armR": (150, 165)}
 def K(*keys):
     return {"keys": list(keys)}
 
 ACTING = {
-    "a_vow": {0: K((0, {**DOWN, "head": 7, "lean": 2}, .01, "none"),
-                   (.48, {"armR": (160, 175), "head": 0, "lean": -2}, .35, "power3.out"),
-                   (.8, {"armR": (168, 178), "lean": -3}, .15, "power2.out"), (.86, {"armR": (160, 175)}, .3, "power2.inOut"))},
-    "a_order": {0: K((0, {**ST, "head": 0}, .01, "none"), (.22, {"armR": (92, 90), "lean": -3, "head": -4}, .22, "power4.out"))},
-    "a_coat": {0: K((0, {"armR": (25, 40)}, .01, "none"), (.15, {"armR": (70, 80), "lean": -3}, 1.6, "sine.inOut")),
-               1: K((0, {"head": 0}, .01, "none"), (.55, {"head": -6}, .6, "sine.inOut"))},
-    "d_promise": {0: K((0, {"armR": (20, 28)}, .01, "none"), (.1, {"armR": (70, 80)}, 1.4, "sine.inOut")),
-                  1: K((0, {"head": 0}, .01, "none"), (.62, {"head": 6}, .25, "sine.inOut"), (.68, {"head": -1}, .25, "sine.inOut"),
-                       (.74, {"head": 5}, .25, "sine.inOut"), (.8, {"head": 0}, .3, "sine.inOut"))},
-    "t_valeria": {1: K((0, {"armR": (30, 40)}, .01, "none"), (.05, {"armR": (75, 85), "lean": -3}, .5, "power2.out"),
-                       (.35, {"armR": (45, 55)}, .5, "sine.inOut"), (.5, {"armR": (80, 90), "lean": -4}, .45, "power2.out")),
-                  0: K((0, {"head": 0}, .01, "none"), (.7, {"head": 8}, .5, "power2.out"))},
-    "u_notes": lambda d: ({1: K((0, {**DOWN, "head": 0}, .01, "none"), (.6, {"head": -7, "lean": -2}, .3, "power2.out"))} if d > 4 else
-                          {1: K((0, {**DOWN}, .01, "none"), (.05, {"armR": (95, 88), "lean": -5, "head": -4}, .2, "power4.out")),
-                           0: {"drift": (-60, 0)}}),
-    "h_leader": lambda d: ({0: K((0, ST, .01, "none"), (.3, {"armL": (-60, -70), "armR": (60, 70)}, 1.4, "sine.inOut"))} if d > 4 else
-                           {0: K((0, {"armL": (-60, -70), "armR": (60, 70)}, .01, "none"),
-                                 (.12, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .35, "power3.out"))}),
-    "r_tunnel": {0: {"speed": .35}, 1: K((0, ST, .01, "none"), (.45, {"armR": (92, 90), "head": -3}, .35, "power3.out"))},
-    "r_valeria": {0: K((0, {**DOWN, "lean": 0}, .01, "none"), (.22, {"armL": (-25, 150), "armR": (25, -150), "lean": 4, "head": 5}, .45, "power2.out")),
-                  1: K((0, {"head": 0}, .01, "none"), (.18, {"head": -4}, .8, "sine.inOut"))},
-    "mo_offer": {0: K((0, ST, .01, "none"), (.12, {"armR": (92, 90), "lean": -2}, .3, "power3.out")),
-                 1: K((0, {"head": 0, "lean": 0}, .01, "none"), (.4, {"head": 8, "lean": 4}, .4, "power2.out")), },
-    "em_title": {1: K((0, {"armL": (-60, -70), "armR": (60, 70)}, .01, "none"), (.35, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .6, "power2.out"))},
-    "em_heroes": {0: K((0, {"armL": (-70, -100), "armR": (70, 100)}, .01, "none"), (.5, {"armL": (-150, -165), "armR": (150, 165), "lean": -2}, .3, "power3.out"))},
-    "em_valeria": {0: {}, 1: {"drift": (60, 0), **K((0, {**DOWN, "head": 0}, .01, "none"), (.25, {"armR": (70, 80), "head": 9, "lean": 3}, 3.2, "sine.inOut"))}},
-    "em_deal": {0: K((0, ST, .01, "none"), (.3, {"armL": (-60, -70), "armR": (60, 70), "lean": 0}, 1.6, "sine.inOut"))},
-    "em_promise": {0: K((0, ST, .01, "none"), (.1, {"armL": (-60, -70), "armR": (60, 70)}, 1.2, "sine.inOut"))},
-    "em_reed": {0: K((0, {"head": 0, "lean": 0}, .01, "none"), (.2, {"head": 7, "lean": 3}, 2.5, "sine.inOut"), (.75, {"head": 2}, 1.0, "sine.inOut")),
-                1: {"drift": (-40, 0), **K((0, {"armR": (25, 35)}, .01, "none"), (.25, {"armR": (70, 80)}, 1.8, "sine.inOut"))}},
+    "l_healer": {1: K((0, {**ST, "head": 0}, .01, "none"), (.12, {"armR": (70, 80), "lean": -5, "head": 7}, 1.1, "sine.inOut"))},
+    "d_erase": {1: K((0, CAST, .01, "none"), (.35, {**UP, "lean": -2}, .8, "power2.out"))},
+    "c_stranger": lambda d: ({1: K((0, {"armR": (20, 28)}, .01, "none"), (.08, {"armR": (70, 80), "lean": -3}, 1.0, "sine.inOut"),
+                                   (.62, {"armR": (15, 20), "lean": 1, "head": 6}, .9, "sine.inOut"))} if d > 3 else
+                             {1: K((0, {"armR": (15, 20), "head": 6}, .01, "none"))}),
+    "w_agatha": {0: K((0, ST, .01, "none"), (.25, {"armR": (92, 90), "lean": -2}, .35, "power3.out"))},
+    "w_wish": {0: K((0, CAST, .01, "none"), (.3, {**UP, "lean": -2}, 1.0, "power2.out"))},
+    "b_crack": {0: K((0, {**DOWN, "head": 0}, .01, "none"), (.25, {"armL": (-25, 150), "armR": (25, -150), "head": 4}, .35, "power3.out"))},
+    "u_vow": {0: K((0, {**DOWN, "head": 6}, .01, "none"), (.4, {"armR": (160, 175), "head": 0, "lean": -2}, .4, "power3.out"))},
+    "l_between": {2: K((0, ST, .01, "none"), (.2, {"armL": (-60, -70), "armR": (60, 70), "lean": 2}, .3, "power3.out"))},
+    "s_advice": {0: K((0, ST, .01, "none"), (.3, {"armR": (92, 90), "head": -3}, .4, "power2.out"))},
+    "e_propose": {0: K((0, {"armR": (30, 40)}, .01, "none"), (.15, {"armR": (70, 80), "lean": -3}, 1.2, "sine.inOut"))},
+    "o_mother": {1: K((0, ST, .01, "none"), (.45, {"armR": (70, 80), "head": 5}, 1.0, "sine.inOut"))},
+    "u_name": {0: K((0, ST, .01, "none"), (.2, {"armR": (70, 80), "head": 6, "lean": -3}, 1.4, "sine.inOut"))},
+    "c_disguise": {0: K((0, {**ST, "head": 0}, .01, "none"), (.5, {"head": -8}, .3, "power2.out"), (.7, {"head": 8}, .35, "power2.inOut"), (.9, {"head": 0}, .3, "sine.inOut"))},
 }
 # ---- facial acting: (at, expression) per figure, pose to pose (at < 1 is a fraction of the shot) ----
 FACES = {
-    "l_tinker": {0: [(0, "determined"), (.45, "smile")]},
-    "l_magic": {0: [(0, "smile")], 1: [(0, "shock"), (.5, "smile")]},
-    "intro_parents": {0: [(0, "smile")], 1: [(0, "smile")]},
-    "d_window": {0: [(0, "worried"), (.45, "sad")]},
-    "d_promise": {0: [(0, "sad")], 1: [(0, "worried"), (.7, "sad")]},
-    "a_friend": {0: [(0, "neutral"), (.4, "smile")], 1: [(0, "smile")]},
-    "a_sickbed": {0: [(0, "worried")], 1: [(0, "sad")]},
-    "a_order": {0: [(0, "determined"), (.2, "angry")]},
-    "a_coat": {0: [(0, "determined"), (.55, "sad")], 1: [(0, "worried"), (.6, "sad")]},
-    "a_boris": {0: [(0, "worried")], 1: [(0, "sad")]},
-    "t_valeria": {0: [(0, "determined")], 1: [(0, "worried")]},
-    "t_love": {0: [(0, "neutral"), (.35, "smile")], 1: [(0, "smile")]},
-    "t_genius": {0: [(0, "determined"), (.5, "smile")]},
-    "u_reed": {0: [(0, "neutral"), (.35, "angry")], 1: [(0, "smile")]},
-    "u_notes": lambda d: ({0: [(0, "worried")], 1: [(0, "determined"), (.55, "angry")]} if d > 4 else {0: [(0, "shock")], 1: [(0, "angry")]}),
-    "u_portal": {1: [(0, "shock"), (.55, "sad")]},
-    "u_boom": {0: [(0, "shock")]},
-    "u_mirror": {0: [(0, "shock"), (.4, "sad")], 1: [(0, "angry")]},
-    "u_expelled": {0: [(0, "angry")], 1: [(0, "determined")]},
-    "r_utopia": {i: [(0, "smile")] for i in range(4)},
-    "r_statue": {1: [(0, "worried")], 2: [(0, "neutral"), (.5, "worried")]},
-    "r_valeria": {0: [(0, "shock"), (.4, "sad")]},
-    "mo_baby": {1: [(0, "worried")], 2: [(0, "worried")]},
-    "em_distrust": {1: [(0, "angry")], 2: [(0, "determined")], 3: [(0, "angry")]},
-    "em_ironman": {0: [(0, "determined"), (.5, "smile")]},
-    "g_question": {1: [(0, "determined")]},
-    "g_reed": {0: [(0, "determined")]},
-    "em_reed": {1: [(0, "worried"), (.55, "sad")]},
-    "mo_offer": {2: [(0, "neutral"), (.45, "shock")]},
+    "w_witch": {0: [(0, "determined"), (.6, "smile")]},
+    "w_machine": {0: [(0, "sad")], 1: [(0, "worried"), (.5, "sad")]},
+    "w_agatha": {1: [(0, "worried"), (.55, "determined")]},
+    "w_twins": {0: [(0, "shock"), (.3, "smile")]},
+    "w_glass": {0: [(0, "neutral"), (.4, "smile")]},
+    "d_gone": {0: [(0, "worried"), (.4, "shock")]},
+    "d_white": {0: [(0, "neutral")], 1: [(0, "worried"), (.5, "sad")]},
+    "d_truth": {0: [(0, "sad")], 1: [(0, "worried"), (.5, "shock")]},
+    "d_erase": {0: [(0, "sad"), (.55, "neutral")], 1: [(0, "sad"), (.4, "determined")]},
+    "d_morning": {0: [(0, "neutral"), (.6, "smile")]},
+    "r_kaplans": {0: [(0, "smile")], 1: [(0, "smile")]},
+    "r_poster": {0: [(0, "smile"), (.5, "determined")]},
+    "l_bully": {0: [(0, "worried"), (.5, "sad")], 1: [(0, "angry")]},
+    "l_ground": {0: [(0, "sad")]},
+    "l_healer": {0: [(0, "sad"), (.5, "shock")], 1: [(0, "sad"), (.6, "smile")]},
+    "l_stand": {0: [(0, "smile")], 1: [(0, "worried"), (.6, "determined")]},
+    "l_gone": {1: [(0, "worried"), (.5, "sad")]},
+    "l_between": {0: [(0, "angry")], 1: [(0, "worried")], 2: [(0, "worried"), (.3, "determined")]},
+    "l_bolt": {0: [(0, "angry")], 1: [(0, "shock")]},
+    "l_scared": {4: [(0, "shock"), (.6, "worried")]},
+    "l_practice": {0: [(0, "determined"), (.6, "smile")]},
+    "b_pool": {0: [(0, "smile"), (.6, "neutral")], 1: [(0, "smile")]},
+    "b_crack": {0: [(0, "neutral"), (.25, "shock")]},
+    "b_memories": {0: [(0, "shock"), (.5, "sad")]},
+    "b_words": {0: [(0, "sad"), (.6, "angry")]},
+    "y_list": {0: [(0, "neutral"), (.6, "smile")]},
+    "y_teddy": {0: [(0, "smile")], 1: [(0, "shock"), (.4, "smile")]},
+    "y_together": {0: [(0, "neutral"), (.4, "smile")], 1: [(0, "smile")]},
+    "t_face": {0: [(0, "neutral"), (.5, "smile")]},
+    "t_speed": {1: [(0, "shock"), (.6, "neutral")]},
+    "t_mirror": {0: [(0, "neutral"), (.5, "shock")], 1: [(0, "neutral"), (.5, "shock")]},
+    "t_click": {0: [(0, "shock")], 1: [(0, "shock"), (.6, "worried")]},
+    "t_mom": {1: [(0, "neutral"), (.4, "shock")]},
+    "s_advice": {1: [(0, "worried"), (.6, "sad")]},
+    "s_old": {0: [(0, "sad"), (.6, "neutral")]},
+    "s_listen": {0: [(0, "sad"), (.6, "neutral")]},
+    "s_stop": {1: [(0, "sad")]},
+    "c_lose": {0: [(0, "angry"), (.6, "shock")]},
+    "c_avengers": {2: [(0, "worried"), (.6, "sad")]},
+    "c_grandpa": {0: [(0, "smile")], 1: [(0, "shock")], 2: [(0, "neutral"), (.5, "angry")]},
+    "c_fake": {0: [(0, "neutral")], 1: [(0, "worried"), (.4, "smile")]},
+    "c_stranger": {0: [(0, "neutral")], 1: [(0, "smile"), (.45, "sad")]},
+    "c_doom": {0: [(0, "smile")]},
+    "c_disguise": {0: [(0, "worried")]},
+    "u_flood": {0: [(0, "shock"), (.6, "sad")]},
+    "u_knows": {0: [(0, "sad"), (.5, "smile")], 1: [(0, "worried"), (.45, "smile")], 2: [(0, "sad"), (.55, "smile")]},
+    "u_hug": {0: [(0, "smile")], 1: [(0, "smile")], 2: [(0, "smile")]},
+    "u_apart": {i: [(0, "sad")] for i in range(5)},
+    "u_vow": {0: [(0, "sad"), (.4, "determined")]},
+    "u_name": {0: [(0, "smile")], 1: [(0, "neutral"), (.5, "smile")]},
+    "e_propose": {0: [(0, "smile")], 1: [(0, "shock"), (.5, "smile")]},
+    "e_poison": {0: [(0, "neutral"), (.4, "shock")], 3: [(0, "neutral"), (.4, "shock")]},
+    "o_hurt": {0: [(0, "sad")], 1: [(0, "worried")]},
+    "o_nopower": {0: [(0, "determined"), (.5, "sad")]},
+    "o_mother": {0: [(0, "worried"), (.5, "smile")], 1: [(0, "determined"), (.5, "smile")]},
+    "o_made": {0: [(0, "sad"), (.6, "smile")], 1: [(0, "neutral"), (.6, "smile")]},
+    "o_beside": {0: [(0, "smile")], 1: [(0, "smile")]},
+    "z_end": {0: [(0, "smile")], 1: [(0, "smile")], 2: [(0, "smile")]},
 }
-_vow_long = ACTING.pop("a_vow")
-ACTING["a_vow"] = lambda d: ({0: {**_vow_long[0], "faces": [(0, "sad"), (.42, "angry")]}} if d > 3 else
-                             {0: {"faces": [(0, "sad")], **K((0, {**DOWN, "head": 9, "lean": 3}, .01, "none"))}})
 for _n, _f in FACES.items():
     _a = ACTING.get(_n)
     if callable(_f) or callable(_a):

@@ -1,4 +1,4 @@
-# Age 22: The Witches' Road
+# Adult: The Witches' Road
 
 ### crash
 NARRATOR: You make it back to Earth. Barely. {0.35}
@@ -8,7 +8,7 @@ NARRATOR: The only way to save him is to walk the Witches' Road. A path through 
 
 ### mother
 NARRATOR: And you don't walk it alone. {0.4}
-NARRATOR: Your mother is the Sorcerer Supreme now. The most powerful magic user on the planet. {0.35}
+NARRATOR: Your mother just took the title of Sorcerer Supreme. From Doctor Doom himself. {0.35}
 NARRATOR: The woman who made you, lost you, forgot you, and broke the world over you. {0.4}
 NARRATOR: For the first time in your life, she isn't a hero on a poster. Or a stranger in a castle. {0.4}
 NARRATOR: She's just your mom. Right beside you. {0.9}

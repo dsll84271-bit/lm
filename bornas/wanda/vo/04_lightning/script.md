@@ -1,4 +1,4 @@
-# Age 14: The woman in red
+# Teenager: The woman in red
 
 ### bully
 NARRATOR: School is rough. There's one kid who picks on you every single day. {0.35}
@@ -15,4 +15,4 @@ NARRATOR: And lightning comes out of your hands. {0.4}
 NARRATOR: You scare everyone in that schoolyard. Including yourself. {0.35}
 NARRATOR: And slowly, you figure out how it works. You say what you want, out loud, over and over. And the world does it. {0.4}
 NARRATOR: You can fly. Throw lightning. Teleport. {0.35}
-NARRATOR: You're fifteen. {0.6}
+NARRATOR: And you still have homework. {0.6}

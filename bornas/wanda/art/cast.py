@@ -352,9 +352,10 @@ def doctor(x, y, s=1, expr="worried", pose="stand", flip=False, prop=None):
 
 # ---------- magic ----------
 def hex_glow(x, y, rr=120, col=HEX):
+    core = HEX_L if col == HEX else tint(col, .6)
     return (f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr * 1.7:.0f}" fill="{col}" opacity=".16"/>'
             f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr:.0f}" fill="{col}" opacity=".35"/>'
-            f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr * .45:.0f}" fill="{HEX_L}" opacity=".95"/>')
+            f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rr * .45:.0f}" fill="{core}" opacity=".95"/>')
 
 
 def hex_wisps(x, y, n=5, rr=160, col=HEX, seed=1):

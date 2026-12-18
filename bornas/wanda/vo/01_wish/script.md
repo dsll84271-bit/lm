@@ -13,5 +13,5 @@ NARRATOR: Agatha shows her how to take raw magic, and shape it into something ne
 NARRATOR: Your mother pours all of it into one wish. A child. {0.5}
 NARRATOR: And it works. {0.3}
 NARRATOR: Twice. {0.6}
-NARRATOR: You're born William. Billy. And four minutes later, your twin brother, Thomas. Tommy. {0.4}
+NARRATOR: You're born William. Billy. And right after you, your twin brother, Thomas. Tommy. {0.4}
 NARRATOR: Your mother cries. Your father, who isn't supposed to be able to feel anything, holds you like you're made of glass. {0.6}
