@@ -1,11 +1,11 @@
 {
- "seconds": 44.959,
+ "seconds": 44.237,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "friend",
    "start": 0.4,
-   "end": 19.998,
+   "end": 19.135,
    "lines": [
     {
      "who": "NARRATOR",
@@ -16,51 +16,57 @@
     {
      "who": "NARRATOR",
      "text": "Then the king's soldiers come for your father. The king's wife is dying, and he wants her cured.",
-     "start": 5.961,
-     "end": 12.331
+     "start": 5.791,
+     "end": 12.161
     },
     {
      "who": "NARRATOR",
      "text": "Your father tries everything. But nobody can save her.",
-     "start": 12.912,
-     "end": 16.361
+     "start": 12.568,
+     "end": 16.017
     },
     {
      "who": "NARRATOR",
      "text": "So the king orders your father's death.",
-     "start": 16.939,
-     "end": 19.197
+     "start": 16.422,
+     "end": 18.574
     }
    ]
   },
   {
    "id": "snow",
-   "start": 19.998,
-   "end": 45.514,
+   "start": 19.135,
+   "end": 44.55,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He grabs you and runs, up into the frozen mountains. The horse bolts. Night falls.",
-     "start": 19.998,
-     "end": 26.154
+     "start": 19.135,
+     "end": 25.291
     },
     {
      "who": "NARRATOR",
      "text": "And your father wraps you in his own coat\u2026 and keeps nothing for himself.",
-     "start": 26.693,
-     "end": 31.209
+     "start": 25.668,
+     "end": 29.864
     },
     {
      "who": "NARRATOR",
      "text": "A man named Boris finds you both and carries you home. But your father never recovers.",
-     "start": 32.167,
-     "end": 38.25
+     "start": 30.535,
+     "end": 36.618
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's two.",
+     "start": 37.338,
+     "end": 38.143
     },
     {
      "who": "NARRATOR",
      "text": "And standing there, eleven years old, you make a promise. The king will pay.",
-     "start": 39.278,
-     "end": 44.528
+     "start": 38.557,
+     "end": 43.806
     }
    ]
   }

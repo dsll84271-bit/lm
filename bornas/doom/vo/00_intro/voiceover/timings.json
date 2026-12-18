@@ -1,35 +1,47 @@
 {
- "seconds": 21.442,
+ "seconds": 33.412,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "hook",
    "start": 0.4,
-   "end": 21.972,
+   "end": 33.536,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "You're born in the back of a wagon, in a country most people can't find on a map.",
+     "text": "If you were born as Doctor Doom, you'd take back your own country with an army of robots.",
      "start": 0.4,
-     "end": 6.207
+     "end": 5.849
     },
     {
      "who": "NARRATOR",
-     "text": "Your mother can do things nobody can explain. Your father can heal almost anyone.",
-     "start": 6.717,
-     "end": 11.911
+     "text": "You'd go to war with the devil himself. Every single year.",
+     "start": 6.155,
+     "end": 10.323
     },
     {
      "who": "NARRATOR",
-     "text": "And one day, the whole world will know you by a mask.",
-     "start": 12.474,
-     "end": 16.345
+     "text": "You'd become a god. And then, the ruler of the entire planet.",
+     "start": 10.604,
+     "end": 15.266
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the one life you'd give all of it up for? A little girl, named after the first girl you ever loved.",
+     "start": 15.664,
+     "end": 22.428
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But right now, you're a baby in the back of a wagon, in a country most people can't find on a map.",
+     "start": 23.004,
+     "end": 29.244
     },
     {
      "who": "NARRATOR",
      "text": "This is what it's like to be born as Victor von Doom.",
-     "start": 17.14,
-     "end": 21.011
+     "start": 29.657,
+     "end": 32.981
     }
    ]
   }

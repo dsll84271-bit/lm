@@ -85,7 +85,7 @@ SEGS = [
     ]),
     ("05_university", ("New York", "Reed Richards"), "COLLEGE · NEW YORK", [
         ("img", "u_reed", "in", {"note": ("reed richards", ""), "who": 1}),
-        ("img", "u_reed", "right"),
+        ("img", "u_reed", "right", {"lead": 1}),
         ("img", "u_reed", "left"),
         ("img", "u_machine", "in_slow"),
         ("img", "u_notes", "left"),
@@ -167,8 +167,8 @@ SEGS = [
         ("img", "em_spell", "shake", {"flash": True}),
         ("img", "em_valeria", "in_slow", {"note": ("valeria", "your goddaughter"), "who": 0}),
         ("img", "em_deal", "in_slow"),
-        ("img", "em_reed", "in"),
-        ("img", "em_reed", "right"),
+        ("img", "em_reed", "in", {"lead": 1}),
+        ("img", "em_reed", "right", {"lead": 1}),
         ("img", "em_fade", "in_slow", {"pop": [{"k": "kinetic", "text": "TAKE GOOD CARE OF MY WORLD."}]}),
         ("img", "em_mask", "in_slow", {"fade": 0.5}),
     ]),
@@ -286,7 +286,7 @@ def img_cam(scale, fx, fy):  # the drawing is W x H; place focus (fx, fy) at the
 DW, DH = 2400, 1350   # drawing size
 BOX = json.loads((HERE / "boxes.json").read_text()) if (HERE / "boxes.json").exists() else {}
 CUTTABLE = {"in", "in_slow", "out", "left", "right", "push_right", "in_slow2"}
-NOCUT = set()   # drawings that must play as one framing
+NOCUT = {"e_question"}   # drawings that must play as one framing (e_question is a split screen)
 
 
 def _over(name, dur):
@@ -303,7 +303,7 @@ def faces(name, dur):
             continue
         ci += 1
         o = over.get(ci, {})
-        if not b.get("head") or m.get("pose_name") in ("walk", "run") or any(k in o for k in ("drift", "fling", "dir", "speed")):
+        if not b.get("head") or m.get("pose_name") in ("walk", "run") or any(k in o for k in ("fling", "dir", "speed")) or abs((o.get("drift") or (0, 0))[0]) > 80:
             continue
         hx, hy, hw, hh = b["head"]
         if b.get("eyeL") and b.get("eyeR"):
@@ -329,10 +329,12 @@ def med(f):
     return (sc, (x + w / 2) / DW, min(.85, (y + h * .3) / DH))
 
 
-def plan(name, move, dur):
+def plan(name, move, dur, lead=None):
     """Camera segments (t, d, from, to) for one line; long lines cut between the wide and the faces."""
     a, b = MOVES[move]
     fs = faces(name, dur) if move in CUTTABLE and name not in NOCUT else []
+    if lead is not None:
+        fs.sort(key=lambda f: f["i"] != lead)
     if dur < 2.9 or not fs:
         return [(0, dur, a, b)]
     n = max(2, min(4, round(dur / 2.7)))
@@ -373,7 +375,7 @@ class Scene:
     # a drawing in two layers (background + characters) with a camera move and parallax
     def img(self, name, move, t0, dur, opts):
         wid, fid, kid = self.uid("w"), self.uid("fg"), self.uid("k")
-        segs = plan(name, move, dur) if not opts.get("nocut") else [(0, dur) + MOVES[move]]
+        segs = plan(name, move, dur, opts.get("lead")) if not opts.get("nocut") else [(0, dur) + MOVES[move]]
         self.cuts = getattr(self, "cuts", 0) + len(segs) - 1
         note_html, note_js = self.note(name, opts, t0, dur, segs) if opts.get("note") else ("", [])
         inner = (f'<div id="{wid}" class="cam"><div id="{kid}" class="full">'
@@ -435,22 +437,31 @@ class Scene:
         tx, ty = (hx + hw / 2) * k, (hy - 14) * k
         main, sub = opts["note"]
         lw, lh = max(len(main) * 33, len(sub) * 19) + 40, 110 if sub else 80
-        others = [[v * k for v in (o.get("head") or o["pos"])] for j, o in enumerate(boxes) if j != who and o.get("pos")]
+        others = [[v * k for v in o["pos"]] for j, o in enumerate(boxes) if j != who and o.get("pos")]
         def cost(c):   # overlap with the other characters' heads, and with the frame edge
             x0, y0 = c[0] - lw / 2, c[1] - lh / 2
             ov = sum(max(0, min(x0 + lw, ox + ow) - max(x0, ox)) * max(0, min(y0 + lh, oy + oh) - max(y0, oy)) for ox, oy, ow, oh in others)
             edge = max(0, 120 - x0) + max(0, x0 + lw - 1800) + max(0, 100 - y0) * 3
-            return ov + edge * 400 + (0 if (c[0] < tx) == (tx > 960) else 2000)
-        cands = [(tx - 330, ty - 210), (tx + 330, ty - 210), (tx - 300, ty - 120), (tx + 300, ty - 120), (tx - 380, ty + 40), (tx + 380, ty + 40)]
+            return ov + edge * 400 + (0 if (c[0] < tx) == (tx > 960) else 300)
+        pu = 1 + .35 * opts.get("_push", 0)
+        cands = [(tx - 330 * pu, ty - 210), (tx + 330 * pu, ty - 210), (tx - 300 * pu, ty - 120), (tx + 300 * pu, ty - 120),
+                 (tx - 380 * pu, ty + 40), (tx + 380 * pu, ty + 40)]
         lx, ly = min(cands, key=cost)
         ly = max(110, ly); lx = max(lw / 2 + 60, min(1860 - lw / 2, lx))
         left = lx < tx
         nid, aid = self.uid("nt"), self.uid("na")
         # the arrow: from the label's edge to just above the head, bowed
-        tw = lw / 2 - 2
-        sx, sy = lx + (tw if left else -tw), ly + 10
-        ex, ey = tx + (40 if left else -40), ty - 10
-        cx, cy = (sx + ex) / 2, min(sy, ey) - 90
+        hb = (hx * k - 18, hy * k - 18, hw * k + 36, hh * k * .7 + 18)   # the head, a little margin
+        sx, sy = lx + (lw / 2 - 2 if left else -(lw / 2 - 2)), ly + 6
+        if abs(sx - (hb[0] + hb[2] / 2)) < lw / 2 - 30:   # label straight above: start from its bottom
+            sx, sy = lx, ly + lh / 2
+        ex, ey = max(hb[0], min(hb[0] + hb[2], sx)), max(hb[1], min(hb[1] + hb[3], sy))
+        dist = math.hypot(ex - sx, ey - sy)
+        if dist < 90:   # too close for an arrow to read: push the label out
+            return self.note(name, {**opts, "_push": opts.get("_push", 0) + 1}, t0, dur, segs) if opts.get("_push", 0) < 3 else ("", [])
+        nx, ny = -(ey - sy) / dist, (ex - sx) / dist
+        bow = .28 * dist * (1 if (nx * 0 + ny) < 0 else -1)
+        cx, cy = (sx + ex) / 2 + nx * bow, (sy + ey) / 2 + ny * bow
         ang = math.atan2(ey - cy, ex - cx)
         h1 = (ex - 30 * math.cos(ang - .5), ey - 30 * math.sin(ang - .5))
         h2 = (ex - 30 * math.cos(ang + .5), ey - 30 * math.sin(ang + .5))
@@ -999,7 +1010,7 @@ INDEX = """<!doctype html>
       .ledger li { font-family: Marker, sans-serif; font-size: 58px; line-height: 63px; transform-origin: 0 50%; }
       .lnum { font-family: Typewriter, monospace; font-size: 34px; color: #6b5a4a; }
       .ltx { display: inline-block; }
-      .stamp { position: absolute; left: 760px; top: 640px; padding: 14px 40px; border: 12px solid #c8102e; border-radius: 16px; color: #c8102e; font-weight: 900; font-size: 128px;
+      .stamp { position: absolute; left: 760px; top: 770px; padding: 14px 40px; border: 12px solid #c8102e; border-radius: 16px; color: #c8102e; font-weight: 900; font-size: 128px;
         letter-spacing: .1em; background: rgba(246, 239, 220, .12); text-shadow: 0 0 2px rgba(200,16,46,.6); }
       .score { position: absolute; right: 90px; top: 96px; background: #ffd84a; color: #1b1410; padding: 18px 30px; border-radius: 14px; border: 6px solid #1b1410; box-shadow: 8px 8px 0 #1b1410; }
       .srow { display: flex; justify-content: space-between; gap: 40px; font-weight: 900; font-size: 46px; letter-spacing: .04em; }

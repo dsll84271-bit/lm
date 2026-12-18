@@ -1,11 +1,11 @@
 {
- "seconds": 15.383,
+ "seconds": 14.283,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "forge",
    "start": 0.4,
-   "end": 16.481,
+   "end": 14.853,
    "lines": [
     {
      "who": "NARRATOR",
@@ -16,14 +16,14 @@
     {
      "who": "NARRATOR",
      "text": "When the mask finally comes out of the fire, still glowing hot\u2026 you don't wait for it to cool.",
-     "start": 6.218,
-     "end": 12.347
+     "start": 6.038,
+     "end": 12.108
     },
     {
      "who": "NARRATOR",
      "text": "You put it on.",
-     "start": 13.661,
-     "end": 14.952
+     "start": 12.852,
+     "end": 13.852
     }
    ]
   }

@@ -46,43 +46,76 @@
       .cap { position: absolute; left: 160px; right: 160px; bottom: 92px; text-align: center; font-weight: 900; font-size: 66px; line-height: 1.12; letter-spacing: .01em; color: #fff;
         text-shadow: 0 5px 0 #000, 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 0 22px rgba(0, 0, 0, .6); }
       .cw { display: inline-block; }
+      @font-face { font-family: "Marker"; src: url("assets/fonts/marker.woff2") format("woff2"); font-display: block; }
+      @font-face { font-family: "Typewriter"; src: url("assets/fonts/typewriter.woff2") format("woff2"); font-display: block; }
+      .ntsvg { position: absolute; left: 0; top: 0; overflow: visible; }
+      .note { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; font-family: Marker, sans-serif; color: #fff; line-height: 1;
+        text-shadow: 0 0 1px #111, 3px 3px 0 #111, -3px 3px 0 #111, 3px -3px 0 #111, -3px -3px 0 #111, 0 4px 0 #111, 0 6px 10px rgba(0,0,0,.5); }
+      .ntm { display: block; font-size: 64px; }
+      .nts { display: block; font-size: 36px; color: #ffd84a; margin-top: 6px; }
+      .ledger { position: absolute; right: 90px; top: 110px; width: 620px; padding: 30px 40px 34px 70px; background: #f6efdc; color: #1b1410; border-radius: 6px;
+        box-shadow: 0 18px 40px rgba(0,0,0,.45); transform-origin: 50% 0%;
+        background-image: repeating-linear-gradient(transparent 0 61px, #b9cfe0 61px 63px), linear-gradient(90deg, transparent 52px, #e4a5a5 52px 55px, transparent 55px); background-position: 0 72px, 0 0; }
+      .ledger.lft { right: auto; left: 90px; }
+      .lh { font-family: Typewriter, monospace; font-size: 38px; letter-spacing: .04em; color: #1b1410; border-bottom: 4px solid #c8102e; padding-bottom: 8px; margin-bottom: 8px; }
+      .ledger ol { list-style: none; }
+      .ledger li { font-family: Marker, sans-serif; font-size: 58px; line-height: 63px; transform-origin: 0 50%; }
+      .lnum { font-family: Typewriter, monospace; font-size: 34px; color: #6b5a4a; }
+      .ltx { display: inline-block; }
+      .stamp { position: absolute; left: 760px; top: 770px; padding: 14px 40px; border: 12px solid #c8102e; border-radius: 16px; color: #c8102e; font-weight: 900; font-size: 128px;
+        letter-spacing: .1em; background: rgba(246, 239, 220, .12); text-shadow: 0 0 2px rgba(200,16,46,.6); }
+      .score { position: absolute; right: 90px; top: 96px; background: #ffd84a; color: #1b1410; padding: 18px 30px; border-radius: 14px; border: 6px solid #1b1410; box-shadow: 8px 8px 0 #1b1410; }
+      .srow { display: flex; justify-content: space-between; gap: 40px; font-weight: 900; font-size: 46px; letter-spacing: .04em; }
+      .srow b { font-size: 64px; min-width: 80px; text-align: right; }
+      .srow.doom { color: #2f6b3f; border-top: 4px solid #1b1410; margin-top: 4px; padding-top: 4px; }
+      .ticket { position: absolute; left: 90px; bottom: 90px; background: #f6efdc; color: #1b1410; padding: 22px 44px 24px; border-radius: 10px; border: 4px dashed #c8102e;
+        box-shadow: 0 0 0 10px #f6efdc, 0 18px 40px 10px rgba(0,0,0,.45); text-align: center; }
+      .tk1 { font-family: Typewriter, monospace; font-size: 30px; letter-spacing: .3em; color: #c8102e; }
+      .tk2 { font-family: Marker, sans-serif; font-size: 56px; margin-top: 4px; }
+      .tk3 { font-weight: 800; font-size: 28px; letter-spacing: .06em; margin-top: 4px; opacity: .8; }
+      .rew { position: absolute; inset: 0; background: rgba(10, 14, 30, .32); overflow: hidden; }
+      .rewtx { position: absolute; left: 100px; top: 80px; font-family: Typewriter, monospace; font-size: 96px; color: #fff; text-shadow: 4px 4px 0 #000; letter-spacing: .06em; }
+      .band { position: absolute; left: 0; right: 0; height: 42px; background: linear-gradient(transparent, rgba(255,255,255,.55) 45%, rgba(255,255,255,.2) 60%, transparent); }
+      .kin { position: absolute; left: 160px; right: 160px; bottom: 110px; text-align: center; color: #fff; font-weight: 900; font-size: 130px; line-height: 1.05; letter-spacing: .03em;
+        text-shadow: 0 7px 0 #000, 4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000, 0 0 40px rgba(0,0,0,.6); }
+      .kin.sm { font-size: 104px; }
+      .kin.top { bottom: auto; top: 110px; }
+      .kw { display: inline-block; }
+      .kl { color: #ff4a5e; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="570.289" data-width="1920" data-height="1080">
-      <div id="cold" data-composition-id="cold" data-composition-src="compositions/cold.html" data-start="0" data-duration="5.964" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="5.964" data-duration="22.042" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="latveria" data-composition-id="latveria" data-composition-src="compositions/latveria.html" data-start="28.006" data-duration="28.177" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="deal" data-composition-id="deal" data-composition-src="compositions/deal.html" data-start="56.183" data-duration="29.150" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="alps" data-composition-id="alps" data-composition-src="compositions/alps.html" data-start="85.333" data-duration="47.359" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="trunk" data-composition-id="trunk" data-composition-src="compositions/trunk.html" data-start="132.692" data-duration="44.809" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="university" data-composition-id="university" data-composition-src="compositions/university.html" data-start="177.501" data-duration="54.959" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="himalayas" data-composition-id="himalayas" data-composition-src="compositions/himalayas.html" data-start="232.460" data-duration="37.986" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="mask" data-composition-id="mask" data-composition-src="compositions/mask.html" data-start="270.446" data-duration="20.683" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="return" data-composition-id="return" data-composition-src="compositions/return.html" data-start="291.129" data-duration="38.236" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="fantastic" data-composition-id="fantastic" data-composition-src="compositions/fantastic.html" data-start="329.365" data-duration="40.447" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="mother" data-composition-id="mother" data-composition-src="compositions/mother.html" data-start="369.812" data-duration="42.989" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="god" data-composition-id="god" data-composition-src="compositions/god.html" data-start="412.801" data-duration="52.364" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="emperor" data-composition-id="emperor" data-composition-src="compositions/emperor.html" data-start="465.165" data-duration="71.260" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="ending" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="536.425" data-duration="33.864" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
-      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="570.289" data-track-index="4" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:10"></div>
-      <audio id="vo-cold" class="clip" src="assets/audio/cold.wav" data-start="0" data-duration="5.064" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-intro" class="clip" src="assets/audio/00_intro.wav" data-start="5.964" data-duration="21.442" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-latveria" class="clip" src="assets/audio/01_latveria.wav" data-start="29.806" data-duration="25.777" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-deal" class="clip" src="assets/audio/02_deal.wav" data-start="57.983" data-duration="26.750" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-alps" class="clip" src="assets/audio/03_alps.wav" data-start="87.133" data-duration="44.959" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-trunk" class="clip" src="assets/audio/04_trunk.wav" data-start="134.492" data-duration="42.409" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-university" class="clip" src="assets/audio/05_university.wav" data-start="179.301" data-duration="52.559" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-himalayas" class="clip" src="assets/audio/06_himalayas.wav" data-start="234.260" data-duration="35.586" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-mask" class="clip" src="assets/audio/07_mask.wav" data-start="272.246" data-duration="15.383" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-return" class="clip" src="assets/audio/08_return.wav" data-start="292.929" data-duration="35.836" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-fantastic" class="clip" src="assets/audio/09_fantastic.wav" data-start="331.165" data-duration="38.047" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-mother" class="clip" src="assets/audio/10_mother.wav" data-start="371.612" data-duration="40.589" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-god" class="clip" src="assets/audio/11_god.wav" data-start="414.601" data-duration="49.964" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-emperor" class="clip" src="assets/audio/12_emperor.wav" data-start="466.965" data-duration="68.860" data-track-index="2" data-volume="1"></audio>
-      <audio id="vo-ending" class="clip" src="assets/audio/13_ending.wav" data-start="536.425" data-duration="33.264" data-track-index="2" data-volume="1"></audio>
-      <audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="570.289" data-track-index="3" data-volume="0.14"></audio>
-      <audio id="sfx" class="clip" src="assets/audio/sfx.wav" data-start="0" data-duration="570.289" data-track-index="5" data-volume="0.55"></audio>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="624.961" data-width="1920" data-height="1080">
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0.000" data-duration="34.012" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="latveria" data-composition-id="latveria" data-composition-src="compositions/latveria.html" data-start="34.012" data-duration="38.938" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="deal" data-composition-id="deal" data-composition-src="compositions/deal.html" data-start="72.950" data-duration="31.406" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="alps" data-composition-id="alps" data-composition-src="compositions/alps.html" data-start="104.356" data-duration="46.637" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="trunk" data-composition-id="trunk" data-composition-src="compositions/trunk.html" data-start="150.993" data-duration="48.533" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="university" data-composition-id="university" data-composition-src="compositions/university.html" data-start="199.526" data-duration="59.371" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="himalayas" data-composition-id="himalayas" data-composition-src="compositions/himalayas.html" data-start="258.897" data-duration="36.106" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="mask" data-composition-id="mask" data-composition-src="compositions/mask.html" data-start="295.003" data-duration="19.583" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="return" data-composition-id="return" data-composition-src="compositions/return.html" data-start="314.586" data-duration="54.280" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="fantastic" data-composition-id="fantastic" data-composition-src="compositions/fantastic.html" data-start="368.866" data-duration="39.353" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="mother" data-composition-id="mother" data-composition-src="compositions/mother.html" data-start="408.219" data-duration="57.270" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="god" data-composition-id="god" data-composition-src="compositions/god.html" data-start="465.489" data-duration="49.611" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="emperor" data-composition-id="emperor" data-composition-src="compositions/emperor.html" data-start="515.100" data-duration="78.650" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="ending" data-composition-id="ending" data-composition-src="compositions/ending.html" data-start="593.750" data-duration="31.211" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="vo-intro" class="clip" src="assets/audio/00_intro.wav" data-start="0.000" data-duration="33.412" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-latveria" class="clip" src="assets/audio/01_latveria.wav" data-start="35.812" data-duration="36.538" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-deal" class="clip" src="assets/audio/02_deal.wav" data-start="74.750" data-duration="29.006" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-alps" class="clip" src="assets/audio/03_alps.wav" data-start="106.156" data-duration="44.237" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-trunk" class="clip" src="assets/audio/04_trunk.wav" data-start="152.793" data-duration="46.133" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-university" class="clip" src="assets/audio/05_university.wav" data-start="201.326" data-duration="56.971" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-himalayas" class="clip" src="assets/audio/06_himalayas.wav" data-start="260.697" data-duration="33.706" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-mask" class="clip" src="assets/audio/07_mask.wav" data-start="296.803" data-duration="14.283" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-return" class="clip" src="assets/audio/08_return.wav" data-start="316.386" data-duration="51.880" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-fantastic" class="clip" src="assets/audio/09_fantastic.wav" data-start="370.666" data-duration="36.953" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-mother" class="clip" src="assets/audio/10_mother.wav" data-start="410.019" data-duration="54.870" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-god" class="clip" src="assets/audio/11_god.wav" data-start="467.289" data-duration="47.211" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-emperor" class="clip" src="assets/audio/12_emperor.wav" data-start="516.900" data-duration="76.250" data-track-index="2" data-volume="1"></audio>
+      <audio id="vo-ending" class="clip" src="assets/audio/13_ending.wav" data-start="593.750" data-duration="30.611" data-track-index="2" data-volume="1"></audio>
+      <audio id="bed" class="clip" src="assets/audio/bed.wav" data-start="0" data-duration="624.961" data-track-index="3" data-volume="0.14"></audio>
+      <audio id="sfx" class="clip" src="assets/audio/sfx.wav" data-start="0" data-duration="624.961" data-track-index="5" data-volume="0.55"></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });

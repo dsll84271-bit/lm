@@ -1,11 +1,11 @@
 {
- "seconds": 52.559,
+ "seconds": 56.971,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "reed",
    "start": 0.4,
-   "end": 27.033,
+   "end": 30.655,
    "lines": [
     {
      "who": "NARRATOR",
@@ -16,63 +16,75 @@
     {
      "who": "NARRATOR",
      "text": "He's curious about your work. He'd like to be friends. You want nothing to do with him.",
-     "start": 5.83,
-     "end": 11.313
+     "start": 5.674,
+     "end": 10.716
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He's the only person you've ever met who's as smart as you. And you hate him for it.",
+     "start": 11.137,
+     "end": 16.196
     },
     {
      "who": "NARRATOR",
      "text": "Because you're secretly building a machine. One that can reach the place where your mother's soul is trapped.",
-     "start": 11.915,
-     "end": 17.869
+     "start": 16.61,
+     "end": 22.564
     },
     {
      "who": "NARRATOR",
      "text": "One night, Reed looks at your notes and tells you something's wrong. Your math is off.",
-     "start": 18.815,
-     "end": 24.143
+     "start": 23.102,
+     "end": 28.43
     },
     {
      "who": "NARRATOR",
      "text": "You throw him out.",
-     "start": 24.72,
-     "end": 26.01
+     "start": 28.859,
+     "end": 30.047
     }
    ]
   },
   {
    "id": "machine",
-   "start": 27.033,
-   "end": 53.199,
+   "start": 30.655,
+   "end": 57.188,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "You turn the machine on. And for a few seconds, it works.",
-     "start": 27.033,
-     "end": 31.243
+     "start": 30.655,
+     "end": 34.865
     },
     {
      "who": "NARRATOR",
      "text": "You see her. Your mother. Begging you to turn back.",
-     "start": 31.764,
-     "end": 35.654
+     "start": 35.27,
+     "end": 39.16
     },
     {
      "who": "NARRATOR",
      "text": "Then the machine explodes in your face.",
-     "start": 36.618,
-     "end": 39.193
+     "start": 39.903,
+     "end": 42.479
     },
     {
      "who": "NARRATOR",
      "text": "The scar it leaves is small. But when you look in the mirror, all you can see is a monster.",
-     "start": 40.362,
-     "end": 46.813
+     "start": 43.141,
+     "end": 48.854
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your face. That's three.",
+     "start": 49.304,
+     "end": 51.243
     },
     {
      "who": "NARRATOR",
      "text": "The university expels you. And you blame one person for all of it. Reed.",
-     "start": 47.329,
-     "end": 52.128
+     "start": 51.742,
+     "end": 56.541
     }
    ]
   }

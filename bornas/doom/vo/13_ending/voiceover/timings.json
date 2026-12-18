@@ -1,11 +1,11 @@
 {
- "seconds": 33.264,
+ "seconds": 30.611,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "end",
    "start": 0.4,
-   "end": 33.418,
+   "end": 30.764,
    "lines": [
     {
      "who": "NARRATOR",
@@ -16,26 +16,26 @@
     {
      "who": "NARRATOR",
      "text": "You became a king. A god. The ruler of the whole world.",
-     "start": 8.172,
-     "end": 12.866
+     "start": 7.957,
+     "end": 12.652
     },
     {
      "who": "NARRATOR",
      "text": "And in the end, you gave it all away to save a child. The way your father gave you his coat.",
-     "start": 13.802,
-     "end": 20.576
+     "start": 13.307,
+     "end": 19.071
     },
     {
      "who": "NARRATOR",
      "text": "So here's the question. If you'd listened to Reed that night\u2026 would there ever have been a Doctor Doom?",
-     "start": 21.675,
-     "end": 27.804
+     "start": 19.84,
+     "end": 25.86
     },
     {
      "who": "NARRATOR",
      "text": "Tell me in the comments. And tell me who should be born next.",
-     "start": 28.64,
-     "end": 32.833
+     "start": 26.445,
+     "end": 30.18
     }
    ]
   }

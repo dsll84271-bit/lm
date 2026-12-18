@@ -1,11 +1,11 @@
 {
- "seconds": 35.586,
+ "seconds": 33.706,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "climb",
    "start": 0.4,
-   "end": 20.689,
+   "end": 20.046,
    "lines": [
     {
      "who": "NARRATOR",
@@ -16,45 +16,45 @@
     {
      "who": "NARRATOR",
      "text": "You spend months climbing. You run out of food. You fight a yeti.",
-     "start": 8.754,
-     "end": 13.181
+     "start": 8.625,
+     "end": 13.052
     },
     {
      "who": "NARRATOR",
      "text": "Yes. A yeti.",
-     "start": 13.72,
-     "end": 15.513
+     "start": 13.429,
+     "end": 15.222
     },
     {
      "who": "NARRATOR",
      "text": "Finally, half frozen, you collapse at the doors of their temple.",
-     "start": 16.31,
-     "end": 19.901
+     "start": 15.78,
+     "end": 19.37
     }
    ]
   },
   {
    "id": "monks",
-   "start": 20.689,
-   "end": 36.55,
+   "start": 20.046,
+   "end": 34.251,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The monks nurse you back to health and teach you everything they know. Within five years, you know more than they do.",
-     "start": 20.689,
-     "end": 27.786
+     "start": 20.046,
+     "end": 27.035
     },
     {
      "who": "NARRATOR",
      "text": "So they make you their leader. And you tell them what to call you.",
-     "start": 28.373,
-     "end": 32.889
+     "start": 27.446,
+     "end": 31.481
     },
     {
      "who": "NARRATOR",
      "text": "Doctor Doom.",
-     "start": 34.255,
-     "end": 35.155
+     "start": 32.374,
+     "end": 33.275
     }
    ]
   }

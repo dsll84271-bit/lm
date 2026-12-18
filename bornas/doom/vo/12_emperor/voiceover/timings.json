@@ -1,11 +1,11 @@
 {
- "seconds": 68.86,
+ "seconds": 76.25,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
    "id": "world",
    "start": 0.4,
-   "end": 28.691,
+   "end": 38.403,
    "lines": [
     {
      "who": "NARRATOR",
@@ -15,76 +15,88 @@
     },
     {
      "who": "NARRATOR",
+     "text": "For a while, with your new face, you even try being a hero. You wear a suit of iron, and call yourself Iron Man.",
+     "start": 2.731,
+     "end": 10.053
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nobody trusts you. And it doesn't last.",
+     "start": 10.318,
+     "end": 13.295
+    },
+    {
+     "who": "NARRATOR",
      "text": "When Doctor Strange lends you his title, Sorcerer Supreme, you promise to give it back. You never do.",
-     "start": 2.976,
-     "end": 9.774
+     "start": 13.667,
+     "end": 20.465
     },
     {
      "who": "NARRATOR",
      "text": "Then, in a single day, every leader on Earth swears loyalty to you. The whole planet becomes United Latveria.",
-     "start": 10.391,
-     "end": 18.106
+     "start": 21.015,
+     "end": 28.729
     },
     {
      "who": "NARRATOR",
      "text": "You promise to end all war, and give everyone healthcare and school.",
-     "start": 18.744,
-     "end": 23.139
+     "start": 29.197,
+     "end": 33.592
     },
     {
      "who": "NARRATOR",
      "text": "The heroes come for you. All of them. And you win.",
-     "start": 23.925,
-     "end": 27.578
+     "start": 34.068,
+     "end": 37.722
     }
    ]
   },
   {
    "id": "last",
-   "start": 28.691,
-   "end": 70.12,
+   "start": 38.403,
+   "end": 76.577,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But your last spell goes wrong. And it hits the one person you'd never want to hurt.",
-     "start": 28.691,
-     "end": 34.175
+     "start": 38.403,
+     "end": 43.557
     },
     {
      "who": "NARRATOR",
      "text": "Reed's daughter. Your goddaughter. You named her yourself. Valeria, the same name as the girl you loved.",
-     "start": 34.855,
-     "end": 42.632
+     "start": 44.04,
+     "end": 51.817
     },
     {
      "who": "NARRATOR",
      "text": "Nobody can bring her back. So you make one last deal. Your life, for hers.",
-     "start": 43.605,
-     "end": 49.068
+     "start": 52.461,
+     "end": 57.924
     },
     {
      "who": "NARRATOR",
      "text": "In your final moments, you go to the one person you hated most. Reed.",
-     "start": 50.251,
-     "end": 54.767
+     "start": 58.707,
+     "end": 62.924
     },
     {
      "who": "NARRATOR",
      "text": "You ask if she's alright. He says yes. And you tell him it was worth it.",
-     "start": 55.411,
-     "end": 60.572
+     "start": 63.428,
+     "end": 68.431
     },
     {
      "who": "NARRATOR",
      "text": "Your last words to him: take good care of my world.",
-     "start": 61.412,
-     "end": 65.26
+     "start": 69.142,
+     "end": 72.99
     },
     {
      "who": "NARRATOR",
      "text": "All that's left is your mask.",
-     "start": 66.494,
-     "end": 68.429
+     "start": 73.889,
+     "end": 75.819
     }
    ]
   }
