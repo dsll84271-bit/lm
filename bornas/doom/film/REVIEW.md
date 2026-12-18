@@ -1,3 +1,39 @@
+# Review: What if you were born as Doctor Doom? v5 (10:25, 1920×1080, 30 fps)
+
+Built from the shot-by-shot study of the four competitor videos (`COMPETITORS.md`).
+
+## What changed, measured
+| | v4 | v5 | Competitors (Fiction / Dad / Canon / Rover) |
+|---|---|---|---|
+| Average shot | 5.5 s | **2.9 s** | 3.2 / 2.7 / 5.1 / 2.1 s |
+| Shots per minute | 11 | **21** | 19 / 22 / 12 / 29 |
+| Narration | 1,297 words, slowed to fit | **1,532 words at 155 wpm**, no slow-down stretch | |
+| Pauses written into the script | up to 1.2 s | **0.3–0.85 s** (longest measured gap 0.96 s) | |
+| Burned-in captions | yes | **no** (none of the four use them; `doom.srt` goes to YouTube CC) | none |
+
+## The new pieces
+- **Hook:** the first 30 s now promise the whole life (robot army, war with the devil, god, ruler of the planet, the girl he gives it all up for), then a ◀◀ REW tape rewind to the baby in the wagon. The old flash-forward cold open is gone.
+- **Faces that act:** every human character has seven expression layers (neutral, angry, worried, shock, smile, determined, sad) swapped pose to pose on the beat, pupils that dart and follow head turns, and blinks.
+  - About 30 shots carry acted expressions. Examples: sad → angry on the vow, shock → sad at the portal, worried → sad at the window, Valeria shocked at the mask, Reed sad at the end.
+- **Cuts inside lines:** long lines cut wide → close-up on the acting face → the other face (or a medium) → wide again. The framing comes from measured head and eye boxes in every drawing.
+- **Running callback:** a "THINGS YOU'VE LOST" notebook slides in and a new line is written on with a pen sound at "mom", "That's two", "Your face" and "lost her twice". The ending brings it back and each item turns red as it is named.
+- **Pop-ins:** handwritten name labels with drawn-on arrows (placed clear of other characters), an EXPELLED stamp, a FANTASTIC FOUR 37 / DOOM 0 scoreboard that counts up, and a "who should be born next?" ticket at the start of the Return chapter.
+- **Kinetic words on the big lines,** timed to the spoken words: THE KING WILL PAY. / WORTH IT. / VALERIA. / TAKE GOOD CARE OF MY WORLD. (plus DOCTOR DOOM and YES. from v4).
+- **New scenes:** Victor tinkering at four, the campfire with Valeria, the Doombot army, the Latveria "utopia" and the statue, the hospital, the save and the naming of baby Valeria, Doom as Iron Man and nobody trusting him.
+- **New sounds** (synthesised, no samples): stamp thud, pop, marker scribble, tape rewind.
+
+## Check
+`hyperframes check`: 0 errors.
+- The runtime warnings are the forge sequence's tween overlaps, unchanged since v4.
+- Layout flags one kinetic line crossing drawing strokes behind it; the text is outlined and reads.
+
+## Honest rating: 8/10 against those four channels (v4 was about 7)
+- **Now level with them:** pacing and cut rate, the hook, running callbacks and pop-ins, name labels, on-the-beat expressions.
+- **Still behind them,** which keeps it off 9:
+  - The characters are still puppet rigs with fixed mouths: no lip movement, no squash and stretch. Rover's figures change pose every 0.3–0.5 s; ours act on the key beats only.
+  - The art is clean but flatter than Canon's lighting and FX.
+  - The voice is still a synthetic narrator.
+
 # Review: What if you were born as Doctor Doom? v4 (9:30, 1920×1080, 30 fps)
 
 ## The fizz: what it was and what changed
