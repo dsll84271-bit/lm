@@ -807,6 +807,77 @@ def make():
     b = sky("#e9dcc0", "#f2e9d6", "ar") + rect(1195, 0, 10, H, INK) + f'<rect x="1200" y="0" width="1200" height="{H}" fill="#101418"/>' + FG
     b += victor(19, "worried", 600, 640, 1.7) + doom(1800, 620, .8, glow=True)
     S["e_question"] = svg(b)
+    # ================= v5: new beats =================
+    def gear(x, y, rr, col="#c9a24a", n=10):
+        t = "".join(f'<rect x="{-rr * .14:.0f}" y="{-rr * 1.22:.0f}" width="{rr * .28:.0f}" height="{rr * .34:.0f}" fill="{col}" stroke="{INK}" stroke-width="5" transform="rotate({i * 360 / n:.0f})"/>' for i in range(n))
+        return g(t + f'<circle r="{rr}" fill="{col}" stroke="{INK}" stroke-width="6"/><circle r="{rr * .35:.0f}" fill="#3a2516" stroke="{INK}" stroke-width="5"/>', x, y)
+
+    b = sky("#2a1a10", "#5a3a22", "v1") + rect(0, 0, W, H, "#5a3a22") + rect(0, 1000, W, 400, "#3a2516") + lantern(1900, 360, 1.2)
+    b += "".join(line(0, 120 + i * 140, W, 120 + i * 140, 6, "#4a2e1d") for i in range(7)) + f'<circle cx="1900" cy="420" r="420" fill="#ffb347" opacity=".12"/>' + FG
+    b += rect(500, 1060, 1400, 60, "#7a4a2a", 8) + gear(760, 1010, 60) + gear(870, 1030, 36, "#9aa3a8") + gear(1620, 1005, 52, "#9aa3a8")
+    b += "".join(line(1000 + i * 40, 1050, 1060 + i * 40, 1000, 10, "#6f777c") for i in range(3))
+    b += victor(4, "determined", 1200, place(1290, .9, 88), .9, pose="hold", prop=lambda h: gear((h[0][0] + h[1][0]) / 2, (h[0][1] + h[1][1]) / 2 - 10, 44))
+    S["l_tinker"] = svg(b)
+
+    b = sky("#0b1124", "#26305a", "v2") + stars(200, 61) + moon(400, 260, 80) + mountains(900, "#1a2240", [(600, 300), (1500, 380), (2200, 320)]) + hills(1100, "#1d2b22", 40, 2) + FG
+    b += f'<circle cx="1200" cy="1180" r="300" fill="#ffb347" opacity=".18"/>' + g(path("M-60,0 Q-20,-140 0,-200 Q30,-120 60,0 Z", "#ff9a2e") + path("M-30,0 Q0,-90 30,0 Z", "#ffe27a"), 1200, 1260)
+    b += victor(16, "smile", 860, place(1310, .9), .9, pose="stand") + valeria(1540, place(1310, .9, 86), .9, "smile", 86, flip=True, pose="stand")
+    S["t_love"] = svg(b)
+
+    b = sky("#0c1310", "#1d2a22", "v3") + rect(0, 1080, W, 300, "#18201b") + "".join(f'<rect x="{x}" y="0" width="60" height="1080" fill="#142019"/>' for x in (300, 1000, 1700))
+    b += "".join(g(doom(0, 0, .3, glow=True, full=True), x, 380 + (i % 2) * 18) for i, x in enumerate(range(150, 2400, 270))) + FG
+    b += doom(520, doom_y(1330, .5), .5, glow=True, full=True, pose="stand") + doom(1200, doom_y(1330, .55), .55, glow=True, full=True, pose="wide") + doom(1880, doom_y(1330, .5), .5, glow=True, full=True, pose="stand", flip=True)
+    S["r_doombots"] = svg(b)
+
+    b = sky("#8fc3e8", "#f2e6cc", "v4") + mountains(760, "#8aa3bf", [(400, 300), (1300, 420), (2100, 340)], snow="#ffffff") + castle(1200, 760, .6, banner="#2f6b3f")
+    b += "".join(house(x, 1000 + (i % 2) * 30, .9, roof=("#8a3b2a", "#2f5a6b", "#a0642a")[i % 3]) for i, x in enumerate(range(100, 2400, 380)))
+    b += rect(0, 1080, W, 300, "#b09a72") + FG
+    b += rect(1500, 1080, 520, 120, "#7a4a2a", 10) + "".join(ell(1560 + i * 90, 1070, 34, 28, c) for i, c in enumerate(("#e7c04a", "#c8102e", "#7fae5a", "#e7837a", "#ffb347")))
+    b += person(600, place(1320, .85), .85, hair="#5a3a28", cloth="#7a5a3a", expr="smile", pose="carry") + person(1150, place(1330, .8), .8, hair="#20151a", hair_style="long", cloth="#3d6f8f", expr="smile", pose="wide", robe=True)
+    b += person(1760, place(1320, .85), .85, hair="#2a2a2a", cloth="#8c6d9e", expr="smile", flip=True, pose="reach", beard="#2a2a2a") + kid(2150, place(1330, .55, 70), .55, True, "smile", pose="wide")
+    S["r_utopia"] = svg(b)
+
+    b = sky("#5a5f6b", "#a3a8b0", "v5") + castle(1200, 700, .8, banner="#2f6b3f") + rect(0, 1050, W, 350, "#7d7a72") + statue(1200, 1060, 1.0) + FG
+    b += robot(2150, 1200, .75)
+    b += person(500, place(1330, .85), .85, hair="#5a3a28", cloth="#7a5a3a", expr="worried", pose="stand") + person(820, place(1340, .8), .8, hair="#20151a", hair_style="long", cloth="#8c6d9e", expr="worried", flip=True, pose="face", robe=True)
+    S["r_statue"] = svg(b)
+
+    def bed(x, y, w=1000):
+        return rect(x - w / 2, y, w, 200, "#e8eef4", 16) + rect(x - w / 2, y + 180, w, 40, "#9aa3a8", 8) + rect(x - w / 2 - 40, y - 140, 60, 380, "#9aa3a8", 10)
+    b = sky("#1a2233", "#2b3a52", "v6") + rect(0, 0, W, H, "#2b3a52") + rect(1700, 160, 500, 600, "#0d1420", 20) + stars(20, 62, 700)
+    b += rect(250, 260, 360, 240, "#0d1420", 14) + f'<path d="M280,400 L360,400 L380,330 L410,460 L440,380 L470,400 L580,400" fill="none" stroke="#7dff9e" stroke-width="8"/>' + FG
+    b += bed(1200, 960) + ell(820, 930, 120, 60, "#f4efe6") + person(820, 800, .8, hair="#e6c45a", hair_style="long", cloth="#e8eef4", expr="sleep")
+    b += reed(1750, place(1330, .9), .9, "worried", flip=True, pose="face") + hero("flame", 300, place(1330, .8), .8, pose="stand", expr="worried")
+    S["mo_baby"] = svg(b)
+
+    b = sky("#0a1a10", "#1d2a33", "v7") + rect(0, 0, W, H, "#1d2a33") + f'<circle cx="1000" cy="800" r="600" fill="#7dff9e" opacity=".12"/>' + FG
+    b += bed(1000, 980) + ell(640, 950, 120, 60, "#f4efe6") + person(640, 820, .8, hair="#e6c45a", hair_style="long", cloth="#e8eef4", expr="sleep")
+    b += doom(1700, doom_y(1340, .62), .62, glow=True, full=True, pose="cast", magic="#7dff9e", flip=True) + sparkle_field(63, 50, "#b6ffc8")
+    S["mo_save"] = svg(b)
+
+    def baby(x, y, s=1):
+        return g(ell(0, 40, 120, 90, "#e8eef4") + f'<path d="M-110,40 Q0,150 110,40" fill="none" stroke="#c7d3e6" stroke-width="10"/>'
+                 + f'<circle cx="0" cy="-20" r="62" fill="{SKIN}" stroke="{INK}" stroke-width="6"/>'
+                 + f'<path d="M-30,-18 q12,10 24,0 M8,-18 q12,10 24,0" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+                 + f'<path d="M-10,12 q10,7 20,0" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+                 + ell(-30, 0, 12, 7, "#e7837a", 'opacity=".55"') + ell(30, 0, 12, 7, "#e7837a", 'opacity=".55"')
+                 + f'<path d="M-20,-78 q20,-22 40,-4" fill="none" stroke="#c9a24a" stroke-width="8" stroke-linecap="round"/>', x, y, s)
+    b = sky("#1a2233", "#3b4a63", "v8") + f'<circle cx="1200" cy="640" r="520" fill="#fff6d8" opacity=".14"/>' + rect(0, 1150, W, 200, "#2b3640") + FG
+    b += doom(1200, doom_y(1330, .78), .78, glow=True, full=True, pose="carry", prop=lambda h: baby((h[0][0] + h[1][0]) / 2, (h[0][1] + h[1][1]) / 2 - 60, 1.15)) + sparkle_field(64, 40, "#fff6d8")
+    S["mo_name"] = svg(b)
+
+    def ironman(svgtxt):
+        for a, b_ in (("#2f6b3f", "#a8232a"), ("#204a2c", "#6e141a"), ("#163520", "#4a0d12"), ("#7fbf8f", "#e0606a"), ("#9aa3a8", "#d4a63a"), ("#6f777c", "#9a7424"), ("#4a5156", "#7a5a1a")):
+            svgtxt = svgtxt.replace(a, b_)
+        return svgtxt
+    b = sky("#3a2a4f", "#d07a4f", "v9") + city(1150, "#4a3a4a", 21, lit=True) + rect(0, 1150, W, 200, "#3a3036") + FG
+    b += f'<circle cx="1200" cy="700" r="460" fill="#ffd36b" opacity=".12"/>' + ironman(doom(1200, doom_y(1330, .72), .72, full=True, hood=False, face="determined", pose="fist"))
+    S["em_ironman"] = svg(b)
+
+    b = sky("#9fb6c9", "#e3e9ee", "va") + city(1150, "#7d8a92", 22, lit=False) + rect(0, 1150, W, 200, "#6d7378") + FG
+    b += ironman(doom(1900, doom_y(1330, .55), .55, full=True, hood=False, face="worried", pose="reach", flip=True))
+    b += hero("rock", 420, place(1330, .78), .78, pose="stand", expr="angry") + sue(800, place(1330, .82), .82, "angry", pose="stand") + reed(1150, place(1330, .85), .85, "determined", suit=True, grey=True, pose="stand")
+    S["em_distrust"] = svg(b)
     return S
 
 

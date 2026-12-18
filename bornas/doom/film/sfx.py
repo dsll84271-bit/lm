@@ -189,7 +189,48 @@ def drone(d):  # hell / cosmic: a low uneasy pad
     return fade(norm(x, .5), 1.0, 1.2)
 
 
-SOUNDS = {"whoosh": whoosh, "boom": boom, "braam": braam, "volley": volley, "shot": shot, "clang": clang, "hiss": hiss,
+
+def thud(d=1.2):
+    """A rubber stamp hitting paper: a soft low knock and a papery slap, no ring."""
+    t = t_(d)
+    knock = np.sin(2 * np.pi * (110 * np.exp(-t * 9) + 55) * t) * np.exp(-t * 22)
+    slap = bp(noise(d), 300, 2600) * np.exp(-t * 45)
+    return fade(norm(verb(knock * 1.6 + slap, .5, .12, 250), .8), .001, .2)
+
+
+def pop(d=.35):
+    """A small rounded pop for things that appear on screen."""
+    t = t_(d)
+    f = 900 * np.exp(-t * 30) + 260
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 26)
+    return fade(norm(lp(x, 3500), .5), .002, .08)
+
+
+def scribble(d=1.0):
+    """A marker on paper: short soft strokes of band-passed noise (kept below 3.5 kHz, no fizz)."""
+    t = t_(d); x = np.zeros_like(t)
+    k = 0.0
+    while k < d - .12:
+        n = int(RNG.uniform(.07, .16) * SR); i = int(k * SR)
+        if i + n > len(x): break
+        x[i:i + n] += bp(noise(n / SR), 500, 3200) * np.hanning(n) * RNG.uniform(.5, 1)
+        k += n / SR + RNG.uniform(.01, .05)
+    return fade(norm(lp(x, 3500), .35), .01, .1)
+
+
+def rew(d=1.4):
+    """Tape rewinding: a rising whirr with a little flutter, then a clunk."""
+    t = t_(d)
+    f = 180 + 900 * (t / d) ** 1.4
+    w = signal.sawtooth(2 * np.pi * np.cumsum(f * (1 + .03 * np.sin(2 * np.pi * 13 * t))) / SR)
+    w = lp(w, 2200) * np.minimum(t / .1, 1) * (1 - np.clip((t - d + .2) / .2, 0, 1))
+    clunk = np.zeros_like(t); i = int((d - .18) * SR)
+    c = lp(noise(.18), 900) * np.exp(-t_(.18) * 40)
+    clunk[i:i + len(c)] = c[:len(t) - i]
+    return fade(norm(w * .5 + clunk * 1.2, .55), .01, .05)
+
+
+SOUNDS = {"thud": thud, "pop": pop, "scribble": scribble, "rew": rew, "whoosh": whoosh, "boom": boom, "braam": braam, "volley": volley, "shot": shot, "clang": clang, "hiss": hiss,
           "shimmer": shimmer, "rumble": rumble, "heartbeat": heartbeat}
 BEDS = {"wind": wind, "crackle": crackle, "drone": drone}
 # mix trims (dB), set from measured levels against the narration (voice RMS about -15 dBFS)

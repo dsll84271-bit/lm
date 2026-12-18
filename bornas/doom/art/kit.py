@@ -249,19 +249,27 @@ def shoe_d(x, y, r, col="#2a201b", dx=1):
 # ---------- faces ----------
 
 def eye_d(pid, k, x, y, r, iris="#3b2a1f", expr="neutral"):
-    """An eye with white, iris, pupil, highlight and an upper lid, in a group that blinks."""
+    """An eye with white, iris, pupil, highlight and an upper lid. Its group carries the class {pid}-e{k}, so a blink
+    reaches it in every expression layer; the iris, pupil and highlight sit in {pid}-p{k}, so the eyes can glance."""
     if expr in ("closed", "sleep"):
         inner = f'<path d="M{x - r * 1.2:.1f},{y:.1f} Q{x:.1f},{y + r * .9:.1f} {x + r * 1.2:.1f},{y:.1f}" fill="none" stroke="{INK}" stroke-width="{LW * .9}" stroke-linecap="round"/>'
     else:
         ry = r * (1.12 if expr == "shock" else .8)
         ir = r * (.5 if expr == "shock" else .64)
         inner = (f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{r * 1.15:.1f}" ry="{ry:.1f}" fill="#fbf6ee" stroke="{INK}" stroke-width="{LW * .7}"/>'
+                 f'<g class="{pid}-p{k[0]}" transform="translate(0,0)">'
                  f'<circle cx="{x + r * .08:.1f}" cy="{y + r * .05:.1f}" r="{ir:.1f}" fill="{iris}"/>'
                  f'<circle cx="{x + r * .08:.1f}" cy="{y + r * .05:.1f}" r="{ir * .5:.1f}" fill="#120c09"/>'
-                 f'<circle cx="{x + r * .3:.1f}" cy="{y - r * .22:.1f}" r="{r * .19:.1f}" fill="#fff"/>')
+                 f'<circle cx="{x + r * .3:.1f}" cy="{y - r * .22:.1f}" r="{r * .19:.1f}" fill="#fff"/></g>')
         lid_y = y - ry * (.2 if expr not in ("angry", "determined") else -.05)
-        inner += f'<path d="M{x - r * 1.25:.1f},{lid_y:.1f} Q{x:.1f},{y - ry * 1.4:.1f} {x + r * 1.25:.1f},{lid_y:.1f}" fill="none" stroke="{INK}" stroke-width="{LW * 1.1}" stroke-linecap="round"/>'
-    return f'<g id="{pid}-eye{k}" transform="translate({x:.1f},{y:.1f}) scale(1,1) translate({-x:.1f},{-y:.1f})">{inner}</g>'
+        if expr in ("sad", "worried"):   # heavy, drooping outer lids
+            inner += f'<path d="M{x - r * 1.2:.1f},{y - ry * .55:.1f} Q{x:.1f},{y - ry * 1.05:.1f} {x + r * 1.2:.1f},{y - ry * .2:.1f}" fill="none" stroke="{INK}" stroke-width="{LW * 1.1}" stroke-linecap="round"/>'
+        else:
+            inner += f'<path d="M{x - r * 1.25:.1f},{lid_y:.1f} Q{x:.1f},{y - ry * 1.4:.1f} {x + r * 1.25:.1f},{lid_y:.1f}" fill="none" stroke="{INK}" stroke-width="{LW * 1.1}" stroke-linecap="round"/>'
+        if expr == "smile":   # cheeks push the lower lid up
+            inner += f'<path d="M{x - r * 1.05:.1f},{y + ry * .75:.1f} Q{x:.1f},{y + ry * .35:.1f} {x + r * 1.05:.1f},{y + ry * .75:.1f}" fill="none" stroke="{INK}" stroke-width="{LW * .6}" stroke-linecap="round" opacity=".8"/>'
+    ident = f' id="{pid}-eye{k}"' if k in ("L", "R") else ""
+    return f'<g{ident} class="{pid}-e{k[0]}" transform="translate({x:.1f},{y:.1f}) scale(1,1) translate({-x:.1f},{-y:.1f})">{inner}</g>'
 
 
 def brow_d(x, y, w, tilt, col=INK, th=1.0, side=1):
@@ -273,6 +281,36 @@ def brow_d(x, y, w, tilt, col=INK, th=1.0, side=1):
 
 
 TILT = {"angry": 1, "determined": .7, "sad": -.8, "shock": -.45, "worried": -.7, "smile": -.15}
+
+
+EXPRS = ("neutral", "angry", "worried", "shock", "smile", "determined", "sad")
+
+
+def _features(pid, r, expr, iris, brow_col, brow_th, sh, eg, ey, er, first=True):
+    """Eyes, brows and mouth for one expression."""
+    out = ""
+    for k, sx in (("L", -1), ("R", 1)):
+        out += eye_d(pid, k if first else k + expr[:3], sx * eg, ey, er, iris, expr)
+    tilt = TILT.get(expr, 0)
+    by = -r * .22 - (r * .06 if expr in ("shock", "worried") else 0)
+    out += brow_d(-eg, by, r * .42, tilt, brow_col, brow_th, -1) + brow_d(eg, by, r * .42, tilt, brow_col, brow_th, 1)
+    my, mw = r * .66, r * .23
+    if expr in ("smile", "sleep"):
+        out += f'<path d="M{-mw},{my} Q0,{my + mw * .85} {mw},{my}" fill="none" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
+    elif expr in ("sad", "worried"):
+        out += f'<path d="M{-mw * .8},{my + mw * .3} Q0,{my - mw * .35} {mw * .8},{my + mw * .3}" fill="none" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
+    elif expr == "shock":
+        out += f'<ellipse cx="0" cy="{my + mw * .2:.1f}" rx="{mw * .42:.1f}" ry="{mw * .58:.1f}" fill="#5a1d1d" stroke="{INK}" stroke-width="{LW * .7}"/>'
+    elif expr == "angry":
+        out += (f'<path d="M{-mw * .8:.1f},{my:.1f} L{mw * .8:.1f},{my:.1f} L{mw * .6:.1f},{my + mw * .38:.1f} L{-mw * .6:.1f},{my + mw * .38:.1f} Z" fill="#fff" stroke="{INK}" stroke-width="{LW * .8}" stroke-linejoin="round"/>'
+                f'<line x1="{-mw * .7:.1f}" y1="{my + mw * .18:.1f}" x2="{mw * .7:.1f}" y2="{my + mw * .18:.1f}" stroke="{INK}" stroke-width="{LW * .4}"/>')
+    elif expr == "determined":
+        out += f'<path d="M{-mw * .8},{my + mw * .1} Q0,{my - mw * .14} {mw * .8},{my + mw * .1}" fill="none" stroke="{INK}" stroke-width="{LW * .9}" stroke-linecap="round"/>'
+    else:
+        out += f'<line x1="{-mw * .6:.1f}" y1="{my:.1f}" x2="{mw * .6:.1f}" y2="{my:.1f}" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
+    if expr not in ("shock", "angry"):
+        out += f'<path d="M{-mw * .35:.1f},{my + mw * .5:.1f} Q0,{my + mw * .65:.1f} {mw * .35:.1f},{my + mw * .5:.1f}" fill="none" stroke="{sh}" stroke-width="{LW * .6}" opacity=".7" stroke-linecap="round"/>'
+    return out
 
 
 def face_d(m, r, expr, skin=SKIN, light=1, eye_k=.13, blush=False, jaw=1.0, iris="#3b2a1f", brow_col=INK, brow_th=1.0, nose=True, ears=True):
@@ -292,31 +330,17 @@ def face_d(m, r, expr, skin=SKIN, light=1, eye_k=.13, blush=False, jaw=1.0, iris
     if blush:
         out += "".join(f'<ellipse cx="{sx * r * .56:.1f}" cy="{r * .4:.1f}" rx="{r * .2:.1f}" ry="{r * .11:.1f}" fill="#e7837a" opacity=".5"/>' for sx in (-1, 1))
     ey, eg, er = r * .08, r * .38, r * eye_k
-    for k, sx in (("L", -1), ("R", 1)):
-        out += eye_d(pid, k, sx * eg, ey, er, iris, expr)
+    for sx in (-1, 1):
         m["eyes"].append((round(sx * eg, 1), round(ey, 1)))
-    tilt = TILT.get(expr, 0)
-    out += brow_d(-eg, -r * .22, r * .42, tilt, brow_col, brow_th, -1) + brow_d(eg, -r * .22, r * .42, tilt, brow_col, brow_th, 1)
+    m["er"] = round(er, 2)
     if nose:
         out += (f'<path d="M{r * .02:.1f},{r * .14:.1f} Q{-r * .1:.1f},{r * .38:.1f} {-r * .12:.1f},{r * .44:.1f} Q{-r * .02:.1f},{r * .5:.1f} {r * .1:.1f},{r * .44:.1f}" '
                 f'fill="none" stroke="{sh}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
                 f'<ellipse cx="{light * r * .05:.1f}" cy="{r * .33:.1f}" rx="{r * .04:.1f}" ry="{r * .08:.1f}" fill="#fff" opacity=".45"/>')
-    my, mw = r * .66, r * .23
-    if expr in ("smile", "sleep"):
-        out += f'<path d="M{-mw},{my} Q0,{my + mw * .85} {mw},{my}" fill="none" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
-    elif expr in ("sad", "worried"):
-        out += f'<path d="M{-mw * .8},{my + mw * .3} Q0,{my - mw * .35} {mw * .8},{my + mw * .3}" fill="none" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
-    elif expr == "shock":
-        out += f'<ellipse cx="0" cy="{my + mw * .2:.1f}" rx="{mw * .42:.1f}" ry="{mw * .58:.1f}" fill="#5a1d1d" stroke="{INK}" stroke-width="{LW * .7}"/>'
-    elif expr == "angry":
-        out += (f'<path d="M{-mw * .8:.1f},{my:.1f} L{mw * .8:.1f},{my:.1f} L{mw * .6:.1f},{my + mw * .38:.1f} L{-mw * .6:.1f},{my + mw * .38:.1f} Z" fill="#fff" stroke="{INK}" stroke-width="{LW * .8}" stroke-linejoin="round"/>'
-                f'<line x1="{-mw * .7:.1f}" y1="{my + mw * .18:.1f}" x2="{mw * .7:.1f}" y2="{my + mw * .18:.1f}" stroke="{INK}" stroke-width="{LW * .4}"/>')
-    elif expr == "determined":
-        out += f'<path d="M{-mw * .8},{my + mw * .1} Q0,{my - mw * .14} {mw * .8},{my + mw * .1}" fill="none" stroke="{INK}" stroke-width="{LW * .9}" stroke-linecap="round"/>'
-    else:
-        out += f'<line x1="{-mw * .6:.1f}" y1="{my:.1f}" x2="{mw * .6:.1f}" y2="{my:.1f}" stroke="{INK}" stroke-width="{LW * .8}" stroke-linecap="round"/>'
-    if expr not in ("shock", "angry"):
-        out += f'<path d="M{-mw * .35:.1f},{my + mw * .5:.1f} Q0,{my + mw * .65:.1f} {mw * .35:.1f},{my + mw * .5:.1f}" fill="none" stroke="{sh}" stroke-width="{LW * .6}" opacity=".7" stroke-linecap="round"/>'
+    layers = [expr] + [e for e in EXPRS if e != expr]
+    m["exprs"], m["expr"] = layers, expr
+    for e in layers:
+        out += f'<g id="{pid}-x{e}" opacity="{1 if e == expr else 0}">' + _features(pid, r, e, iris, brow_col, brow_th, sh, eg, ey, er, first=e == expr) + '</g>'
     return out
 
 

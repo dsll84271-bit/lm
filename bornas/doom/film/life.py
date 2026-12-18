@@ -31,6 +31,13 @@ ACT = {   # drawing -> {figure index: {"dir": -1|0|1, "speed": k, "act": name}};
     "u_portal": {0: {"fling": (-22, 0, -5)}},             # recoils from what he sees
 }
 
+def _merge(acting, faces):
+    out = {i: dict(o) for i, o in acting.items()}
+    for i, f in faces.items():
+        out.setdefault(i, {})["faces"] = f
+    return out
+
+
 # ---- acted beats: keyframes timed to the narration ----
 # a key is (at, pose, dur, ease): `at` < 1 is a fraction of the shot, else seconds; pose uses the kit's
 # angles ({"armR": (upper, fore), "lean": deg, "head": deg}); the first key (at 0) sets the start pose.
@@ -71,6 +78,50 @@ ACTING = {
     "em_reed": {0: K((0, {"head": 0, "lean": 0}, .01, "none"), (.2, {"head": 7, "lean": 3}, 2.5, "sine.inOut"), (.75, {"head": 2}, 1.0, "sine.inOut")),
                 1: {"drift": (-40, 0), **K((0, {"armR": (25, 35)}, .01, "none"), (.25, {"armR": (70, 80)}, 1.8, "sine.inOut"))}},
 }
+# ---- facial acting: (at, expression) per figure, pose to pose (at < 1 is a fraction of the shot) ----
+FACES = {
+    "l_tinker": {0: [(0, "determined"), (.45, "smile")]},
+    "l_magic": {0: [(0, "smile")], 1: [(0, "shock"), (.5, "smile")]},
+    "intro_parents": {0: [(0, "smile")], 1: [(0, "smile")]},
+    "d_window": {0: [(0, "worried"), (.45, "sad")]},
+    "d_promise": {0: [(0, "sad")], 1: [(0, "worried"), (.7, "sad")]},
+    "a_friend": {0: [(0, "neutral"), (.4, "smile")], 1: [(0, "smile")]},
+    "a_sickbed": {0: [(0, "worried")], 1: [(0, "sad")]},
+    "a_order": {0: [(0, "determined"), (.2, "angry")]},
+    "a_coat": {0: [(0, "determined"), (.55, "sad")], 1: [(0, "worried"), (.6, "sad")]},
+    "a_boris": {0: [(0, "worried")], 1: [(0, "sad")]},
+    "t_valeria": {0: [(0, "determined")], 1: [(0, "worried")]},
+    "t_love": {0: [(0, "neutral"), (.35, "smile")], 1: [(0, "smile")]},
+    "t_genius": {0: [(0, "determined"), (.5, "smile")]},
+    "u_reed": {0: [(0, "neutral"), (.35, "angry")], 1: [(0, "smile")]},
+    "u_notes": lambda d: ({0: [(0, "worried")], 1: [(0, "determined"), (.55, "angry")]} if d > 4 else {0: [(0, "shock")], 1: [(0, "angry")]}),
+    "u_portal": {1: [(0, "shock"), (.55, "sad")]},
+    "u_boom": {0: [(0, "shock")]},
+    "u_mirror": {0: [(0, "shock"), (.4, "sad")], 1: [(0, "angry")]},
+    "u_expelled": {0: [(0, "angry")], 1: [(0, "determined")]},
+    "r_utopia": {i: [(0, "smile")] for i in range(4)},
+    "r_statue": {1: [(0, "worried")], 2: [(0, "neutral"), (.5, "worried")]},
+    "r_valeria": {0: [(0, "shock"), (.4, "sad")]},
+    "mo_baby": {1: [(0, "worried")], 2: [(0, "worried")]},
+    "em_distrust": {1: [(0, "angry")], 2: [(0, "determined")], 3: [(0, "angry")]},
+    "em_ironman": {0: [(0, "determined"), (.5, "smile")]},
+    "g_question": {1: [(0, "determined")]},
+    "g_reed": {0: [(0, "determined")]},
+    "em_reed": {1: [(0, "worried"), (.55, "sad")]},
+    "mo_offer": {2: [(0, "neutral"), (.45, "shock")]},
+}
+_vow_long = ACTING.pop("a_vow")
+ACTING["a_vow"] = lambda d: ({0: {**_vow_long[0], "faces": [(0, "sad"), (.42, "angry")]}} if d > 3 else
+                             {0: {"faces": [(0, "sad")], **K((0, {**DOWN, "head": 9, "lean": 3}, .01, "none"))}})
+for _n, _f in FACES.items():
+    _a = ACTING.get(_n)
+    if callable(_f) or callable(_a):
+        _f0, _a0 = _f, _a
+        ACTING[_n] = (lambda f, a: lambda d: _merge(a(d) if callable(a) else (a or {}), f(d) if callable(f) else f))(_f0, _a0)
+    else:
+        ACTING[_n] = _merge(_a or {}, _f)
+
+
 for _n, _a in ACTING.items():
     if callable(_a) or _n not in ACT:
         ACT[_n] = _a
@@ -104,6 +155,7 @@ class Rig:
         self.pid = m["pid"].replace("@@", prefix)
         self.cur = dict(m["ang"])
         self.piv = m["piv"]
+        self.cur_x, self.cur_p = m.get("expr"), (0, 0)
 
     def rot(self, j, a, t, d, ease="sine.inOut"):
         if j not in self.piv:
@@ -129,9 +181,28 @@ class Rig:
         for k, (x, y) in zip("LR", self.m["eyes"]):
             a = f"translate({x:.1f},{y:.1f}) scale(1,1) translate({-x:.1f},{-y:.1f})"
             b = f"translate({x:.1f},{y:.1f}) scale(1,0.08) translate({-x:.1f},{-y:.1f})"
-            sel = f"#{self.pid}-eye{k}"
+            sel = f".{self.pid}-e{k}" if self.m.get("exprs") else f"#{self.pid}-eye{k}"
             self.js.append(f'tl.fromTo("{sel}", {{attr: {{transform: "{a}"}}}}, {{attr: {{transform: "{b}"}}, duration: 0.07, ease: "power1.in", immediateRender: false}}, {t:.3f});')
             self.js.append(f'tl.fromTo("{sel}", {{attr: {{transform: "{b}"}}}}, {{attr: {{transform: "{a}"}}, duration: 0.09, ease: "power1.out", immediateRender: false}}, {t + .08:.3f});')
+
+
+    def face(self, e, t, d=.12):
+        """Snap to another expression (eyes, brows and mouth), pose to pose."""
+        if not self.m.get("exprs") or e not in self.m["exprs"] or e == self.cur_x:
+            return
+        self.js.append(f'tl.fromTo("#{self.pid}-x{self.cur_x}", {{opacity: 1}}, {{opacity: 0, duration: {d:.2f}, ease: "none", immediateRender: false}}, {t:.3f});')
+        self.js.append(f'tl.fromTo("#{self.pid}-x{e}", {{opacity: 0}}, {{opacity: 1, duration: {d:.2f}, ease: "none", immediateRender: false}}, {t:.3f});')
+        self.cur_x = e
+
+    def look(self, dx, dy, t, d=.09):
+        """The pupils dart: (dx, dy) in eye radii from centre."""
+        if not self.m.get("exprs") or (dx, dy) == self.cur_p:
+            return
+        er = self.m.get("er", 10)
+        a = f"translate({self.cur_p[0] * er:.1f},{self.cur_p[1] * er:.1f})"
+        b = f"translate({dx * er:.1f},{dy * er:.1f})"
+        self.js.append(f'tl.fromTo(".{self.pid}-pL, .{self.pid}-pR", {{attr: {{transform: "{a}"}}}}, {{attr: {{transform: "{b}"}}, duration: {d:.2f}, ease: "power2.out", immediateRender: false}}, {t:.3f});')
+        self.cur_p = (dx, dy)
 
 
 def osc(rig, j, base, amp, t0, t1, per, phase=0):
@@ -179,6 +250,7 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
                     rig.move((0, a * s if k % 2 else -a * s), (0, -a * s if k % 2 else a * s), t, h, "sine.inOut"); t += h; k += 1
             continue
         keys = o.get("keys") or []
+        keys = keys + [(at, {"face": e}, .1, "none") for at, e in (o.get("faces") or [])]
         kj = {j for _, p, _, _ in keys for j in p}
         for at, p, d_, ease in keys:   # acted beats
             ta = t0 + (at * dur if at < 1 else at) if at > 0 else t0
@@ -186,19 +258,36 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
             for j in ("lean", "head"):
                 if j in p:
                     rig.rot(j, -p[j] if j == "head" else p[j], ta, d_, ease)
+            if "face" in p:
+                rig.face(p["face"], ta, .01 if at == 0 else .12)
+            if "look" in p:
+                rig.look(*p["look"], ta)
         # breathing: the torso sways around the waist
         if "lean" in kj:
             pass
         else:
           osc(rig, "lean", 0, r.uniform(.6, 1.0), t0 + r.uniform(0, .6), t1, r.uniform(2.6, 3.4), r.randint(0, 1))
+        looks = []
         # glances: the head turns a little and back
         t = t0 + r.uniform(.4, 1.4) if "head" not in kj else t1
         while t < t1 - 1.2:
             a = r.choice((-1, 1)) * r.uniform(2.5, 5.5)
+            looks.append((t - .06, round(-face * (a / abs(a)) * r.uniform(.25, .4), 2), round(r.uniform(-.1, .12), 2), 1))
             rig.rot("head", a, t, r.uniform(.5, .8)); t += r.uniform(1.0, 2.2)
             if t < t1 - .8:
                 rig.rot("head", r.uniform(-1, 1), t, r.uniform(.5, .8))
+                looks.append((t + .1, 0, 0, 1))
             t += r.uniform(1.2, 2.5)
+        # eye darts: the pupils never sit still for long (unless the shot aims them)
+        if m.get("exprs") and "look" not in kj:
+            t = t0 + r.uniform(.3, .9)
+            while t < t1 - .4:
+                looks.append((t, round(r.choice((-1, 0, 1)) * r.uniform(.2, .38), 2), round(r.uniform(-.12, .14), 2), 0))
+                t += r.uniform(.8, 1.8)
+            last = -9
+            for t, dx, dy, pri in sorted(looks):
+                if t - last > .35 or pri:
+                    rig.look(dx, dy, max(t, last + .1)); last = max(t, last + .1)
         # blinks
         if m.get("eyes"):
             t = t0 + r.uniform(.3, 1.6)
@@ -231,7 +320,7 @@ def animate(figs, prefix, t0, dur, name, seed_key=""):
             rig.move((0, 0), (dx * s, dy * s), t0 + .3, dur - .4, "sine.inOut")
         if not P:
             continue
-        if keys:   # acted: keep the arms where the keys put them, with a tiny settle sway
+        if o.get("keys"):   # acted: keep the arms where the keys put them, with a tiny settle sway
             continue
         A = svg_angles(P)
         arms_free = not props
