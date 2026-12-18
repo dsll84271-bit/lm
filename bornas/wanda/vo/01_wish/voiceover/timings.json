@@ -1,0 +1,92 @@
+{
+ "seconds": 62.151,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "parents",
+   "start": 0.4,
+   "end": 29.668,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your mother is Wanda Maximoff, the Scarlet Witch. An Avenger who can bend luck, and later, reality itself.",
+     "start": 0.4,
+     "end": 8.384
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your father is the Vision. An android, built by the killer robot Ultron to destroy the Avengers.",
+     "start": 8.716,
+     "end": 15.524
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Instead, he joined them. And he fell in love with your mother.",
+     "start": 15.826,
+     "end": 19.868
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They get married. They move to a quiet house in New Jersey. They want a family.",
+     "start": 20.308,
+     "end": 25.388
+    },
+    {
+     "who": "NARRATOR",
+     "text": "There's just one problem. Your father is a machine.",
+     "start": 25.748,
+     "end": 29.012
+    }
+   ]
+  },
+  {
+   "id": "wish",
+   "start": 29.668,
+   "end": 62.414,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So your mother asks her old teacher for help. Agatha Harkness. A witch who's been alive for centuries.",
+     "start": 29.668,
+     "end": 36.822
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Agatha shows her how to take raw magic, and shape it into something new.",
+     "start": 37.2,
+     "end": 41.859
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother pours all of it into one wish. A child.",
+     "start": 42.2,
+     "end": 46.033
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it works.",
+     "start": 46.51,
+     "end": 47.463
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Twice.",
+     "start": 47.783,
+     "end": 48.467
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You're born William. Billy. And right after you, your twin brother, Thomas. Tommy.",
+     "start": 49.127,
+     "end": 54.8
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother cries. Your father, who isn't supposed to be able to feel anything, holds you like you're made of glass.",
+     "start": 55.272,
+     "end": 61.72
+    }
+   ]
+  }
+ ]
+}
