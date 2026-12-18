@@ -844,11 +844,11 @@ def build():
         all_voiced &= voiced
         sid = seg.split("_", 1)[1]
         sc = Scene(sid)
-        lead = CARD if card else 0.0
+        lead = max(CARD, 1.1 + .3 * len(card[1].split())) if card else 0.0
         dur = lead + secs + TAILX.get(seg, TAIL)
         assert len(lines) == len(shots), (seg, len(lines), len(shots))
         if card:
-            sc.card(card[0], card[1], 0, CARD)
+            sc.card(card[0], card[1], 0, lead)
             chapters.append((t, f"{card[1]} ({card[0]})"))
             sfx.append([t, "whoosh", 0, -11])
         elif si:
