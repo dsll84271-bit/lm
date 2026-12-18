@@ -1,0 +1,62 @@
+{
+ "seconds": 43.25,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "protocol",
+   "start": 0.4,
+   "end": 17.571,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But your father left something behind. A hidden program, set to switch on if the Avengers ever fell.",
+     "start": 0.4,
+     "end": 6.825
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A kid from the future, called Iron Lad, finds it, and uses it to track down the next generation of heroes.",
+     "start": 7.149,
+     "end": 13.85
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one of the names on his list\u2026 is you.",
+     "start": 14.192,
+     "end": 17.05
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "start": 17.571,
+   "end": 43.504,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You join a team of teenagers the newspapers call the Young Avengers.",
+     "start": 17.571,
+     "end": 21.384
+    },
+    {
+     "who": "NARRATOR",
+     "text": "At first you call yourself Asgardian. It doesn't stick. So you pick something better. Wiccan.",
+     "start": 21.76,
+     "end": 28.729
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And on that team, you meet Teddy. A shapeshifter. Half Kree, half Skrull. The strongest guy in the room, and the gentlest.",
+     "start": 29.191,
+     "end": 38.326
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He becomes your best friend. And then, your boyfriend.",
+     "start": 38.713,
+     "end": 42.819
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "seconds": 36.529,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "pandemonium",
+   "start": 0.4,
+   "end": 25.215,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So you go looking for her. And the first person you find is the man who stole you from your crib.",
+     "start": 0.4,
+     "end": 6.437
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Master Pandemonium. Demon arms. Star in his chest. Hiding in a small town in New Jersey.",
+     "start": 6.777,
+     "end": 14.003
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You expect a monster. Instead, he gives you advice.",
+     "start": 14.468,
+     "end": 18.086
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your past is nothing but darkness, he says. Stop looking back. Live the life you have.",
+     "start": 18.425,
+     "end": 24.64
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "start": 25.215,
+   "end": 37.045,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And for the first time\u2026 you listen.",
+     "start": 25.215,
+     "end": 27.215
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You have a mom and dad in New York who love you. A brother. A team. Teddy.",
+     "start": 27.57,
+     "end": 33.167
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So you stop searching for the Scarlet Witch.",
+     "start": 33.475,
+     "end": 36.098
+    }
+   ]
+  }
+ ]
+}

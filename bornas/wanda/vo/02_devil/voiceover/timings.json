@@ -1,5 +1,5 @@
 {
- "seconds": 84.907,
+ "seconds": 84.97,
  "voice": "bella E_natural (Qwen3-TTS)",
  "shots": [
   {
@@ -73,7 +73,7 @@
   {
    "id": "truth",
    "start": 51.423,
-   "end": 85.362,
+   "end": 85.424,
    "lines": [
     {
      "who": "NARRATOR",
@@ -91,25 +91,25 @@
      "who": "NARRATOR",
      "text": "And the devil wants them back.",
      "start": 64.213,
-     "end": 65.865
+     "end": 65.927
     },
     {
      "who": "NARRATOR",
      "text": "Mephisto pulls you in. And you, and your brother\u2026 are gone.",
-     "start": 66.214,
-     "end": 70.729
+     "start": 66.277,
+     "end": 70.792
     },
     {
      "who": "NARRATOR",
      "text": "Your mother breaks down. So Agatha does the only thing she can think of. She erases you. From your own mother's mind.",
-     "start": 71.447,
-     "end": 79.928
+     "start": 71.51,
+     "end": 79.991
     },
     {
      "who": "NARRATOR",
      "text": "The next morning, Wanda wakes up and doesn't know she ever had children.",
-     "start": 80.287,
-     "end": 84.476
+     "start": 80.35,
+     "end": 84.539
     }
    ]
   }

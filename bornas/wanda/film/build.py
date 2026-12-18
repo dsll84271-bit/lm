@@ -642,7 +642,7 @@ class Scene:
         world = f'<div id="{wid}" class="world"><img src="assets/img/world.svg" alt="" class="mapimg"/><svg class="mapov" viewBox="0 0 {MW} {MH}">{"".join(ov)}</svg></div>'
         lab = f'<div id="{lid}" class="maplabel"><span class="mmain">{esc(label)}</span><span class="msub">{esc(sub)}</span></div>'
         self.clip(world, t0, dur, 1, cls="sea")
-        move = min(2.2, dur * .55)
+        move = min(2.2, dur * .42)
         self.js.append(f'tl.fromTo("#{wid}", {json.dumps(cam(*c0))}, {{...{json.dumps(cam(*c1))}, duration: {move:.2f}, ease: "power2.inOut"}}, {t0:.3f});')
         rest = dur - move
         if rest > .3:
@@ -656,7 +656,7 @@ class Scene:
 
     def card(self, top, big, t0, dur):
         cid, a, b = self.uid("cd"), self.uid("ct"), self.uid("cb")
-        self.clip(f'<div id="{cid}" class="card"><div id="{a}" class="ctop">{esc(top)}</div><div id="{b}" class="cbig">{esc(big)}</div></div>', t0, dur, 5)
+        self.clip(f'<div id="{cid}" class="card"><div id="{a}" class="ctop">{esc(top)}</div><div id="{b}" class="cbig" style="font-size:{min(120, int(1450 / (.68 * len(big))))}px">{esc(big)}</div></div>', t0, dur, 5)
         self.js.append(f'tl.fromTo("#{a}", {{opacity: 0, filter: "blur(8px)"}}, {{opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out"}}, {t0 + .15:.3f});')
         self.js.append(f'tl.fromTo("#{b}", {{opacity: 0, filter: "blur(10px)", scale: 1.12}}, {{opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.5, ease: "expo.out"}}, {t0 + .3:.3f});')
         self.js.append(f'tl.to("#{cid}", {{opacity: 0, duration: 0.22, ease: "power2.in"}}, {t0 + dur - .25:.3f});')
