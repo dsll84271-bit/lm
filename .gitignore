@@ -25,3 +25,11 @@ bornas/doom/film/renders/
 bornas/doom/film/.drawings/
 bornas/doom/film/.sfx_events.json
 bornas/doom/film/.score_sections.json
+bornas/wanda/film/.hyperframes/
+bornas/wanda/film/node_modules/
+bornas/wanda/film/renders/
+bornas/wanda/film/.drawings/
+bornas/wanda/film/.sfx_events.json
+bornas/wanda/film/.score_sections.json
+bornas/wanda/vo/*/phrases/
+bornas/wanda/vo/vo_run*.log
