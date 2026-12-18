@@ -16,7 +16,20 @@ This is the whole life of Billy Maximoff, told as if it were yours. Your mom wis
 What would you have said to her the day she didn't recognise you? Tell me in the comments, and tell me who should be your mom next.
 
 CHAPTERS
-(paste deliver/chapters.txt here after the final render)
+0:00 Intro
+0:31 The Wish (Before you exist)
+1:36 Taken (Age 1)
+3:03 Billy Kaplan (Born again)
+3:39 The Woman in Red (Teenager)
+4:32 The Avengers Fall (Meanwhile)
+5:29 Young Avengers (Teenager)
+6:14 Your Brother (Teenager)
+6:57 The Man Who Took You (Teenager)
+7:37 The Children's Crusade (Young adult)
+8:58 She Remembers (Young adult)
+9:54 Prince of the Stars (Adult)
+10:52 The Witches' Road (Adult)
+11:42 Ending
 
 Sources (comics history, retold):
 • The Vision and the Scarlet Witch #12 (1986), the twins' birth
