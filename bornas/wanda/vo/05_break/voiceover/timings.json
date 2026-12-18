@@ -1,0 +1,86 @@
+{
+ "seconds": 54.382,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "remember",
+   "start": 0.4,
+   "end": 23.084,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, your mother is still an Avenger. Still has no idea you ever existed.",
+     "start": 0.4,
+     "end": 5.899
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Until one day, by the pool at Avengers Mansion, a friend makes a careless comment about kids.",
+     "start": 6.277,
+     "end": 12.612
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the memory spell cracks.",
+     "start": 13.053,
+     "end": 15.135
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everything comes back at once. The nursery. Your face. Losing you. Being made to forget you.",
+     "start": 15.589,
+     "end": 22.457
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "start": 23.084,
+   "end": 54.791,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The grief is too much. And with your mother's kind of power, grief doesn't stay inside.",
+     "start": 23.084,
+     "end": 28.851
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Avengers Mansion is destroyed. Your father, the Vision, is torn apart. The Avengers break up.",
+     "start": 29.236,
+     "end": 35.722
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then she rewrites the entire world, into one where everyone gets the life they always wanted.",
+     "start": 36.132,
+     "end": 41.181
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when it ends, she says three words.",
+     "start": 41.639,
+     "end": 44.263
+    },
+    {
+     "who": "NARRATOR",
+     "text": "\"No more mutants.\"",
+     "start": 44.659,
+     "end": 45.884
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Millions of people lose their powers in a heartbeat. And your mother disappears.",
+     "start": 46.453,
+     "end": 51.141
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All of it, because she lost you.",
+     "start": 51.652,
+     "end": 53.951
+    }
+   ]
+  }
+ ]
+}
