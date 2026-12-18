@@ -157,10 +157,10 @@ SEGS = [
         ("img", "c_grandpa", "out", ST_("NOT RELATED", "related")),
         ("img", "c_pietro", "left", N("quicksilver", "your uncle")),
         ("img", "c_grab", "right"),
-        [("map", "wundagore", None), ("img", "c_wundagore", "in_slow")],
+        [("map", "wundagore", None, {"w": 1.5}), ("img", "c_wundagore", "in_slow")],
         ("img", "c_fake", "in"),
         ("img", "c_robot", "punch", ST_("DOOMBOT", "robot")),
-        [("map", "latveria", None), ("img", "c_latveria", "in")],
+        [("map", "latveria", None, {"w": 1.4}), ("img", "c_latveria", "in")],
         ("img", "c_disguise", "in", N("that's you", "in disguise")),
         ("img", "c_dress", "in_slow"),
         ("img", "c_doom", "in", N("doctor doom", "her fiancé", 1)),
@@ -887,9 +887,9 @@ def build():
         for i, sh in enumerate(shots):
             a, b = bounds[i], bounds[i + 1]
             parts = sh if isinstance(sh, list) else [sh]
-            step = (b - a) / len(parts)
+            wts = [(p[3].get("w", 1) if len(p) > 3 and isinstance(p[3], dict) else 1) for p in parts]
             for k, p in enumerate(parts):
-                pa, pd = a + k * step, step
+                pa, pd = a + (b - a) * sum(wts[:k]) / sum(wts), (b - a) * wts[k] / sum(wts)
                 kind, arg, move = p[0], p[1], p[2]
                 opts = p[3] if len(p) > 3 else {}
                 if kind == "img":
