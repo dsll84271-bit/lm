@@ -1,0 +1,388 @@
+{
+ "seconds": 449.597,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 7.13,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You open your eyes. The year is three thousand and twenty six. You've been frozen for a thousand years.",
+     "start": 0.25,
+     "end": 6.53
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "start": 7.13,
+   "end": 24.022,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Someone is leaning over you, talking. It sounds like English. You understand maybe one word in ten. Then the alarms go off. The power in this hall is failing. There are three hours of backup power left. And two hundred other people are still frozen in here.",
+     "start": 7.38,
+     "end": 23.422
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 24.022,
+   "end": 38.624,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before those three hours are up, you'll find out what a thousand years did to your phone, to your language, and even to the sky. And why nobody in the year three thousand and twenty six can save these people. Except you.",
+     "start": 24.272,
+     "end": 37.825
+    }
+   ]
+  },
+  {
+   "id": "eve",
+   "start": 38.624,
+   "end": 54.517,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Let's go back. One thousand years, and a few hours. It's New Year's Eve, twenty twenty six. You're sitting on the edge of a pod, while fireworks go off outside. In a few minutes, you'll be colder than anything on Earth. But you can't just freeze a person.",
+     "start": 38.874,
+     "end": 54.117
+    }
+   ]
+  },
+  {
+   "id": "strawberry",
+   "start": 54.517,
+   "end": 68.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Freeze a strawberry, and thaw it out again. It goes soft and mushy. That's because when water freezes inside a cell, it grows into ice crystals that rip the cell apart. And you are made of about thirty trillion cells.",
+     "start": 54.767,
+     "end": 68.448
+    }
+   ]
+  },
+  {
+   "id": "frog",
+   "start": 68.848,
+   "end": 87.923,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But some animals cheat. In winter, the wood frog freezes solid. Its heart stops. Its brain stops. Up to two thirds of its body water turns to ice. Its secret is sugar. The frog floods its cells with glucose, which protects them. In spring, it thaws out, and hops away.",
+     "start": 69.098,
+     "end": 87.523
+    }
+   ]
+  },
+  {
+   "id": "glass",
+   "start": 87.923,
+   "end": 106.616,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Cryonics tries a cheat of its own. Doctors replace the water in your body with antifreeze chemicals. Then they cool you so fast and so far that you don't turn into ice at all. You turn into something like glass. And they keep you in liquid nitrogen, at minus a hundred and ninety six degrees.",
+     "start": 88.173,
+     "end": 106.216
+    }
+   ]
+  },
+  {
+   "id": "bedford",
+   "start": 106.616,
+   "end": 122.522,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The first person to be frozen this way was a professor called James Bedford, back in nineteen sixty seven. Today, about six hundred people are frozen, waiting. And here's the problem. Nobody, not one of them, has ever been woken up.",
+     "start": 106.866,
+     "end": 122.122
+    }
+   ]
+  },
+  {
+   "id": "kidney",
+   "start": 122.522,
+   "end": 139.76,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Scientists are getting closer. In twenty twenty three, a team in Minnesota froze rat kidneys for a hundred days. They warmed them back up with tiny iron particles and a magnet, put them into rats, and they worked. A rat kidney isn't a person. But it's a start.",
+     "start": 122.772,
+     "end": 139.36
+    }
+   ]
+  },
+  {
+   "id": "until",
+   "start": 139.76,
+   "end": 146.866,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So nobody has ever been woken up. Until you. The lid closes. Midnight. Happy new year.",
+     "start": 140.01,
+     "end": 145.866
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "start": 146.866,
+   "end": 160.442,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the years start to roll. Outside, the city grows, and shrinks, and grows again. Your building is torn down and rebuilt around you, twice. Somebody has to check on you, every day, for a thousand years.",
+     "start": 147.116,
+     "end": 160.142
+    }
+   ]
+  },
+  {
+   "id": "nitrogen",
+   "start": 160.442,
+   "end": 173.355,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because liquid nitrogen slowly boils away. So every few days, somebody tops you up. Different people, different gloves, different machines. Thousands of people you'll never meet, all keeping you cold.",
+     "start": 160.692,
+     "end": 173.055
+    }
+   ]
+  },
+  {
+   "id": "halley",
+   "start": 173.355,
+   "end": 182.237,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Halley's Comet comes past about every seventy six years. While you're asleep, it comes back thirteen times. You miss every single one.",
+     "start": 173.605,
+     "end": 181.937
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "start": 182.237,
+   "end": 200.63,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the language around you keeps changing. One word at a time. Here's how English looked a thousand years before you were born. F\u00e6der ure thu the eart on heofonum. It means, our father, who art in heaven. A thousand years is enough to turn English into something you can barely read.",
+     "start": 182.487,
+     "end": 200.33
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "start": 200.63,
+   "end": 212.69,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Even the days get longer. The Moon's pull on the oceans slows the Earth down. By the time you wake up, every day is about two hundredths of a second longer. You definitely won't notice.",
+     "start": 200.88,
+     "end": 212.39
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "start": 212.69,
+   "end": 231.418,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, in the year twenty eight forty seven, the power nearly fails. Your pod starts to warm up. If the glass in your body warms too far, it turns back into ice, and that would be the end of you. Someone runs through the hall in the dark, and saves you. You'll never know her name. Or will you?",
+     "start": 212.94,
+     "end": 230.618
+    }
+   ]
+  },
+  {
+   "id": "thaw",
+   "start": 231.418,
+   "end": 252.427,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Back to three thousand and twenty six. Waking you up is the hardest part. Warm you too slowly, and the ice comes back. Warm your outside before your inside, and you crack, like an ice cube in a drink. So they warm you the way they warmed those rat kidneys. With tiny particles and a magnet. From the inside out. All at once.",
+     "start": 231.668,
+     "end": 252.027
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "start": 252.427,
+   "end": 266.828,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your heart starts. Your lungs take a breath. And your body has no idea that any time has passed. Frozen, nothing aged. Not a single cell. You're exactly as old as you were on New Year's Eve, twenty twenty six.",
+     "start": 252.677,
+     "end": 266.428
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "start": 266.828,
+   "end": 280.909,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then it hits you. Everyone you knew lived their whole lives while you slept. Your family. Your friends. Your dog. They got old, and they're gone. In a thousand years, nobody here has ever heard of you. Or so you think.",
+     "start": 267.078,
+     "end": 280.109
+    }
+   ]
+  },
+  {
+   "id": "germs",
+   "start": 280.909,
+   "end": 296.53,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But there's one problem. Germs change. Flu viruses change a little every single year. That's why there's a new flu jab every autumn. You've missed a thousand years of changes. Your body has never seen a single germ in this room.",
+     "start": 281.159,
+     "end": 296.23
+    }
+   ]
+  },
+  {
+   "id": "cup",
+   "start": 296.53,
+   "end": 317.301,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The person in the grey coat hands you a glowing cup. You could refuse. You don't know what's in it. You don't even know who these people are. Or you could trust a total stranger from a thousand years in the future.",
+     "start": 296.78,
+     "end": 308.982
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You drink it. It's a thousand years of vaccines, all in one go. Your body has some catching up to do.",
+     "start": 310.382,
+     "end": 316.701
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "start": 317.301,
+   "end": 331.081,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The person in the grey coat is still talking to you. You catch a word here and there. You. Safe. Hurry. It's English, the way you'd hear English from a thousand years ago. You'd need to study it like a new language.",
+     "start": 317.551,
+     "end": 330.781
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "start": 331.081,
+   "end": 345.086,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You check your phone. Of course it's dead. And even if it worked, there's nothing left for it to talk to. No network, no apps, no messages. The person in the grey coat turns it over in their hands, like it's an old fossil.",
+     "start": 331.331,
+     "end": 344.786
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "start": 345.086,
+   "end": 356.467,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You've still got your bank card, and a twenty in your pocket. It's like turning up at a shop today with a coin from ancient Rome. It's not money any more. It's history. You're history.",
+     "start": 345.336,
+     "end": 356.067
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "start": 356.467,
+   "end": 374.444,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Through a window in the roof, you see the stars. They look almost the same. Almost. Earth wobbles slowly like a spinning top. In your time, the North Star was Polaris. Now true north points halfway to a different star, called Errai. Even the sky has moved on without you.",
+     "start": 356.717,
+     "end": 374.044
+    }
+   ]
+  },
+  {
+   "id": "blackout",
+   "start": 374.444,
+   "end": 396.975,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the power runs out. The lights go dark. And in every pod, the temperature starts to climb. If it gets above about minus a hundred and thirty, the glass inside those people turns back into ice. The people of three thousand and twenty six run to the old control panel. But the labels are written in twenty twenty six English. They can't read them.",
+     "start": 374.694,
+     "end": 396.575
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "start": 396.975,
+   "end": 416.406,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But you can. Backup generator. On. Nitrogen reserve. Open. You pull the big red lever, and something deep under the floor rumbles to life. The lights come back, one row at a time. The temperatures stop rising, just in time. Two hundred people, still asleep, still safe.",
+     "start": 397.225,
+     "end": 415.406
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 416.406,
+   "end": 439.991,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the young woman in the grey coat lowers her hood. She hands you a piece of paper, old and yellow, sealed in plastic. It's your handwriting. To whoever wakes me. You wrote it on New Year's Eve. And then she says your name. Your family name. Her family has looked after you for a thousand years. Starting with the woman who saved you, in the year twenty eight forty seven.",
+     "start": 416.656,
+     "end": 438.791
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 439.991,
+   "end": 449.597,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, would you press the freeze button? A, freeze me. Or B, no way. Tell me in the comments. And next time, you wake up, and there's nobody left at all.",
+     "start": 440.241,
+     "end": 449.597
+    }
+   ]
+  }
+ ]
+}

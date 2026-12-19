@@ -1,0 +1,131 @@
+{
+ "seconds": 156.436,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 39.316,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is a classic. If you've been on Reddit for a while, you might know it. But if you don't, I'm so jealous, because you get to hear it for the first time.",
+     "start": 0.7,
+     "end": 14.337
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, back in 2015, a man posts on Reddit's legal advice forum. And he says, I think my landlord is coming into my apartment.",
+     "start": 14.837,
+     "end": 27.374
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because he keeps finding post-it notes. Little notes, around his apartment. And he didn't write them. And the handwriting looks like his landlord's.",
+     "start": 27.874,
+     "end": 39.316
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "start": 39.316,
+   "end": 54.762,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he's freaked out. And he wants to know, what are my rights? What can I do about this?",
+     "start": 40.016,
+     "end": 47.043
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he mentions, kind of in passing, that he's also been getting really bad headaches lately.",
+     "start": 47.543,
+     "end": 54.762
+    }
+   ]
+  },
+  {
+   "id": "comment",
+   "start": 54.762,
+   "end": 75.171,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one commenter reads the whole thing, and it clicks for them. Headaches. Notes you don't remember writing.",
+     "start": 55.462,
+     "end": 64.056
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they tell him, check your apartment for carbon monoxide. Because it's likely that you're writing the notes yourself, and you're forgetting.",
+     "start": 64.556,
+     "end": 75.171
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 75.171,
+   "end": 99.172,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Can you imagine reading that comment? You came on to ask about your landlord, and a stranger goes, actually, I think the creepy note person is you. And you might be in danger.",
+     "start": 75.871,
+     "end": 90.171
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, that is the twist of a horror movie. Except the ghost is a gas you can't see or smell.",
+     "start": 90.671,
+     "end": 99.172
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 99.172,
+   "end": 135.255,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the commenter was right. There was a carbon monoxide leak. He had been writing the notes himself, and the poisoning was wiping his memory of doing it.",
+     "start": 99.872,
+     "end": 113.154
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one write-up says he'd actually had a carbon monoxide detector the whole time. Still in the box. And when he finally set it up, it went off.",
+     "start": 113.654,
+     "end": 126.158
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a random person on the internet, reading a post about a landlord, may well have saved his life.",
+     "start": 126.658,
+     "end": 135.255
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 135.255,
+   "end": 156.436,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain here, so it's a crazy score. And it's a ten. A stalker who turned out to be himself? I'll never get over it.",
+     "start": 135.955,
+     "end": 145.979
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And please, if you've got a carbon monoxide detector still sitting in a box somewhere, this is your sign. Go set it up.",
+     "start": 146.479,
+     "end": 156.436
+    }
+   ]
+  }
+ ]
+}

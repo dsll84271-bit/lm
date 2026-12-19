@@ -1,0 +1,124 @@
+{
+ "seconds": 81.897,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "house",
+   "start": 0.4,
+   "end": 26.247,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, so the poster's friends are a family of seven. And they rent this old house from a sweet older lady.",
+     "start": 0.4,
+     "end": 5.992
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she's lovely. She freezes their rent for five years, and she promises that one day, she'll let them buy it.",
+     "start": 6.428,
+     "end": 12.744
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then she passes away. And the new owners\u2026 are not lovely.",
+     "start": 13.414,
+     "end": 16.451
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They quietly add eighty thousand dollars to the price. And they set an open house for about a week later.",
+     "start": 17.324,
+     "end": 22.525
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Right after the family's loan got turned down.",
+     "start": 23.047,
+     "end": 25.264
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "start": 26.247,
+   "end": 53.515,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the poster and the friends come up with a plan. Make that house as unappealing as humanly possible.",
+     "start": 26.247,
+     "end": 31.947
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They clutter the whole place up. They pour about two dozen rotten eggs down the drain, so the house smells like a sewer.",
+     "start": 32.661,
+     "end": 39.412
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They leave a moldy couch out on a neighbor's lawn.",
+     "start": 39.952,
+     "end": 42.584
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And during the viewing, they get friends to drive past in the loudest cars they can find.",
+     "start": 43.07,
+     "end": 47.902
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, this is a heist movie. But the heist is making a house smell bad.",
+     "start": 48.722,
+     "end": 52.578
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 53.515,
+   "end": 71.787,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it worked. When the open house was over, the only offer on the table was theirs.",
+     "start": 53.515,
+     "end": 57.898
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, commenters were split. Some said the owners had every right to sell it for what it's worth. And one top comment just asked, where do you even get two dozen rotten eggs?",
+     "start": 58.612,
+     "end": 69.072
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which\u2026 fair question.",
+     "start": 69.639,
+     "end": 70.896
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 71.787,
+   "end": 82.137,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Do not try this, by the way. But petty score? Ten. That is commitment.",
+     "start": 71.787,
+     "end": 76.465
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, two left. And this next one is a mystery the internet spent years on.",
+     "start": 77.118,
+     "end": 81.466
+    }
+   ]
+  }
+ ]
+}

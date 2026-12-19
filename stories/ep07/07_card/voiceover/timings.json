@@ -1,0 +1,99 @@
+{
+ "seconds": 66.184,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "box",
+   "start": 0.4,
+   "end": 25.392,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this person is going through their grandparents' things. You know, old drawers, old boxes, old paperwork.",
+     "start": 0.4,
+     "end": 6.657
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they find a business card. For a construction company. Totally boring, right?",
+     "start": 7.087,
+     "end": 11.931
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Except they look at the name on it\u2026 and it's John Wayne Gacy's company.",
+     "start": 12.612,
+     "end": 16.914
+    },
+    {
+     "who": "NARRATOR",
+     "text": "If you don't know that name, he's one of the most notorious criminals in American history. And I'm going to leave it there.",
+     "start": 17.967,
+     "end": 24.455
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 25.392,
+   "end": 54.93,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So why did grandma and grandpa have his card?",
+     "start": 25.392,
+     "end": 27.804
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because, the poster said, he did construction for their grandparents.",
+     "start": 28.467,
+     "end": 31.633
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And in the comments, they added that he'd done jobs for grandpa's business too.",
+     "start": 32.154,
+     "end": 36.31
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, he was just\u2026 their contractor. Who came round, and did work for them.",
+     "start": 36.945,
+     "end": 41.688
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the address on the card? That was his own home.",
+     "start": 42.696,
+     "end": 45.872
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, commenters argued over whether the card is real, because apparently there are replicas out there. So take that how you want.",
+     "start": 46.917,
+     "end": 54.341
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 54.93,
+   "end": 66.438,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Creepy score? Nine. Your grandparents' contractor is supposed to be the most boring part of the family history. Not this.",
+     "start": 54.93,
+     "end": 62.35
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Breather time. A landlord\u2026 and a stove.",
+     "start": 62.928,
+     "end": 65.753
+    }
+   ]
+  }
+ ]
+}

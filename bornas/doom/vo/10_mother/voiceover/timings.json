@@ -1,0 +1,91 @@
+{
+ "seconds": 54.87,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hell",
+   "start": 0.4,
+   "end": 54.954,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Once a year, you go to fight the devil himself, Mephisto. For your mother's soul.",
+     "start": 0.4,
+     "end": 5.835
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And once a year, you lose.",
+     "start": 6.27,
+     "end": 8.041
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Until one year, you bring help. Doctor Strange, the Sorcerer Supreme. He owes you a favor.",
+     "start": 8.972,
+     "end": 15.095
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Together, you go down into Hell. And you find her.",
+     "start": 15.482,
+     "end": 18.711
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But your plan only works one way. You offer Strange to take her place.",
+     "start": 19.356,
+     "end": 24.18
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your mother is so disgusted by what her son has become, she's too pure to stay in Hell.",
+     "start": 24.628,
+     "end": 30.399
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She's free. And the last thing she ever feels for you is hate.",
+     "start": 31.041,
+     "end": 35.109
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You just lost her twice.",
+     "start": 35.789,
+     "end": 37.431
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You decide it was worth it.",
+     "start": 37.944,
+     "end": 39.549
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One day, Sue is having her second baby, and something goes terribly wrong.",
+     "start": 40.506,
+     "end": 45.309
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nobody on Earth can save them. Except you.",
+     "start": 45.615,
+     "end": 48.352
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So you do. And your only price is that you get to name her.",
+     "start": 48.689,
+     "end": 52.691
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You call her Valeria.",
+     "start": 53.083,
+     "end": 54.44
+    }
+   ]
+  }
+ ]
+}

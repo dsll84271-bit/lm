@@ -1,0 +1,112 @@
+{
+ "seconds": 67.462,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "light",
+   "start": 0.4,
+   "end": 16.371,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This one comes from a single write-up, so here it is as the guest told it.",
+     "start": 0.4,
+     "end": 4.417
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this guest is staying at an Airbnb. And at some point, they look up\u2026 and notice light. Coming from a vent in the ceiling.",
+     "start": 5.136,
+     "end": 11.782
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Not a reflection. Like, light. From inside the vent.",
+     "start": 12.396,
+     "end": 15.591
+    }
+   ]
+  },
+  {
+   "id": "vent",
+   "start": 16.371,
+   "end": 35.269,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So they drag a coffee table underneath, climb up, get out a multitool, and unscrew the vent cover.",
+     "start": 16.371,
+     "end": 22.104
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And tucked into the slats, there's a tiny camera.",
+     "start": 22.56,
+     "end": 25.359
+    },
+    {
+     "who": "NARRATOR",
+     "text": "With infrared lights on it. Which, if you don't know, is so it can see in the dark.",
+     "start": 26.162,
+     "end": 30.592
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the listing? Never said a word about any camera.",
+     "start": 31.459,
+     "end": 34.569
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 35.269,
+   "end": 56.486,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the guest got out, called for help, and asked Airbnb for their money back and the host banned.",
+     "start": 35.269,
+     "end": 40.946
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the host's response? An angry message\u2026 about his ceiling. And a broken table.",
+     "start": 41.493,
+     "end": 46.346
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, sir. That's what you're upset about?",
+     "start": 47.294,
+     "end": 49.742
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And a few years later, Airbnb banned indoor cameras altogether. So, good.",
+     "start": 50.62,
+     "end": 55.92
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 56.486,
+   "end": 67.591,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the host\u2026 ten. Complaining about the ceiling, when there was a camera in it, is unreal.",
+     "start": 56.486,
+     "end": 63.144
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one is sad. But it's beautiful. You'll see.",
+     "start": 63.792,
+     "end": 67.032
+    }
+   ]
+  }
+ ]
+}

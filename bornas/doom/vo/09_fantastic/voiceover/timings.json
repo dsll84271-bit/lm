@@ -1,0 +1,49 @@
+{
+ "seconds": 36.953,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "rivals",
+   "start": 0.4,
+   "end": 37.192,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the news reaches you. Reed Richards flew into space, got hit by cosmic rays, and came back with superpowers.",
+     "start": 0.4,
+     "end": 7.985
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Him and three others. They call themselves the Fantastic Four.",
+     "start": 8.369,
+     "end": 12.699
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So you go to New York. And you capture Sue Storm, the Invisible Girl.",
+     "start": 13.421,
+     "end": 18.074
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then you force the others to travel back in time, to steal a pirate's treasure for you. Blackbeard's treasure.",
+     "start": 18.525,
+     "end": 25.598
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They trick you. They beat you. And they keep beating you, for years.",
+     "start": 26.044,
+     "end": 30.598
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You become the most famous villain on Earth. But nobody knows what you do once a year.",
+     "start": 31.071,
+     "end": 36.522
+    }
+   ]
+  }
+ ]
+}

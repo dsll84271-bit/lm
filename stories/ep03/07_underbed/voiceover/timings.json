@@ -1,0 +1,130 @@
+{
+ "seconds": 106.25,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 23.839,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, I'm warning you now, this one is creepy. Not dangerous, nobody gets hurt, but creepy, and you might want to check under your bed after this.",
+     "start": 0.4,
+     "end": 8.503
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a guy who lives with a roommate, totally normal setup, and one night, at about three in the morning, he wakes up because he can hear something moving. Under his bed.",
+     "start": 8.703,
+     "end": 18.024
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his first thought is, it's a mouse, or a rat, which honestly is bad enough at three in the morning.",
+     "start": 18.224,
+     "end": 23.839
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "start": 23.839,
+   "end": 44.917,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he grabs his phone, turns on the flashlight, leans over the edge of the bed, and shines it underneath.",
+     "start": 24.239,
+     "end": 29.828
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And staring back at him, wide eyed, is his roommate.",
+     "start": 30.028,
+     "end": 32.936
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His roommate. Under his bed. At three in the morning.",
+     "start": 33.136,
+     "end": 35.911
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the roommate actually screeched, and our guy did the only sensible thing, which was run straight out of the apartment in his pyjamas.",
+     "start": 36.111,
+     "end": 44.917
+    }
+   ]
+  },
+  {
+   "id": "confession",
+   "start": 44.917,
+   "end": 69.814,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And later, the roommate texts him a confession, and it's so much worse than it being a one-off. He'd been sleeping under there for three or four months. Several nights a week.",
+     "start": 45.317,
+     "end": 54.151
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Three or four months, and this guy had no idea. He's been going to sleep every night thinking he's alone in his room.",
+     "start": 54.351,
+     "end": 60.466
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the reason the roommate gave, according to the coverage, was that he wanted to get closer to him. Which, as an explanation, somehow makes it creepier, not less.",
+     "start": 60.666,
+     "end": 69.814
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "start": 69.814,
+   "end": 87.594,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the part that made him post on Reddit. After all that, the roommate starts playing the victim. He says our guy shamed him and rejected his apology.",
+     "start": 70.214,
+     "end": 78.781
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And their mutual friends start saying he's overreacting, and that he should give the roommate a second chance.",
+     "start": 78.981,
+     "end": 84.668
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A second chance at what? Living under the bed again?",
+     "start": 84.868,
+     "end": 87.594
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 87.594,
+   "end": 106.25,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Absolutely not overreacting. There's no version of someone living under your bed for months where the right answer is, that's fine, let's move on.",
+     "start": 87.994,
+     "end": 96.953
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Roommate, you've been caught, by a phone flashlight at three in the morning. And to our guy, I hope you've got a new place, with a bed that goes all the way down to the floor.",
+     "start": 97.153,
+     "end": 106.25
+    }
+   ]
+  }
+ ]
+}

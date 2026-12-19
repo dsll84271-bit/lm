@@ -1,0 +1,42 @@
+{
+ "seconds": 45.962,
+ "shots": [
+  {
+   "id": "hello",
+   "start": 0.0,
+   "end": 45.962,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Hi, okay, get comfy, because tonight is a special one. I went looking for the craziest Reddit stories of all time. Not just this month. Ever.",
+     "start": 0.4,
+     "end": 9.108
+    },
+    {
+     "who": "NARRATOR",
+     "text": "We've got a dentist who looked down at his parents' brand new floor, and saw a jaw looking back at him. A woman whose ex's mom mailed her a dress, to wear to his wedding. And a woman who borrowed her fianc\u00e9's iPad to watch Netflix, and found out something about her own family that I still can't get over.",
+     "start": 9.308,
+     "end": 26.203
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every one of these got picked up by real news sites, and if a detail only comes from one of them, I'll tell you.",
+     "start": 26.403,
+     "end": 32.404
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And like always, every villain gets an audacity score out of ten. And the stories with no villain get a crazy score instead. So if you think I got one wrong, tell me in the comments.",
+     "start": 32.604,
+     "end": 42.867
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Grab a snack, put the game on, and let's get into it.",
+     "start": 43.067,
+     "end": 45.962
+    }
+   ]
+  }
+ ]
+}

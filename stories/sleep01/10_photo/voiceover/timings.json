@@ -1,0 +1,106 @@
+{
+ "seconds": 112.268,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 29.283,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, after that one, we need something wholesome. And this one went viral everywhere, Reddit included.",
+     "start": 0.7,
+     "end": 9.325
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a husband is looking through his wife's old photos. Pictures from when she was younger. And there's one of her posing in a famous square.",
+     "start": 9.825,
+     "end": 21.594
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he looks at it and thinks, wait. I've been there. I've got a photo from there too.",
+     "start": 22.094,
+     "end": 29.283
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "start": 29.283,
+   "end": 50.346,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he digs out his own old photo from that same square. It's dated July two thousand.",
+     "start": 29.983,
+     "end": 38.294
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he looks at hers again. And there he is. In the background of her photo.",
+     "start": 38.794,
+     "end": 45.32
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He was in her picture eleven years before they ever met.",
+     "start": 45.82,
+     "end": 50.346
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 50.346,
+   "end": 89.953,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, I know I'm supposed to be rating villains tonight, but I'm not okay. That's a movie. That is literally the opening of a romance movie.",
+     "start": 51.046,
+     "end": 63.334
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Two strangers, in the same place on the same day, one of them in the back of the other's photo, and neither of them has any idea that one day they'll be married.",
+     "start": 63.834,
+     "end": 77.686
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And how many times has that happened to us? Like, is my future someone in the back of one of my photos right now? I'm going to go check.",
+     "start": 78.186,
+     "end": 89.953
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 89.953,
+   "end": 100.946,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And yes, years later they did meet, and they got married. So it all worked out. The universe just made them wait a little.",
+     "start": 90.653,
+     "end": 100.946
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 100.946,
+   "end": 112.268,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain, so it's a crazy score. And it's an eight. The only crazy thing about this one is how unbelievably cute it is.",
+     "start": 101.646,
+     "end": 112.268
+    }
+   ]
+  }
+ ]
+}

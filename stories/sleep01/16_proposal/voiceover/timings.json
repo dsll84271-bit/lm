@@ -1,0 +1,131 @@
+{
+ "seconds": 127.164,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 23.523,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one ends with a man firing his own brother. And the reason is a wedding.",
+     "start": 0.7,
+     "end": 8.266
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a groom is getting married. And his brother is there, with his girlfriend. And at the wedding, the brother gets down on one knee, and proposes to his girlfriend.",
+     "start": 8.766,
+     "end": 21.352
+    },
+    {
+     "who": "NARRATOR",
+     "text": "At his brother's wedding.",
+     "start": 21.852,
+     "end": 23.523
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 23.523,
+   "end": 48.5,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And we all know the rule, right? You do not propose at someone else's wedding. It's their day. It's not a shared booking.",
+     "start": 24.223,
+     "end": 33.587
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because now, half the guests are congratulating the other couple, and the bride is standing there in her dress, watching her wedding turn into somebody else's engagement party.",
+     "start": 34.087,
+     "end": 48.5
+    }
+   ]
+  },
+  {
+   "id": "fired",
+   "start": 48.5,
+   "end": 64.506,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the groom was furious. In his words, his brother \"stole the shine from our day.\"",
+     "start": 49.2,
+     "end": 55.943
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But here's the twist. The brother worked for the groom. In the groom's business. And the groom fired him.",
+     "start": 56.443,
+     "end": 64.506
+    }
+   ]
+  },
+  {
+   "id": "fallout",
+   "start": 64.506,
+   "end": 79.881,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the brother called the groom selfish and irrational. And their parents took the brother's side.",
+     "start": 65.206,
+     "end": 75.398
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the groom posted, asking, was I wrong?",
+     "start": 75.898,
+     "end": 79.881
+    }
+   ]
+  },
+  {
+   "id": "think2",
+   "start": 79.881,
+   "end": 109.137,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is where it gets tricky for me. Because the proposal was wrong. One hundred percent.",
+     "start": 80.581,
+     "end": 88.075
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But firing someone from their job, over a wedding? That's mixing family and work in a way that's going to make every holiday awkward for the next ten years.",
+     "start": 88.575,
+     "end": 102.275
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then again, if he's willing to take your wedding day, what's he going to do with your business?",
+     "start": 102.775,
+     "end": 109.137
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 109.137,
+   "end": 127.164,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? The proposal was the crime. The firing was the sentence. Harsh, but he earned it.",
+     "start": 109.837,
+     "end": 118.764
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the brother, an eight. Get your own day. Get your own venue. Get your own cake.",
+     "start": 119.264,
+     "end": 127.164
+    }
+   ]
+  }
+ ]
+}

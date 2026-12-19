@@ -1,0 +1,86 @@
+{
+ "seconds": 53.209,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "truth",
+   "start": 0.4,
+   "end": 20.794,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Bit by bit, you find out what really happened.",
+     "start": 0.4,
+     "end": 3.697
+    },
+    {
+     "who": "NARRATOR",
+     "text": "After she lost you, she went to Doom for help. Together they reached for a power so huge it could bring her children back.",
+     "start": 3.995,
+     "end": 11.276
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Instead, it swallowed her. Everything she did after that, wasn't really her.",
+     "start": 11.667,
+     "end": 16.541
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Doom never stopped wanting that power for himself.",
+     "start": 17.008,
+     "end": 20.219
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "start": 20.794,
+   "end": 53.642,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, her memories come flooding back.",
+     "start": 20.794,
+     "end": 22.985
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She looks at you. Then at Tommy. And this time, she knows.",
+     "start": 23.343,
+     "end": 27.203
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You're hers. You always were.",
+     "start": 27.742,
+     "end": 30.201
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But Doom makes his move. He steals the power for himself, and becomes almost unstoppable.",
+     "start": 31.033,
+     "end": 36.783
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It takes heroes from every team on Earth to stop him. And it costs your team everything. The Young Avengers break apart.",
+     "start": 37.181,
+     "end": 45.027
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother vows to spend the rest of her life making up for what she broke.",
+     "start": 45.608,
+     "end": 50.179
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And this time, she remembers your name.",
+     "start": 50.557,
+     "end": 52.778
+    }
+   ]
+  }
+ ]
+}

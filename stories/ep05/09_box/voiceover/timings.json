@@ -1,0 +1,144 @@
+{
+ "seconds": 101.4,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 17.055,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this is the big one in the middle, and it's only been written up by one site, so keep that in mind. But it is one of the strangest stories I've ever read.",
+     "start": 0.4,
+     "end": 9.007
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman has been living with her partner for three years. They own their home together. And he has always told her he's never been married. Never.",
+     "start": 9.207,
+     "end": 17.055
+    }
+   ]
+  },
+  {
+   "id": "dream",
+   "start": 17.055,
+   "end": 32.653,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And one night, she has a dream. About a box. A specific box.",
+     "start": 17.455,
+     "end": 21.29
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she wakes up, and she can't shake it. So she goes into their storage room, and she looks. And the box is there.",
+     "start": 21.49,
+     "end": 27.351
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And inside it are wedding photos. And honeymoon photos. Of him. With another woman.",
+     "start": 27.551,
+     "end": 32.653
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "start": 32.653,
+   "end": 42.745,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she doesn't just explode. She checks first. She runs a background check.",
+     "start": 33.053,
+     "end": 37.273
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it comes back, and he isn't just someone who was married once. He's still legally married. Right now.",
+     "start": 37.473,
+     "end": 42.745
+    }
+   ]
+  },
+  {
+   "id": "excuse",
+   "start": 42.745,
+   "end": 56.983,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she confronts him, and his excuses come in a pile. First, she invaded his privacy. Then, the marriage was fake, he only did it to keep his family happy. And then, she's just jealous.",
+     "start": 43.145,
+     "end": 54.057
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Jealous. Of his wife. That he told her didn't exist.",
+     "start": 54.257,
+     "end": 56.983
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 56.983,
+   "end": 67.378,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And according to the write-up, five months later, she'd spent her savings on legal fees, to buy him out of the house.",
+     "start": 57.383,
+     "end": 63.724
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she kept the home. And he left with whatever was in that box.",
+     "start": 63.924,
+     "end": 67.378
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 67.378,
+   "end": 90.179,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about the dream for a second? Because I don't know what that was. Instinct, coincidence, something she'd seen without noticing. But she trusted it, she went and looked, and she was right.",
+     "start": 67.778,
+     "end": 78.667
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the background check is the part that tells you who she is. She could have screamed, she could have thrown the box at him. She didn't. She got the facts first, so he couldn't talk his way out of it. And he still tried.",
+     "start": 78.867,
+     "end": 90.179
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 90.179,
+   "end": 101.4,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He hid a whole marriage in a box in a storage room, in a house they shared. That's not a secret, that's a time bomb.",
+     "start": 90.579,
+     "end": 97.638
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. Still married, and he called her jealous.",
+     "start": 97.838,
+     "end": 101.4
+    }
+   ]
+  }
+ ]
+}

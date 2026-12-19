@@ -1,0 +1,118 @@
+{
+ "seconds": 118.243,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 25.327,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is about money, and a husband who thought he'd covered every base, except one.",
+     "start": 0.4,
+     "end": 5.724
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a woman, she's thirty-two, and she's just had a baby, and she and her husband agree that she'll stay home with the baby for a while.",
+     "start": 5.924,
+     "end": 13.302
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she's always been really open with money. Her whole paycheck has always gone straight into their joint account. And her husband tells her that he takes home about six thousand dollars a month, and that's what they've been living on.",
+     "start": 13.502,
+     "end": 25.327
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "start": 25.327,
+   "end": 62.739,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, one day, she's on the phone with a state benefits office, sorting out something completely normal, and the person on the phone casually mentions her husband's salary. And it's a lot more than she thought.",
+     "start": 25.727,
+     "end": 37.572
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, imagine finding out your husband's real salary from a stranger on a government helpline. That's not how anyone's meant to find out anything.",
+     "start": 37.772,
+     "end": 46.063
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she looks into it, and according to the reports, his take-home pay was actually closer to eight and a half thousand a month. And the difference, every single month, had been going into a separate account that she didn't even know existed.",
+     "start": 46.263,
+     "end": 59.119
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that account had more than forty-five thousand dollars in it.",
+     "start": 59.319,
+     "end": 62.739
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 62.739,
+   "end": 83.246,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she confronts him, and his excuse, according to the headlines, was that he wanted something that was only his.",
+     "start": 63.139,
+     "end": 69.375
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, but she put everything into the joint account. Her whole paycheck. She didn't have anything that was only hers, because she trusted him, and he was quietly building a forty-five thousand dollar secret on the side, while she was home with their baby.",
+     "start": 69.575,
+     "end": 83.246
+    }
+   ]
+  },
+  {
+   "id": "ultimatum",
+   "start": 83.246,
+   "end": 106.679,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she gives him a choice. Either that money goes into the shared account, or she's going back to work, and the baby's going to daycare.",
+     "start": 83.646,
+     "end": 90.841
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And people online were overwhelmingly on her side, and a lot of them called it exactly what it is, which is financial deception.",
+     "start": 91.041,
+     "end": 98.532
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And as far as I can tell, we don't know if they stayed together. But I do know that was the day she stopped being the stay-at-home wife who didn't ask questions.",
+     "start": 98.732,
+     "end": 106.679
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 106.679,
+   "end": 118.243,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He's been caught, and the receipt was a phone call to the benefits office. Something only his, sure, but you can't have a secret account and a stay-at-home wife who trusts you. Pick one.",
+     "start": 107.079,
+     "end": 118.243
+    }
+   ]
+  }
+ ]
+}

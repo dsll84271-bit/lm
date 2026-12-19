@@ -1,0 +1,168 @@
+{
+ "seconds": 166.023,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 26.757,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this is the one from the thumbnail, and honestly, I still can't get over it.",
+     "start": 0.4,
+     "end": 4.812
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a homeowner whose sister goes through a really bad breakup. She's heartbroken, she's got nowhere to go, and so they do the kind thing. They say, come stay in my guest room, for free, as long as you need.",
+     "start": 5.012,
+     "end": 17.113
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And this homeowner travels for work, about three or four days every month. So a few times a month, the sister has the place to herself. Which, fine, she lives there now.",
+     "start": 17.313,
+     "end": 26.757
+    }
+   ]
+  },
+  {
+   "id": "early",
+   "start": 26.757,
+   "end": 43.718,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one trip finishes a day early. So they come home, they're tired, they just want to sleep in their own bed, and there are two people in the guest room.",
+     "start": 27.157,
+     "end": 35.493
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Not the sister. A couple. A couple they've never seen before in their life, with their bags, settled in, like they're on holiday. Because they were.",
+     "start": 35.693,
+     "end": 43.718
+    }
+   ]
+  },
+  {
+   "id": "listing",
+   "start": 43.718,
+   "end": 74.462,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The sister had put the guest room on Airbnb.",
+     "start": 44.118,
+     "end": 46.757
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The guest room that she was staying in for free. In somebody else's house. And she's renting it out every time they leave town.",
+     "start": 46.957,
+     "end": 53.682
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the listing was eighty-nine dollars a night, and it already had fourteen reviews. Fourteen. So this wasn't a one-time thing, people had been staying there for a while, and leaving reviews.",
+     "start": 53.882,
+     "end": 65.851
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And another write-up says she'd made about two thousand dollars off it. And if you do the maths, those two numbers actually line up, which honestly makes it worse.",
+     "start": 66.051,
+     "end": 74.462
+    }
+   ]
+  },
+  {
+   "id": "excuse",
+   "start": 74.462,
+   "end": 100.085,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So obviously there's a confrontation, and her defence is incredible. She basically says, nobody uses the room when you're gone, and I do all the work myself, so it doesn't affect you.",
+     "start": 74.862,
+     "end": 85.29
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It doesn't affect you. Strangers sleeping in your house while you're away, with keys, doesn't affect you.",
+     "start": 85.49,
+     "end": 90.792
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she didn't offer to share the two grand either, so as far as she was concerned, she'd done all the work, she kept all the money, and the homeowner should just be fine with it.",
+     "start": 90.992,
+     "end": 100.085
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 100.085,
+   "end": 119.577,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the homeowner gives her thirty days to move out. And in the comments, people were telling them to report the listing to Airbnb as well, because, I mean, it's not her house.",
+     "start": 100.485,
+     "end": 110.638
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the headline on one of the write-ups said she had the audacity to make a business out of her sibling's hospitality, which is honestly the theme of tonight.",
+     "start": 110.838,
+     "end": 119.577
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 119.577,
+   "end": 152.373,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can we talk about the guests for a second? Because imagine being that couple. You've booked a nice room, you've read the fourteen reviews, and then the actual owner of the house walks in, with a suitcase, looking at you like you're burglars.",
+     "start": 119.977,
+     "end": 132.882
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they didn't do anything wrong, they paid. The only person who did anything wrong was the sister, who was probably on her phone somewhere hoping nobody would ask questions.",
+     "start": 133.082,
+     "end": 142.491
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And think about the trust thing too. This was a sister. After a breakup. The homeowner was trying to look after her, and she saw an empty room and thought, business opportunity.",
+     "start": 142.691,
+     "end": 152.373
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 152.373,
+   "end": 166.023,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? You let someone stay for free, and they turn your house into a side hustle. Thirty days was generous.",
+     "start": 152.773,
+     "end": 159.023
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. The only reason it's not a ten is that I've got a feeling someone tonight is going to beat her.",
+     "start": 159.223,
+     "end": 166.023
+    }
+   ]
+  }
+ ]
+}

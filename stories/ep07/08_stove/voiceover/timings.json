@@ -1,0 +1,106 @@
+{
+ "seconds": 63.429,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "stove",
+   "start": 0.4,
+   "end": 13.61,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this renter's stove is sparking. Every time they turn on a burner. Sparks.",
+     "start": 0.4,
+     "end": 5.012
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because somebody repaired it with the wrong kind of wire.",
+     "start": 5.719,
+     "end": 8.154
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the fix is about five hundred dollars. And the landlord says\u2026 no.",
+     "start": 8.65,
+     "end": 12.675
+    }
+   ]
+  },
+  {
+   "id": "inspector",
+   "start": 13.61,
+   "end": 32.644,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the tenant calls in the safety inspectors.",
+     "start": 13.61,
+     "end": 15.929
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they don't just look at the stove. They look at everything. And they find a whole list of problems.",
+     "start": 16.446,
+     "end": 21.927
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So instead of five hundred dollars, the landlord ends up paying around ten grand. In repairs and fines.",
+     "start": 22.512,
+     "end": 28.069
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Ten thousand dollars. To save five hundred.",
+     "start": 28.952,
+     "end": 31.726
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 32.644,
+   "end": 48.097,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the landlord is livid. He tells the tenant, you cost me ten thousand dollars.",
+     "start": 32.644,
+     "end": 37.906
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And, the way the poster tells it, their reward was sixty days to move out.",
+     "start": 38.452,
+     "end": 42.254
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which a lot of commenters said sounded like straight up revenge for reporting him.",
+     "start": 43.236,
+     "end": 47.519
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 48.097,
+   "end": 63.614,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the landlord? Eight. He had one job. Fix the stove.",
+     "start": 48.097,
+     "end": 53.418
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, we're halfway. And this next one is the wildest story in the whole video. A student posted an anonymous confession on Reddit\u2026 and it was not anonymous.",
+     "start": 53.987,
+     "end": 62.998
+    }
+   ]
+  }
+ ]
+}

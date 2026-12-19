@@ -1,0 +1,234 @@
+{
+ "seconds": 199.97,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 28.94,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this woman is married. And she starts to get a feeling. You know the feeling. Nothing's happened, exactly. Nothing you can point to. But something is off.",
+     "start": 0.85,
+     "end": 10.073
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she says in her post, she's not proud of this part. She was uncomfortable doing it. But one night, while her husband is asleep, she picks up his phone. And she starts reading his work chats.",
+     "start": 10.493,
+     "end": 21.7
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, I know. I know. Going through someone's phone. That's a whole debate. But hold that thought, because of what she found.",
+     "start": 22.12,
+     "end": 28.94
+    }
+   ]
+  },
+  {
+   "id": "sister",
+   "start": 28.94,
+   "end": 62.515,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "She finds messages with his coworkers. Years of them. And he talks about her. Which, okay, that's sweet, right? A husband who talks about his wife at work?",
+     "start": 29.79,
+     "end": 39.207
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Except he doesn't call her his wife.",
+     "start": 39.627,
+     "end": 41.473
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He calls her his sister.",
+     "start": 41.893,
+     "end": 43.256
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His sister.",
+     "start": 43.676,
+     "end": 44.565
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it's not a one-off joke. It's consistent. Over years. Every time she comes up, she's his sister.",
+     "start": 44.985,
+     "end": 51.295
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at one point, according to the coverage, a coworker actually asks him if his sister is single. And he says, no. She's married.",
+     "start": 51.715,
+     "end": 59.718
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, I mean. Technically true. To him.",
+     "start": 60.138,
+     "end": 62.515
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "start": 62.515,
+   "end": 96.609,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, can we just take a moment, because I need to think through what this means.",
+     "start": 63.365,
+     "end": 67.743
+    },
+    {
+     "who": "NARRATOR",
+     "text": "To everyone at his job, this man is single. Or at least, nobody there knows he has a wife. Because the woman in the photos, the woman he talks about, she's family. She's his sister.",
+     "start": 68.163,
+     "end": 79.506
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So imagine the work party. Imagine she turns up. Imagine someone says, oh, you must be the sister!",
+     "start": 79.926,
+     "end": 86.31
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And imagine she reads all this, at two in the morning, with him snoring next to her.",
+     "start": 86.73,
+     "end": 91.348
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her brain must have been running every possible explanation. And none of them were good.",
+     "start": 91.768,
+     "end": 96.609
+    }
+   ]
+  },
+  {
+   "id": "confront",
+   "start": 96.609,
+   "end": 112.577,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she confronts him. Obviously.",
+     "start": 97.459,
+     "end": 99.638
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then she posts the whole thing to Reddit, and it blows up. Thousands and thousands of upvotes. And the comments were basically all asking the same question.",
+     "start": 100.058,
+     "end": 109.431
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Why? Why would anyone do this? What is the reason?",
+     "start": 109.851,
+     "end": 112.577
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "start": 112.577,
+   "end": 143.218,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, she posted an update. And we got the reason.",
+     "start": 113.427,
+     "end": 116.487
+    },
+    {
+     "who": "NARRATOR",
+     "text": "According to the update, years ago, a coworker saw her photo on his phone. On his lock screen. And asked him, who's that?",
+     "start": 116.907,
+     "end": 124.457
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he panicked. And said, my sister.",
+     "start": 124.877,
+     "end": 127.055
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's it. That's the reason. He panicked.",
+     "start": 127.475,
+     "end": 129.768
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, because he'd said it once, he was too embarrassed to take it back. So he just. Kept going. For about three years.",
+     "start": 130.188,
+     "end": 137.227
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Three years of being too embarrassed to say, oh, sorry, I misspoke, that's actually my wife.",
+     "start": 137.647,
+     "end": 143.218
+    }
+   ]
+  },
+  {
+   "id": "thoughts",
+   "start": 143.218,
+   "end": 180.969,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. So, on one hand, that is so much less sinister than what all of us were imagining. He's not running a double life. He's just, a coward. A very committed coward.",
+     "start": 144.068,
+     "end": 154.471
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But on the other hand, I don't think it's as harmless as he wants it to be. Because for three years, she didn't exist at his work. Every time somebody asked, every time she came up, he had a choice to fix it. And every time, he chose to keep her as his sister.",
+     "start": 154.891,
+     "end": 170.338
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she said that herself. She doesn't really know what to believe anymore. Because if he can keep up something this weird, this long, over something this small, what else could he keep up?",
+     "start": 170.758,
+     "end": 180.969
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 180.969,
+   "end": 199.97,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, my verdict. I do believe the panic. I've panicked and said weird things. We all have.",
+     "start": 181.819,
+     "end": 187.131
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But you fix it the next day. Not three years later, when your wife finds it at two in the morning.",
+     "start": 187.551,
+     "end": 192.936
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Sir, you have been caught. Liar number two. And I think you know exactly what you need to tell everyone at work on Monday.",
+     "start": 193.356,
+     "end": 199.97
+    }
+   ]
+  }
+ ]
+}

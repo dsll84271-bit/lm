@@ -1,0 +1,192 @@
+{
+ "seconds": 190.9,
+ "shots": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 11.121,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is a workplace story. And I need you to think about the worst work party you've ever been to.",
+     "start": 0.85,
+     "end": 7.271
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now imagine your job depended on you enjoying it.",
+     "start": 7.691,
+     "end": 11.121
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "start": 11.121,
+   "end": 49.177,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In twenty eleven, a man joined a management consultancy in Paris, called Cubik Partners. In the court papers he's just called Mr T, so that's what we'll call him too.",
+     "start": 11.971,
+     "end": 23.03
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He did well. By twenty fourteen, he'd been promoted to director.",
+     "start": 23.45,
+     "end": 27.401
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But this company had a motto. Fun, and pro. And according to the courts, the fun part meant things like end of week drinks and seminars that often ended in heavy drinking, and nicknames and mocking photos of staff, that he found humiliating.",
+     "start": 27.821,
+     "end": 43.493
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Mr T did not want to take part. He was critical of it. He didn't go along with it.",
+     "start": 43.913,
+     "end": 49.177
+    }
+   ]
+  },
+  {
+   "id": "fired",
+   "start": 49.177,
+   "end": 80.499,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So in March twenty fifteen, they fired him. For professional inadequacy.",
+     "start": 50.027,
+     "end": 54.611
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the reasons they gave, according to legal write-ups of the case, included that he was rigid, he didn't listen, and his tone could be curt with the people who worked for him.",
+     "start": 55.031,
+     "end": 65.114
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The English papers had a simpler way of putting it. The company had basically called him square, and boring.",
+     "start": 65.534,
+     "end": 72.068
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the reasons also included one more thing. His criticism of the fun and pro culture, and his refusal to go along with it.",
+     "start": 72.488,
+     "end": 80.499
+    }
+   ]
+  },
+  {
+   "id": "appeal",
+   "start": 80.499,
+   "end": 96.071,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He took them to court. And in twenty twenty-one, the Paris Court of Appeal sided with the company. It said his work problems were real, and the fun and pro stuff wasn't about his freedom of expression.",
+     "start": 81.349,
+     "end": 93.56
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he took it to France's highest court.",
+     "start": 93.98,
+     "end": 96.071
+    }
+   ]
+  },
+  {
+   "id": "cassation",
+   "start": 96.071,
+   "end": 138.462,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And in November twenty twenty-two, the Court of Cassation said, actually, it is about freedom of expression.",
+     "start": 96.921,
+     "end": 103.566
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In other words, saying no to the company's idea of fun, and criticising it, was him exercising a basic freedom. And in France, if you're fired even partly for exercising that kind of freedom, the dismissal can be void.",
+     "start": 103.986,
+     "end": 118.831
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The court said he couldn't be forced to take part in seminars and drinks that often ended in heavy drinking.",
+     "start": 119.251,
+     "end": 125.681
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the company was ordered to pay him three thousand euros. That was most likely towards his legal costs. The bigger money question got sent back down to be decided again, by different judges.",
+     "start": 126.101,
+     "end": 138.462
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 138.462,
+   "end": 168.31,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is the part that a lot of people never heard. According to French legal press, in January twenty twenty-four, the appeal court in Paris looked at it again.",
+     "start": 139.312,
+     "end": 149.227
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It declared his dismissal void, and ordered that he be given his job back. And the reported total? Close to half a million euros.",
+     "start": 149.647,
+     "end": 157.881
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nine years after he was fired. For not wanting to go to drinks.",
+     "start": 158.301,
+     "end": 161.992
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The company's side, for what it's worth, has always been that he was let go for professional reasons.",
+     "start": 162.412,
+     "end": 168.31
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "start": 168.31,
+   "end": 190.9,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My take? I think every introvert just felt something.",
+     "start": 169.16,
+     "end": 172.492
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Look, I like a work night out as much as anyone. But there's a difference between, come along if you want, and, your job depends on it.",
+     "start": 172.912,
+     "end": 181.019
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the idea that you can be fired for being boring? I don't love that. Because boring, to some people, just means someone who goes home at a normal time.",
+     "start": 181.439,
+     "end": 190.9
+    }
+   ]
+  }
+ ]
+}

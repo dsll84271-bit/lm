@@ -1,0 +1,125 @@
+{
+ "seconds": 85.988,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 15.787,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is the kind of story that makes you want to google your own husband.",
+     "start": 0.4,
+     "end": 4.784
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a stay at home mom is setting up a new Facebook page. Just normal stuff. And while she's on there, she searches her husband's name.",
+     "start": 4.984,
+     "end": 12.34
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she finds him. Same face. But a different last name.",
+     "start": 12.54,
+     "end": 15.787
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "start": 15.787,
+   "end": 29.814,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And on that page, there's another family. He has a second family. A whole other life, under a whole other name.",
+     "start": 16.186,
+     "end": 22.115
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And suddenly everything makes sense. Because he worked in insurance, and he was out of state every other week. Every other week. For years.",
+     "start": 22.315,
+     "end": 29.814
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 29.814,
+   "end": 50.463,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And they'd been married for decades. And the other family had been going on for well over a decade.",
+     "start": 30.214,
+     "end": 35.276
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So think about how much work that is. Two homes, two sets of birthdays, two sets of holidays. And two names. He had to remember which name he was, every single week.",
+     "start": 35.476,
+     "end": 45.193
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, if he'd put that much effort into one family, he'd be the best husband alive.",
+     "start": 45.393,
+     "end": 50.463
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "start": 50.463,
+   "end": 64.88,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then she did something really brave. She reached out to the other woman. And the other woman was, in the words of one write-up, equally distraught.",
+     "start": 50.863,
+     "end": 58.95
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this wasn't just one woman being lied to. It was two families, both lied to, by the same man.",
+     "start": 59.15,
+     "end": 64.88
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 64.88,
+   "end": 73.33,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the last we heard, she was speaking to an attorney about her next steps. Which is exactly where I'd be. With a very big folder of screenshots.",
+     "start": 65.28,
+     "end": 73.33
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 73.33,
+   "end": 85.988,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He didn't have a double life. He had two full lives, and he lied in both of them.",
+     "start": 73.73,
+     "end": 78.651
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. Using a whole different last name to run a second family is not a mistake. It's a project.",
+     "start": 78.851,
+     "end": 85.988
+    }
+   ]
+  }
+ ]
+}

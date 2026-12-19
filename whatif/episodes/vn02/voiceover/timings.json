@@ -1,0 +1,135 @@
+{
+ "seconds": 70.347,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 6.317,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Last season, Luka Don\u010di\u0107 led the NBA in scoring. He got zero first-place MVP votes.",
+     "start": 0.08,
+     "end": 6.317
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "start": 6.317,
+   "end": 10.958,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This season, he's scoring even more. About 36 a night, the most in the league.",
+     "start": 6.397,
+     "end": 10.958
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "start": 10.958,
+   "end": 18.507,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Dallas traded him, saying defense wins championships. Then LeBron left. The Lakers got better anyway. 18 and 5.",
+     "start": 11.038,
+     "end": 18.507
+    }
+   ]
+  },
+  {
+   "id": "month",
+   "start": 18.507,
+   "end": 21.492,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And for a month, he was number one in the MVP race.",
+     "start": 18.587,
+     "end": 21.492
+    }
+   ]
+  },
+  {
+   "id": "records",
+   "start": 21.492,
+   "end": 31.489,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The most points through 12 games in 50 years. Then 45 points, a triple-double, five steals, seven threes. Nobody in NBA history had done that.",
+     "start": 21.572,
+     "end": 31.489
+    }
+   ]
+  },
+  {
+   "id": "spurs",
+   "start": 31.489,
+   "end": 36.832,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then one night in San Antonio. Spurs by three. Luka went 1 for 13 from three.",
+     "start": 31.569,
+     "end": 36.832
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "start": 36.832,
+   "end": 42.639,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "A week later, he wasn't number one anymore. ESPN's Brian Windhorst said, it's not really close.",
+     "start": 36.912,
+     "end": 42.639
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "start": 42.639,
+   "end": 55.946,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The biggest case for Wemby? Defense. But since when is MVP a defense award? That's what Defensive Player of the Year is for. Since it began in 1983, only three players have won both in the same season.",
+     "start": 42.719,
+     "end": 55.946
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "start": 55.946,
+   "end": 61.359,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "To be fair, Wemby is the best defender alive, and the Spurs have the best record in the West.",
+     "start": 56.026,
+     "end": 61.359
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 61.359,
+   "end": 70.347,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But Dallas let Luka go because defense wins championships. Now defense might cost him the MVP too. Is Luka getting enough credit? Yes or no?",
+     "start": 61.439,
+     "end": 70.347
+    }
+   ]
+  }
+ ]
+}

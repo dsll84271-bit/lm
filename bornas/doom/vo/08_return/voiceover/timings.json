@@ -1,0 +1,74 @@
+{
+ "seconds": 51.88,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "war",
+   "start": 0.4,
+   "end": 29.279,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then you go home. With an army of robots, and a country full of people who hate their king.",
+     "start": 0.4,
+     "end": 6.463
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Village after village joins you. Even the king's own soldiers walk away from him.",
+     "start": 6.796,
+     "end": 11.538
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The king tries to escape through a secret tunnel. You're waiting for him.",
+     "start": 11.907,
+     "end": 16.015
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when it's over, you take his royal cloak\u2026 and his throne.",
+     "start": 16.738,
+     "end": 20.312
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You build robots that look exactly like you. Doombots. So nobody ever knows if they're fighting the real you.",
+     "start": 20.836,
+     "end": 28.569
+    }
+   ]
+  },
+  {
+   "id": "throne",
+   "start": 29.279,
+   "end": 52.203,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You build your new capital in the town where your mother died. And you name it Doomstadt.",
+     "start": 29.279,
+     "end": 34.944
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Latveria changes. No crime. No hunger. Everyone has work.",
+     "start": 35.511,
+     "end": 41.061
+    },
+    {
+     "who": "NARRATOR",
+     "text": "As long as nobody ever says a bad word about you.",
+     "start": 41.419,
+     "end": 44.373
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Valeria comes to see you. She looks at the mask\u2026 and she's horrified. The boy she loved is gone.",
+     "start": 44.774,
+     "end": 51.449
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "seconds": 126.334,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 32.767,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, now some revenge. And this one took years.",
+     "start": 0.7,
+     "end": 5.11
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a man is renting a place, and he's a good tenant. And then his landlord finds out how much money he makes.",
+     "start": 5.61,
+     "end": 14.697
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the landlord doesn't like it. So he raises the rent. By half. Fifty percent. Just because he figured, you can afford it.",
+     "start": 15.197,
+     "end": 26.703
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one write-up says that rent increase wasn't even legal.",
+     "start": 27.203,
+     "end": 32.767
+    }
+   ]
+  },
+  {
+   "id": "move",
+   "start": 32.767,
+   "end": 43.803,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the tenant does what he can do. He moves out. The landlord loses his tenant, and probably feels very clever about it.",
+     "start": 33.467,
+     "end": 43.803
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 43.803,
+   "end": 59.909,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is the thing about greedy people. They always think it's a one-time deal. Like, I'll squeeze this guy, and I'll never see him again.",
+     "start": 44.503,
+     "end": 55.87
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But life is small. You will see him again.",
+     "start": 56.37,
+     "end": 59.909
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 59.909,
+   "end": 104.112,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Because years later, they crossed paths again. And here's how, according to one write-up. The old landlord had become a real estate agent. And he was close to landing a deal with someone the tenant knew, with a big commission attached.",
+     "start": 60.609,
+     "end": 80.727
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the tenant remembered exactly who this guy was. So he steered them away. And the deal went somewhere else.",
+     "start": 81.227,
+     "end": 90.568
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the old landlord lost around twenty grand. Twenty thousand dollars in easy money, gone, because of one greedy rent hike, years before.",
+     "start": 91.068,
+     "end": 104.112
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 104.112,
+   "end": 126.334,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He wanted fifty percent more from his tenant. And it cost him a whole lot more than that.",
+     "start": 104.812,
+     "end": 113.167
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the landlord, a seven. Raising someone's rent because you're jealous of their paycheck is a choice. And karma sent the bill.",
+     "start": 113.667,
+     "end": 126.334
+    }
+   ]
+  }
+ ]
+}

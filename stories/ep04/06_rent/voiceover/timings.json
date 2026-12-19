@@ -1,0 +1,156 @@
+{
+ "seconds": 112.909,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 17.927,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is a nightmare for anyone who's ever had a roommate.",
+     "start": 0.4,
+     "end": 3.91
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone lives with a roommate, and the way they do rent is, they pay their share to the roommate, and the roommate pays the landlord. Totally normal, lots of people do it that way.",
+     "start": 4.11,
+     "end": 13.928
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And every month, they pay. Every single time, on time, no problem.",
+     "start": 14.128,
+     "end": 17.927
+    }
+   ]
+  },
+  {
+   "id": "knock",
+   "start": 17.927,
+   "end": 31.444,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one day the landlord turns up at the door, holding copies of notices. Unpaid rent notices. And he's asking why they haven't paid rent in months.",
+     "start": 18.327,
+     "end": 26.95
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they're standing there going, what do you mean? I've paid. I've paid every month.",
+     "start": 27.15,
+     "end": 31.444
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "start": 31.444,
+   "end": 50.077,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it turns out the roommate hadn't paid any rent towards the house for months. He'd been taking the money and keeping it.",
+     "start": 31.844,
+     "end": 37.641
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the notices the landlord had been sending? The roommate had been hiding them, in his desk.",
+     "start": 37.841,
+     "end": 42.545
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So for about three months, the money's going to the roommate, and the letters saying the rent's not being paid are going straight into a drawer.",
+     "start": 42.745,
+     "end": 50.077
+    }
+   ]
+  },
+  {
+   "id": "excuse",
+   "start": 50.077,
+   "end": 69.912,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And when he finally gets confronted, his excuse, according to one write-up, was, you know I grew up poor.",
+     "start": 50.477,
+     "end": 56.506
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And look, I'm sure that's hard, but it doesn't explain taking your friend's rent money and hiding the letters.",
+     "start": 56.706,
+     "end": 62.274
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then he moved out, without saying a word. Just gone. And left his roommate blindsided, broke, and the one facing eviction.",
+     "start": 62.474,
+     "end": 69.912
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "start": 69.912,
+   "end": 84.02,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the comments were all saying the same things. Get it in writing, ask for the money back, file a police report, and take him to small claims court.",
+     "start": 70.312,
+     "end": 78.598
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I couldn't find an update on whether they ever got the money back, which honestly makes me think they didn't.",
+     "start": 78.798,
+     "end": 84.02
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 84.02,
+   "end": 101.045,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the desk is the part I can't get past. Because it means every time a notice came, he saw it, he read it, and he made a choice to put it in a drawer, instead of telling the person whose money he'd taken.",
+     "start": 84.42,
+     "end": 95.689
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's not one bad moment, that's months of bad moments, and every one of them was a decision.",
+     "start": 95.889,
+     "end": 101.045
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 101.045,
+   "end": 112.909,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? From now on, pay your landlord directly. Always.",
+     "start": 101.445,
+     "end": 105.037
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. He didn't just take the money, he hid the evidence in his desk, and then he left before anyone could ask about it.",
+     "start": 105.237,
+     "end": 112.909
+    }
+   ]
+  }
+ ]
+}

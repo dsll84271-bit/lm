@@ -1,0 +1,112 @@
+{
+ "seconds": 104.201,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 23.007,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, something quick, because we're doing receipts tonight and this one's literally about receipts.",
+     "start": 0.4,
+     "end": 5.812
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a guy who goes on a work trip, and he claims back about twenty dollars, for bus fares, street parking and a few tips. Which is the kind of stuff you never get a receipt for, right? Nobody's asking the bus driver for a receipt.",
+     "start": 6.012,
+     "end": 19.034
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his manager refuses. No receipts, no money, that's the rule.",
+     "start": 19.234,
+     "end": 23.007
+    }
+   ]
+  },
+  {
+   "id": "trip",
+   "start": 23.007,
+   "end": 47.855,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So on the next trip, he follows the rule perfectly. Instead of the bus, he takes an Uber, with a receipt. He buys bottled water, with a receipt. He eats at nicer restaurants and tips properly, with a receipt, every single time.",
+     "start": 23.407,
+     "end": 36.766
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And all of it's real. He's not making anything up, he's just choosing the options that come with paperwork.",
+     "start": 36.966,
+     "end": 42.561
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the total comes to two hundred and eighty dollars. All documented, all within policy.",
+     "start": 42.761,
+     "end": 47.855
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 47.855,
+   "end": 73.491,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So finance pays it, because what are they going to say? And the manager's furious, and he just points to the manager's own rule. You said no receipts, no money, so here are my receipts.",
+     "start": 48.255,
+     "end": 58.765
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, about a week later there's a brand new policy saying reasonable expenses can be paid at management's discretion, even without receipts.",
+     "start": 58.965,
+     "end": 68.691
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the company saved twenty dollars and spent two hundred and eighty to learn a lesson.",
+     "start": 68.891,
+     "end": 73.491
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 73.491,
+   "end": 94.66,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the thing I love about this one is that he didn't do anything wrong. He didn't lie, he didn't make anything up, he didn't steal a single cent. He just stopped saving the company money in ways they didn't appreciate.",
+     "start": 73.891,
+     "end": 85.09
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because the bus was cheaper, and the street parking was cheaper, and he was doing them a favour the whole time, and the moment they said no to twenty dollars, the favours stopped.",
+     "start": 85.29,
+     "end": 94.66
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 94.66,
+   "end": 104.201,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? That's the most expensive twenty dollars that company ever saved. And honestly, the receipt is the joke here, because it was the receipt all along.",
+     "start": 95.06,
+     "end": 104.201
+    }
+   ]
+  }
+ ]
+}

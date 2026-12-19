@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mont;src:url(file:///home/user/lm/whatif/public/fonts/Montserrat-800.woff2)}
+html,body{margin:0}canvas{display:block}
+</style></head><body><canvas id="c" width="1280" height="720"></canvas><script>
+const p=new URLSearchParams(location.search);
+const L1=JSON.parse(p.get('l1')), L2=JSON.parse(p.get('l2')); // arrays of [text, highlight?]
+const cv=document.getElementById('c'),ctx=cv.getContext('2d'),W=1280,H=720;
+document.fonts.load('100px Mont').then(()=>{const img=new Image();img.onload=()=>{
+ ctx.drawImage(img,0,0,W,H);
+ // gentle darken + vignette so the text pops
+ ctx.fillStyle='rgba(0,0,0,0.22)';ctx.fillRect(0,0,W,H);
+ const g=ctx.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.95);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,0.55)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ function line(parts,y,size){
+  ctx.font=size+'px Mont';const full=parts.map(x=>x[0]).join('');
+  let x=W/2-ctx.measureText(full).width/2; ctx.textBaseline='middle';ctx.lineJoin='round';
+  for(const [t,hl] of parts){const w=ctx.measureText(t).width;
+   ctx.shadowColor='rgba(0,0,0,0.8)';ctx.shadowBlur=22;ctx.shadowOffsetY=8;
+   ctx.lineWidth=size*0.2;ctx.strokeStyle='#000';ctx.strokeText(t,x,y);
+   ctx.shadowColor='transparent';ctx.fillStyle=hl?'#ffd400':'#fff';ctx.fillText(t,x,y);x+=w;}
+ }
+ const fit=(parts,max)=>{let s=200;ctx.font=s+'px Mont';while(ctx.measureText(parts.map(x=>x[0]).join('')).width>W*0.86){s-=2;ctx.font=s+'px Mont';}return Math.min(s,max);};
+ const s=Math.min(fit(L1,170),fit(L2,170));
+ line(L1,H/2-s*0.62,s); line(L2,H/2+s*0.62,s);
+ document.title='ready';};img.src=p.get('bg');});
+</script></body></html>

@@ -1,0 +1,112 @@
+{
+ "seconds": 76.746,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hatch",
+   "start": 0.4,
+   "end": 21.308,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So a firefighter in Arizona buys a house from a friend. And the friend says, oh, by the way. There might be a fallout shelter. Somewhere in the backyard.",
+     "start": 0.4,
+     "end": 9.07
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, a Cold War one. To hide in if there was ever a nuclear attack. Might be. Somewhere.",
+     "start": 9.721,
+     "end": 16.572
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he starts digging. And he hits a heavy metal hatch.",
+     "start": 17.511,
+     "end": 20.506
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "start": 21.308,
+   "end": 50.299,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the part I love. He doesn't go straight in. He waits a whole day before he climbs down.",
+     "start": 21.308,
+     "end": 26.533
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, honestly, smart. Let it air out. Get yourself mentally ready.",
+     "start": 27.053,
+     "end": 31.73
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And underneath, there's a spiral staircase going down, into a little concrete room, under a dome.",
+     "start": 32.388,
+     "end": 38.641
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Building records suggest it was built in 1961. By\u2026 a pool company.",
+     "start": 39.27,
+     "end": 43.806
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A shelter nobody had opened in over fifty years. And it was still in one piece.",
+     "start": 44.647,
+     "end": 49.529
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 50.299,
+   "end": 66.386,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And instead of filling it in, he decided to restore it.",
+     "start": 50.299,
+     "end": 53.42
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The local paper later reported he'd fixed up the staircase, and filled the shelter with real supplies from that era, from an old shelter at a local high school.",
+     "start": 53.904,
+     "end": 62.074
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So now he's got a working time capsule\u2026 under his yard.",
+     "start": 62.75,
+     "end": 65.607
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 66.386,
+   "end": 77.015,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Crazy score? Eight. Because there might be a bunker is not a sentence you want to hear while you're buying a house.",
+     "start": 66.386,
+     "end": 72.11
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one is quiet. And a little haunting.",
+     "start": 72.824,
+     "end": 76.315
+    }
+   ]
+  }
+ ]
+}

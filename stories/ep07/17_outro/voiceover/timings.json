@@ -1,0 +1,31 @@
+{
+ "seconds": 16.338,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "bye",
+   "start": 0.4,
+   "end": 16.528,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that's all sixteen. If one of these gave you chills, tell me which one in the comments.",
+     "start": 0.4,
+     "end": 5.139
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And if you think I got a score wrong\u2026 tell me that too.",
+     "start": 5.631,
+     "end": 8.689
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All the sources are in the description. Subscribe if you want more, and I'll see you in the next one. Bye.",
+     "start": 9.246,
+     "end": 15.907
+    }
+   ]
+  }
+ ]
+}

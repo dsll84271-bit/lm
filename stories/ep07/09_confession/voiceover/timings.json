@@ -1,0 +1,143 @@
+{
+ "seconds": 99.423,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "post",
+   "start": 0.4,
+   "end": 17.778,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. In 2024, a nineteen year old student at a US university makes a Reddit post. On a forum for engineering students back home in India.",
+     "start": 0.4,
+     "end": 8.451
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He thinks it's anonymous. And it's a confession.",
+     "start": 8.91,
+     "end": 11.127
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One line from it got quoted everywhere. I have built my life and career on lies.",
+     "start": 11.809,
+     "end": 16.776
+    }
+   ]
+  },
+  {
+   "id": "lies",
+   "start": 17.778,
+   "end": 43.771,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So here's what he says he did. He faked his school records. He made fake email addresses. He had ChatGPT write his essays.",
+     "start": 17.778,
+     "end": 25.506
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he applied to American universities that cover the full cost for students who can't afford it. And he got in. A full ride, worth tens of thousands of dollars.",
+     "start": 26.015,
+     "end": 34.764
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, to get even more money, he sent the university a death certificate. For his dad.",
+     "start": 35.713,
+     "end": 40.436
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His dad is alive.",
+     "start": 41.485,
+     "end": 42.706
+    }
+   ]
+  },
+  {
+   "id": "caught",
+   "start": 43.771,
+   "end": 62.343,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he posts all this, thinking nobody will ever know it's him.",
+     "start": 43.771,
+     "end": 47.114
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the moderator of that forum, who was also nineteen, notices something. The account followed just one other forum. The student forum\u2026 for his university.",
+     "start": 47.682,
+     "end": 57.229
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the moderator puts it together\u2026 and tips off the school.",
+     "start": 58.148,
+     "end": 61.373
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 62.343,
+   "end": 84.82,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is where it gets real. Campus police arrested him at the end of April.",
+     "start": 62.343,
+     "end": 66.912
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He pleaded guilty to forgery, he spent weeks in jail, and he was expelled.",
+     "start": 67.381,
+     "end": 71.713
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And as part of the deal, the university agreed not to chase him for the money\u2026 on one condition. That he be deported.",
+     "start": 72.173,
+     "end": 78.064
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he was. Sent back to India.",
+     "start": 78.98,
+     "end": 80.848
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All because he wanted to tell someone.",
+     "start": 81.832,
+     "end": 83.762
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 84.82,
+   "end": 99.689,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score? Ten. Faking your own dad's death for scholarship money is wild. And then writing it all down on Reddit? Even wilder.",
+     "start": 84.82,
+     "end": 93.944
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, next. A mother in law with a vision. For somebody else's wedding dress.",
+     "start": 94.532,
+     "end": 98.993
+    }
+   ]
+  }
+ ]
+}

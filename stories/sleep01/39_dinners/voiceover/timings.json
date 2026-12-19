@@ -1,0 +1,124 @@
+{
+ "seconds": 135.268,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 23.053,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, quick one, and this is for everyone who's ever been the friend who does everything.",
+     "start": 0.7,
+     "end": 8.161
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a twenty-four-year-old woman lives with a roommate, and for about a year, she's been cooking extra dinner every night so her roommate can have some too. Free. Every night.",
+     "start": 8.661,
+     "end": 23.053
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "start": 23.053,
+   "end": 54.131,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then a mutual friend shows her some screenshots. From a group chat. And in it, her roommate's posting photos of the dinners, and complaining about how boring the food is.",
+     "start": 23.753,
+     "end": 38.525
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The free food. That she made. Every night, for a year.",
+     "start": 39.025,
+     "end": 43.8
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, there was even a message joking that she wanted takeout, but couldn't turn down free food.",
+     "start": 44.3,
+     "end": 54.131
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "start": 54.131,
+   "end": 73.92,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she does the only reasonable thing. She stops cooking for her.",
+     "start": 54.831,
+     "end": 59.907
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when the roommate notices, and asks why, she tells her. I saw the group chat.",
+     "start": 60.407,
+     "end": 67.302
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the roommate says she was only joking, and that she's taking it too personally.",
+     "start": 67.802,
+     "end": 73.92
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 73.92,
+   "end": 121.488,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Taking it personally. It's her cooking. How else is she supposed to take it?",
+     "start": 74.62,
+     "end": 80.296
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the best part is, the roommate doesn't have to eat the boring food anymore. She got exactly what she wanted. Takeout. Every night. Paid for by herself.",
+     "start": 80.796,
+     "end": 94.335
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I think the part that stings the most isn't even the comments. It's the photos. She was taking pictures of the food, to make fun of it, while eating it. And then probably saying thank you.",
+     "start": 94.835,
+     "end": 111.347
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the mutual friend who showed her? Honestly, a hero. Because otherwise she might've kept cooking for another year.",
+     "start": 111.847,
+     "end": 121.488
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 121.488,
+   "end": 135.268,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you're going to mock someone's cooking, maybe don't eat it every night for a year.",
+     "start": 122.188,
+     "end": 129.459
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six. Small crime, huge nerve.",
+     "start": 129.959,
+     "end": 135.268
+    }
+   ]
+  }
+ ]
+}

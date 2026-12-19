@@ -1,0 +1,36 @@
+{
+ "seconds": 36.905,
+ "shots": [
+  {
+   "id": "hello",
+   "start": 0.0,
+   "end": 36.905,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Hi. Okay. Get comfy, because tonight, everybody gets caught.",
+     "start": 0.85,
+     "end": 4.777
+    },
+    {
+     "who": "NARRATOR",
+     "text": "We've got a coworker with a family emergency that was actually a holiday. A mum who brought a very unexpected plus-one to her son's wedding. And a husband who spent three years telling his coworkers that his wife was his sister.",
+     "start": 5.197,
+     "end": 19.252
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And later on, a mum finds out that someone has been sleeping under her house. And I promise, the ending is not what you think.",
+     "start": 19.672,
+     "end": 27.189
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every story tonight comes from Reddit, and every one of them got picked up by the news, so the articles are all linked in the description. Let's start a new world.",
+     "start": 27.609,
+     "end": 36.905
+    }
+   ]
+  }
+ ]
+}

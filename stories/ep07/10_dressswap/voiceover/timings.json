@@ -1,0 +1,100 @@
+{
+ "seconds": 55.429,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "dress",
+   "start": 0.4,
+   "end": 15.692,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this bride finds her wedding dress. She loves it, she pays for it, done.",
+     "start": 0.4,
+     "end": 4.478
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But her fianc\u00e9's mom liked a different dress. Because, and this is a quote, she'd always pictured her son's bride in it.",
+     "start": 5.027,
+     "end": 11.098
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Weird. But fine, she's allowed an opinion.",
+     "start": 12.074,
+     "end": 15.098
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "start": 15.692,
+   "end": 37.159,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The next day, the fianc\u00e9 secretly takes the bride's dress back.",
+     "start": 15.692,
+     "end": 19.061
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And swaps it\u2026 for the one his mom picked.",
+     "start": 19.575,
+     "end": 21.766
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Without telling her.",
+     "start": 22.841,
+     "end": 23.813
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his reasoning is, he's an only son. So she should respect, and appreciate, his mom's vision.",
+     "start": 24.655,
+     "end": 30.483
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her vision. For a dress she won't be wearing. At a wedding that isn't hers.",
+     "start": 31.523,
+     "end": 36.096
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 37.159,
+   "end": 45.653,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she found out, and she lost it. And that's where every write-up leaves it. Whether there was still a wedding, nobody's reported.",
+     "start": 37.159,
+     "end": 45.034
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 45.653,
+   "end": 55.71,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the fianc\u00e9? Ten. Mom gets an eight, just for that quote.",
+     "start": 45.653,
+     "end": 50.495
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one is about housemates. And it's honestly disturbing.",
+     "start": 51.043,
+     "end": 54.998
+    }
+   ]
+  }
+ ]
+}

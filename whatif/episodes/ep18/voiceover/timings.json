@@ -1,0 +1,473 @@
+{
+ "seconds": 486.697,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 12.602,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're in a wicker basket, under a giant bag of cloth and paper, with a fire roaring underneath. Next to you: a sheep, a duck, and a rooster. And nobody on Earth knows if you'll be able to breathe up there.",
+     "start": 0.1,
+     "end": 12.102
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 12.602,
+   "end": 28.2,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It's seventeen eighty three. People have dreamed of flying for thousands of years. But no human has ever done it. Not once, in all of history. In real life, this basket carried three animals. In this story, there's a fourth passenger. You.",
+     "start": 12.702,
+     "end": 27.8
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 28.2,
+   "end": 38.999,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before this is over, you'll watch the first balloon smash into a ceiling, see a crowd of villagers attack one with pitchforks, and rise into the sky in front of the King of France.",
+     "start": 28.3,
+     "end": 38.399
+    }
+   ]
+  },
+  {
+   "id": "mill",
+   "start": 38.999,
+   "end": 57.483,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It starts in a small town in France. You work at a paper mill, run by two brothers, two of sixteen children. One is sensible, and runs the business. The other is a dreamer. Years ago, he built a homemade parachute, and jumped off the family house. And lately, he has a habit of staring at fires.",
+     "start": 39.099,
+     "end": 57.183
+    }
+   ]
+  },
+  {
+   "id": "laundry",
+   "start": 57.483,
+   "end": 64.005,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "One day he notices something strange. Laundry, drying over a fire, puffs up, and tries to float away.",
+     "start": 57.583,
+     "end": 63.705
+    }
+   ]
+  },
+  {
+   "id": "gibraltar",
+   "start": 64.005,
+   "end": 78.76,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And one evening, while watching the embers float up, he has a wild idea. There's a fortress called Gibraltar that nobody can capture, by land or by sea. So why not by air? Lift the soldiers up, with whatever is lifting those embers.",
+     "start": 64.105,
+     "end": 78.36
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "start": 78.76,
+   "end": 91.198,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he builds a little box, about four feet tall, out of very thin wood, covered in a light, silky cloth called taffeta. You light some paper underneath. And it shoots straight up, and smacks into the ceiling.",
+     "start": 78.86,
+     "end": 90.798
+    }
+   ]
+  },
+  {
+   "id": "letter",
+   "start": 91.198,
+   "end": 99.729,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "He writes to his brother. Get in a supply of taffeta and of cordage, quickly, and you will see one of the most astonishing sights in the world.",
+     "start": 91.298,
+     "end": 99.329
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "start": 99.729,
+   "end": 121.777,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's the funny part. They think it's the smoke that does it. A special gas, with a power they call levity. So they burn the smokiest things they can find. They're wrong. It's the heat. Hot air spreads out, so a bag full of it is lighter than the cold air it pushes aside, and it floats up, like a bubble in water. Keep the air hot, and you stay up. Let it cool, and you come down.",
+     "start": 99.829,
+     "end": 121.377
+    }
+   ]
+  },
+  {
+   "id": "runaway",
+   "start": 121.777,
+   "end": 134.855,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In December, you help test a bigger one, burning wool and straw. The pull is so strong, you lose control of it. It floats away for nearly two miles. And when it finally comes down, a passer-by wrecks it.",
+     "start": 121.877,
+     "end": 134.454
+    }
+   ]
+  },
+  {
+   "id": "annonay",
+   "start": 134.855,
+   "end": 151.26,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So in June, the brothers put on a show. A huge balloon made of sackcloth, lined with paper, wrapped in a net of rope, and held together by eighteen hundred buttons. It weighs about as much as three grown men, and it flies for ten minutes, about a mile up into the sky.",
+     "start": 134.954,
+     "end": 150.86
+    }
+   ]
+  },
+  {
+   "id": "rival",
+   "start": 151.26,
+   "end": 174.656,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "News reaches Paris fast. And a scientist there builds a different kind of balloon, filled with hydrogen. To make the gas, he pours about a quarter of a tonne of acid onto half a tonne of scrap iron. His first one is small. It can only lift about twenty pounds. But crowds get so big that the balloon has to be moved secretly, at night, to a huge field. Today, the Eiffel Tower stands there.",
+     "start": 151.36,
+     "end": 174.356
+    }
+   ]
+  },
+  {
+   "id": "pitchforks",
+   "start": 174.656,
+   "end": 190.76,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It flies for forty five minutes, chased by people on horseback, and comes down in a village about thirteen miles away. And the villagers, who have never seen anything like it, are reportedly terrified. They attack it with pitchforks and knives, and rip it apart.",
+     "start": 174.756,
+     "end": 190.26
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 190.76,
+   "end": 203.683,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So now everyone is asking the big question. Can a living thing survive up there? Maybe the air is poison. Maybe you can't breathe. Nobody knows. And before any person goes up, someone has to find out.",
+     "start": 190.86,
+     "end": 203.283
+    }
+   ]
+  },
+  {
+   "id": "criminals",
+   "start": 203.683,
+   "end": 212.698,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The King of France has an idea. Send up two prisoners, criminals. If something goes wrong, well. But in the end, it's animals that go first.",
+     "start": 203.783,
+     "end": 212.298
+    }
+   ]
+  },
+  {
+   "id": "crew",
+   "start": 212.698,
+   "end": 230.37,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "A sheep, because its body is a bit like a human's. Its name is Montauciel. It means, climb to the sky. A duck, because ducks fly high anyway, so if it gets hurt, it was the balloon, not the height. And a rooster, a bird that never flies high at all. Plus, in this story, you.",
+     "start": 212.798,
+     "end": 229.97
+    }
+   ]
+  },
+  {
+   "id": "balloon",
+   "start": 230.37,
+   "end": 252.29,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your balloon is made with the help of a wallpaper maker. It holds about a thousand cubic metres of hot air. It's sky blue, covered in golden suns and signs of the zodiac. And it's painted with a special varnish, to help stop it catching fire. On the eleventh of September, you test it in the wallpaper maker's garden. Eight days later, it's the real thing.",
+     "start": 230.47,
+     "end": 251.89
+    }
+   ]
+  },
+  {
+   "id": "versailles",
+   "start": 252.29,
+   "end": 261.323,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The nineteenth of September, seventeen eighty three. The palace of Versailles. The King and Queen of France are watching. And so is a huge crowd.",
+     "start": 252.39,
+     "end": 260.923
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "start": 261.323,
+   "end": 271.898,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The fire roars. The bag swells, and swells, until it's taller than a house. And you climb into the basket with a sheep, a duck, and a rooster that won't stop staring at you.",
+     "start": 261.423,
+     "end": 271.598
+    }
+   ]
+  },
+  {
+   "id": "liftoff",
+   "start": 271.898,
+   "end": 278.391,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The ropes are let go. And you rise. Slowly at first. Then faster. The crowd below goes wild.",
+     "start": 271.998,
+     "end": 277.991
+    }
+   ]
+  },
+  {
+   "id": "up",
+   "start": 278.391,
+   "end": 287.491,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Up, and up. The palace shrinks to a toy. The crowd turns into dots. You're about five hundred metres up. That's more than sixteen hundred feet.",
+     "start": 278.491,
+     "end": 287.091
+    }
+   ]
+  },
+  {
+   "id": "breathe",
+   "start": 287.491,
+   "end": 296.058,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's the moment of truth. You take a breath. And, you're fine. The sheep is fine. The duck is fine. Up here, the air is just air.",
+     "start": 287.591,
+     "end": 295.558
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "start": 296.058,
+   "end": 307.712,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "For about eight minutes, you drift over the countryside, nearly two miles. And it's strangely calm. There's no wind in your face, because you're moving with the wind. Just the creak of the basket, and a duck.",
+     "start": 296.158,
+     "end": 307.412
+    }
+   ]
+  },
+  {
+   "id": "land",
+   "start": 307.712,
+   "end": 313.267,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the air inside cools. You sink, gently, back to the ground. And you land safely.",
+     "start": 307.812,
+     "end": 312.867
+    }
+   ]
+  },
+  {
+   "id": "survived",
+   "start": 313.267,
+   "end": 323.308,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Every one of you survives. And that answers the big question. Living things can go up there, and come back down alive. So the King allows people to fly next.",
+     "start": 313.367,
+     "end": 322.808
+    }
+   ]
+  },
+  {
+   "id": "tether",
+   "start": 323.308,
+   "end": 336.415,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "A few weeks later, the first human ever lifts off the ground in a balloon. And it's your boss, one of the brothers himself. But it's tied down, on a rope. The next man goes up twenty five metres, to the very end of it.",
+     "start": 323.408,
+     "end": 336.115
+    }
+   ]
+  },
+  {
+   "id": "honour",
+   "start": 336.415,
+   "end": 348.694,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The King still wants criminals to be the first people to fly free. But a young science teacher argues that an honour this big should go to someone important. With help from a duchess at the palace, he wins.",
+     "start": 336.515,
+     "end": 348.294
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "start": 348.694,
+   "end": 366.481,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the twenty first of November, seventeen eighty three, two men fly free over Paris, for twenty five minutes, about nine hundred metres up. The first confirmed human flight in history. This time the fire comes with them, in the basket, with enough fuel to fly four or five times as far.",
+     "start": 348.794,
+     "end": 366.081
+    }
+   ]
+  },
+  {
+   "id": "embers",
+   "start": 366.481,
+   "end": 377.146,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it's not calm up there. Embers from the fire start burning holes in the balloon. They put them out with wet sponges. And one of them takes off his coat, to stop the flames.",
+     "start": 366.581,
+     "end": 376.746
+    }
+   ]
+  },
+  {
+   "id": "windmills",
+   "start": 377.146,
+   "end": 382.273,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They land safely, between windmills, on the edge of the city. Humans can fly.",
+     "start": 377.246,
+     "end": 381.773
+    }
+   ]
+  },
+  {
+   "id": "hydrogen",
+   "start": 382.273,
+   "end": 408.187,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Ten days later, the hydrogen balloon carries two people too. A reported four hundred thousand people come to watch. Hundreds even pay to stand close. And before take off, the hydrogen scientist does something classy. He asks one of the brothers, his rival, to release a small green test balloon, to check the wind. Then he flies for over two hours, about twenty two miles, using bags of sand and a valve to go up and down, and lands at sunset.",
+     "start": 382.373,
+     "end": 407.787
+    }
+   ]
+  },
+  {
+   "id": "mania",
+   "start": 408.187,
+   "end": 418.359,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Everyone goes balloon crazy. Balloons appear on fans, furniture, handkerchiefs, and even umbrellas. And the King makes the brothers' father a nobleman.",
+     "start": 408.287,
+     "end": 417.959
+    }
+   ]
+  },
+  {
+   "id": "danger",
+   "start": 418.359,
+   "end": 438.382,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But flying is still dangerous. Two years later, the science teacher who flew first tries to cross the sea from France to England, in a new balloon that mixes hot air and hydrogen. It catches fire, and he and his companion become the first people known to die in an air crash. Those first flights really were that risky.",
+     "start": 418.459,
+     "end": 437.882
+    }
+   ]
+  },
+  {
+   "id": "legacy",
+   "start": 438.382,
+   "end": 447.277,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the brothers' paper company? It still exists today. It makes art paper, sold in a hundred and fifty countries. Maybe you've even drawn on it.",
+     "start": 438.482,
+     "end": 446.877
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 447.277,
+   "end": 466.139,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the balloon makers were Joseph and Etienne Montgolfier. The rival hydrogen balloon was built by Jacques Charles. The first two men to fly free were Pil\u00e2tre de Rozier and the Marquis d'Arlandes. And the King and Queen watching at Versailles were Louis the Sixteenth and Marie Antoinette.",
+     "start": 447.377,
+     "end": 465.739
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 466.139,
+   "end": 486.697,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. A bag of paper and cloth, a fire underneath, and nobody knows if you can breathe up there. Would you climb in? A, or B? Tell me in the comments. And next time, you're one of six teenagers, stranded on a tiny island in the Pacific, for fifteen months.",
+     "start": 466.239,
+     "end": 482.697
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "seconds": 485.142,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 14.387,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're on top of a mountain, inside a little wooden building that's chained to the rocks. The walls are bending in and out like they're breathing. And outside, the wind is about to blow faster than anyone has ever measured.",
+     "start": 0.25,
+     "end": 13.887
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 14.387,
+   "end": 28.458,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This really happened, in nineteen thirty four. There are five people up here, a family of cats, and one stopwatch. And in the next two days, this mountain is going to set a record that will stand for sixty two years.",
+     "start": 14.637,
+     "end": 27.958
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 28.458,
+   "end": 39.283,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before this storm is over, you'll be knocked flat by the wind, the wind itself will be heard live on the radio, and you'll help time a gust as fast as a race car.",
+     "start": 28.708,
+     "end": 38.483
+    }
+   ]
+  },
+  {
+   "id": "mountain",
+   "start": 39.283,
+   "end": 53.407,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Welcome to Mount Washington, in New Hampshire. It's six thousand two hundred and eighty eight feet tall, the highest mountain in the northeast of the United States. And it is one of the windiest places on Earth.",
+     "start": 39.533,
+     "end": 53.007
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 53.407,
+   "end": 71.943,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's why. Storms from all over the country come together over this corner of America. And the mountains to the west act like a giant funnel, squeezing the wind right onto this one peak. Nothing nearby is tall enough to slow it down. It's like pinching the end of a garden hose.",
+     "start": 53.657,
+     "end": 71.543
+    }
+   ]
+  },
+  {
+   "id": "worst",
+   "start": 71.943,
+   "end": 90.287,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Today, the people up here call it the home of the world's worst weather. Even the man who came up with that slogan thought it probably wasn't true. But the summit gets hurricane force winds on more than a hundred days a year. And this winter, it has already hit forty seven degrees below zero.",
+     "start": 72.193,
+     "end": 89.787
+    }
+   ]
+  },
+  {
+   "id": "building",
+   "start": 90.287,
+   "end": 104.83,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your home for the week is this little wooden building. A few friends started a weather station up here a year and a half ago. The building is so exposed that heavy chains run right over the roof, holding it down to the mountain.",
+     "start": 90.537,
+     "end": 104.43
+    }
+   ]
+  },
+  {
+   "id": "crew",
+   "start": 104.83,
+   "end": 120.016,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Inside, it's warm and crowded. Three weather observers, two visiting friends, one of them a photographer, and you, the new helper. There are three grown cats. And in a box by the stove, five kittens, less than a week old.",
+     "start": 105.08,
+     "end": 119.416
+    }
+   ]
+  },
+  {
+   "id": "anemometer",
+   "start": 120.016,
+   "end": 133.991,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your most important job is this. It's called an anemometer, and it measures the wind. Up here, ice would freeze a normal one solid. So this one has electric heaters inside, like a spinning toaster.",
+     "start": 120.266,
+     "end": 133.591
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "start": 133.991,
+   "end": 152.921,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Weather watchers had tried this before, about fifty years earlier. Their wind meters froze solid for weeks, and sometimes the cups just blew right off. This heated one is different. Last spring, it measured a gust of a hundred and sixty four miles an hour. That's the record, for now.",
+     "start": 134.241,
+     "end": 152.421
+    }
+   ]
+  },
+  {
+   "id": "clicks",
+   "start": 152.921,
+   "end": 169.65,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Every time a certain amount of wind blows past, the anemometer sends a click to a box inside. Count the clicks, time them with a stopwatch, and you know exactly how fast the wind is going. Slow clicks, slow wind. Fast clicks, fast wind.",
+     "start": 153.171,
+     "end": 169.05
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "start": 169.65,
+   "end": 181.559,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the morning of April the eleventh, low clouds come racing in from the east, and wrap right around the summit. By eleven o'clock, the wind is eighty miles an hour, and rising.",
+     "start": 169.9,
+     "end": 181.159
+    }
+   ]
+  },
+  {
+   "id": "rime",
+   "start": 181.559,
+   "end": 195.307,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And now the cloud starts to freeze onto everything. The tiny droplets are so cold that they turn to ice the moment they touch something. It's called rime, and it grows into the wind, like white feathers.",
+     "start": 181.809,
+     "end": 194.907
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "start": 195.307,
+   "end": 206.239,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "All night long, the wind never drops below a hundred and seven miles an hour. The whole building shakes. You can hear the chains creaking over the roof. But they hold.",
+     "start": 195.557,
+     "end": 205.639
+    }
+   ]
+  },
+  {
+   "id": "fourAM",
+   "start": 206.239,
+   "end": 218.526,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At about four in the morning, something's wrong. The clicks are slowing down, but the building is shaking harder than ever. Ice has built up on the anemometer's post, and it's slowing it down.",
+     "start": 206.489,
+     "end": 218.026
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 218.526,
+   "end": 228.481,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Someone has to go out there, in the dark, and knock the ice off. Would you go? Or stay inside by the stove and keep counting? You grab a wooden club.",
+     "start": 218.776,
+     "end": 227.881
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "start": 228.481,
+   "end": 238.512,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You open the door, and the wind knocks you straight off your feet. You crawl out into the storm. Then you turn, so the wind is at your back, and it pushes you along.",
+     "start": 228.731,
+     "end": 238.112
+    }
+   ]
+  },
+  {
+   "id": "ladder",
+   "start": 238.512,
+   "end": 245.329,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You climb the ladder to the roof, and you whack the ice, again, and again, and again, until it breaks away.",
+     "start": 238.762,
+     "end": 244.929
+    }
+   ]
+  },
+  {
+   "id": "faster",
+   "start": 245.329,
+   "end": 256.725,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Back inside, you listen. The clicks are coming faster now. A hundred and fifty miles an hour. A hundred and sixty. Every time the ice comes off, the number goes up.",
+     "start": 245.579,
+     "end": 256.125
+    }
+   ]
+  },
+  {
+   "id": "noon",
+   "start": 256.725,
+   "end": 273.915,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "By noon, a hundred and fifty five miles of wind are blowing past the mountaintop every hour. For five whole minutes, the wind averages a hundred and eighty eight. That's stronger than the strongest kind of hurricane. And some of the gusts are going well over two hundred.",
+     "start": 256.975,
+     "end": 273.515
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "start": 273.915,
+   "end": 289.415,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, the crew does something amazing. They send the clicks out live, over the radio. A hundred and forty two miles away, a scientist listens, and times them. A whole mile of wind goes past in just seventeen seconds.",
+     "start": 274.165,
+     "end": 288.815
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "start": 289.415,
+   "end": 301.996,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's why that's so scary. When wind goes twice as fast, it pushes four times as hard. So this wind isn't just a bit worse than a hurricane. It pushes about ten times harder.",
+     "start": 289.665,
+     "end": 301.396
+    }
+   ]
+  },
+  {
+   "id": "stand",
+   "start": 301.996,
+   "end": 320.395,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Can you even stand up in it? The trick is to crouch low, spread your feet wide, and turn your side to the wind. Today's observers play a game of walking around the deck in a hundred mile an hour wind. One of them got filmed being blown right off his feet at a hundred and nine.",
+     "start": 302.246,
+     "end": 319.795
+    }
+   ]
+  },
+  {
+   "id": "peak",
+   "start": 320.395,
+   "end": 334.844,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At twenty one minutes past one, the clicks are coming so fast they almost blur together. You time a gust. Then another one. Both times, the stopwatch says the same thing. Two hundred and thirty one miles an hour.",
+     "start": 320.645,
+     "end": 334.044
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "start": 334.844,
+   "end": 351.406,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That's three times faster than a cheetah, and faster than the fastest roller coaster on Earth. It's about as fast as a race car on its fastest ever lap at the Indy five hundred. Every single second, the air moves the length of a soccer field.",
+     "start": 335.094,
+     "end": 350.806
+    }
+   ]
+  },
+  {
+   "id": "logbook",
+   "start": 351.406,
+   "end": 358.782,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The crew writes it in the logbook, and then they write down the question they're all thinking. Will anyone believe it?",
+     "start": 351.656,
+     "end": 358.182
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 358.782,
+   "end": 371.256,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In the afternoon, the wind drops, and it starts to snow. By evening, the ice on the building is three feet thick. A weather vane is broken. But nobody is hurt, and the chains held.",
+     "start": 359.032,
+     "end": 370.656
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "start": 371.256,
+   "end": 384.109,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Add it all up, and in one day, more than three thousand miles of wind blew across this one mountaintop. That's like a wind that travels from one side of America to the other, in a single day.",
+     "start": 371.506,
+     "end": 383.509
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "start": 384.109,
+   "end": 398.865,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Some scientists weren't sure. So that June, the anemometer went back to Washington, to be tested all over again. It turned out to be spinning a tiny bit slow. If anything, the real wind was even faster.",
+     "start": 384.359,
+     "end": 398.265
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "start": 398.865,
+   "end": 419.976,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your number stood as the fastest wind ever measured anywhere for sixty two years. In nineteen ninety six, an automatic weather station on an island off Australia caught a gust of two hundred and fifty three, inside a cyclone. But two thirty one is still the fastest wind ever measured by people, standing right there.",
+     "start": 399.115,
+     "end": 419.376
+    }
+   ]
+  },
+  {
+   "id": "melissa",
+   "start": 419.976,
+   "end": 432.188,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the hunt goes on. In twenty twenty five, a probe dropped from a plane into Hurricane Melissa measured a gust of two hundred and fifty two miles an hour, high up in the air.",
+     "start": 420.226,
+     "end": 431.588
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "start": 432.188,
+   "end": 446.686,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Today, the observatory is still up there, in a building made to stand up to three hundred mile an hour winds. And this winter, the people who work there are still climbing out into the storm, to knock the ice off the instruments.",
+     "start": 432.438,
+     "end": 446.086
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 446.686,
+   "end": 464.236,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, the gust was timed by Sal Palyooka, Alex McKenzie, and Wendell Stephenson, who went out with the club at four in the morning. Their friends Arthur Griffin and George Leslie were there too. And at Blue Hill, Charles Brooks timed the clicks on the radio.",
+     "start": 446.936,
+     "end": 463.836
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 464.236,
+   "end": 485.142,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. At four in the morning, with the wind trying to rip the door off, would you have gone out with the club? Or stayed by the stove? A, or B? Tell me in the comments. And next time, you're running the strangest Olympic marathon ever, where one of the runners rides in a car.",
+     "start": 464.486,
+     "end": 482.142
+    }
+   ]
+  }
+ ]
+}

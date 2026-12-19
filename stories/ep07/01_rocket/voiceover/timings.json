@@ -1,0 +1,118 @@
+{
+ "seconds": 81.5,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "dig",
+   "start": 0.4,
+   "end": 20.924,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this guy in New York State is doing yard work, right? He's pulling out this big old rose bush, and the roots are a nightmare.",
+     "start": 0.4,
+     "end": 7.424
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he's digging around them\u2026 and his shovel hits metal.",
+     "start": 7.889,
+     "end": 10.592
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he clears the dirt away, and it's long, and it's pointed\u2026 and it looks exactly like a rocket.",
+     "start": 11.27,
+     "end": 16.264
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, a military rocket. Buried under his roses.",
+     "start": 16.744,
+     "end": 19.997
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "start": 20.924,
+   "end": 42.019,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now, I would have screamed, dropped the shovel, and moved to another state. He did the smart thing. He called the police.",
+     "start": 20.924,
+     "end": 28.109
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they were there within minutes. Then the firefighters showed up. Then a K9 team. Then\u2026 the county bomb squad.",
+     "start": 28.547,
+     "end": 35.56
+    },
+    {
+     "who": "NARRATOR",
+     "text": "For over three hours, his garden is basically a crime scene. Over a rose bush!",
+     "start": 36.236,
+     "end": 41.072
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 42.019,
+   "end": 69.183,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the bomb squad brings out this scanner, about the size of a briefcase, and X-rays the thing right there in the yard.",
+     "start": 42.019,
+     "end": 48.512
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the police just\u2026 take it away. To be inspected.",
+     "start": 48.988,
+     "end": 51.633
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they tell him, if it turns out to be safe, he can ask for it back.",
+     "start": 52.112,
+     "end": 56.298
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, like\u2026 sir, no. Do not ask for it back.",
+     "start": 57.079,
+     "end": 60.063
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Commenters think it was an old military rocket from decades ago. But nobody official has said what it was, so it's still a bit of a mystery.",
+     "start": 60.901,
+     "end": 68.537
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 69.183,
+   "end": 81.635,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain, so it gets a creepy score. Eight out of ten. Because how long had he been gardening right on top of that thing?",
+     "start": 69.183,
+     "end": 76.895
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay. Next one is a husband with a secret. Actually\u2026 two secrets.",
+     "start": 77.459,
+     "end": 81.07
+    }
+   ]
+  }
+ ]
+}
