@@ -1,19 +1,21 @@
 # Upload pack: What if Wanda was your mom?
 
 ## Title (pick one)
-1. **What If Wanda Was Your Mom? | Marvel** (recommended: the exact search phrase plus the "| Marvel" tag the format uses)
-2. What If The Scarlet Witch Was Your Mom?
-3. Wanda Forgot You Existed… (What If She Was Your Mom?)
+1. **What If Wanda Was Your Mom? She ERASED You… | Marvel** (recommended)
+2. What If Wanda Was Your Mom? (She Forgot You Exist)
+3. Your Mom Is The Scarlet Witch… And She's Marrying Doctor Doom
 
 ## Thumbnail
 `thumbnail/thumb.png` (1280×720): Billy, shocked, looks across at Wanda (crown, glowing red magic, hands raised), with Doctor Doom standing behind her. The text reads "MY MOM?".
 
 ## Description
-Your mother is the Scarlet Witch. She wants a baby so badly that she makes you herself, out of magic. She doesn't know where that magic came from.
+Your mom made you with magic… and then forgot you ever existed. 😳
 
-This is the whole life of Billy Maximoff, told as if it were yours. Your mom wishes you into existence. You're taken from your crib and erased, and nobody remembers you, including her. You're born again to a different family in New York, and you meet a twin brother who can run faster than sound. You search the world for the mother who forgot you, only to find her engaged to Doctor Doom. Then there's the god-sized power, a throne among the stars, and a road through Hell that ends with your mom finally saying your name.
+If Wanda Maximoff was your mom, you'd be made from a piece of the DEVIL'S soul. A man with demon arms would steal you from your crib. Your own mother would have her memory of you wiped, and you'd be born AGAIN to a totally different family. And when you finally track her down, she's in a wedding dress… about to marry Doctor Doom… and she looks right at you like a stranger.
 
-What would you have said to her the day she didn't recognise you? Tell me in the comments, and tell me who should be your mom next.
+This is the whole life of Billy, the Scarlet Witch's son, told as if it were YOUR life: the wish, the devil, the twin brother you never knew you had, the Children's Crusade, the throne among the stars, and the road through Hell that ends with your mom finally saying your name.
+
+Would you forgive her? Tell me in the comments 👇 And tell me who should be your mom next.
 
 CHAPTERS
 0:00 Intro
