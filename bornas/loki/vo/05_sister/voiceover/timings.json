@@ -1,0 +1,61 @@
+{
+ "seconds": 36.405,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hel",
+   "start": 0.4,
+   "end": 36.593,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Next is your sister. Hel.",
+     "start": 0.4,
+     "end": 2.114
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Half of her face is pale and alive. The other half is dark as a winter night.",
+     "start": 2.428,
+     "end": 7.585
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Odin throws her down into Niflheim, the cold, misty world underneath everything.",
+     "start": 8.011,
+     "end": 14.033
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he gives her a job. Everyone who dies of sickness, or old age, goes to her.",
+     "start": 14.371,
+     "end": 20.124
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her hall is called Eljudnir. Her plate is called Hunger. Her knife is called Famine. Her bed is called Sickbed.",
+     "start": 20.514,
+     "end": 29.102
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your sister becomes the queen of the dead.",
+     "start": 29.555,
+     "end": 32.054
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods think it's a punishment.",
+     "start": 32.432,
+     "end": 34.265
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She thinks it's a kingdom.",
+     "start": 34.545,
+     "end": 35.974
+    }
+   ]
+  }
+ ]
+}

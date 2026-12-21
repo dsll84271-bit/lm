@@ -1,0 +1,61 @@
+{
+ "seconds": 38.78,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "sea",
+   "start": 0.4,
+   "end": 39.065,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The first one they deal with is your brother Jormungandr.",
+     "start": 0.4,
+     "end": 3.857
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Odin takes one look at the snake and throws him into the ocean.",
+     "start": 4.152,
+     "end": 7.914
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He doesn't drown. He grows.",
+     "start": 8.363,
+     "end": 10.49
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And grows. Until he's so long he wraps around the entire world and bites his own tail.",
+     "start": 10.796,
+     "end": 16.267
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's why they call him the Midgard Serpent. The world serpent. Your brother is literally holding the planet together.",
+     "start": 16.611,
+     "end": 23.661
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Thor goes fishing for him once. He uses an ox head as bait. He actually hooks him.",
+     "start": 24.046,
+     "end": 29.973
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the giant in the boat panics and cuts the line. Your brother sinks back into the dark.",
+     "start": 30.264,
+     "end": 36.072
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he never forgets Thor's face.",
+     "start": 36.336,
+     "end": 38.349
+    }
+   ]
+  }
+ ]
+}
