@@ -207,7 +207,7 @@ SEGS = [
         ("img", "n_table", "in_slow"),
         ("img", "n_table", "in_slow2"),
     ]),
-    ("13_ragnarok", ("The end of the world", "Ragnarok"), "RAGNAROK · THE LAST BATTLE", [
+    ("13_ragnarok", ("The last battle", "Ragnarok"), "RAGNAROK · THE LAST BATTLE", [
         ("img", "g_shake", "shake"),
         [("img", "g_winter", "right"), ("img", "g_sun", "in")],
         ("img", "g_snap", "punch", {"flash": True}),

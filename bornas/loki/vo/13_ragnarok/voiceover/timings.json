@@ -1,0 +1,123 @@
+{
+ "seconds": 80.316,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "free",
+   "start": 0.4,
+   "end": 17.188,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, one day, the ground starts shaking. And it doesn't stop.",
+     "start": 0.4,
+     "end": 4.491
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Three winters come in a row, with no summer in between. The wolves swallow the sun and the moon.",
+     "start": 4.819,
+     "end": 11.265
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And every chain in the nine worlds snaps.",
+     "start": 11.726,
+     "end": 14.683
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Including your father's.",
+     "start": 15.087,
+     "end": 16.494
+    }
+   ]
+  },
+  {
+   "id": "ship",
+   "start": 17.188,
+   "end": 39.866,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your father sails to the last battle. And behind him come all of Hel's people.",
+     "start": 17.188,
+     "end": 22.52
+    },
+    {
+     "who": "NARRATOR",
+     "text": "All the dead. Your sister's whole kingdom.",
+     "start": 22.825,
+     "end": 26.137
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And you.",
+     "start": 26.492,
+     "end": 27.208
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your brother rises out of the sea, letting go of his tail for the first time in a thousand years.",
+     "start": 27.76,
+     "end": 33.803
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your other brother breaks his ribbon, and runs, his jaws so wide they scrape the sky.",
+     "start": 34.116,
+     "end": 39.218
+    }
+   ]
+  },
+  {
+   "id": "battle",
+   "start": 39.866,
+   "end": 80.435,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Every god who ever took a child from your father is on that battlefield.",
+     "start": 39.866,
+     "end": 43.894
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Fenrir finds Odin. The god who chained him. And his jaws close over the king of the gods.",
+     "start": 44.345,
+     "end": 50.477
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Jormungandr finds Thor. The god who tried to fish him out of the sea.",
+     "start": 50.856,
+     "end": 55.989
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Thor wins. He takes nine steps\u2026 and falls. Your brother's poison was too strong.",
+     "start": 56.346,
+     "end": 62.634
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then Odin's son Vidar steps up to Fenrir, and the wolf falls too.",
+     "start": 63.123,
+     "end": 68.639
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your father finds Heimdall, the watchman of the gods. And neither of them walks away.",
+     "start": 69.087,
+     "end": 75.411
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The fire takes everything. And the world sinks into the sea.",
+     "start": 75.998,
+     "end": 79.885
+    }
+   ]
+  }
+ ]
+}

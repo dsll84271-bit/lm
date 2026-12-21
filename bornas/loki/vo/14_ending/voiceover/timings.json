@@ -1,0 +1,74 @@
+{
+ "seconds": 51.542,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "after",
+   "start": 0.4,
+   "end": 18.3,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The old stories say a new world rises out of the water. Green and clean.",
+     "start": 0.4,
+     "end": 5.465
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And a thousand years later, people are still telling stories about your father.",
+     "start": 5.896,
+     "end": 10.619
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In the movies, Hela isn't his daughter. She's his big sister. The movies don't even know you exist.",
+     "start": 10.979,
+     "end": 17.714
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 18.3,
+   "end": 51.81,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So here's your life. Your father was a giant who lived with gods.",
+     "start": 18.3,
+     "end": 22.995
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your brothers were a wolf, a snake, and a horse. Your sister was the queen of the dead.",
+     "start": 23.345,
+     "end": 29.712
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods took every one of them, because of something they might do one day.",
+     "start": 30.073,
+     "end": 34.541
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And in the end, every single one of you came back for them.",
+     "start": 34.906,
+     "end": 38.62
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So here's the question. If the gods had never chained up Loki's children\u2026 would Ragnarok have happened at all?",
+     "start": 39.181,
+     "end": 46.423
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Tell me in the comments. And tell me who should be your dad next.",
+     "start": 47.008,
+     "end": 51.111
+    }
+   ]
+  }
+ ]
+}
