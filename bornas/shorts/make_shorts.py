@@ -90,7 +90,8 @@ def make(name, src, a, b, head):
     af = out / f"{name}.ass"
     af.write_text(ass(srt(sub), a, b, head, tagline.replace("?", "?")))
     dur = b - a + END
-    fc = (f"[0:v]split[v1][v2];"
+    fc = (f"[0:v]trim=0:{b - a:.2f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={END}[src];"   # the end card holds the last frame
+          f"[src]split[v1][v2];"
           f"[v1]scale=-2:1920,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.22[bg];"
           f"[v2]scale=1700:-2,crop=1080:ih[fg];"
           f"[bg][fg]overlay=0:(H-h)/2[m];"

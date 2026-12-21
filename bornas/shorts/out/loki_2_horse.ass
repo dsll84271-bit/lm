@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:04.00,Head,,0,0,0,,MY DAD GAVE BIRTH\NTO A HORSE?!
+Dialogue: 1,0:00:00.25,0:00:01.14,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YEARS AGO,
+Dialogue: 1,0:00:01.14,0:00:02.61,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A BUILDER OFFERED
+Dialogue: 1,0:00:02.61,0:00:03.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO WALL ASGARD
+Dialogue: 1,0:00:03.83,0:00:04.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN,
+Dialogue: 1,0:00:04.15,0:00:05.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN A SINGLE
+Dialogue: 1,0:00:05.13,0:00:05.78,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WINTER.
+Dialogue: 1,0:00:05.78,0:00:06.67,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIS PRICE?
+Dialogue: 1,0:00:06.67,0:00:07.41,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE SUN,
+Dialogue: 1,0:00:07.41,0:00:08.22,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE MOON,
+Dialogue: 1,0:00:08.22,0:00:09.52,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE GODDESS
+Dialogue: 1,0:00:09.52,0:00:10.17,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FREYJA.
+Dialogue: 1,0:00:10.55,0:00:11.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR FATHER TALKED
+Dialogue: 1,0:00:11.69,0:00:12.53,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE GODS INTO
+Dialogue: 1,0:00:12.53,0:00:13.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SAYING YES.
+Dialogue: 1,0:00:13.25,0:00:13.97,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE WAS SURE
+Dialogue: 1,0:00:13.97,0:00:15.05,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE BUILDER WOULD
+Dialogue: 1,0:00:15.05,0:00:15.41,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FAIL.
+Dialogue: 1,0:00:15.77,0:00:17.01,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEN THE BUILDER'S
+Dialogue: 1,0:00:17.01,0:00:17.47,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HORSE,
+Dialogue: 1,0:00:17.47,0:00:18.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SVADILFARI,
+Dialogue: 1,0:00:18.26,0:00:19.70,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STARTED HAULING WHOLE
+Dialogue: 1,0:00:19.70,0:00:20.95,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MOUNTAINS OF STONE
+Dialogue: 1,0:00:20.95,0:00:22.19,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THROUGH THE NIGHT.
+Dialogue: 1,0:00:22.54,0:00:23.82,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THREE DAYS BEFORE
+Dialogue: 1,0:00:23.82,0:00:24.82,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WINTER ENDED,
+Dialogue: 1,0:00:24.82,0:00:25.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE WALL WAS
+Dialogue: 1,0:00:25.75,0:00:26.96,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ALMOST FINISHED.
+Dialogue: 1,0:00:26.96,0:00:27.88,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE GODS
+Dialogue: 1,0:00:27.88,0:00:29.09,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TOLD YOUR FATHER
+Dialogue: 1,0:00:29.09,0:00:29.88,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO FIX IT.
+Dialogue: 1,0:00:29.88,0:00:30.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OR DIE.
+Dialogue: 1,0:00:31.02,0:00:31.91,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO YOUR FATHER
+Dialogue: 1,0:00:31.91,0:00:32.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DID THE ONLY
+Dialogue: 1,0:00:32.69,0:00:33.57,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THING HE COULD
+Dialogue: 1,0:00:33.57,0:00:34.17,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THINK OF.
+Dialogue: 1,0:00:34.45,0:00:35.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE TURNED HIMSELF
+Dialogue: 1,0:00:35.55,0:00:36.59,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INTO A BEAUTIFUL
+Dialogue: 1,0:00:36.59,0:00:36.95,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MARE.
+Dialogue: 1,0:00:36.95,0:00:38.05,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND GALLOPED PAST
+Dialogue: 1,0:00:38.05,0:00:39.34,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE BUILDER'S HORSE.
+Dialogue: 1,0:00:39.75,0:00:40.80,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE HORSE CHASED
+Dialogue: 1,0:00:40.80,0:00:41.60,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIM INTO THE
+Dialogue: 1,0:00:41.60,0:00:42.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WOODS ALL NIGHT.
+Dialogue: 1,0:00:42.65,0:00:43.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE WALL WAS
+Dialogue: 1,0:00:43.45,0:00:44.43,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NEVER FINISHED.
+Dialogue: 1,0:00:44.80,0:00:45.66,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MONTHS LATER,
+Dialogue: 1,0:00:45.66,0:00:46.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR FATHER CAME
+Dialogue: 1,0:00:46.69,0:00:47.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BACK.
+Dialogue: 1,0:00:47.06,0:00:47.85,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH A FOAL.
+Dialogue: 1,0:00:48.30,0:00:48.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GREY.
+Dialogue: 1,0:00:48.83,0:00:49.90,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EIGHT LEGS.
+Dialogue: 1,0:00:50.24,0:00:51.98,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR BROTHER SLEIPNIR.
+Dialogue: 1,0:00:51.98,0:00:53.35,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE FASTEST HORSE
+Dialogue: 1,0:00:53.35,0:00:54.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN ALL NINE
+Dialogue: 1,0:00:54.26,0:00:54.87,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WORLDS.
+Dialogue: 1,0:00:55.26,0:00:56.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR DAD GAVE
+Dialogue: 1,0:00:56.21,0:00:57.16,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BIRTH TO HIM.
+Dialogue: 1,0:00:57.16,0:00:58.11,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THEN GAVE
+Dialogue: 1,0:00:58.11,0:00:58.99,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIM TO ODIN.
+Dialogue: 1,0:00:59.34,0:00:59.91,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO YES.
+Dialogue: 1,0:00:59.91,0:01:00.76,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE KING OF
+Dialogue: 1,0:01:00.76,0:01:01.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE GODS RIDES
+Dialogue: 1,0:01:01.83,0:01:03.12,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR BROTHER INTO
+Dialogue: 1,0:01:03.12,0:01:03.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BATTLE.
+Dialogue: 2,0:01:04.00,0:01:06.60,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:01:04.00,0:01:06.60,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF LOKI WAS YOUR DAD?

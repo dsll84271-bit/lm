@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:27.20,Head,,0,0,0,,THIS IS WHY\NEARTHQUAKES HAPPEN
+Dialogue: 1,0:00:00.24,0:00:01.47,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE GIANTESS SKADI
+Dialogue: 1,0:00:01.47,0:00:02.37,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HANGS A SNAKE
+Dialogue: 1,0:00:02.37,0:00:03.67,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ABOVE YOUR FATHER'S
+Dialogue: 1,0:00:03.67,0:00:04.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FACE,
+Dialogue: 1,0:00:04.06,0:00:05.16,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DRIPPING POISON.
+Dialogue: 1,0:00:05.53,0:00:06.40,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND YOUR MOTHER
+Dialogue: 1,0:00:06.40,0:00:07.22,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOESN'T LEAVE.
+Dialogue: 1,0:00:07.58,0:00:08.84,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SIGYN STANDS BESIDE
+Dialogue: 1,0:00:08.84,0:00:09.16,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIM,
+Dialogue: 1,0:00:09.16,0:00:10.17,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HOLDING A BOWL,
+Dialogue: 1,0:00:10.17,0:00:11.57,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CATCHING EVERY SINGLE
+Dialogue: 1,0:00:11.57,0:00:11.95,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DROP.
+Dialogue: 1,0:00:12.30,0:00:13.17,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT WHEN THE
+Dialogue: 1,0:00:13.17,0:00:14.12,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BOWL IS FULL,
+Dialogue: 1,0:00:14.12,0:00:14.86,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE HAS TO
+Dialogue: 1,0:00:14.86,0:00:15.74,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GO AND EMPTY
+Dialogue: 1,0:00:15.74,0:00:16.01,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT.
+Dialogue: 1,0:00:16.36,0:00:17.35,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND WHILE SHE'S
+Dialogue: 1,0:00:17.35,0:00:17.73,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GONE,
+Dialogue: 1,0:00:17.73,0:00:18.72,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE DROPS REACH
+Dialogue: 1,0:00:18.72,0:00:19.03,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIM.
+Dialogue: 1,0:00:19.03,0:00:19.90,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND HE SHAKES
+Dialogue: 1,0:00:19.90,0:00:20.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO HARD THE
+Dialogue: 1,0:00:20.65,0:00:21.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHOLE WORLD SHAKES
+Dialogue: 1,0:00:21.83,0:00:22.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH HIM.
+Dialogue: 1,0:00:22.91,0:00:23.68,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT'S WHAT AN
+Dialogue: 1,0:00:23.68,0:00:24.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EARTHQUAKE IS.
+Dialogue: 1,0:00:24.79,0:00:26.18,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR MOTHER EMPTYING
+Dialogue: 1,0:00:26.18,0:00:26.71,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A BOWL.
+Dialogue: 2,0:00:27.20,0:00:29.80,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:27.20,0:00:29.80,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF LOKI WAS YOUR DAD?
