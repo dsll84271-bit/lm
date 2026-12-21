@@ -1,19 +1,21 @@
 # Upload pack: What if you were born as Doctor Doom?
 
 ## Title (pick one)
-1. **What If You Were Born As Doctor Doom?** (recommended: it's the format's search phrase)
-2. You're Born in a Wagon… and Grow Up to Be Doctor Doom
-3. Doctor Doom's Entire Life, From Age 0
+1. **What If You Were Born As Doctor Doom? | Doomsday** (recommended: the search phrase plus the film everyone is watching this week)
+2. Born In A Wagon… Ruler Of The World (What If You Were Doctor Doom?)
+3. What If You Were Doctor Doom? He Put The Mask On RED HOT
 
 ## Thumbnail
 `thumbnail/thumb.png` (1280×720): angry baby "AGE 0" → glowing, haloed Doom "GOD" (he rules Battleworld as a god in Secret Wars, 2015).
 
 ## Description
-You're born in the back of a wagon in a tiny mountain kingdom. Your mother does real magic. Your father can heal almost anyone. And one day the whole world will know you by a mask.
+You're born in the back of a wagon… and one day the whole world will call you GOD. 😳
 
-This is the whole life of Victor von Doom, told as if it were yours: the demon deal, the frozen mountains, the trunk, Reed Richards, the machine that blew up in your face, the monks of Tibet and the mask you put on while it was still glowing hot. Then an army of Doombots, the Fantastic Four, a trip into Hell to free your mother, the baby you saved and named, eight years as the god of Battleworld, a short stint as Iron Man, and the day the whole planet became United Latveria… right up to the last deal you ever make.
+Your mom made a deal with the devil. Your dad froze to death saving you. The machine you built to reach her blew up in your face. So you built a mask, put it on while it was still RED HOT, raised an army of robots, took a kingdom… and became the most dangerous man in Marvel.
 
-If you'd listened to Reed that night, would there ever have been a Doctor Doom? Tell me in the comments, and tell me who should be born next.
+This is the whole life of Victor von Doom, told as if it were YOURS: the wagon, the trunk of spells, Reed Richards, the explosion, the monks, the mask, the Fantastic Four, fighting the devil every single year for your mother's soul, the baby you named, eight years as the god of Battleworld… and the last deal you ever make.
+
+If you'd listened to Reed that night, would there ever have been a Doctor Doom? Tell me in the comments 👇 And tell me who should be born next.
 
 CHAPTERS
 0:00 Intro
