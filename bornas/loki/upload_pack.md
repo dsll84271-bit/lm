@@ -28,7 +28,21 @@ This is the real story, from the oldest Norse myths, told as if it were YOUR lif
 If the gods had never chained up Loki's children, would Ragnarok have happened at all? Tell me in the comments 👇 And tell me who should be your dad next.
 
 CHAPTERS
-%CHAPTERS%
+0:00 Intro
+0:36 Your Father (Before you're born)
+1:10 Narfi (Baby)
+1:53 The Other Family (Kid)
+2:49 The Serpent (Brother #1)
+3:30 Queen of the Dead (Your sister)
+4:09 The Horse (Brother #2)
+5:23 The Wolf (Brother #3)
+6:26 The Ribbon (Teenager)
+7:44 The Mistletoe (Grown up)
+9:18 The Hunt (Grown up)
+10:11 The Cave (Grown up)
+11:13 Your Sister's Hall (After)
+11:52 Ragnarok (The last battle)
+13:16 A New World (After everything)
 
 Sources (myth, retold):
 • Snorri Sturluson, Prose Edda: Gylfaginning 34 (Angrboda's children, Hel, Fenrir and Gleipnir), 42 (the builder, Svadilfari and Sleipnir), 49 (Baldr, the mistletoe, Hermod and Thokk), 50 (the salmon, the net, the binding of Loki, Sigyn's bowl) and 51 (Ragnarok)

@@ -8,6 +8,7 @@ HERE = Path(__file__).resolve().parent
 B = HERE.parent
 SRC = {
     "wanda": (B / "wanda/deliver/What if Wanda was your mom.mp4", B / "wanda/deliver/wanda.srt", "WHAT IF WANDA WAS YOUR MOM?"),
+    "loki": (B / "loki/deliver/What if Loki was your dad.mp4", B / "loki/deliver/loki.srt", "WHAT IF LOKI WAS YOUR DAD?"),
     "doom": (B / "doom/deliver/What if you were born as Doctor Doom (v5).mp4", B / "doom/deliver/doom.srt", "WHAT IF YOU WERE BORN\\NAS DOCTOR DOOM?"),
 }
 # name, source, start, end (seconds in the long video), headline
@@ -19,6 +20,10 @@ SHORTS = [
     ("doom_1_hook", "doom", 0.0, 33.2, "WHAT IF YOU WERE\\NDOCTOR DOOM?"),
     ("doom_2_mask", "doom", 260.9, 311.0, "HE PUT ON THE MASK\\NWHILE IT WAS RED HOT"),
     ("doom_3_devil", "doom", 410.2, 449.8, "HE FIGHTS THE DEVIL\\NEVERY SINGLE YEAR"),
+    ("loki_1_hook", "loki", 0.0, 35.8, "WHAT IF LOKI\\NWAS YOUR DAD?"),
+    ("loki_2_horse", "loki", 258.6, 322.6, "MY DAD GAVE BIRTH\\NTO A HORSE?!"),
+    ("loki_3_ribbon", "loki", 421.0, 463.6, "THEY TIED MY BROTHER\\NWITH A RIBBON"),
+    ("loki_4_quake", "loki", 644.8, 672.0, "THIS IS WHY\\NEARTHQUAKES HAPPEN"),
 ]
 END = 2.6          # end card length
 FONT = "Inter Display Black"
