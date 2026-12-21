@@ -942,7 +942,7 @@ def build():
                     sc.overlay_text(esc(opts["text"]), pa + .15, pd - .15)
                     sfx.append([t + pa + .15, "braam", 0, -5]); hide.append((t + pa, t + pa + pd))
                 elif kind == "end":
-                    sc.img(arg, "out", pa, pd, {})
+                    sc.img(arg, "out", pa, pd, {"nocut": True})
                     sc.overlay_text('<div class="t1">Who should be your dad next?</div><div class="t3">Tell me in the comments</div>', pa + .4, pd - .4, "title endt")
                     hide.append((t + pa, t + pa + pd))
         if tagtxt:
