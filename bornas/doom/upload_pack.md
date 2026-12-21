@@ -8,6 +8,11 @@
 ## Thumbnail
 `thumbnail/thumb.png` (1280×720): angry baby "AGE 0" → glowing, haloed Doom "GOD" (he rules Battleworld as a god in Secret Wars, 2015).
 
+### Best thumbnail prompt (paste into any free AI image generator, 16:9)
+> YouTube thumbnail, 16:9, bold 3D cartoon style like a Pixar/Disney animated film, very high contrast, saturated colours, clean simple background. LEFT THIRD: a furious chibi baby boy with huge glossy eyes, eyebrows angled down, cheeks puffed, wearing a tiny dented metal mask pushed up on his forehead, wrapped in a dark green cloak like a blanket, sitting in a wooden caravan wagon. RIGHT TWO-THIRDS: a towering armoured man in a polished silver-grey iron mask and a dark green hooded cloak, glowing green eyes through the mask slits, one gauntlet raised with crackling bright green energy beam shooting across the frame straight past the baby. Background: stormy purple-black sky over a dark European castle on a mountain, lightning, green glow rim-lighting both characters. Huge white comic text with thick black outline top-left: "THAT'S ME?!" A small white speech bubble from the armoured man: "Kneel." Strong depth of field, faces sharp, nothing small or cluttered, readable at phone size.
+
+Tips: keep only two characters, the text 3 words max, and test this version against the current one with YouTube's Test & Compare.
+
 ## Description
 You're born in the back of a wagon… and one day the whole world will call you GOD. 😳
 

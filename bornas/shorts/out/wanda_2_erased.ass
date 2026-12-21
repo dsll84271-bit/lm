@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:37.20,Head,,0,0,0,,YOUR MOM FORGETS\NYOU EXIST
+Dialogue: 1,0:00:00.20,0:00:00.94,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO HE WALKS
+Dialogue: 1,0:00:00.94,0:00:02.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INTO YOUR NURSERY,
+Dialogue: 1,0:00:02.13,0:00:03.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND TAKES YOU.
+Dialogue: 1,0:00:03.76,0:00:04.99,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR MOTHER FIGHTS
+Dialogue: 1,0:00:04.99,0:00:05.70,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO GET YOU
+Dialogue: 1,0:00:05.70,0:00:06.09,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BACK.
+Dialogue: 1,0:00:06.09,0:00:07.32,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND AGATHA FINALLY
+Dialogue: 1,0:00:07.32,0:00:08.22,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TELLS HER THE
+Dialogue: 1,0:00:08.22,0:00:08.67,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TRUTH.
+Dialogue: 1,0:00:09.06,0:00:10.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR MOTHER DIDN'T
+Dialogue: 1,0:00:10.25,0:00:11.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MAKE YOU OUT
+Dialogue: 1,0:00:11.06,0:00:11.81,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF NOTHING.
+Dialogue: 1,0:00:11.81,0:00:12.62,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE MADE YOU
+Dialogue: 1,0:00:12.62,0:00:13.31,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OUT OF TWO
+Dialogue: 1,0:00:13.31,0:00:14.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LOST PIECES OF
+Dialogue: 1,0:00:14.25,0:00:14.88,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MEPHISTO.
+Dialogue: 1,0:00:14.88,0:00:16.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE DEVIL HIMSELF.
+Dialogue: 1,0:00:16.55,0:00:17.33,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE DEVIL
+Dialogue: 1,0:00:17.33,0:00:18.27,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WANTS THEM BACK.
+Dialogue: 1,0:00:18.62,0:00:20.05,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MEPHISTO PULLS YOU
+Dialogue: 1,0:00:20.05,0:00:20.35,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN.
+Dialogue: 1,0:00:20.35,0:00:21.02,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND YOU,
+Dialogue: 1,0:00:21.02,0:00:22.38,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND YOUR BROTHER…
+Dialogue: 1,0:00:22.38,0:00:23.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ARE GONE.
+Dialogue: 1,0:00:23.85,0:00:25.22,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR MOTHER BREAKS
+Dialogue: 1,0:00:25.22,0:00:25.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOWN.
+Dialogue: 1,0:00:25.65,0:00:26.72,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO AGATHA DOES
+Dialogue: 1,0:00:26.72,0:00:27.80,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE ONLY THING
+Dialogue: 1,0:00:27.80,0:00:28.81,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE CAN THINK
+Dialogue: 1,0:00:28.81,0:00:29.10,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF.
+Dialogue: 1,0:00:29.10,0:00:30.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE ERASES YOU.
+Dialogue: 1,0:00:30.25,0:00:31.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FROM YOUR OWN
+Dialogue: 1,0:00:31.25,0:00:32.33,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MOTHER'S MIND.
+Dialogue: 1,0:00:32.69,0:00:33.72,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE NEXT MORNING,
+Dialogue: 1,0:00:33.72,0:00:34.58,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WANDA WAKES UP
+Dialogue: 1,0:00:34.58,0:00:35.56,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND DOESN'T KNOW
+Dialogue: 1,0:00:35.56,0:00:36.31,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE EVER HAD
+Dialogue: 1,0:00:36.31,0:00:36.88,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CHILDREN.
+Dialogue: 2,0:00:37.20,0:00:39.80,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:37.20,0:00:39.80,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF WANDA WAS YOUR MOM?
