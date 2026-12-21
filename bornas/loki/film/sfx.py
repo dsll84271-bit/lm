@@ -213,7 +213,7 @@ def scribble(d=1.0):
     while k < d - .12:
         n = int(RNG.uniform(.07, .16) * SR); i = int(k * SR)
         if i + n > len(x): break
-        x[i:i + n] += bp(noise(n / SR), 500, 3200) * np.hanning(n) * RNG.uniform(.5, 1)
+        x[i:i + n] += bp(RNG.standard_normal(n), 500, 3200) * np.hanning(n) * RNG.uniform(.5, 1)
         k += n / SR + RNG.uniform(.01, .05)
     return fade(norm(lp(x, 3500), .35), .01, .1)
 

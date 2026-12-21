@@ -316,19 +316,25 @@ def wolf(x, y, s=1, expr="happy", flip=False, pup=False, bound=False, jaws=False
     """Fenrir side-on, facing right, feet at y. expr: happy (tongue out), angry (snarl), sad, sly."""
     sh, lt = shade(col, .75), tint(col, .45)
     b = ""
-    # tail
-    b += path("M-300,-300 Q-470,-330 -520,-470 Q-430,-420 -380,-430 Q-420,-360 -300,-360 Z", col)
-    # far legs
-    for lx in (-200, 120):
-        b += path(f"M{lx - 30},-200 L{lx - 40},-20 L{lx + 10},-20 L{lx + 25},-200 Z", sh)
-    # body
-    b += path("M-330,-300 Q-330,-430 -120,-440 L120,-450 Q250,-450 280,-360 L280,-260 Q240,-170 120,-170 L-220,-170 Q-340,-180 -330,-300 Z", col)
-    b += flat("M-300,-220 Q-100,-150 200,-200 Q100,-175 -200,-180 Z", lt, .8)
-    b += flat("M-120,-440 L120,-450 Q200,-450 240,-410 Q60,-400 -100,-420 Z", tint(col, .2), .7)
-    b += "".join(f'<path d="M{x0},-400 l20,30" stroke="{sh}" stroke-width="6" stroke-linecap="round"/>' for x0 in (-200, -120, -40, 40, 120))
-    # near legs
-    for lx in (-250, 70):
-        b += path(f"M{lx - 35},-240 L{lx - 45},-20 Q{lx - 50},10 {lx - 10},10 L{lx + 40},10 Q{lx + 40},-20 {lx + 20},-30 L{lx + 30},-240 Z", col)
+    # tail: bushy, swept up, a pale tip
+    b += path("M-310,-340 C-430,-350 -520,-430 -560,-540 C-500,-500 -470,-500 -445,-505 C-470,-450 -430,-420 -385,-420 C-410,-385 -370,-350 -310,-300 Z", col)
+    b += flat("M-560,-540 C-520,-505 -490,-505 -470,-505 C-500,-520 -530,-525 -560,-540 Z", lt, .9)
+    def hind(dx, c):   # a dog's hind leg: thigh, the stifle forward, the hock back, the paw
+        return path(f"M{dx - 330},-320 Q{dx - 365},-200 {dx - 285},-160 L{dx - 305},-92 L{dx - 285},-22 Q{dx - 292},8 {dx - 252},8 L{dx - 196},8 "
+                    f"Q{dx - 178},-10 {dx - 214},-24 L{dx - 232},-92 L{dx - 190},-172 Q{dx - 150},-250 {dx - 180},-320 Z", c)
+    def fore(dx, c):   # a front leg: elbow, a straight forearm, the wrist, the paw
+        return path(f"M{dx + 30},-300 Q{dx + 18},-205 {dx + 48},-150 L{dx + 44},-40 Q{dx + 38},-18 {dx + 48},-8 Q{dx + 46},8 {dx + 82},8 L{dx + 136},8 "
+                    f"Q{dx + 152},-8 {dx + 120},-22 L{dx + 104},-42 L{dx + 110},-162 Q{dx + 130},-232 {dx + 120},-300 Z", c)
+    b += hind(70, sh) + fore(70, sh) + hind(0, col) + fore(0, col)
+    # body: a deep chest, the belly tucked up, a ridge of fur on the back
+    b += path("M-345,-320 Q-345,-445 -140,-450 L120,-458 Q265,-458 305,-350 L305,-300 Q285,-196 165,-180 Q70,-176 25,-214 Q-80,-246 -205,-226 Q-335,-214 -345,-320 Z", col)
+    b += flat("M-320,-260 Q-220,-232 -120,-238 Q-40,-232 30,-205 Q-60,-222 -200,-212 Q-300,-214 -320,-260 Z", lt, .7)
+    b += flat("M-130,-450 L120,-458 Q205,-458 250,-415 Q70,-405 -110,-425 Z", tint(col, .2), .7)
+    b += flat("M205,-330 L250,-262 L222,-268 L238,-212 L204,-238 L196,-190 L170,-226 L150,-186 L140,-235 Q170,-300 205,-330 Z", lt, .95)   # chest ruff
+    b += "".join(f'<path d="M{x0},-410 l22,32" stroke="{sh}" stroke-width="6" stroke-linecap="round"/>' for x0 in (-230, -150, -70, 10, 90))
+    b += "".join(f'<path d="M{x0},-300 q14,22 6,44" fill="none" stroke="{sh}" stroke-width="5" stroke-linecap="round" opacity=".7"/>' for x0 in (-260, -200))
+    b += f'<path d="M-335,-345 Q-255,-395 -190,-320 Q-160,-268 -196,-224" fill="none" stroke="{sh}" stroke-width="7" stroke-linecap="round"/>'   # the thigh
+    b += f'<path d="M40,-290 Q70,-240 60,-205" fill="none" stroke="{sh}" stroke-width="6" stroke-linecap="round"/>'   # the shoulder
     # head
     hx, hy = 330, -420
     b += path(f"M{hx - 120},{hy + 60} Q{hx - 140},{hy - 70} {hx - 40},{hy - 100} L{hx - 70},{hy - 230} L{hx + 10},{hy - 120} L{hx + 40},{hy - 115} L{hx + 50},{hy - 230} L{hx + 100},{hy - 100} "
