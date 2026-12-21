@@ -1,0 +1,116 @@
+{
+ "seconds": 75.772,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "gleipnir",
+   "start": 0.4,
+   "end": 33.284,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So Odin sends a messenger to the dwarves, the best smiths in all nine worlds.",
+     "start": 0.4,
+     "end": 6.073
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the dwarves make something that isn't a chain at all.",
+     "start": 6.484,
+     "end": 9.627
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's a ribbon. Thin and soft as silk. They call it Gleipnir.",
+     "start": 9.969,
+     "end": 14.698
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's made of six things. The sound of a cat's footsteps. The beard of a woman. The roots of a mountain.",
+     "start": 15.051,
+     "end": 22.065
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The sinews of a bear. The breath of a fish. And the spit of a bird.",
+     "start": 22.452,
+     "end": 27.449
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's why none of those things exist anymore. The dwarves used them all up.",
+     "start": 27.747,
+     "end": 32.666
+    }
+   ]
+  },
+  {
+   "id": "island",
+   "start": 33.284,
+   "end": 75.961,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The gods take your brother to an island in the middle of a black lake.",
+     "start": 33.284,
+     "end": 37.569
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Fenrir isn't stupid. A ribbon that thin? There has to be a trick.",
+     "start": 37.9,
+     "end": 42.86
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he says fine. But one of you puts a hand in my mouth while you tie it. As a promise.",
+     "start": 43.278,
+     "end": 49.279
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Nobody moves.",
+     "start": 49.745,
+     "end": 50.866
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Except Tyr. His only friend.",
+     "start": 51.24,
+     "end": 53.73
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The ribbon goes on. Fenrir pulls. And the harder he pulls, the tighter it gets.",
+     "start": 54.325,
+     "end": 59.894
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everyone laughs.",
+     "start": 60.313,
+     "end": 61.433
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everyone except Tyr. Because Tyr just lost his hand.",
+     "start": 61.778,
+     "end": 66.134
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They jam a sword between your brother's jaws to keep them open. And the drool from his mouth becomes a river.",
+     "start": 66.664,
+     "end": 73.312
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They call that river Hope.",
+     "start": 73.712,
+     "end": 75.341
+    }
+   ]
+  }
+ ]
+}
