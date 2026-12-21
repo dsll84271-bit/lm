@@ -1,0 +1,123 @@
+{
+ "seconds": 91.254,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "bright",
+   "start": 0.4,
+   "end": 39.702,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Years pass. You grow up. And your father changes. He stops laughing at the gods' jokes.",
+     "start": 0.4,
+     "end": 7.127
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the god he hates most is Baldr. Odin's son. The most loved god in Asgard.",
+     "start": 7.463,
+     "end": 13.353
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Baldr has bad dreams about dying. So his mother, Frigg, makes everything in the world swear never to hurt him. Fire. Stone. Every metal. Every animal.",
+     "start": 13.772,
+     "end": 24.955
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everything except one little plant. Mistletoe. Too young, she thinks, to bother with.",
+     "start": 25.366,
+     "end": 30.865
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now Baldr can't be hurt. So the gods make it a game. They throw things at him for fun, and watch them bounce off.",
+     "start": 31.254,
+     "end": 39.038
+    }
+   ]
+  },
+  {
+   "id": "dart",
+   "start": 39.702,
+   "end": 58.912,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your father finds out about the mistletoe.",
+     "start": 39.702,
+     "end": 42.118
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He makes a dart from it. And he hands it to Baldr's blind brother, Hod.",
+     "start": 42.396,
+     "end": 46.947
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Here, he says. You should join in. I'll show you where to throw.",
+     "start": 47.348,
+     "end": 52.079
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Hod throws.",
+     "start": 52.581,
+     "end": 53.665
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the most loved god in the world falls, and doesn't get up.",
+     "start": 54.183,
+     "end": 58.336
+    }
+   ]
+  },
+  {
+   "id": "weep",
+   "start": 58.912,
+   "end": 91.491,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The gods send a rider down to your sister's hall, on your brother Sleipnir, to beg for Baldr back.",
+     "start": 58.912,
+     "end": 65.548
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your sister gives them one chance. If every single thing in the world weeps for him, he can go home.",
+     "start": 65.886,
+     "end": 72.718
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And everything does. People. Animals. Stones. Trees.",
+     "start": 73.13,
+     "end": 77.991
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everything except one old giantess, sitting in a cave, called Thokk.",
+     "start": 78.399,
+     "end": 83.257
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She says, \"Let Hel keep what she has.\"",
+     "start": 83.588,
+     "end": 86.744
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And people say that giantess was your father, in disguise.",
+     "start": 87.292,
+     "end": 90.823
+    }
+   ]
+  }
+ ]
+}

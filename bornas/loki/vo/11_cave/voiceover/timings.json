@@ -1,0 +1,104 @@
+{
+ "seconds": 58.973,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "fork",
+   "start": 0.4,
+   "end": 32.068,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They take you and your brother Vali to a cave under the mountain.",
+     "start": 0.4,
+     "end": 4.208
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And this is where the oldest stories split.",
+     "start": 4.619,
+     "end": 7.015
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In one, the gods turn Vali into a wolf. In the other, it's you.",
+     "start": 7.364,
+     "end": 12.011
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In one version, you're the wolf. In the other, you're the chain.",
+     "start": 12.394,
+     "end": 16.045
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Either way, only one of Loki's sons walks out of that cave.",
+     "start": 16.72,
+     "end": 21.124
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods bind your father across three stones. And one story says the bonds were made from his own son.",
+     "start": 21.708,
+     "end": 28.763
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the bonds turn to iron.",
+     "start": 29.212,
+     "end": 31.363
+    }
+   ]
+  },
+  {
+   "id": "bowl",
+   "start": 32.068,
+   "end": 59.243,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The giantess Skadi hangs a snake above your father's face, dripping poison.",
+     "start": 32.068,
+     "end": 36.986
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your mother doesn't leave.",
+     "start": 37.354,
+     "end": 39.048
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Sigyn stands beside him, holding a bowl, catching every single drop.",
+     "start": 39.407,
+     "end": 43.774
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But when the bowl is full, she has to go and empty it.",
+     "start": 44.126,
+     "end": 47.84
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And while she's gone, the drops reach him. And he shakes so hard the whole world shakes with him.",
+     "start": 48.187,
+     "end": 54.279
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's what an earthquake is.",
+     "start": 54.736,
+     "end": 56.276
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother emptying a bowl.",
+     "start": 56.621,
+     "end": 58.542
+    }
+   ]
+  }
+ ]
+}

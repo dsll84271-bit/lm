@@ -1,0 +1,92 @@
+{
+ "seconds": 50.519,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "run",
+   "start": 0.4,
+   "end": 37.974,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now every god in Asgard wants your father.",
+     "start": 0.4,
+     "end": 3.266
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He runs to the mountains and builds a house with four doors, so he can see them coming from every side.",
+     "start": 3.544,
+     "end": 9.714
+    },
+    {
+     "who": "NARRATOR",
+     "text": "In the day, he turns into a salmon and hides in a waterfall.",
+     "start": 10.134,
+     "end": 13.902
+    },
+    {
+     "who": "NARRATOR",
+     "text": "At night, he sits by the fire and wonders how the gods might catch a fish.",
+     "start": 14.276,
+     "end": 19.269
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he invents one. The very first fishing net.",
+     "start": 19.632,
+     "end": 23.251
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then he hears them coming. He throws the net into the fire and dives into the river.",
+     "start": 23.608,
+     "end": 28.779
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the net doesn't burn all the way. The gods see the pattern in the ashes.",
+     "start": 29.143,
+     "end": 34.047
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your father invented the trap that catches him.",
+     "start": 34.475,
+     "end": 37.263
+    }
+   ]
+  },
+  {
+   "id": "caught",
+   "start": 37.974,
+   "end": 50.771,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They drag the river. He jumps the net. Thor grabs him by the tail.",
+     "start": 37.974,
+     "end": 42.907
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's why salmon have thin tails.",
+     "start": 43.228,
+     "end": 45.579
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the gods remember he has a family.",
+     "start": 46.024,
+     "end": 48.631
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They come for you.",
+     "start": 48.946,
+     "end": 50.089
+    }
+   ]
+  }
+ ]
+}
