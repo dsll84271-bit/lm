@@ -1777,16 +1777,12 @@
     }
   },
   "checks": {
-    "latest": {
-      "revision": "628eb27b-9eed-4f2b-8ca9-14ca9441a0b9",
-      "id": "3a3d1659-4cb3-4059-b339-a0c339d98120"
-    },
+    "latest": null,
     "revisions": {
       "628eb27b-9eed-4f2b-8ca9-14ca9441a0b9": [
         {
           "id": "3a3d1659-4cb3-4059-b339-a0c339d98120",
           "scope": "project",
-          "report": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/checks/3a3d1659-4cb3-4059-b339-a0c339d98120.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -1816,7 +1812,9 @@
           "revision": "628eb27b-9eed-4f2b-8ca9-14ca9441a0b9",
           "inputFingerprint": "cb458de7c0c689a9eec30d76cc8f564a75c96a9579ad20afaef69d153d2cf5e8",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         }
       ]
     },
@@ -1832,7 +1830,6 @@
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-0",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-00-at-34s.png",
           "time": 34,
           "metadata": {
             "width": 1920,
@@ -1847,12 +1844,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-1",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-01-at-64s.png",
           "time": 64,
           "metadata": {
             "width": 1920,
@@ -1867,12 +1865,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-2",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-02-at-112s.png",
           "time": 112,
           "metadata": {
             "width": 1920,
@@ -1887,12 +1886,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-3",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-03-at-150s.png",
           "time": 150,
           "metadata": {
             "width": 1920,
@@ -1907,12 +1907,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-4",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-04-at-205s.png",
           "time": 205,
           "metadata": {
             "width": 1920,
@@ -1927,12 +1928,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-5",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-05-at-250s.png",
           "time": 250,
           "metadata": {
             "width": 1920,
@@ -1947,12 +1949,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-6",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-06-at-268s.png",
           "time": 268,
           "metadata": {
             "width": 1920,
@@ -1967,12 +1970,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-7",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-07-at-318s.png",
           "time": 318,
           "metadata": {
             "width": 1920,
@@ -1987,12 +1991,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-8",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-08-at-355s.png",
           "time": 355,
           "metadata": {
             "width": 1920,
@@ -2007,12 +2012,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-9",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-09-at-388s.png",
           "time": 388,
           "metadata": {
             "width": 1920,
@@ -2027,12 +2033,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-10",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-10-at-440s.png",
           "time": 440,
           "metadata": {
             "width": 1920,
@@ -2047,12 +2054,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-11",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-11-at-500s.png",
           "time": 500,
           "metadata": {
             "width": 1920,
@@ -2067,12 +2075,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-12",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-12-at-560s.png",
           "time": 560,
           "metadata": {
             "width": 1920,
@@ -2087,12 +2096,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-13",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-13-at-630s.png",
           "time": 630,
           "metadata": {
             "width": 1920,
@@ -2107,12 +2117,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-14",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-14-at-700s.png",
           "time": 700,
           "metadata": {
             "width": 1920,
@@ -2127,12 +2138,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-15",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-15-at-745s.png",
           "time": 745,
           "metadata": {
             "width": 1920,
@@ -2147,12 +2159,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-16",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-16-at-800s.png",
           "time": 800,
           "metadata": {
             "width": 1920,
@@ -2167,12 +2180,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-17",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-17-at-845s.png",
           "time": 845,
           "metadata": {
             "width": 1920,
@@ -2187,12 +2201,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-18",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-18-at-880s.png",
           "time": 880,
           "metadata": {
             "width": 1920,
@@ -2207,12 +2222,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-19",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-19-at-898s.png",
           "time": 898,
           "metadata": {
             "width": 1920,
@@ -2227,12 +2243,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-20",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-20-at-911s.png",
           "time": 911,
           "metadata": {
             "width": 1920,
@@ -2247,12 +2264,13 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         },
         {
           "scope": "full",
           "id": "ed0974a6-2bce-4a98-8c09-668202992d18-21",
-          "image": "/home/user/lm/bornas/loki/film/.hyperframes/artifacts/snapshots/04afd0f8-b2a0-42f3-beb9-3d6123988a37/frame-21-at-911.192s.png",
           "time": 911.192,
           "metadata": {
             "width": 1920,
@@ -2267,7 +2285,9 @@
           "revision": "51651455-8ce1-4a66-9ce4-76ece249b050",
           "inputFingerprint": "27155be347264473f7ba34438370cfb3112f8190165ebb2e0e585a8a465c6cff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "b9f228a2-2449-489c-9eff-5d7ae7e6389c"
         }
       ],
       "9e710c6d-fbb6-44bc-a6d7-ff4b9b31dcba": [
@@ -3075,5 +3095,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "b9f228a2-2449-489c-9eff-5d7ae7e6389c",
+      "completedAt": 1797870068513,
+      "output": "/home/user/lm/bornas/loki/film/renders/loki.mp4",
+      "status": "completed",
+      "revision": "9e710c6d-fbb6-44bc-a6d7-ff4b9b31dcba"
+    },
+    "retainedRevisions": [
+      "9e710c6d-fbb6-44bc-a6d7-ff4b9b31dcba"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
