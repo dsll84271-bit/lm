@@ -11,6 +11,33 @@ from pathlib import Path
 import numpy as np, soundfile as sf, torch
 torch.set_num_threads(4)
 from voxcpm import VoxCPM
+from faster_whisper import WhisperModel
+
+ASR = None
+def heard(w, sr):
+    """What a listener hears (faster-whisper small.en)."""
+    global ASR
+    if ASR is None:
+        ASR = WhisperModel("small.en", device="cpu", compute_type="int8")
+    x = np.interp(np.linspace(0, len(w) - 1, int(len(w) * 16000 / sr)), np.arange(len(w)), w).astype("float32")
+    segs, _ = ASR.transcribe(x, language="en")
+    return " ".join(s.text for s in segs)
+
+NUM = {"616": "six one six", "1610": "sixteen ten", "dr": "doctor"}
+def toks(t):
+    t = t.lower().replace("-", " ")
+    out = []
+    for w in re.findall(r"[a-z0-9']+", t):
+        out += NUM.get(w, w).split()
+    return out
+
+def score(target, got):
+    """Share of the target's words heard in order (difflib), penalising extra words such as a spoken 'dot'."""
+    import difflib
+    a, b = toks(target), toks(got)
+    sm = difflib.SequenceMatcher(None, a, b)
+    match = sum(bl.size for bl in sm.get_matching_blocks())
+    return match / max(len(a), len(b), 1)
 
 ROOT = Path(__file__).resolve().parents[2]
 ep = Path(sys.argv[1]).resolve()
@@ -49,20 +76,33 @@ for s in shots:
         start = None
         for ci, (ctext, gap) in enumerate(ln["chunks"]):
             k += 1
-            spoken = ctext
+            spoken = re.sub(r"\s*(\.\.\.|…)\s*", " ", ctext).strip()
+            if spoken and spoken[-1].isalnum():
+                spoken += "."  if not ctext.rstrip().endswith(("...", "…")) else ","
             for a, b in say.items():
                 spoken = re.sub(rf"\b{re.escape(a)}\b", b, spoken)
             key = hashlib.md5((spoken + cfg["_ref"] + cfg.get("_ref_text", "")).encode()).hexdigest()[:12]
             f = out / "lines" / f"{key}.wav"
+            if f.exists():                            # re-check old takes too; drop any a listener would mishear
+                w0, sr0 = sf.read(f, dtype="float32")
+                if score(spoken, heard(w0, sr0)) < .9:
+                    f.unlink()
             if not f.exists():
                 if model is None:
                     model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
                     SR = model.tts_model.sample_rate
-                torch.manual_seed(int(key, 16) % 2**31)
-                w = model.generate(text=spoken, prompt_wav_path=ref, prompt_text=cfg["_ref_text"],
-                                   cfg_value=2.0, inference_timesteps=10)
-                sf.write(f, w, SR)
-                print(f"{k}/{n_all} {time.time() - t0:.0f}s  {spoken[:60]}", flush=True)
+                best = None
+                for attempt in range(4):              # re-record a phrase until every word is heard right
+                    torch.manual_seed((int(key, 16) + 7919 * attempt) % 2**31)
+                    w = model.generate(text=spoken, prompt_wav_path=ref, prompt_text=cfg["_ref_text"],
+                                       cfg_value=2.0, inference_timesteps=10)
+                    sc = score(spoken, heard(w, SR))
+                    if best is None or sc > best[0]:
+                        best = (sc, w)
+                    if sc >= .95:
+                        break
+                sf.write(f, best[1], SR)
+                print(f"{k}/{n_all} {time.time() - t0:.0f}s  take {attempt + 1} match {best[0]:.2f}  {spoken[:60]}", flush=True)
             w, sr = sf.read(f, dtype="float32")
             e = np.abs(w) > 0.01                       # trim the model's own silence so the gaps are ours
             if e.any():
