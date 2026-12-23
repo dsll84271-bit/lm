@@ -50,6 +50,87 @@ def reveal_times(a, b, lines, n):
     return out
 
 
+def esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;")
+
+
+def when(ref, a, b, lns, starts, edge="start"):
+    """A moment on a page: a narration line index (int), "pN" = when panel N (1-based) lands, "end" = page end,
+    or "+S" = S seconds after the page starts."""
+    if isinstance(ref, int):
+        return lns[ref]["start" if edge == "start" else "end"] if ref < len(lns) else None
+    if ref == "end":
+        return b - .4
+    if ref.startswith("p"):
+        i = int(ref[1:]) - 1
+        return starts[i] if i < len(starts) else None
+    if ref.startswith("+"):
+        return a + float(ref[1:])
+    return None
+
+
+def overlays(edit, pages, D):
+    """Issue tag, title cards at the start of a page, lower-third name labels on a narration line."""
+    els, js = [], []
+    if edit.get("tag"):
+        els.append(f'<div id="tagc" class="clip ov" data-start="0" data-duration="{D}" data-track-index="6">'
+                   f'<div id="tagi" class="tag" style="opacity:0">{esc(edit["tag"])}</div></div>')
+        js.append('tl.fromTo("#tagi",{opacity:0,x:-30},{opacity:.85,x:0,duration:.6,ease:"power3.out",immediateRender:false},.6);')
+    for k, (pid, a, b, lns, starts) in enumerate(pages):
+        if pid in edit.get("cards", {}):
+            big, small = edit["cards"][pid]
+            d = 2.2
+            els.append(f'<div id="ttl{k}" class="clip ov" data-start="{a:.3f}" data-duration="{d}" data-track-index="7">'
+                       f'<div id="ttl{k}i" class="ttl" style="opacity:0"><b>{esc(big)}</b><s id="ttl{k}s"></s><i>{esc(small)}</i></div></div>')
+            js += [f'tl.fromTo("#ttl{k}i",{{opacity:0,scale:1.08}},{{opacity:1,scale:1,duration:.35,ease:"power3.out",immediateRender:false}},{a:.3f});',
+                   f'tl.fromTo("#ttl{k}s",{{width:0}},{{width:520,duration:.6,ease:"power2.out",immediateRender:false}},{a + .2:.3f});',
+                   f'tl.fromTo("#ttl{k}i",{{opacity:1}},{{opacity:0,duration:.35,ease:"power2.in",immediateRender:false}},{a + d - .4:.3f});']
+        for j, (li, name, sub) in enumerate(edit.get("labels", {}).get(pid, [])):
+            t0 = when(li, a, b, lns, starts)
+            if t0 is None:
+                continue
+            t0 += .25
+            d = min(3.6, max(2.2, b - t0 - .2))
+            cid = f"lab{k}_{j}"
+            els.append(f'<div id="{cid}" class="clip ov" data-start="{t0:.3f}" data-duration="{d:.3f}" data-track-index="8">'
+                       f'<div id="{cid}i" class="lab" style="opacity:0"><b>{esc(name)}</b><i>{esc(sub)}</i></div></div>')
+            js += [f'tl.fromTo("#{cid}i",{{opacity:0,x:-60}},{{opacity:1,x:0,duration:.4,ease:"power3.out",immediateRender:false}},{t0:.3f});',
+                   f'tl.fromTo("#{cid}i",{{opacity:1}},{{opacity:0,x:-30,duration:.3,ease:"power2.in",immediateRender:false}},{t0 + d - .35:.3f});']
+    return els, js
+
+
+def mix_audio(ep, film, edit, pages, D, sfx):
+    """Original score (bornas/doom/music.py) following the page moods + synthesised SFX, ducked under the voice,
+    mastered to -14 LUFS into film/assets/mix.wav."""
+    work = ep / "audio"
+    work.mkdir(exist_ok=True)
+    moods = edit.get("moods", {})
+    secs = []
+    for pid, a, b, *_ in pages:
+        m = moods.get(pid, "mystery")
+        if secs and secs[-1][0] == m:
+            secs[-1][1] += b - a
+        else:
+            secs.append([m, b - a])
+    if secs:
+        secs[0][1] += pages[0][1]
+    (work / "sections.json").write_text(json.dumps(secs))
+    subprocess.run([str(ROOT / "whatif/.venv/bin/python"), str(ROOT / "bornas/doom/music.py"),
+                    str(work / "music.wav"), str(work / "sections.json")], check=True)
+    import runpy
+    S = runpy.run_path(str(ROOT / "bornas/doom/film/sfx.py"), run_name="lib")
+    S["render"]({"total": D, "events": sfx}, str(work / "sfx.wav"))
+    vo = film / "assets" / "vo.wav"
+    fc = ("[1:a]loudnorm=I=-29:TP=-6:LRA=11,apad,atrim=0:{D},afade=t=out:st={fo}:d=2.5,aformat=channel_layouts=stereo[m];"
+          "[0:a]aformat=channel_layouts=stereo,asplit=2[v][vk];"
+          "[m][vk]sidechaincompress=threshold=0.03:ratio=4:attack=60:release=600[md];"
+          "[2:a]apad,atrim=0:{D}[s];"
+          "[v][md][s]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[out]").format(D=D, fo=max(0, D - 2.5))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vo), "-stream_loop", "-1", "-i", str(work / "music.wav"),
+                    "-i", str(work / "sfx.wav"), "-filter_complex", fc, "-map", "[out]", "-ar", "48000",
+                    str(film / "assets" / "mix.wav")], check=True)
+
+
 def main():
     ep = Path(sys.argv[1]).resolve()
     film = ep / "film"
@@ -66,6 +147,8 @@ def main():
     tj = json.loads((ep / "voiceover" / "timings.json").read_text())
     D = round(tj["seconds"], 3)
     els, js, report = [], [], []
+    edit = json.loads((ep / "edit.json").read_text()) if (ep / "edit.json").exists() else {}
+    sfx, pages = [], []
     for si, shot in enumerate(tj["shots"]):
         pid = shot["id"]
         a = shot["start"] if si else 0.0
@@ -100,6 +183,10 @@ def main():
                    f'<img id="{pg}bgi" class="bg" src="assets/media/{pg}bg.jpg" alt=""/></div>')
         js.append(f'tl.fromTo("#{pg}bgi",{{x:-115,y:-65}},{{x:-115+{(-1) ** si * 60},y:-65+30,duration:{b - a:.3f},ease:"none",immediateRender:false}},{a:.3f});')
         starts = reveal_times(a, b, lines, len(boxes))
+        pages.append((pid, a, b, shot["lines"], starts))
+        if si:
+            sfx.append([max(0, a - .12), "whoosh", 0, -13])          # the page whip
+        sfx += [[t + .02, "whoosh", 0, -25] for t in starts[1:]]      # soft air on each panel slide
         report.append(f"{pid}: {len(boxes)} panels")
         for pi, (bx, by, bw, bh) in enumerate(boxes):
             pad = .004
@@ -142,6 +229,14 @@ def main():
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-30,opacity:0,duration:.45,ease:"power2.in",immediateRender:false}},{starts[pi + 1]:.3f});')
             elif si + 1 < len(tj["shots"]):                  # last panel of the page whips out left
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-120,duration:.3,ease:"power3.in",immediateRender:false}},{b - .3:.3f});')
+    els_o, js_o = overlays(edit, pages, D)
+    els += els_o; js += js_o
+    for pid, line_i, edge, kind, gain in edit.get("hits", []):
+        for qid, a, b, lns, starts in pages:
+            t = when(line_i, a, b, lns, starts, edge)
+            if qid == pid and t is not None:
+                sfx.append([t, kind, 0, gain])
+    mix_audio(ep, film, edit, pages, D, sfx)
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
 <script src="assets/gsap.min.js"></script>
@@ -157,10 +252,21 @@ html,body{{width:1920px;height:1080px;overflow:hidden;background:#000}}
 .card{{background:linear-gradient(#262a33,#121418);color:#e8ebf0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px}}
 .card b{{font-size:120px;font-weight:900;color:#ffd35a}}
 .card span{{font-size:48px}}
+.ov{{position:absolute;inset:0;pointer-events:none;z-index:200}}
+.tag{{position:absolute;left:60px;top:44px;padding:10px 22px;border-radius:6px;background:#0009;color:#ffd35a;
+  font:800 26px Montserrat,sans-serif;letter-spacing:3px;border-left:5px solid #e23b2e}}
+.lab{{position:absolute;left:70px;bottom:92px;padding:18px 34px 20px 28px;background:linear-gradient(90deg,#000d,#0009 80%,#0000);
+  border-left:8px solid #e23b2e}}
+.lab b{{display:block;color:#ffd35a;font:900 58px/1 Montserrat,sans-serif;letter-spacing:2px}}
+.lab i{{display:block;margin-top:10px;color:#f2f2f2;font:600 30px/1.1 Montserrat,sans-serif;font-style:normal}}
+.ttl{{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(#000a,#000e)}}
+.ttl b{{color:#fff;font:900 128px/1 Montserrat,sans-serif;letter-spacing:6px;text-shadow:0 8px 40px #000}}
+.ttl i{{margin-top:26px;color:#ffd35a;font:700 40px Montserrat,sans-serif;font-style:normal;letter-spacing:3px}}
+.ttl s{{display:block;width:0;height:6px;background:#e23b2e;margin-top:30px}}
 </style></head><body>
 <div id="root" data-composition-id="comic" data-width="1920" data-height="1080" data-duration="{D}">
 {chr(10).join(els)}
-<audio id="vo" class="clip" src="assets/vo.wav" data-start="0" data-duration="{D}" data-track-index="5"></audio>
+<audio id="vo" class="clip" src="assets/mix.wav" data-start="0" data-duration="{D}" data-track-index="5"></audio>
 </div>
 <script>
 const tl = gsap.timeline({{paused:true}});

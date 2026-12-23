@@ -1,0 +1,84 @@
+{
+ "tag": "SECRET WARS #1 · 2015",
+ "moods": {
+  "pg04": "mystery",
+  "pg05": "mystery",
+  "pg06": "epic",
+  "pg07": "dark",
+  "pg08": "rise",
+  "pg09": "dark",
+  "pg10": "dark",
+  "pg12": "epic",
+  "pg13": "rise",
+  "pg14": "rise",
+  "pg15": "epic",
+  "pg16": "epic",
+  "pg17": "dark"
+ },
+ "cards": {
+  "pg07": [
+   "SECRET WARS #1",
+   "Jonathan Hickman · Esad Ribić · 2015"
+  ]
+ },
+ "labels": {
+  "pg06": [
+   [
+    "p2",
+    "THE BEYONDERS",
+    "the beings above the multiverse"
+   ]
+  ],
+  "pg08": [
+   [
+    "p3",
+    "NICK FURY",
+    "Earth-1610 · the Ultimate universe"
+   ]
+  ],
+  "pg09": [
+   [
+    "p1",
+    "THE MAKER",
+    "an evil Reed Richards · Earth-1610"
+   ]
+  ],
+  "pg13": [
+   [
+    "p2",
+    "REED RICHARDS",
+    "Mister Fantastic · Earth-616"
+   ]
+  ],
+  "pg10": [
+   [
+    "p4",
+    "THANOS",
+    "part of the Maker's Cabal"
+   ]
+  ]
+ },
+ "hits": [
+  [
+   "pg06",
+   "end",
+   "start",
+   "boom",
+   -10
+  ],
+  [
+   "pg12",
+   0,
+   "start",
+   "braam",
+   -12
+  ],
+  [
+   "pg07",
+   0,
+   "start",
+   "rumble",
+   -14
+  ]
+ ]
+}
