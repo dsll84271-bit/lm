@@ -36,3 +36,7 @@ bornas/wanda/vo/vo_run*.log
 .venv-anim/
 bornas/pixar_test/shot/.hyperframes/
 bornas/pixar_test/shot/renders/
+bornas/battleworld/edit/film/.hyperframes/
+bornas/battleworld/edit/film/assets/media/
+bornas/battleworld/edit/film/renders/
+bornas/battleworld/clips/

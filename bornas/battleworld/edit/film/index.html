@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Nunito,sans-serif}
+.shot{position:absolute;inset:0;overflow:hidden}
+.fill{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover}
+.card{background:linear-gradient(#2b2f3a,#15171d);color:#dfe3ea;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:30px;padding:0 160px;text-align:center}
+.card b{font-size:140px;font-weight:900;color:#ffd35a}
+.card span{font-size:46px;line-height:1.25}
+</style></head><body>
+<div id="root" data-composition-id="battleworld" data-width="1920" data-height="1080" data-duration="26.198">
+<div id="s000" class="shot"><div id="s000w" class="fill" style="transform:scale(1.0);transform-origin:50% 35%"><video id="s000v" class="clip fill" src="assets/media/01-01.mp4" muted playsinline data-start="0.0" data-duration="3.693" data-media-start="0.20" data-track-index="1"></video></div></div>
+<div id="s001" class="clip shot card" data-start="3.693" data-duration="4.221" data-track-index="0"><b>01-02</b><span>the city, seen at sunrise from a rooftop</span></div>
+<div id="s002" class="clip shot" data-start="7.914" data-duration="2.785" data-track-index="0"><img id="s002i" class="fill" src="assets/media/01-03.png" alt=""/></div>
+<div id="s003" class="clip shot card" data-start="10.699" data-duration="4.071" data-track-index="0"><b>01-04</b><span>A cobbled city street</span></div>
+<div id="s004" class="clip shot card" data-start="14.77" data-duration="3.693" data-track-index="0"><b>01-05</b><span>The same cobbled street</span></div>
+<div id="s005" class="clip shot card" data-start="18.463" data-duration="3.693" data-track-index="0"><b>01-06</b><span>Inside a warm classroom: a wall painting showing a masked god-emperor in white robes creating mountains and se</span></div>
+<div id="s006" class="clip shot card" data-start="22.155" data-duration="4.043" data-track-index="0"><b>01-07</b><span>Medium close-up: kid standing outside at night, looking up at an empty starless sky with a worried, curious fa</span></div>
+<audio id="vo" class="clip" src="assets/vo.wav" data-start="0" data-duration="26.198" data-track-index="5"></audio>
+</div>
+<script>
+const tl = gsap.timeline({paused:true});
+tl.fromTo("#s002i",{scale:1.12},{scale:1.0,duration:2.785,ease:"none",immediateRender:false},7.914);
+window.__timelines = window.__timelines || {};
+window.__timelines["battleworld"] = tl;
+</script></body></html>

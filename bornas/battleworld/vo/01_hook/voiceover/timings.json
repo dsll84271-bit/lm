@@ -1,0 +1,49 @@
+{
+ "seconds": 25.848,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "01_hook",
+   "start": 0.4,
+   "end": 26.224,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "If you were born on Battleworld, your sun would be a man on fire.",
+     "start": 0.4,
+     "end": 4.577
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your moon would be a giant stone head.",
+     "start": 4.991,
+     "end": 7.582
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And you would never, ever see a star.",
+     "start": 7.914,
+     "end": 10.166
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every police officer would be a Thor. {0.3} One of them would be a frog.",
+     "start": 10.699,
+     "end": 15.98
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You'd be taught that God made the world, a long, long time ago.",
+     "start": 16.553,
+     "end": 20.471
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But you'd be eight years old... {0.4} and so would the world.",
+     "start": 20.773,
+     "end": 25.417
+    }
+   ]
+  }
+ ]
+}
