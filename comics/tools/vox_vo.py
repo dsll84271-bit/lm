@@ -23,49 +23,69 @@ for raw in (ep / "script.md").read_text().splitlines():
         cur = {"id": raw[4:].strip(), "lines": []}; shots.append(cur)
     elif raw.startswith("NARRATOR:") and cur:
         body = raw.split(":", 1)[1].strip()
-        m = re.search(r"\{([\d.]+)\}\s*$", body)
-        gap = float(m.group(1)) if m else .35
+        # a line is spoken as phrases: each {x} marks where a person would pause, and for how long
+        parts = re.split(r"\{([\d.]+)\}", body)
+        chunks = []
+        for i in range(0, len(parts), 2):
+            t = parts[i].strip()
+            g = float(parts[i + 1]) if i + 1 < len(parts) else .35
+            if t:
+                chunks.append([t, g])
+            elif chunks:
+                chunks[-1][1] = g
         text = re.sub(r"\s*\{[\d.]+\}\s*", " ", body).strip()
-        cur["lines"].append({"text": text, "gap": gap})
+        cur["lines"].append({"text": text, "chunks": chunks})
 out = ep / "voiceover"; (out / "lines").mkdir(parents=True, exist_ok=True)
 model = None
 SR = 48000
 t0 = time.time()
 audio, timings, pos = [], {"shots": []}, 0.0
 lead = np.zeros(int(.4 * SR), np.float32); audio.append(lead); pos += .4
-n_all = sum(len(s["lines"]) for s in shots); k = 0
+n_all = sum(len(l["chunks"]) for s in shots for l in s["lines"]); k = 0
+rng = np.random.default_rng(7)
 for s in shots:
     sh = {"id": s["id"], "start": pos, "lines": []}
     for ln in s["lines"]:
-        k += 1
-        spoken = ln["text"]
-        for a, b in say.items():
-            spoken = re.sub(rf"\b{re.escape(a)}\b", b, spoken)
-        key = hashlib.md5((spoken + cfg["_ref"] + cfg.get("_ref_text", "")).encode()).hexdigest()[:12]
-        f = out / "lines" / f"{key}.wav"
-        if not f.exists():
-            if model is None:
-                model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
-                SR = model.tts_model.sample_rate
-            torch.manual_seed(int(key, 16) % 2**31)
-            w = model.generate(text=spoken, prompt_wav_path=ref, prompt_text=cfg["_ref_text"],
-                               cfg_value=2.0, inference_timesteps=10)
-            sf.write(f, w, SR)
-            print(f"{k}/{n_all} {time.time() - t0:.0f}s  {spoken[:60]}", flush=True)
-        w, sr = sf.read(f, dtype="float32")
-        # trim leading/trailing silence so gaps are ours
-        e = np.abs(w) > 0.01
-        if e.any():
-            i0, i1 = max(0, np.argmax(e) - int(.03 * sr)), min(len(w), len(w) - np.argmax(e[::-1]) + int(.08 * sr))
-            w = w[i0:i1]
-        start = pos
-        audio.append(w); pos += len(w) / sr
-        sh["lines"].append({"who": "NARRATOR", "text": ln["text"], "start": round(start, 3), "end": round(pos, 3)})
-        g = np.zeros(int(ln["gap"] * sr), np.float32); audio.append(g); pos += ln["gap"]
+        start = None
+        for ci, (ctext, gap) in enumerate(ln["chunks"]):
+            k += 1
+            spoken = ctext
+            for a, b in say.items():
+                spoken = re.sub(rf"\b{re.escape(a)}\b", b, spoken)
+            key = hashlib.md5((spoken + cfg["_ref"] + cfg.get("_ref_text", "")).encode()).hexdigest()[:12]
+            f = out / "lines" / f"{key}.wav"
+            if not f.exists():
+                if model is None:
+                    model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
+                    SR = model.tts_model.sample_rate
+                torch.manual_seed(int(key, 16) % 2**31)
+                w = model.generate(text=spoken, prompt_wav_path=ref, prompt_text=cfg["_ref_text"],
+                                   cfg_value=2.0, inference_timesteps=10)
+                sf.write(f, w, SR)
+                print(f"{k}/{n_all} {time.time() - t0:.0f}s  {spoken[:60]}", flush=True)
+            w, sr = sf.read(f, dtype="float32")
+            e = np.abs(w) > 0.01                       # trim the model's own silence so the gaps are ours
+            if e.any():
+                i0, i1 = max(0, np.argmax(e) - int(.03 * sr)), min(len(w), len(w) - np.argmax(e[::-1]) + int(.08 * sr))
+                w = w[i0:i1]
+            if start is None:
+                start = pos
+            audio.append(w); pos += len(w) / sr
+            g = gap * float(rng.uniform(.88, 1.12))    # people never pause the same length twice
+            audio.append(np.zeros(int(g * sr), np.float32)); pos += g
+        sh["lines"].append({"who": "NARRATOR", "text": ln["text"], "start": round(start, 3), "end": round(pos - g, 3)})
     sh["end"] = round(pos, 3); sh["start"] = round(sh["start"], 3)
     timings["shots"].append(sh)
 y = np.concatenate(audio)
 y = y / (np.max(np.abs(y)) + 1e-9) * .89
+# quiet room tone under everything: digital silence between phrases is what makes TTS sound pasted together
+room = np.cumsum(rng.standard_normal(len(y))).astype(np.float32)
+cs = np.concatenate([[0], np.cumsum(room, dtype=np.float64)]); n = 4096   # minus a moving average (O(n))
+ma = (cs[n:] - cs[:-n]) / n
+room = room[n // 2: n // 2 + len(ma)] - ma
+room = np.pad(room, (0, len(y) - len(room)), mode="wrap").astype(np.float32)
+room = room / (np.std(room) + 1e-9) * 10 ** (-62 / 20)
+y = y + room
 sf.write(out / "voiceover_dry.wav", y, SR)
 # light voice chain: rumble cut, gentle compression, broadcast loudness
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "voiceover_dry.wav"), "-af",

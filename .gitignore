@@ -47,3 +47,4 @@ comics/*/pages/
 comics/*/vo.log
 docs/voice/comics/design.log
 docs/voice/comics/**/design.log
+comics/voice_tests/*/vo.log
