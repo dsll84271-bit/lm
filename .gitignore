@@ -40,3 +40,7 @@ bornas/battleworld/edit/film/.hyperframes/
 bornas/battleworld/edit/film/assets/media/
 bornas/battleworld/edit/film/renders/
 bornas/battleworld/clips/
+comics/*/film/.hyperframes/
+comics/*/film/assets/
+comics/*/film/renders/
+comics/*/pages/
