@@ -37,7 +37,10 @@ def score(target, got):
     a, b = toks(target), toks(got)
     sm = difflib.SequenceMatcher(None, a, b)
     match = sum(bl.size for bl in sm.get_matching_blocks())
-    return match / max(len(a), len(b), 1)
+    sc = match / max(len(a), len(b), 1)
+    if a and b and b[0] != a[0]:              # a stray sound before the first word is the worst artefact
+        sc -= .3
+    return sc
 
 ROOT = Path(__file__).resolve().parents[2]
 ep = Path(sys.argv[1]).resolve()
@@ -79,13 +82,14 @@ for s in shots:
             spoken = re.sub(r"\s*(\.\.\.|…)\s*", " ", ctext).strip()
             if spoken and spoken[-1].isalnum():
                 spoken += "."  if not ctext.rstrip().endswith(("...", "…")) else ","
+            spoken = spoken[:1].upper() + spoken[1:]
             for a, b in say.items():
                 spoken = re.sub(rf"\b{re.escape(a)}\b", b, spoken)
-            key = hashlib.md5((spoken + cfg["_ref"] + cfg.get("_ref_text", "")).encode()).hexdigest()[:12]
+            key = hashlib.md5((spoken + cfg["_ref"] + "|refmode").encode()).hexdigest()[:12]
             f = out / "lines" / f"{key}.wav"
             if f.exists():                            # re-check old takes too; drop any a listener would mishear
                 w0, sr0 = sf.read(f, dtype="float32")
-                if score(spoken, heard(w0, sr0)) < .9:
+                if score(spoken, heard(w0, sr0)) < .95:
                     f.unlink()
             if not f.exists():
                 if model is None:
@@ -94,8 +98,8 @@ for s in shots:
                 best = None
                 for attempt in range(4):              # re-record a phrase until every word is heard right
                     torch.manual_seed((int(key, 16) + 7919 * attempt) % 2**31)
-                    w = model.generate(text=spoken, prompt_wav_path=ref, prompt_text=cfg["_ref_text"],
-                                       cfg_value=2.0, inference_timesteps=10)
+                    # isolated reference mode: continuing the reference clip leaks its last word into each phrase
+                    w = model.generate(text=spoken, reference_wav_path=ref, cfg_value=2.0, inference_timesteps=10)
                     sc = score(spoken, heard(w, SR))
                     if best is None or sc > best[0]:
                         best = (sc, w)
