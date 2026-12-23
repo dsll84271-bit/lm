@@ -32,3 +32,13 @@ Reference text for D and E (no "Haha"): "Okay, so I have to tell you about this,
 (2–3 sentences per take, hand-set pauses per phrase with slight variation, two takes keeping the steadier one),
 then `stories/tools/humanize.sh` (room tone, mic warmth). Do NOT run `stories/tools/repause.py` on it:
 the user found the automatically reset pauses awful and preferred the original phrase pauses.
+
+# Comic explainer narrator candidates (23 Dec 2026)
+
+`docs/voice/comics/` holds three original voices made with Qwen3-TTS VoiceDesign 1.7B, then cloned with Base 1.7B
+(`comics/tools/narrator_voices.py`). Reference text: "Alright, so this is one of the craziest comics Marvel ever made.
+The whole multiverse is dying, and only one man has a plan. Let's get into it."
+- N1_hype: young American, energetic comic YouTuber, 183 wpm.
+- N2_epic: deep British documentary narrator, 151 wpm.
+- N3_story: relaxed American storyteller, 154 wpm.
+N0_current_sample is the prototype's narrator (`docs/voice/bornas/narrator.wav`) reading the same lines, for comparison.
