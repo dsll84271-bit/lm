@@ -28,6 +28,7 @@ import panels as PN  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATE = ROOT / "bornas" / "pixar_test" / "shot"
 BOX_W, BOX_H = 1680, 930
+MAXZ = 1.9   # never blow a screenshot up more than this (soft pixels, giant lettering)
 
 
 def page_file(ep, pid):
@@ -113,23 +114,23 @@ def main():
             # size + camera move inside the box
             fit = min(BOX_W / cw, BOX_H / ch)
             if ch * (BOX_W / cw) > BOX_H * 1.35:            # tall: fit width, pan down
-                sc = min(BOX_W / cw, 1500 / cw)
-                w_, h_ = cw * sc, ch * sc
-                y_from, y_to = (h_ - BOX_H) / 2, -(h_ - BOX_H) / 2
+                sc = min(BOX_W / cw, MAXZ)
+                w_, h_ = cw * sc, min(ch * sc, BOX_H)
+                y_from, y_to = (ch * sc - h_) / 2, -(ch * sc - h_) / 2
                 move = (f'{{y:{y_from:.0f}}}', f'{{y:{y_to:.0f}', "")
             elif cw * (BOX_H / ch) > BOX_W * 1.35:          # wide: fit height, pan across
-                sc = BOX_H / ch
-                w_, h_ = cw * sc, ch * sc
-                x_from, x_to = (w_ - BOX_W) / 2, -(w_ - BOX_W) / 2
+                sc = min(BOX_H / ch, MAXZ)
+                w_, h_ = min(cw * sc, BOX_W), ch * sc
+                x_from, x_to = (cw * sc - w_) / 2, -(cw * sc - w_) / 2
                 move = (f'{{x:{x_from:.0f}}}', f'{{x:{x_to:.0f}', "")
             else:
-                sc = fit
+                sc = min(fit, MAXZ)
                 w_, h_ = cw * sc, ch * sc
                 move = ('{scale:1}', '{scale:1.06', "")
             first = pi == 0
             els.append(f'<div id="{cid}" class="clip panel" data-start="{t0:.3f}" data-duration="{du:.3f}" data-track-index="{1 + pi % 2}" '
                        f'style="z-index:{10 + pi}"><div id="{cid}m" class="mover" style="width:{w_:.0f}px;height:{h_:.0f}px;'
-                       f'left:{(1920 - w_) / 2:.0f}px;top:{(1080 - h_) / 2:.0f}px"><img id="{cid}i" src="assets/media/{name}" alt=""/></div></div>')
+                       f'left:{(1920 - w_) / 2:.0f}px;top:{(1080 - h_) / 2:.0f}px"><img id="{cid}i" src="assets/media/{name}" alt="" style="width:{cw * sc:.0f}px;height:{ch * sc:.0f}px;left:{(w_ - cw * sc) / 2:.0f}px;top:{(h_ - ch * sc) / 2:.0f}px"/></div></div>')
             # entrance: a whip from the right for a new page, otherwise a slide up
             if first:
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:120,opacity:1}},{{xPercent:0,duration:.38,ease:"power3.out",immediateRender:false}},{t0:.3f});')
@@ -152,7 +153,7 @@ html,body{{width:1920px;height:1080px;overflow:hidden;background:#000}}
 .panel{{overflow:visible}}
 .bg{{position:absolute;left:0;top:0;width:2150px;height:1210px}}
 .mover{{position:absolute;overflow:hidden;border-radius:4px;box-shadow:0 18px 60px #000c,0 0 0 4px #0008}}
-.mover img{{position:absolute;left:0;top:0;width:100%;height:100%}}
+.mover img{{position:absolute}}
 .card{{background:linear-gradient(#262a33,#121418);color:#e8ebf0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px}}
 .card b{{font-size:120px;font-weight:900;color:#ffd35a}}
 .card span{{font-size:48px}}
