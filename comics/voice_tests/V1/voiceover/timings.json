@@ -8,42 +8,42 @@
      "who": "NARRATOR",
      "text": "At the very end of everything... three men stand in front of a light so bright, the comic literally calls it God.",
      "start": 0.4,
-     "end": 7.052
+     "end": 6.982
     }
    ],
-   "end": 7.435
+   "end": 7.365
   },
   {
    "id": "pg06",
-   "start": 7.435,
+   "start": 7.365,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "One of them's a sorcerer. One can rewrite matter with a thought. And the third... is Doctor Doom.",
-     "start": 7.435,
-     "end": 13.455
+     "start": 7.365,
+     "end": 13.842
     },
     {
      "who": "NARRATOR",
      "text": "That light is the Beyonders. Beings from outside reality, and the reason the whole multiverse is dying.",
-     "start": 13.836,
-     "end": 19.655
+     "start": 14.223,
+     "end": 20.042
     },
     {
      "who": "NARRATOR",
      "text": "They ask who dares to stand before them.",
-     "start": 20.032,
-     "end": 22.371
+     "start": 20.419,
+     "end": 22.758
     },
     {
      "who": "NARRATOR",
      "text": "And Doom answers with two words.",
-     "start": 22.746,
-     "end": 24.545
+     "start": 23.132,
+     "end": 24.931
     }
    ],
-   "end": 24.892
+   "end": 25.279
   }
  ],
- "seconds": 24.892
+ "seconds": 25.279
 }
