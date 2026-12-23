@@ -5,7 +5,7 @@ These are drafts until approved and published.
 
 | Goes public (UK) | Video | vidIQ postId | revision |
 |---|---|---|---|
-| Wed 23 Dec 17:00 | LONG: What If Loki Was Your Dad? (The REAL Story Is Insane) + thumbnail | 7089c839-78cb-4c32-8970-8d24455589c3 | fb83402a |
+| Wed 23 Dec 17:00 | LONG: What If Loki Was Your Dad? (The REAL Story Is Insane) + AI thumbnail (loki/thumbnail/thumb_ai.jpg) | 7089c839-78cb-4c32-8970-8d24455589c3 | d0efdd74 |
 | Wed 23 Dec 18:00 | loki_1_hook | 7ab769c3-3551-4baa-ad29-156bbafdffb7 | fe55226c |
 | Wed 23 Dec 21:00 | wanda_1_hook | 69b30e80-0970-41f3-9791-9cbb5736dc96 | 32a7c946 |
 | Thu 24 Dec 12:00 | loki_2_horse | 10ea0a5c-f6e6-4939-a869-bcfe055cdba0 | b4519709 |
