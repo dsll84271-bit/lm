@@ -209,6 +209,17 @@ def main():
             t = word_time(words, phrase, a, b)
             if t is not None and ci + 1 < len(starts):
                 starts[ci + 1] = max(t - .08, starts[ci] + .8)
+        if pid in edit.get("establish", []) and len(starts) > 1 and starts[1] - a > 4:
+            # whole page first (1.5 s), then the camera dives into panel 1
+            fs = min(1000 / H, 1700 / W)
+            im.convert("RGB").save(media / f"{pg}full.jpg", quality=90)
+            fw, fh = W * fs, H * fs
+            els.append(f'<div id="{pg}fp" class="clip panel" data-start="{a:.3f}" data-duration="1.900" data-track-index="3" style="z-index:9">'
+                       f'<div id="{pg}fpm" class="mover" style="width:{fw:.0f}px;height:{fh:.0f}px;left:{(1920 - fw) / 2:.0f}px;top:{(1080 - fh) / 2:.0f}px">'
+                       f'<img src="assets/media/{pg}full.jpg" alt="" style="width:{fw:.0f}px;height:{fh:.0f}px;left:0;top:0"/></div></div>')
+            js.append(f'tl.fromTo("#{pg}fpm",{{xPercent:120}},{{xPercent:0,duration:.38,ease:"power3.out",immediateRender:false}},{a:.3f});')
+            js.append(f'tl.fromTo("#{pg}fpm",{{scale:1}},{{scale:1.9,opacity:0,duration:.45,ease:"power3.in",immediateRender:false}},{a + 1.45:.3f});')
+            starts[0] = a + 1.55
         pages.append((pid, a, b, shot["lines"], starts))
         # no automatic sound on every page/panel: effects only where edit.json "hits" asks for them
         report.append(f"{pid}: {len(boxes)} panels")
