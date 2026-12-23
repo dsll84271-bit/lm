@@ -24,6 +24,9 @@ def _runs(frac, thr, minlen):
     return out
 
 
+_WHITE = None
+
+
 def _cut(isbg, x0, y0, x1, y1, g, depth=0):
     """Recursive XY-cut along gutters; a gutter row/column only needs 70% background (balloons may cross it)."""
     sub = isbg[y0:y1, x0:x1]
@@ -31,6 +34,10 @@ def _cut(isbg, x0, y0, x1, y1, g, depth=0):
         return [(x0, y0, x1, y1)]
     for axis in (1, 0):                       # 1: rows (horizontal gutters) first, then columns
         frac = sub.mean(axis=axis)
+        # a thin white rule across the whole panel is a gutter too (dark pages, full-bleed art)
+        if _WHITE is not None:
+            wf = _WHITE[y0:y1, x0:x1].mean(axis=axis)
+            frac = np.maximum(frac, np.where(wf >= .97, 1.0, 0.0))
         runs = [r for r in _runs(frac, .7, g) if r[0] > 0 and r[1] < len(frac)]
         if runs:
             edges = [0] + [v for r in runs for v in ((r[0] + r[1]) // 2,)] + [len(frac)]
@@ -50,7 +57,9 @@ def find(path, min_area=0.012):
     border = np.concatenate([img[:6].reshape(-1, 3), img[-6:].reshape(-1, 3), img[:, :6].reshape(-1, 3), img[:, -6:].reshape(-1, 3)])
     bg = np.median(border, axis=0)
     isbg = (np.abs(img.astype(int) - bg).sum(axis=2) < 60).astype(np.float32)
-    g = max(4, int(min(w, h) * .008))
+    g = max(4, int(min(w, h) * .004))
+    global _WHITE
+    _WHITE = (img.min(axis=2) > 225).astype(np.float32)
     boxes = []
     for x0, y0, x1, y1 in _cut(isbg, 0, 0, w, h, g):
         ink = isbg[y0:y1, x0:x1] < .5
