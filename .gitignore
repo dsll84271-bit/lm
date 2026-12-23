@@ -33,3 +33,6 @@ bornas/wanda/film/.sfx_events.json
 bornas/wanda/film/.score_sections.json
 bornas/wanda/vo/*/phrases/
 bornas/wanda/vo/vo_run*.log
+.venv-anim/
+bornas/pixar_test/shot/.hyperframes/
+bornas/pixar_test/shot/renders/
