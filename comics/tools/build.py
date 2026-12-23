@@ -54,6 +54,18 @@ def esc(t):
     return t.replace("&", "&amp;").replace("<", "&lt;")
 
 
+def word_time(words, phrase, a, b):
+    """Start time of the first occurrence of phrase (case/punctuation-insensitive) spoken inside [a, b)."""
+    import re
+    norm = lambda x: re.sub(r"[^a-z0-9']", "", x.lower())
+    target = [norm(w) for w in phrase.split() if norm(w)]
+    ws = [(norm(w["word"]), w["start"]) for w in words if a - .3 <= w["start"] < b]
+    for i in range(len(ws) - len(target) + 1):
+        if all(ws[i + k][0] == target[k] for k in range(len(target))):
+            return ws[i][1]
+    return None
+
+
 def when(ref, a, b, lns, starts, edge="start"):
     """A moment on a page: a narration line index (int), "pN" = when panel N (1-based) lands, "end" = page end,
     or "+S" = S seconds after the page starts."""
@@ -99,7 +111,7 @@ def overlays(edit, pages, D):
     return els, js
 
 
-def mix_audio(ep, film, edit, pages, D, sfx):
+def mix_audio(ep, film, edit, pages, D, sfx, words_g=()):
     """Original score (bornas/doom/music.py) following the page moods + synthesised SFX, ducked under the voice,
     mastered to -14 LUFS into film/assets/mix.wav."""
     work = ep / "audio"
@@ -121,7 +133,15 @@ def mix_audio(ep, film, edit, pages, D, sfx):
     S = runpy.run_path(str(ROOT / "bornas/doom/film/sfx.py"), run_name="lib")
     S["render"]({"total": D, "events": sfx}, str(work / "sfx.wav"))
     vo = film / "assets" / "vo.wav"
-    fc = ("[1:a]loudnorm=I=-29:TP=-6:LRA=11,apad,atrim=0:{D},afade=t=out:st={fo}:d=2.5,aformat=channel_layouts=stereo[m];"
+    drops = []
+    for pid, ref, dur in edit.get("drops", []):
+        for qid, a, b, lns, starts in pages:
+            if qid == pid:
+                t = word_time(words_g, ref, a, b) if isinstance(ref, str) and not ref.startswith(("p", "+", "end")) else when(ref, a, b, lns, starts)
+                if t is not None:
+                    drops.append((t, dur))
+    dv = "".join(f",volume=enable='between(t,{t:.2f},{t + d:.2f})':volume=0" for t, d in drops)
+    fc = ("[1:a]loudnorm=I=-29:TP=-6:LRA=11,apad,atrim=0:{D},afade=t=out:st={fo}:d=2.5" + dv + ",aformat=channel_layouts=stereo[m];"
           "[0:a]aformat=channel_layouts=stereo,asplit=2[v][vk];"
           "[m][vk]sidechaincompress=threshold=0.03:ratio=4:attack=60:release=600[md];"
           "[2:a]apad,atrim=0:{D}[s];"
@@ -149,6 +169,8 @@ def main():
     els, js, report = [], [], []
     edit = json.loads((ep / "edit.json").read_text()) if (ep / "edit.json").exists() else {}
     sfx, pages = [], []
+    wf = ep / "voiceover" / "words.json"
+    words = json.loads(wf.read_text()) if wf.exists() else []
     for si, shot in enumerate(tj["shots"]):
         pid = shot["id"]
         a = shot["start"] if si else 0.0
@@ -183,10 +205,12 @@ def main():
                    f'<img id="{pg}bgi" class="bg" src="assets/media/{pg}bg.jpg" alt=""/></div>')
         js.append(f'tl.fromTo("#{pg}bgi",{{x:-115,y:-65}},{{x:-115+{(-1) ** si * 60},y:-65+30,duration:{b - a:.3f},ease:"none",immediateRender:false}},{a:.3f});')
         starts = reveal_times(a, b, lines, len(boxes))
+        for ci, phrase in enumerate(edit.get("cues", {}).get(pid, [])):   # panel ci+2 lands on this phrase
+            t = word_time(words, phrase, a, b)
+            if t is not None and ci + 1 < len(starts):
+                starts[ci + 1] = max(t - .08, starts[ci] + .8)
         pages.append((pid, a, b, shot["lines"], starts))
-        if si:
-            sfx.append([max(0, a - .12), "whoosh", 0, -13])          # the page whip
-        sfx += [[t + .02, "whoosh", 0, -25] for t in starts[1:]]      # soft air on each panel slide
+        # no automatic sound on every page/panel: effects only where edit.json "hits" asks for them
         report.append(f"{pid}: {len(boxes)} panels")
         for pi, (bx, by, bw, bh) in enumerate(boxes):
             pad = .004
@@ -225,6 +249,11 @@ def main():
             else:
                 js.append(f'tl.fromTo("#{cid}m",{{yPercent:18,opacity:0}},{{yPercent:0,opacity:1,duration:.45,ease:"power3.out",immediateRender:false}},{t0:.3f});')
             js.append(f'tl.fromTo("#{cid}i",{move[0]},{move[1]},duration:{du:.3f},ease:"sine.inOut",immediateRender:false}},{t0:.3f});')
+            pu = edit.get("punch", {}).get(pid, {}).get(f"p{pi + 1}")
+            if pu:                                           # a hard punch-in on a reveal: [phrase or "+s", scale]
+                tp = word_time(words, pu[0], a, b) if not str(pu[0]).startswith("+") else t0 + float(pu[0][1:])
+                if tp is not None:
+                    js.append(f'tl.fromTo("#{cid}m",{{scale:1}},{{scale:{pu[1]},duration:.22,ease:"power4.out",immediateRender:false}},{tp:.3f});')
             if pi + 1 < len(boxes):                          # slide away as the next one lands
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-30,opacity:0,duration:.45,ease:"power2.in",immediateRender:false}},{starts[pi + 1]:.3f});')
             elif si + 1 < len(tj["shots"]):                  # last panel of the page whips out left
@@ -236,7 +265,12 @@ def main():
             t = when(line_i, a, b, lns, starts, edge)
             if qid == pid and t is not None:
                 sfx.append([t, kind, 0, gain])
-    mix_audio(ep, film, edit, pages, D, sfx)
+    for pid, ref, kind, gain in edit.get("phits", []):   # hits on a spoken phrase
+        for qid, a, b, lns, starts in pages:
+            t = word_time(words, ref, a, b) if qid == pid else None
+            if t is not None:
+                sfx.append([t, kind, 0, gain])
+    mix_audio(ep, film, edit, pages, D, sfx, words)
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
 <script src="assets/gsap.min.js"></script>
