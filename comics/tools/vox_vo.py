@@ -115,7 +115,7 @@ for s in shots:
             if start is None:
                 start = pos
             audio.append(w); pos += len(w) / sr
-            g = gap * float(rng.uniform(.88, 1.12))    # people never pause the same length twice
+            g = gap * float(rng.uniform(.92, 1.08))    # people never pause the same length twice
             audio.append(np.zeros(int(g * sr), np.float32)); pos += g
         sh["lines"].append({"who": "NARRATOR", "text": ln["text"], "start": round(start, 3), "end": round(pos - g, 3)})
     sh["end"] = round(pos, 3); sh["start"] = round(sh["start"], 3)
