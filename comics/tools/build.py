@@ -205,10 +205,17 @@ def main():
                    f'<img id="{pg}bgi" class="bg" src="assets/media/{pg}bg.jpg" alt=""/></div>')
         js.append(f'tl.fromTo("#{pg}bgi",{{x:-115,y:-65}},{{x:-115+{(-1) ** si * 60},y:-65+30,duration:{b - a:.3f},ease:"none",immediateRender:false}},{a:.3f});')
         starts = reveal_times(a, b, lines, len(boxes))
+        cued = {0}
         for ci, phrase in enumerate(edit.get("cues", {}).get(pid, [])):   # panel ci+2 lands on this phrase
             t = word_time(words, phrase, a, b)
             if t is not None and ci + 1 < len(starts):
-                starts[ci + 1] = max(t - .08, starts[ci] + .8)
+                starts[ci + 1] = max(t - .08, starts[ci] + .8); cued.add(ci + 1)
+        if len(cued) > 1:                      # uncued panels: spread evenly between their cued neighbours
+            anchors = sorted(cued) + [len(starts)]
+            for lo, hi in zip(anchors, anchors[1:]):
+                end = starts[hi] if hi < len(starts) else b - .6
+                for j in range(lo + 1, hi):
+                    starts[j] = starts[lo] + (end - starts[lo]) * (j - lo) / (hi - lo)
         if pid in edit.get("establish", []) and len(starts) > 1 and starts[1] - a > 4:
             # whole page first (1.5 s), then the camera dives into panel 1
             fs = min(1000 / H, 1700 / W)
