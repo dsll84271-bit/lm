@@ -55,25 +55,40 @@ def esc(t):
 
 
 _REMBG = _LAMA = None
-def depth_layers(ep, crop, key):
+def depth_layers(ep, crop, key, rect=None):
     """Split a panel into a cut-out foreground (RGBA) and a background with the subject painted out (LaMa).
     Cached in <episode>/layers. Returns (bg_path, fg_path) or None when the cut-out is unusable."""
     import numpy as np, cv2, hashlib
     cache = ep / "layers"; cache.mkdir(exist_ok=True)
-    h = hashlib.md5(crop.tobytes()).hexdigest()[:10]
+    h = hashlib.md5(crop.tobytes() + str(rect).encode()).hexdigest()[:10]
     fgp, bgp = cache / f"{key}_{h}_fg.png", cache / f"{key}_{h}_bg.jpg"
     if not (fgp.exists() and bgp.exists()) and not (cache / f"{key}_{h}.none").exists():
         tmp = cache / "_crop.png"; crop.save(tmp)          # the cut-out model needs ~9 GB: run it in its own process
-        r = subprocess.run([sys.executable, __file__, "--layers", str(tmp), str(fgp), str(bgp), key], capture_output=True, text=True)
+        r = subprocess.run([sys.executable, __file__, "--layers", str(tmp), str(fgp), str(bgp), key, json.dumps(rect)], capture_output=True, text=True)
         print("\n".join(l for l in (r.stdout + r.stderr).splitlines() if l.startswith("  ") or "Error" in l))
         if not fgp.exists():
             (cache / f"{key}_{h}.none").write_text("")
     return (bgp, fgp) if fgp.exists() and bgp.exists() else None
 
 
-def make_layers(crop, fgp, bgp, key):
+def make_layers(crop, fgp, bgp, key, rect=None):
     import numpy as np, cv2
     global _REMBG, _LAMA
+    if rect:                                  # guided cut-out: GrabCut seeded with a box round the subject
+        small = crop.copy(); small.thumbnail((900, 900))
+        img = cv2.cvtColor(np.array(small), cv2.COLOR_RGB2BGR)
+        hh, ww = img.shape[:2]
+        r = (int(rect[0] * ww), int(rect[1] * hh), int((rect[2] - rect[0]) * ww), int((rect[3] - rect[1]) * hh))
+        gm = np.zeros((hh, ww), np.uint8); b1, b2 = np.zeros((1, 65), np.float64), np.zeros((1, 65), np.float64)
+        cv2.grabCut(img, gm, r, b1, b2, 8, cv2.GC_INIT_WITH_RECT)
+        m = np.where((gm == 1) | (gm == 3), 255, 0).astype(np.uint8)
+        m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+        n_, lab, st, _ = cv2.connectedComponentsWithStats((m > 0).astype(np.uint8))
+        if n_ > 1:
+            keep = [i for i in range(1, n_) if st[i, 4] > .15 * st[1:, 4].max()]
+            m = np.isin(lab, keep).astype(np.uint8) * 255
+        m = np.array(Image.fromarray(m).resize(crop.size, Image.BILINEAR)).astype(np.float32) / 255
+        return _finish_layers(crop, m, fgp, bgp, key)
     from rembg import remove, new_session
     if _REMBG is None:
         _REMBG = new_session("birefnet-general")
@@ -100,6 +115,13 @@ def make_layers(crop, fgp, bgp, key):
     if not .02 < cov < .7:
         print(f"  {key}: cut-out covers {cov:.0%}, no depth")
         return
+    _finish_layers(crop, m, fgp, bgp, key)
+
+
+def _finish_layers(crop, m, fgp, bgp, key):
+    import numpy as np, cv2
+    global _LAMA
+    cov = (m > .5).mean()
     src = np.array(crop)
     H_, W_ = m.shape
     k = max(3, int(min(H_, W_) * .035)) | 1
@@ -229,7 +251,8 @@ def mix_audio(ep, film, edit, pages, D, sfx, words_g=()):
 
 def main():
     if sys.argv[1] == "--layers":
-        make_layers(Image.open(sys.argv[2]).convert("RGB"), Path(sys.argv[3]), Path(sys.argv[4]), sys.argv[5])
+        make_layers(Image.open(sys.argv[2]).convert("RGB"), Path(sys.argv[3]), Path(sys.argv[4]), sys.argv[5],
+                    json.loads(sys.argv[6]) if len(sys.argv) > 6 else None)
         return
     ep = Path(sys.argv[1]).resolve()
     film = ep / "film"
@@ -313,8 +336,13 @@ def main():
             pad = .004
             crop = im.crop((int(max(0, bx - pad) * W), int(max(0, by - pad) * H), int(min(1, bx + bw + pad) * W), int(min(1, by + bh + pad) * H)))
             name = f"{pg}_{pi:02d}.jpg"
-            crop.save(media / name, quality=92)
             cw, ch = crop.size
+            zoom = min(min(BOX_W / cw, BOX_H / ch), MAXZ) if not (ch / cw > 1.3) else min(BOX_W / cw, MAXZ)
+            if zoom > 1.1:                       # upscale here (Lanczos + unsharp), not by the browser
+                up = crop.resize((int(cw * zoom), int(ch * zoom)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2.2, percent=70, threshold=2))
+                up.save(media / name, quality=93)
+            else:
+                crop.save(media / name, quality=92)
             t0 = starts[pi]
             t1 = starts[pi + 1] + .45 if pi + 1 < len(boxes) else b
             du = t1 - t0
@@ -338,9 +366,14 @@ def main():
             first = pi == 0
             key = f"p{pi + 1}"
             inner = f'<img src="assets/media/{name}" alt=""/>'
-            dl = depth_layers(ep, crop, f"{pid}_{key}") if key in edit.get("depth", {}).get(pid, []) else None
+            dr = edit.get("depth_rect", {}).get(pid, {}).get(key)
+            dl = depth_layers(ep, crop, f"{pid}_{key}", dr) if key in edit.get("depth", {}).get(pid, []) else None
             if dl:                                           # 2.5D: subject and background drift apart
-                shutil.copy(dl[0], media / f"{cid}_bg.jpg"); shutil.copy(dl[1], media / f"{cid}_fg.png")
+                lb, lf = Image.open(dl[0]), Image.open(dl[1])
+                if zoom > 1.1:
+                    lb = lb.resize((int(cw * zoom), int(ch * zoom)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2.2, percent=70, threshold=2))
+                    lf = lf.resize((int(cw * zoom), int(ch * zoom)), Image.LANCZOS)
+                lb.save(media / f"{cid}_bg.jpg", quality=93); lf.save(media / f"{cid}_fg.png")
                 inner = (f'<img id="{cid}b" src="assets/media/{cid}_bg.jpg" alt=""/>'
                          f'<img id="{cid}f" src="assets/media/{cid}_fg.png" alt=""/>')
                 dx = cw * sc * .022
@@ -422,6 +455,9 @@ def main():
         els.append(f'<div id="fl{n}" class="clip ov" data-start="{t:.3f}" data-duration=".600" data-track-index="9">'
                    f'<div id="fl{n}i" class="flash" style="opacity:0"></div></div>')
         js.append(f'tl.fromTo("#fl{n}i",{{opacity:.7}},{{opacity:0,duration:.5,ease:"power2.out",immediateRender:false}},{t:.3f});')
+    els.append(f'<div id="endf" class="clip ov" data-start="{D - 1.1:.3f}" data-duration="1.100" data-track-index="10">'
+               f'<div id="endfi" style="position:absolute;inset:0;background:#000;opacity:0"></div></div>')
+    js.append(f'tl.fromTo("#endfi",{{opacity:0}},{{opacity:1,duration:.9,ease:"power1.in",immediateRender:false}},{D - 1.1:.3f});')
     mix_audio(ep, film, edit, pages, D, sfx, words)
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>

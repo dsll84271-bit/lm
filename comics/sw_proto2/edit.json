@@ -104,9 +104,7 @@
    "Thor"
   ],
   "pg17": [
-   "Cyclops has",
-   "and it's about",
-   "make all"
+   "And it's about"
   ]
  },
  "punch": {
@@ -114,6 +112,12 @@
    "p3": [
     "two words",
     1.14
+   ]
+  },
+  "pg17": {
+   "p2": [
+    "look small",
+    1.12
    ]
   }
  },
@@ -124,13 +128,23 @@
    4.2
   ]
  ],
- "phits": [],
+ "phits": [
+  [
+   "pg17",
+   "look small",
+   "rumble",
+   -16
+  ]
+ ],
  "establish": [],
  "depth": {
   "pg05": [
    "p1"
   ],
   "pg06": [
+   "p1"
+  ],
+  "pg09": [
    "p1"
   ],
   "pg10": [
@@ -182,5 +196,15 @@
  "whip": [
   "pg15",
   "pg16"
- ]
+ ],
+ "depth_rect": {
+  "pg09": {
+   "p1": [
+    0.4,
+    0.005,
+    0.995,
+    0.995
+   ]
+  }
+ }
 }
