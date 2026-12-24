@@ -50,3 +50,4 @@ docs/voice/comics/**/design.log
 comics/voice_tests/*/vo.log
 comics/voice_tests/done.flag
 comics/voice_tests/*.mp3
+comics/*/layers/

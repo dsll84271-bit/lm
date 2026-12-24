@@ -54,6 +54,80 @@ def esc(t):
     return t.replace("&", "&amp;").replace("<", "&lt;")
 
 
+_REMBG = _LAMA = None
+def depth_layers(ep, crop, key):
+    """Split a panel into a cut-out foreground (RGBA) and a background with the subject painted out (LaMa).
+    Cached in <episode>/layers. Returns (bg_path, fg_path) or None when the cut-out is unusable."""
+    import numpy as np, cv2, hashlib
+    cache = ep / "layers"; cache.mkdir(exist_ok=True)
+    h = hashlib.md5(crop.tobytes()).hexdigest()[:10]
+    fgp, bgp = cache / f"{key}_{h}_fg.png", cache / f"{key}_{h}_bg.jpg"
+    if not (fgp.exists() and bgp.exists()) and not (cache / f"{key}_{h}.none").exists():
+        tmp = cache / "_crop.png"; crop.save(tmp)          # the cut-out model needs ~9 GB: run it in its own process
+        r = subprocess.run([sys.executable, __file__, "--layers", str(tmp), str(fgp), str(bgp), key], capture_output=True, text=True)
+        print("\n".join(l for l in (r.stdout + r.stderr).splitlines() if l.startswith("  ") or "Error" in l))
+        if not fgp.exists():
+            (cache / f"{key}_{h}.none").write_text("")
+    return (bgp, fgp) if fgp.exists() and bgp.exists() else None
+
+
+def make_layers(crop, fgp, bgp, key):
+    import numpy as np, cv2
+    global _REMBG, _LAMA
+    from rembg import remove, new_session
+    if _REMBG is None:
+        _REMBG = new_session("birefnet-general")
+    small = crop.copy(); small.thumbnail((1024, 1024))
+    m = np.array(remove(small, session=_REMBG, only_mask=True).convert("L").resize(crop.size, Image.BILINEAR)).astype(np.float32) / 255
+    cov = (m > .5).mean()
+    if not .02 < cov < .7:                    # comic-trained cut-out
+        del _REMBG; _REMBG = new_session("isnet-anime")
+        m = np.array(remove(small, session=_REMBG, only_mask=True).convert("L").resize(crop.size, Image.BILINEAR)).astype(np.float32) / 255
+        cov = (m > .5).mean(); print(f"  {key}: anime cut-out {cov:.0%}")
+    if not .02 < cov < .7:                    # depth split: the nearest part of the picture
+        from transformers import pipeline
+        import torch
+        dp = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device="cpu")
+        d = dp(small)["predicted_depth"]
+        d = torch.nn.functional.interpolate(d[None] if d.dim() == 3 else d[None, None], size=crop.size[::-1], mode="bicubic")[0, 0].numpy()
+        d = (d - d.min()) / (d.max() - d.min() + 1e-9)
+        thr = np.quantile(d, .62)
+        m = cv2.GaussianBlur(((d > thr).astype(np.uint8) * 255), (0, 0), 3).astype(np.float32) / 255
+        n_, lab, st, _ = cv2.connectedComponentsWithStats((m > .5).astype(np.uint8))
+        if n_ > 1:                            # keep the biggest near blob only
+            big = 1 + int(np.argmax(st[1:, 4])); m = m * (lab == big)
+        cov = (m > .5).mean(); print(f"  {key}: depth split {cov:.0%}")
+    if not .02 < cov < .7:
+        print(f"  {key}: cut-out covers {cov:.0%}, no depth")
+        return
+    src = np.array(crop)
+    H_, W_ = m.shape
+    k = max(3, int(min(H_, W_) * .035)) | 1
+    hole = cv2.dilate((m > .3).astype(np.uint8), np.ones((k, k), np.uint8)) > 0
+    if _LAMA is None:
+        import onnxruntime as ort
+        from huggingface_hub import hf_hub_download
+        _LAMA = ort.InferenceSession(hf_hub_download("Carve/LaMa-ONNX", "lama_fp32.onnx"), providers=["CPUExecutionProvider"])
+    i = cv2.resize(src, (512, 512), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    mm = (cv2.resize(hole.astype(np.uint8) * 255, (512, 512)) > 0).astype(np.float32)
+    out = _LAMA.run(None, {"image": i.transpose(2, 0, 1)[None], "mask": mm[None, None]})[0][0].transpose(1, 2, 0)
+    out = out * 255 if out.max() <= 1.5 else out
+    out = cv2.resize(np.clip(out, 0, 255).astype(np.uint8), (W_, H_), interpolation=cv2.INTER_CUBIC)
+    bg = np.where(hole[..., None], out, src)
+    Image.fromarray(bg).save(bgp, quality=92)
+    a = cv2.GaussianBlur(np.clip((m - .3) / .4, 0, 1), (0, 0), 1.2)   # hard edges: no ghostly half-see-through figures
+    Image.fromarray(np.dstack([src, (a * 255).astype(np.uint8)])).save(fgp)
+    print(f"  {key}: depth layers, subject {cov:.0%}")
+
+
+def bright_spot(crop):
+    """Where the light is: centre of the brightest blurred region, as percentages."""
+    import numpy as np
+    g = np.array(crop.convert("L").resize((64, 64)).filter(ImageFilter.GaussianBlur(6)), dtype=np.float32)
+    y, x = np.unravel_index(np.argmax(g), g.shape)
+    return x / 64 * 100, y / 64 * 100
+
+
 def word_time(words, phrase, a, b):
     """Start time of the first occurrence of phrase (case/punctuation-insensitive) spoken inside [a, b)."""
     import re
@@ -103,6 +177,8 @@ def overlays(edit, pages, D):
                 continue
             t0 += .25
             d = min(3.6, max(2.2, b - t0 - .2))
+            nxt = min([st for st in starts if st > t0 + .1] + [b])      # never outstay the panel it names
+            d = max(1.4, min(d, nxt - t0 + .1))
             cid = f"lab{k}_{j}"
             els.append(f'<div id="{cid}" class="clip ov" data-start="{t0:.3f}" data-duration="{d:.3f}" data-track-index="8">'
                        f'<div id="{cid}i" class="lab" style="opacity:0"><b>{esc(name)}</b><i>{esc(sub)}</i></div></div>')
@@ -152,6 +228,9 @@ def mix_audio(ep, film, edit, pages, D, sfx, words_g=()):
 
 
 def main():
+    if sys.argv[1] == "--layers":
+        make_layers(Image.open(sys.argv[2]).convert("RGB"), Path(sys.argv[3]), Path(sys.argv[4]), sys.argv[5])
+        return
     ep = Path(sys.argv[1]).resolve()
     film = ep / "film"
     media = film / "assets" / "media"
@@ -168,7 +247,7 @@ def main():
     D = round(tj["seconds"], 3)
     els, js, report = [], [], []
     edit = json.loads((ep / "edit.json").read_text()) if (ep / "edit.json").exists() else {}
-    sfx, pages = [], []
+    sfx, pages, spans = [], [], []
     wf = ep / "voiceover" / "words.json"
     words = json.loads(wf.read_text()) if wf.exists() else []
     for si, shot in enumerate(tj["shots"]):
@@ -216,7 +295,7 @@ def main():
                 end = starts[hi] if hi < len(starts) else b - .6
                 for j in range(lo + 1, hi):
                     starts[j] = starts[lo] + (end - starts[lo]) * (j - lo) / (hi - lo)
-        if pid in edit.get("establish", []) and len(starts) > 1 and starts[1] - a > 4:
+        if pid in edit.get("establish", []) and len(starts) > 1 and starts[1] - a > 2.8:
             # whole page first (1.5 s), then the camera dives into panel 1
             fs = min(1000 / H, 1700 / W)
             im.convert("RGB").save(media / f"{pg}full.jpg", quality=90)
@@ -242,7 +321,7 @@ def main():
             cid = f"{pg}c{pi:02d}"
             # size + camera move inside the box
             fit = min(BOX_W / cw, BOX_H / ch)
-            if ch * (BOX_W / cw) > BOX_H * 1.35:            # tall: fit width, pan down
+            if ch / cw > 1.3 and ch * (BOX_W / cw) > BOX_H * 1.35:   # truly tall: fit width, pan down
                 sc = min(BOX_W / cw, MAXZ)
                 w_, h_ = cw * sc, min(ch * sc, BOX_H)
                 y_from, y_to = (ch * sc - h_) / 2, -(ch * sc - h_) / 2
@@ -257,11 +336,42 @@ def main():
                 w_, h_ = cw * sc, ch * sc
                 move = ('{scale:1}', '{scale:1.06', "")
             first = pi == 0
+            key = f"p{pi + 1}"
+            inner = f'<img src="assets/media/{name}" alt=""/>'
+            dl = depth_layers(ep, crop, f"{pid}_{key}") if key in edit.get("depth", {}).get(pid, []) else None
+            if dl:                                           # 2.5D: subject and background drift apart
+                shutil.copy(dl[0], media / f"{cid}_bg.jpg"); shutil.copy(dl[1], media / f"{cid}_fg.png")
+                inner = (f'<img id="{cid}b" src="assets/media/{cid}_bg.jpg" alt=""/>'
+                         f'<img id="{cid}f" src="assets/media/{cid}_fg.png" alt=""/>')
+                dx = cw * sc * .022
+                js.append(f'tl.fromTo("#{cid}b",{{x:{dx * .5:.1f},scale:1.03}},{{x:{-dx * .5:.1f},scale:1.03,duration:{du:.3f},ease:"sine.inOut",immediateRender:false}},{t0:.3f});')
+                js.append(f'tl.fromTo("#{cid}f",{{x:{-dx:.1f},scale:1}},{{x:{dx:.1f},scale:1.06,duration:{du:.3f},ease:"sine.inOut",immediateRender:false}},{t0:.3f});')
+            if key in edit.get("glow", {}).get(pid, []):     # the light breathes
+                gx, gy = bright_spot(crop)
+                inner += (f'<div id="{cid}g" class="glow" style="opacity:0;background:radial-gradient(circle at {gx:.0f}% {gy:.0f}%,'
+                          f'#f4e9ffd0,#a98bff66 22%,#0000 55%)"></div>')
+                n = max(0, int(du / 1.1) - 1)
+                js.append(f'tl.fromTo("#{cid}g",{{opacity:.08}},{{opacity:.55,duration:1.1,ease:"sine.inOut",repeat:{n},yoyo:true,immediateRender:false}},{t0:.3f});')
+            for si_, sp in enumerate(edit.get("spot", {}).get(pid, {}).get(key, [])):   # spotlight on the bubble being talked about
+                ref, (x0, y0, x1, y1) = sp[0], sp[1]
+                ts = word_time(words, ref, a, b)
+                if ts is None:
+                    continue
+                sid = f"{cid}s{si_}"
+                inner += (f'<div id="{sid}" class="spot" style="opacity:0;left:{x0}%;top:{y0}%;width:{x1 - x0}%;height:{y1 - y0}%"></div>')
+                hold = sp[2] if len(sp) > 2 else 2.2
+                js.append(f'tl.fromTo("#{sid}",{{opacity:0,scale:1.25}},{{opacity:1,scale:1,duration:.3,ease:"power3.out",immediateRender:false}},{ts - .05:.3f});')
+                js.append(f'tl.fromTo("#{sid}",{{opacity:1}},{{opacity:0,duration:.4,ease:"none",immediateRender:false}},{min(ts + hold, t1 - .5):.3f});')
+            spans.append((cid, t0, t1))
             els.append(f'<div id="{cid}" class="clip panel" data-start="{t0:.3f}" data-duration="{du:.3f}" data-track-index="{1 + pi % 2}" '
                        f'style="z-index:{10 + pi}"><div id="{cid}m" class="mover" style="width:{w_:.0f}px;height:{h_:.0f}px;'
-                       f'left:{(1920 - w_) / 2:.0f}px;top:{(1080 - h_) / 2:.0f}px"><img id="{cid}i" src="assets/media/{name}" alt="" style="width:{cw * sc:.0f}px;height:{ch * sc:.0f}px;left:{(w_ - cw * sc) / 2:.0f}px;top:{(h_ - ch * sc) / 2:.0f}px"/></div></div>')
+                       f'left:{(1920 - w_) / 2:.0f}px;top:{(1080 - h_) / 2:.0f}px"><div id="{cid}i" class="lay" style="width:{cw * sc:.0f}px;height:{ch * sc:.0f}px;left:{(w_ - cw * sc) / 2:.0f}px;top:{(h_ - ch * sc) / 2:.0f}px">{inner}</div></div></div>')
             # entrance: a whip from the right for a new page, otherwise a slide up
-            if first:
+            if first and pid in edit.get("rewind", []):    # going back in time: the page arrives from the left
+                js.append(f'tl.fromTo("#{cid}m",{{xPercent:-120,opacity:1}},{{xPercent:0,duration:.42,ease:"power3.out",immediateRender:false}},{t0:.3f});')
+            elif first and pid in edit.get("whip", []):    # action: a fast whip with motion smear
+                js.append(f'tl.fromTo("#{cid}m",{{xPercent:110,skewX:-14,filter:"blur(14px)",opacity:1}},{{xPercent:0,skewX:0,filter:"blur(0px)",duration:.24,ease:"power4.out",immediateRender:false}},{t0:.3f});')
+            elif first:
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:120,opacity:1}},{{xPercent:0,duration:.38,ease:"power3.out",immediateRender:false}},{t0:.3f});')
                 js.append(f'tl.fromTo("#{pg}",{{opacity:0}},{{opacity:1,duration:.3,ease:"none",immediateRender:false}},{a:.3f});')
             else:
@@ -274,8 +384,19 @@ def main():
                     js.append(f'tl.fromTo("#{cid}m",{{scale:1}},{{scale:{pu[1]},duration:.22,ease:"power4.out",immediateRender:false}},{tp:.3f});')
             if pi + 1 < len(boxes):                          # slide away as the next one lands
                 js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-30,opacity:0,duration:.45,ease:"power2.in",immediateRender:false}},{starts[pi + 1]:.3f});')
-            elif si + 1 < len(tj["shots"]):                  # last panel of the page whips out left
-                js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-120,duration:.3,ease:"power3.in",immediateRender:false}},{b - .3:.3f});')
+            elif si + 1 < len(tj["shots"]):                  # last panel of the page whips out (right if the next page rewinds)
+                nxt = tj["shots"][si + 1]["id"]
+                if nxt in edit.get("rewind", []):
+                    js.append(f'tl.fromTo("#{cid}m",{{xPercent:0,skewX:0,filter:"blur(0px)"}},{{xPercent:120,skewX:-10,filter:"blur(10px)",duration:.32,ease:"power3.in",immediateRender:false}},{b - .32:.3f});')
+                    els.append(f'<div id="rw{si}" class="clip ov" data-start="{b - .4:.3f}" data-duration=".900" data-track-index="7">'
+                               f'<div id="rw{si}i" class="rew" style="opacity:0"><b>&#9664;&#9664;</b></div></div>')
+                    js.append(f'tl.fromTo("#rw{si}i",{{opacity:0}},{{opacity:1,duration:.12,ease:"none",immediateRender:false}},{b - .4:.3f});')
+                    js.append(f'tl.fromTo("#rw{si}i",{{opacity:1}},{{opacity:0,duration:.2,ease:"none",immediateRender:false}},{b + .25:.3f});')
+                    sfx.append([b - .4, "rew", 0, -15])
+                elif nxt in edit.get("whip", []):
+                    js.append(f'tl.fromTo("#{cid}m",{{xPercent:0,skewX:0,filter:"blur(0px)"}},{{xPercent:-110,skewX:14,filter:"blur(14px)",duration:.22,ease:"power4.in",immediateRender:false}},{b - .22:.3f});')
+                else:
+                    js.append(f'tl.fromTo("#{cid}m",{{xPercent:0}},{{xPercent:-120,duration:.3,ease:"power3.in",immediateRender:false}},{b - .3:.3f});')
     els_o, js_o = overlays(edit, pages, D)
     els += els_o; js += js_o
     for pid, line_i, edge, kind, gain in edit.get("hits", []):
@@ -288,6 +409,19 @@ def main():
             t = word_time(words, ref, a, b) if qid == pid else None
             if t is not None:
                 sfx.append([t, kind, 0, gain])
+    for n, (t, kind, _, gain) in enumerate(e for e in sfx if e[1] in ("boom", "braam")):
+        vis = [c for c, t0, t1 in spans if t0 <= t < t1]
+        if vis:
+            m = f"#{vis[-1]}m"
+            amp = 16 if kind == "boom" else 9
+            seq = [(amp, -amp * .6), (-amp * .8, amp * .5), (amp * .5, amp * .4), (-amp * .3, -amp * .3), (amp * .15, amp * .1), (0, 0)]
+            px, py = 0, 0
+            for k_, (x_, y_) in enumerate(seq):
+                js.append(f'tl.fromTo("{m}",{{x:{px},y:{py}}},{{x:{x_},y:{y_},duration:.045,ease:"none",immediateRender:false}},{t + k_ * .045:.3f});')
+                px, py = x_, y_
+        els.append(f'<div id="fl{n}" class="clip ov" data-start="{t:.3f}" data-duration=".600" data-track-index="9">'
+                   f'<div id="fl{n}i" class="flash" style="opacity:0"></div></div>')
+        js.append(f'tl.fromTo("#fl{n}i",{{opacity:.7}},{{opacity:0,duration:.5,ease:"power2.out",immediateRender:false}},{t:.3f});')
     mix_audio(ep, film, edit, pages, D, sfx, words)
     html = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
@@ -301,12 +435,20 @@ html,body{{width:1920px;height:1080px;overflow:hidden;background:#000}}
 .bg{{position:absolute;left:0;top:0;width:2150px;height:1210px}}
 .mover{{position:absolute;overflow:hidden;border-radius:4px;box-shadow:0 18px 60px #000c,0 0 0 4px #0008}}
 .mover img{{position:absolute}}
+.lay{{position:absolute}}
+.lay img{{position:absolute;left:0;top:0;width:100%;height:100%}}
+.glow{{position:absolute;inset:0;mix-blend-mode:screen}}
+.spot{{position:absolute;border-radius:22px;box-shadow:0 0 0 4000px #000a,0 0 0 5px #ffd35a,0 0 46px 10px #ffd35a99}}
+.flash{{position:absolute;inset:0;background:radial-gradient(#fff,#ffe8c0 45%,#ff9a5000 90%);mix-blend-mode:screen}}
+.rew{{position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff10 0 2px,#0000 2px 6px),#0003}}
+.rew b{{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font:900 220px/1 Montserrat,sans-serif;letter-spacing:-12px;text-shadow:0 0 30px #fff8,4px 0 #e23b2e,-4px 0 #3bb6e2}}
+.vig{{position:absolute;inset:0;z-index:150;pointer-events:none;background:radial-gradient(ellipse at center,#0000 55%,#0008 100%)}}
 .card{{background:linear-gradient(#262a33,#121418);color:#e8ebf0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px}}
 .card b{{font-size:120px;font-weight:900;color:#ffd35a}}
 .card span{{font-size:48px}}
 .ov{{position:absolute;inset:0;pointer-events:none;z-index:200}}
-.tag{{position:absolute;left:60px;top:44px;padding:10px 22px;border-radius:6px;background:#0009;color:#ffd35a;
-  font:800 26px Montserrat,sans-serif;letter-spacing:3px;border-left:5px solid #e23b2e}}
+.tag{{position:absolute;left:40px;top:16px;padding:6px 16px;border-radius:6px;background:#0009;color:#ffd35a;
+  font:800 20px Montserrat,sans-serif;letter-spacing:3px;border-left:5px solid #e23b2e}}
 .lab{{position:absolute;left:70px;bottom:92px;padding:18px 34px 20px 28px;background:linear-gradient(90deg,#000d,#0009 80%,#0000);
   border-left:8px solid #e23b2e}}
 .lab b{{display:block;color:#ffd35a;font:900 58px/1 Montserrat,sans-serif;letter-spacing:2px}}
@@ -318,6 +460,7 @@ html,body{{width:1920px;height:1080px;overflow:hidden;background:#000}}
 </style></head><body>
 <div id="root" data-composition-id="comic" data-width="1920" data-height="1080" data-duration="{D}">
 {chr(10).join(els)}
+<div class="vig"></div>
 <audio id="vo" class="clip" src="assets/mix.wav" data-start="0" data-duration="{D}" data-track-index="5"></audio>
 </div>
 <script>
