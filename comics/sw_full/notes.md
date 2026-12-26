@@ -147,3 +147,36 @@ Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
 - 2756 B71: "when I found one [slice] containing all the gems, I made sure Castle Doom was built in that section" -> AN INFINITY GAUNTLET for T'Challa: "it just may be the only thing on this world with which one can smite God" (KEY SPLASH)
 - 2757 B72: Castle Doom at night: Franklin rides Galactus's hand home; Sue's bedtime story. AVOID bottom-right panel (Sue chest framing); use top + bottom-left
 - 2758 B73: Sue tells the FF story with VICTOR swapped in for Reed: "And that's when you met Dad. That's when he saved us." (KEY: Doom rewrote his own history; Sue's face looks uncertain)
+- 2759 B74: Sue's version: "when it was forged, this world was a frightening place... there was a light... it was your father. He made a world from nothing... the day the Fantastic Four died and was replaced with something better... Uncle Johnny became the sun" (KEY: the rewritten origin). Use top + middle panels; AVOID bottom (Sue rear/curves)
+- 2760 B75: Shield detention: Ben Grimm IS the Shield wall ("God needed someone to keep the nightmares out"); Thanos: "your god put you here because he fears you... just as he feared the Torch... I know a secret"
+- 2761 B76: Thanos: "where I am from you are the closest friend of Doom's greatest enemy... Doom is a petty usurper of powers far grander than himself... Doom convinced you to live on your knees... are you going to die here..." (KEY Thanos line)
+- 2762 B77: "...or are you going to STAND UP?" Ben breaks out of the Shield, RRRUMBLE (KEY SPLASH)
+- 2763 B79 (B78 not shot): THE PROPHET: "This Doom is no god... he spoke of liberty, people pulled down their idols... marched his army to Castle Doom to cast out God himself. Who is this Prophet?"
+- 2764 B80: Prophet reveal: "It's me, you idiots. MAXIMUS!" "You followed me here to certain doom... to the very end of all that is. And it's going to be so... much... fun." (fun twist; battle in mist, no gore)
+## #5 ends / #6 starts somewhere here (Prophet war)
+- 2765 B81: Doom watches the armies from Galactus's height; Sue: "you can't fight how things are, my love"; Valeria: "you're wrong, Mom. This feels different. This is something more." Doom: "Summon my Thors." AVOID top panel (Black Swan rear)
+- 2766 B82: PROJECT 42: Maker: "Maximus and his army... with one hand we distract them... we slip a small team past them to steal the most valuable thing left of the multiverse" Star-Lord pilots ("Absolutely. Probably.") Reed: "they're not MY plans at all... can you hear me, T'Challa?"  <-- KEY heist plan
+- 2767 B83: T'Challa at Wakanda's army: "if we fail, this is the end... then I will see you on the other side, my friend... death is just a different kind of journey"
+- 2768 B84: Namor + T'Challa at the Shield; Siege Courageous; T'Challa uses gauntlet bombs
+- 2769 B85: BA-BOOOM blows a hole in the Shield wall: "what is on the other side of that wall?" "THE DEAD." (KEY)
+- 2770 B86: T'Challa recruits the zombie horde: "a second chance... come with me... together we will face a false god and strike him down". AVOID: zombie faces gross-ish; keep top panel short, it's ok (no gore). Skip bottom-right (brains joke)
+- 2771 B87: zombie army chants "GLORY AND HONOR!" (use bottom crowd splash only; AVOID top-left THUNK impale panel)
+- 2772 B88: Castle Doom battle; Maximus "embrace the end!"; Sinister: "tell your clones we're switching sides" (betrayal setup). AVOID mid panel (monster maul)
+- 2773 B89: Sinister's army turns on the Goblin Queen BOOOM; Captain Marvel WHAM "this is about betrayal". AVOID (Goblin Queen outfit / downed pose) -> skip page or crop top-left only
+- 2774 B90: ZZAAAK: Sinister blasted; axe in Sinister (HURK) — VIOLENT; skip
+- 2775 B91: Apocalypse holds Sinister's severed head — SKIP (gore)
+- 2776 B92: DOOMGARD Citadel of the Thors: "the worthy"; Franklin: "the Thors have arrived"; Sue: "...but where is your host?" (good establishing splash)
+- 2777 B93: THE GREAT HALL: Thors brawl; Jane Thor: "the newcomer speaks the truth about All-Father Doom"
+- 2778 B94: Jane Thor: "You have been deceived. God Doom is not great... he is not even GOOD! Who will come with me?" -> Thors fly out (KEY SPLASH: Thors turn)
+- 2779 B95: "...so that we might smite God?" Thors attack the Barons; Doom: "I am betrayed. Again." (KEY close-up eye). AVOID bottom-left (Black Swan cleavage) -> use top splash + right eye panel
+- 2780 B96: Sinister/Apocalypse; skip (bloody)
+- 2781 B97: "For the Maestro is here": Maestro's sky-ship; "Worldbreakers... GO!"
+- 2782 B98: "BREAK THE WORLD." Hulk army SMASH (big splash; fine)
+- 2783 B99: chaos battle (AVOID: Sinister bleeding w/ arrows) — skip; use bottom ship panel only
+- 2784 B100: Star-Lord's ship flies the Project 42 team (Reed/Maker) to Castle Doom; a Hulk hits the ship; "we've lost our aft engines" (end of vol B = #6 end?)
+
+## VOL C (reader resets "Page 1/83") — final issues (#7-9)
+- 2785 C1: Maestro: "Can you see me from your castle, Doom?... I am coming for you, God..." then Ben Grimm (giant) KA-BOOM smashes the Maestro's ship: "clearly imma giant orange guy on his way to settle old scores" (great fun beat)
+- 2786 C2: Castle Doom shaken: Sue: "Oh, Ben. What are you doing?" Valeria: "I think it's too late, Mom." AVOID bottom-right (Valeria/Swan framing); use top splash + top-left Sue/Doom
+- 2787 C3: Terrax vs Galactus; Ben: "Hey dummy, I hope you like getting your butt kicked" (Ben vs Galactus-sentinel)
+- 2788 C4: Reed + Maker land in Castle Doom; Star-Lord left with ship "all alone in this creepy castle" (minor; mild language in balloon -> don't show that panel)
