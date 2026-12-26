@@ -38,14 +38,18 @@ def spell(n):
     if n < 1000000: return spell(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + spell(n % 1000))
     return str(n)
 
+# the same word as the script, spelled another way by whisper: not a misread
+ALIAS = {"sioux": "sue", "steven": "stephen", "grim": "grimm", "reese": "reece", "susie": "suzie", "mr": "mister",
+         "tachala": "t'challa", "tchalla": "t'challa", "thor's": "thors", "maker's": "maker"}
+
 def toks(t):
     t = t.lower().replace("-", " ")
     t = re.sub(r"(?<=\d),(?=\d{3})", "", t)
     out = []
     for w in re.findall(r"[a-z0-9']+", t):
-        w = NUM.get(w, w)
+        w = ALIAS.get(NUM.get(w, w), NUM.get(w, w))
         out += (spell(int(w)) if w.isdigit() else w).split()
-    return [x for x in out if x != "and"]
+    return [x for x in out if x not in ("and", "an")]
 
 def score(target, got):
     """Share of the target's words heard in order (difflib), penalising extra words such as a spoken 'dot'."""
@@ -103,16 +107,17 @@ for s in shots:
                 spoken = re.sub(rf"\b{re.escape(a)}\b", b, spoken)
             key = hashlib.md5((spoken + cfg["_ref"] + "|refmode").encode()).hexdigest()[:12]
             f = out / "lines" / f"{key}.wav"
+            redo = 0
             if f.exists():                            # re-check old takes too; drop any a listener would mishear
                 w0, sr0 = sf.read(f, dtype="float32")
                 if score(spoken, heard(w0, sr0)) < .95:
-                    f.unlink()
+                    f.unlink(); redo = 4                # and try new seeds, not the four that already lost
             if not f.exists():
                 if model is None:
                     model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
                     SR = model.tts_model.sample_rate
                 best = None
-                for attempt in range(4):              # re-record a phrase until every word is heard right
+                for attempt in range(redo, redo + 4):              # re-record a phrase until every word is heard right
                     torch.manual_seed((int(key, 16) + 7919 * attempt) % 2**31)
                     # isolated reference mode: continuing the reference clip leaks its last word into each phrase
                     w = model.generate(text=spoken, reference_wav_path=ref, cfg_value=2.0, inference_timesteps=10)
