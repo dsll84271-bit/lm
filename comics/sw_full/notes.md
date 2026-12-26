@@ -180,3 +180,33 @@ Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
 - 2786 C2: Castle Doom shaken: Sue: "Oh, Ben. What are you doing?" Valeria: "I think it's too late, Mom." AVOID bottom-right (Valeria/Swan framing); use top splash + top-left Sue/Doom
 - 2787 C3: Terrax vs Galactus; Ben: "Hey dummy, I hope you like getting your butt kicked" (Ben vs Galactus-sentinel)
 - 2788 C4: Reed + Maker land in Castle Doom; Star-Lord left with ship "all alone in this creepy castle" (minor; mild language in balloon -> don't show that panel)
+- 2789 C5: Giant Ben vs Galactus (Franklin's sentinel): "You wish, squirt. Time for bed." Sue: "Franklin!... it's like a nightmare, Victor." Doom: "Grimm was the Shield... and if the Shield has fallen..." (KEY: Galactus is Franklin's)
+- 2790 C6: Doom: "Yes. Here they come..." — the Annihilation Horde pours in (Annihilus/Thanos riders). Doom teleports (ZIMM) "Victor?" — top panel has zombies (mild; ok brief)
+- 2791 C7: Franklin: "God is here--MY FATHER--and he is totally in a bad mood." Ben: "You said he's your father... you mean DOOM?" "Yeah." (KEY irony)
+- 2792 C8: Ben: "So that makes you Suzie's kid?" "Franklin von Doom" — "this just ain't gonna have a happy ending, is it?... You do whatcha gotta do, kiddo." Galactus ZZAAK blasts Ben (KEY emotional)
+- 2793 C9: Sue & Valeria: "This is some show... like theater." Val: "Do you love me more than anything? No matter what?" "You're my daughter, Valeria." "Then come with me..." (KEY: Valeria takes Sue to the truth)
+- 2794 C10: Black Swan confronts Star-Lord at the ship (AVOID: Swan outfit middle panel) -> skip or crop Star-Lord only bottom-left
+- 2795 C11: Star-Lord beaten by Black Swan (blood + outfit) -> SKIP
+- 2796 C12: "Say hello to my little friend" -> Groot seed; giant roots; "I... I..." (AVOID middle-top panel Swan) -> use bottom wide only
+- 2797 C13: "I. AM. GROOT!" World-Tree Groot explodes out of Castle Doom (KEY fun splash; safe) + Franklin: "Now this looks like trouble."
+- 2798 C14: Val leads Sue: "I think we've been lied to. For a very long time." -> finds Reed: "Hello, Susan." (KEY: Sue meets Reed). AVOID middle panel (rear view) -> use top-right faces + bottom Reed close-up
+- 2799 C15: Doom vs Annihilation Horde; Thanos: "ENOUGH!" Doom: "You have brought down the wall... for what? This?" (good)
+- 2800 C16: Doom offers Thanos Baron of the Waste; Thanos: "You are a weak god. A pretender. It is YOU who should bow before ME." Doom: "And do you have an Infinity Gauntlet now?" Thanos: "I do not... yet I remain Thanos." (KEY face-off)
+- 2801 C17: Doom crushes Thanos (HURK; skeleton = Thanos killed) "That appears... untrue." AVOID bottom (bloody skull) -> use top panel + implied (KEY: Doom kills Thanos)
+- 2802 C18: Annihilus told to "devour them"; FWASSSH — Captain Marvel: "What now?" "There's something coming through!" (golden Siege gate opens)
+- 2803 C19: Doom: "No." The dead pour through the gate; AVOID zombie crowd close; use top Doom eye panel + "VICTOR!" panel
+- 2804 C20: KEY SPLASH: Black Panther w/ Infinity Gauntlet + Namor walk out of the light: "Your reign is over... and it ends with us." (BEST shot in the book)
+- 2805 C21: Doom: "You orchestrated this, didn't you?" Namor: "It's over, Victor." Doom offers New Atlantis/Wakanda; T'Challa: "A fake kingdom, on a manufactured world... raising a new Wakanda requires a vision you just don't possess." Doom: "The fallen king of Wakanda... reborn as a messiah?" AVOID top-left zombie inset
+- 2806 C22: Namor: "I always assumed everyone would prefer it be ME this time." Doom: "You thought wrong." T'Challa: "Goodbye, Victor." (crop out zombie on right of mid splash)
+- 2807 C23: Namor smashes Doom (KRSSHH) with Siege trident; "It can't be that easy." "It won't be." Doom: "That. Hurt."
+- 2808 C24: T'Challa blasts Doom with the Gauntlet; Doom: "pain often brings clarity... you have my full attention." "Good. Then let's get started." Doom: "Let us finish this... and do so as GODS..." battle "on the earth, in the sky, and the heavens above" (KEY: Gauntlet vs God)
+- 2809 C25: Sue meets Reed: "YOU! I remember you... You murdered Stephen Strange." Reed: "It was Doom." "You mean God." "I mean VICTOR." (KEY face close-up)
+- 2810 C26: Maker/Reed attack: "however well-intentioned this world of his is, I mean to put things back the way they are supposed to be... end this charade." Reed: "This is not the life we are supposed to have. Not Val. Not me. And certainly not you, Susan." "Who are you? Really?" "My name is Reed Richards... and I'm the one who fixes things." (KEY line)
+- 2811 C27: Panther vs Owen's Battleworld? Reed & Maker reach Molecule Man ("Owen"): "Find the quietest place... you can hear the screaming." Owen: "Did you bring me something to eat, Reeds?" (KEY: reaching the battery)
+- 2812 C28: "So this is the battery? The repository for all of Doom's power?" "Yes." Maker: "please excuse us for a moment" — Maker traps Reed in a temporal bubble with... (KEY twist setup: Maker betrays)
+- 2813 C29: Maker betrays Reed: "I could apologize for this betrayal... who's interested in a weepy god? ME." Owen kills/slices the Maker (HURK; "holistically enjoy pizza... comes in slices") — AVOID last panel (dismemberment); ok top panels. KEY: Maker wants to be god, Owen stops him
+- 2814 C30: Owen: "Reed. You better buck up, cowboy... he's going to be here soon." Doom CRUNCHES the Gauntlet on T'Challa: "Now we're done... What have you gained? NOTHING." (KEY) AVOID bottom-right (bloody T'Challa face)
+- 2815 C31: Doom: "Why are you smiling at me, T'Challa?" T'Challa: "Because we were biding time... reeks of machination." Doom: "This is all a distraction." Doom teleports to the quiet place (light beam). AVOID T'Challa bloody panel; use Doom eye + wide
+- 2816 C32: Doom arrives; Sue & Val there: "Is it true, Victor? Is all of it true?" Doom: "Trust me as you always have--" Sue: "Like Stephen trusted you?" "I'm sorry, Susan. I tried." (KEY heartbreak) AVOID rear-view panels; use Doom face top-left, Sue mid-left
+- 2817 C33: Doom vs Reed at the battery: "RICHARDS! you're a meddler." Reed: "I came to convince Owen there's a better solution than you." Doom: "I saved millions, Reed... You couldn't even save your family." Reed: "How dare you." Doom: "I dared to choose... and now I'll choose for you as well." SNAP (KEY)
+- 2818 C34: Owen (Molecule Man) removes Doom's power: "Did you bring me something to eat, Victor? No. Then that makes the two of you EQUAL." Reed charges RRAARR: "Fair's fair, right?" "Things aren't so easy when you're not omnipotent, are they?" (KEY TURN: powers stripped)
