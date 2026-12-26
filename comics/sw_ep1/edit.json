@@ -1,0 +1,517 @@
+{
+ "tag": "SECRET WARS \u00b7 2015",
+ "moods": {
+  "i2849": "epic",
+  "i2804": "epic",
+  "i2785b": "epic",
+  "i2703": "dark",
+  "pg05": "mystery",
+  "pg06": "mystery",
+  "pg07": "epic",
+  "pg08": "dark",
+  "pg09": "dark",
+  "pg10": "dark",
+  "pg12": "rise",
+  "pg13": "rise",
+  "pg14": "rise",
+  "pg15": "epic",
+  "pg16": "epic",
+  "pg17": "dark",
+  "i2600": "epic",
+  "i2608": "epic",
+  "i2602": "dark",
+  "i2604": "dark",
+  "i2614": "dark",
+  "i2615": "dark",
+  "i2616": "dark",
+  "i2613": "rise",
+  "i2617": "elegy",
+  "i2623": "mystery",
+  "i2624": "mystery",
+  "i2625": "mystery",
+  "i2626": "mystery",
+  "i2629": "mystery",
+  "i2630": "mystery",
+  "i2635": "mystery",
+  "i2664": "mystery",
+  "i2667": "mystery",
+  "i2639": "dark",
+  "i2640": "dark",
+  "i2646": "dark",
+  "i2648": "dark",
+  "i2650": "dark",
+  "i2652": "dark",
+  "i2657": "dark",
+  "i2669": "mystery",
+  "i2670": "mystery",
+  "i2674": "mystery",
+  "i2693": "mystery",
+  "i2678": "elegy",
+  "i2679": "elegy",
+  "i2682": "rise",
+  "i2685": "rise",
+  "i2686": "rise",
+  "i2689": "rise",
+  "i2701": "epic",
+  "i2702": "epic",
+  "i2703b": "epic",
+  "i2705": "epic",
+  "i2706": "epic",
+  "i2708": "dark",
+  "i2709": "elegy",
+  "i2712": "elegy",
+  "i2716": "mystery",
+  "i2717": "mystery",
+  "i2725": "mystery",
+  "i2727": "mystery",
+  "i2729": "mystery",
+  "i2742": "dark",
+  "i2744": "dark",
+  "i2746": "dark",
+  "i2748": "dark",
+  "i2761": "dark",
+  "i2756": "rise",
+  "i2758": "elegy",
+  "i2759": "elegy",
+  "i2760": "elegy",
+  "i2762": "epic",
+  "i2764": "epic",
+  "i2766": "epic",
+  "i2769": "epic",
+  "i2771": "epic",
+  "i2778": "epic",
+  "i2779": "epic",
+  "i2782": "epic",
+  "i2784": "epic",
+  "i2785": "epic",
+  "i2789": "epic",
+  "i2790": "epic",
+  "i2797": "epic",
+  "i2803": "epic",
+  "i2804b": "epic",
+  "i2805": "epic",
+  "i2807": "epic",
+  "i2808": "epic",
+  "i2817": "epic",
+  "i2818": "epic",
+  "i2819": "epic",
+  "i2823": "epic",
+  "i2791": "elegy",
+  "i2792": "elegy",
+  "i2793": "elegy",
+  "i2816": "elegy",
+  "i2798": "warm",
+  "i2800": "dark",
+  "i2801": "dark",
+  "i2812": "dark",
+  "i2813": "dark",
+  "i2814": "dark",
+  "i2815": "dark",
+  "i2820": "dark",
+  "i2821": "dark",
+  "i2822": "dark",
+  "i2809": "rise",
+  "i2810": "rise",
+  "i2829": "rise",
+  "i2831": "rise",
+  "i2833": "rise",
+  "i2835": "rise",
+  "i2820b": "rise",
+  "i2838": "warm",
+  "i2839": "warm",
+  "i2840": "warm"
+ },
+ "cards": {
+  "pg07": [
+   "SECRET WARS #1",
+   "Jonathan Hickman \u00b7 Esad Ribi\u0107 \u00b7 2015"
+  ],
+  "i2623": [
+   "BATTLEWORLD",
+   "Chapter 2"
+  ],
+  "i2669": [
+   "GOD'S SECRET",
+   "Chapter 3"
+  ],
+  "i2712": [
+   "THE REBELLION",
+   "Chapter 4"
+  ],
+  "i2785": [
+   "THE FALL OF GOD",
+   "Chapter 5"
+  ],
+  "i2829": [
+   "EVERYTHING LIVES",
+   "Epilogue"
+  ]
+ },
+ "labels": {
+  "pg06": [
+   [
+    "p2",
+    "THE BEYONDERS",
+    "beings from outside reality"
+   ]
+  ],
+  "pg08": [
+   [
+    "p3",
+    "NICK FURY",
+    "Earth-1610 \u00b7 the Ultimate universe"
+   ]
+  ],
+  "pg09": [
+   [
+    "p1",
+    "THE MAKER",
+    "an evil Reed Richards \u00b7 Earth-1610"
+   ]
+  ],
+  "pg10": [
+   [
+    "p4",
+    "THANOS",
+    "part of the Maker's Cabal"
+   ]
+  ],
+  "pg13": [
+   [
+    "p2",
+    "REED RICHARDS",
+    "Mister Fantastic \u00b7 Earth-616"
+   ]
+  ],
+  "i2604": [
+   [
+    "p1",
+    "MILES MORALES",
+    "Spider-Man \u00b7 Earth-1610"
+   ]
+  ],
+  "i2613": [
+   [
+    "p1",
+    "THE LIFE RAFT",
+    "Reed's last-chance ship"
+   ]
+  ],
+  "i2626": [
+   [
+    "p1",
+    "GOD DOOM",
+    "ruler of Battleworld"
+   ]
+  ],
+  "i2640": [
+   [
+    "p1",
+    "SHERIFF STRANGE",
+    "Doom's right hand"
+   ]
+  ],
+  "i2664": [
+   [
+    "p1",
+    "THANOS",
+    "and the Cabal"
+   ]
+  ],
+  "i2717": [
+   [
+    "p1",
+    "OWEN REECE",
+    "the Molecule Man"
+   ]
+  ],
+  "i2764": [
+   [
+    "p1",
+    "MAXIMUS",
+    "the mad Inhuman"
+   ]
+  ],
+  "i2778": [
+   [
+    "p3",
+    "JANE FOSTER",
+    "Thor"
+   ]
+  ],
+  "i2782": [
+   [
+    "p1",
+    "THE MAESTRO",
+    "an evil future Hulk"
+   ]
+  ],
+  "i2804b": [
+   [
+    "p1",
+    "BLACK PANTHER",
+    "+ an Infinity Gauntlet"
+   ]
+  ]
+ },
+ "hits": [
+  [
+   "pg06",
+   3,
+   "end",
+   "boom",
+   -9
+  ],
+  [
+   "pg12",
+   0,
+   "start",
+   "braam",
+   -13
+  ],
+  [
+   "i2849",
+   0,
+   "start",
+   "braam",
+   -13
+  ],
+  [
+   "i2626",
+   0,
+   "start",
+   "braam",
+   -13
+  ],
+  [
+   "i2762",
+   0,
+   "start",
+   "rumble",
+   -14
+  ],
+  [
+   "i2804b",
+   0,
+   "start",
+   "braam",
+   -12
+  ],
+  [
+   "i2818",
+   2,
+   "start",
+   "braam",
+   -13
+  ],
+  [
+   "i2823",
+   0,
+   "start",
+   "boom",
+   -9
+  ]
+ ],
+ "cues": {
+  "pg06": [
+   "That light",
+   "And Doom"
+  ],
+  "pg08": [
+   "Ultimate universe",
+   "Nick Fury"
+  ],
+  "pg09": [
+   "And he tells"
+  ],
+  "pg10": [
+   "He's run",
+   "He just needs",
+   "including Thanos"
+  ],
+  "pg13": [
+   "The real one",
+   "He's built"
+  ],
+  "pg15": [
+   "and honestly",
+   "For a minute"
+  ],
+  "pg16": [
+   "the Guardians",
+   "Storm",
+   "Thor"
+  ],
+  "pg17": [
+   "And it's about"
+  ]
+ },
+ "punch": {
+  "pg06": {
+   "p3": [
+    "two words",
+    1.14
+   ]
+  },
+  "pg17": {
+   "p2": [
+    "look small",
+    1.12
+   ]
+  },
+  "i2648": {
+   "p6": [
+    "his wife",
+    1.12
+   ]
+  },
+  "i2686": {
+   "p6": [
+    "saved us all",
+    1.1
+   ]
+  },
+  "i2762": {
+   "p1": [
+    "stand up",
+    1.12
+   ]
+  },
+  "i2840": {
+   "p2": [
+    "Everything lives",
+    1.1
+   ]
+  },
+  "i2727": {
+   "p1": [
+    "Doom.",
+    1.12
+   ]
+  }
+ },
+ "drops": [
+  [
+   "pg06",
+   "They ask",
+   4.2
+  ],
+  [
+   "i2617",
+   "And his family",
+   4.0
+  ],
+  [
+   "i2709",
+   "So Doom kills",
+   4.0
+  ],
+  [
+   "i2823",
+   "And Battleworld",
+   2.5
+  ]
+ ],
+ "phits": [
+  [
+   "pg17",
+   "look small",
+   "rumble",
+   -16
+  ]
+ ],
+ "establish": [
+  "i2623",
+  "i2639",
+  "i2693",
+  "i2817"
+ ],
+ "depth": {
+  "pg05": [
+   "p1"
+  ],
+  "pg06": [
+   "p1"
+  ],
+  "pg09": [
+   "p1"
+  ],
+  "pg10": [
+   "p4"
+  ],
+  "pg16": [
+   "p1"
+  ],
+  "i2626": [
+   "p1"
+  ],
+  "i2804": [
+   "p1"
+  ],
+  "i2804b": [
+   "p1"
+  ],
+  "i2664": [
+   "p1"
+  ],
+  "i2797": [
+   "p1"
+  ]
+ },
+ "glow": {
+  "pg05": [
+   "p1"
+  ],
+  "pg06": [
+   "p2"
+  ],
+  "i2804b": [
+   "p1"
+  ]
+ },
+ "spot": {
+  "pg06": {
+   "p2": [
+    [
+     "They ask who",
+     [
+      73,
+      83,
+      92,
+      93
+     ],
+     2.2
+    ]
+   ],
+   "p3": [
+    [
+     "two words",
+     [
+      80,
+      57,
+      92,
+      95
+     ],
+     2.6
+    ]
+   ]
+  }
+ },
+ "rewind": [
+  "pg08"
+ ],
+ "whip": [
+  "pg15",
+  "pg16"
+ ],
+ "depth_rect": {
+  "pg09": {
+   "p1": [
+    0.4,
+    0.005,
+    0.995,
+    0.995
+   ]
+  }
+ }
+}
