@@ -56,3 +56,40 @@ Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
 - 2654 p73: Deadlands: zombie Venom "I'm keepin' your brains"
 - 2655 p74: "the horror beyond the wall: the Deadlands"; Jamie fights zombies
 - 2657 p75: Shield also holds back the Annihilation Wave and the Ultron AI; Thors guard it
+- 2658 p76: Castle Doom; Strange: Jamie "died well"; "it was the will of God, who are we to question"
+- 2659 p77: Strange to Thor captain: "schism... a breach, must be contained", object quarantined
+- 2660 p78: "God, he fears the loss of believers. Quarantine is for things that cause doubt." AIM diggers at raft
+- 2661 p79: "it is Doom and nothing threatens his reign" - the raft OPENS
+- 2662 p80: Thor speared "my goddoomed grave"; "tell the Sheriff we found DEATH here!"
+- 2663 p81: Thors slaughtered at the raft (heroes inside - Cabal/heroes waking)
+- 2664 p82: THANOS & the Cabal step out of the raft: "What is this place?"  <-- great reveal
+- 2665 p83: Cabal survived in stasis; "This is Doom's world... the High Born call it Latverion, believers God's Kingdom, everyone else... we call it..." (end of #2 page turn)
+- 2667 p85: BATTLEWORLD MAP (41 domains) - crop to map ONLY (reader comments below, avoid)
+- 2668 p87 (#3 start?): Strange briefs Doom; "You are omnipotent, not omniscient. The danger to your throne... comes from what we do not know"
+- 2669 p88: Strange: "I remember what was... you and I making all of this... I could have been God and not you." Doom: "I remember you did not WANT it"  <-- KEY Strange/Doom secret
+- 2670 p89: "you have the full favor of Doom"; Molecule Man statue/giant in garden (the power source!); "foreboding news from Doomgard"
+- 2671 p90: Strange at the raft in Utopolis: "we have fallen... something is wrong here"
+- 2672 p91: Strange's all-seeing eye: "what I see here is not of this time, not of this world... we are not alone"
+- 2673 p92: "Once every day was dark like this. Bringing order... has a high cost"; "hidden friend, come out"
+- 2674 p93: MILES MORALES hid on the raft; mentions "another world in the sky" -> Strange: "You REMEMBER?"
+- 2676 p95: Castle Doom; Sue walks with Doom; song about "the man in the sun"
+- 2677 p96: Johnny Storm defied Doom -> Sue's choice: Johnny became THE SUN; Franklin & Valeria with Galactus-Sentinel; "they worship him"
+- 2678 p97: Doom to Sue: "I am a poor god... perhaps I should have removed myself... in my perfect world, I am the one flawed thing"  <-- KEY character beat
+- 2679 p98: "all this power and still I cannot heal my face"; Sue: take off your mask; Doom shows burned face "a god with great love for his people" (scarred face - keep brief/soft zoom for ad safety)
+- 2681 p100 (end of reader vol A): Hidden Isle of Agamotto, Strange's Sanctum, "refugees from the time before"
+=== READER VOL B starts (Page N/100 resets) ===
+- 2682 B1: Strange opens the raft: Star-Lord, Thor (Jane), Captain Marvel, Spider-Man (Peter) "are we there yet?"
+- 2683 B2: Peter & Miles meet; Carol: "last thing I remember the world was ending"
+- 2684 B3: Cyclops is the PHOENIX; Reed & T'Challa alive, Reed grieving "we lost people"
+- 2685 B4: "EIGHT YEARS" in stasis; "Everything died, but in that moment God made a new world... out of the remnants of incursion points"; no one remembers; "who is this God?"
+- 2686 B5: "Doom. It's Doom, Reed. Victor saved us all." Strange found raft 3 years ago, hid it; "he is very, very good at playing God"  <-- KEY
+- 2687 B6: Cabal campfire in Utopolis wasteland; "the sun is orbiting this planet"
+- 2688 B7: Thanos: "the answers will find us... because..."
+- 2689 B8: "...I am looking up." Army of Thors descends on Thanos  <-- splash
+- 2690 B10: Thor vs Thanos KRAKOOM
+- 2691 B11: Thors vs Cabal; captions: "this new world is unnatural... formed from shattered remnants of broken Earths, I watched Doom will them into singularity" (AVOID bottom-left Black Swan panel)
+- 2692 B12: Sanctum: "a place of testing... needs a god with a firm hand. Thus, Battleworld. Thus... Doom." "Long may he wear his crown." Reed: "How did it happen?"
+- 2693 B13: FLASHBACK: the Beyonders were behind the incursions; "we killed them and took their power for ourselves" (Doom + Strange + Molecule Man); "I looked into the abyss of omnipotence and ran from it. Doom did not."  <-- THE ORIGIN, KEY
+- 2694 B14: "Now he is God. Doubt him... it doesn't matter. He reigns." bits of New York, Wakanda remain
+- 2695 B15: Phoenix-Cyclops: "if you were playing God and the world you want is not the one you have... burn it down and raise something better?"
+- 2696 B16: Utopolis: Thors losing to Cabal; Beta Ray Bill-type Thor "prays" to God
