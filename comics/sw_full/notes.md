@@ -93,3 +93,33 @@ Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
 - 2694 B14: "Now he is God. Doubt him... it doesn't matter. He reigns." bits of New York, Wakanda remain
 - 2695 B15: Phoenix-Cyclops: "if you were playing God and the world you want is not the one you have... burn it down and raise something better?"
 - 2696 B16: Utopolis: Thors losing to Cabal; Beta Ray Bill-type Thor "prays" to God
+- 2697 B17: Castle Doom; Thor prays to "All-Father"; Doom hooded white robes on throne; Valeria; "I judge things with my own eyes"
+- 2698 B18: AVOID top panel (Susan rear view, tight suit). Doom teleports to the fight (bottom panel ok)
+- 2699 B19: Valeria analyzes; "I see gnats"; Sue: "reconsider intervening?" "That won't be necessary, Susan. Look... Stephen has arrived."
+- 2700 B20: "call them VARIABLES" (Loki-fan term); "something disquieting and familiar"
+- 2701 B21: Doom: "I spent years looking in every corner of every kingdom for some version of you... and now here you are." to Sue: "I will return shortly" WHOUUMFFF teleport  <-- great
+- 2702 B22: Doom arrives on battlefield: "RICHARDS." Reed: "It really is you, isn't it, Victor? ...a world where there should be nothing. Look at what you've made."  <-- KEY confrontation
+- 2703 B23: Doom: "I saved the unsavable in the face of total annihilation." "A throne was my birthright. I've placed myself a good bit higher." Thanos doubts; Doom: "I AM GOD."  <-- KEY (eye close-up)
+- 2704 B24: Doom blasts them all; "while I am mighty, I am also merciful... bend your knee... Believe in me, for this world is MINE." Phoenix-Cyclops: "I do not need your mercy... things change, they evolve"
+- 2705 B25: Cyclops (Phoenix) burns Doom's face: "I am the future here in the present... this planet is ours"
+- 2706 B26: Doom grabs Cyclops: "That future you speak of is a dream, boy. And the dream..." Strange to T'Challa "remember this"
+- 2707 B27: CRACK: "...the dream is over." Doom snaps Cyclops' neck (implied; keep brief, no gore). Strange scattered the others "to the wind" to save them
+- 2708 B28: "Call them back." "No." "You will not test me, Stephen." Strange: "how hard will Reed try when he finds out you stole his entire LIFE? ...Even with all this power, you're still afraid of him." "I think you should be."  <-- KEY
+- 2709 B29: ZZZNNKT: Doom kills Strange (energy blast, no gore). Doom's eyes after  <-- KEY (end of #3)
+- 2710 B31 (#4 open): funeral at Strange's sanctum; Thors line the path; "Before the world there was the ether... only God Doom and his first disciple Stephen Strange"
+- 2711 B32: Strange statue; "If Valhalla is for the brave..." (AVOID Franklin rear top-right; crop)
+- 2712 B33: Franklin: "I'm sorry you died, Mister Strange... when we find who did this I'm gonna mash them" (dramatic irony; Doom stands silent)  <-- great
+- 2713 B34: Doom: "the high cost of living is death... we all deserve better." Valeria: "why aren't they dead? who escapes the judgment of God?"
+- 2714 B35: Doom: "I just might break the world... undying love and eternal patience are not the same thing, child." "Then find them."
+- 2715 B36: Doom alone at Strange's statue: "Damn you, Stephen." walks into a hidden stair
+- 2716 B37: Molecule Man's quiet place (warm white): "find the quietest place in the world... our ears lie so much"; flashback Doom grabs Strange
+- 2717 B38: Molecule Man upside down: "a disturbance in the world... we have the appearance of peace... it all might fly apart" "Did you bring me something to eat?" Doom: "Stephen Strange is dead."
+- 2724 B39 (NOTE 2718-2723 not in Drive): Owen: "was it cancer?" Doom: "His DOUBT killed him." "In the beginning it was just you and them." BEYONDERS: "omnipotent, more curious than a cat... built whole universes"
+- 2725 B40: Beyonders got bored, loved death; made Owen "a bomb built to destroy a universe"... the same person across all reality; "they made you a man, they gave you CHOICE"; "my choice was YOU"  <-- KEY lore
+- 2726 B41: "we had to kill me, lots of me's"; Black Swans religion; "so we got tricky"; "that's when Stephen joined us, right before the end" (AVOID top-right Black Swans panel)
+- 2727 B42: "a better bomb, a better me" (many Owens); Beyonders: "WE ARE BEYOND... who dares stand before us?" Doom's eye: "I. DOOM."  <-- KEY splash
+- 2728 B43: "destroy them... steal their power... store it someplace safe"; "Molecule Man will serve as a conduit... how do you choose what lives and dies?" Strange: "too much"; "YOU have to do it."
+- 2729 B44: Owen: "you reek of shame, God"; Doom: "He left me no choice." Owen: "you've started something... an unraveling... if we kiss God Doom goodbye, say farewell to this world"
+- 2730 B45: Future Foundation / Dept of Science; Valeria: "God has a job for us... and when I say God, I do mean Daddy" (find the rebels)
+- 2731 B46: God-particles detection; "Doom stuff" radiates from Castle Doom
+- 2732 B47: Strange's power read as an "absence of Doom"; spiked yesterday when rebels disappeared
