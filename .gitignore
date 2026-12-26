@@ -52,3 +52,6 @@ comics/voice_tests/done.flag
 comics/voice_tests/*.mp3
 comics/*/layers/
 comics/sw_full/raw/
+comics/*/build.log
+comics/*/check.json
+comics/*/render.log
