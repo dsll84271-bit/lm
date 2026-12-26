@@ -119,7 +119,70 @@
   "i2820b": "rise",
   "i2838": "warm",
   "i2839": "warm",
-  "i2840": "warm"
+  "i2840": "warm",
+  "i2845": "mystery",
+  "i2846": "mystery",
+  "i2847": "mystery",
+  "i2848": "dark",
+  "i2618": "elegy",
+  "i2619": "elegy",
+  "i2628": "mystery",
+  "i2636": "mystery",
+  "i2631": "mystery",
+  "i2632": "mystery",
+  "i2633": "mystery",
+  "i2634": "mystery",
+  "i2637": "dark",
+  "i2638": "dark",
+  "i2642": "dark",
+  "i2643": "dark",
+  "i2647": "dark",
+  "i2649": "dark",
+  "i2651": "dark",
+  "i2653": "dark",
+  "i2660": "dark",
+  "i2661": "dark",
+  "i2665": "dark",
+  "i2668": "mystery",
+  "i2687": "mystery",
+  "i2688": "mystery",
+  "i2692": "mystery",
+  "i2694": "mystery",
+  "i2697": "mystery",
+  "i2699": "mystery",
+  "i2724": "mystery",
+  "i2726": "mystery",
+  "i2728": "mystery",
+  "i2747": "mystery",
+  "i2676": "elegy",
+  "i2677": "elegy",
+  "i2710": "elegy",
+  "i2713": "elegy",
+  "i2714": "elegy",
+  "i2704": "epic",
+  "i2730": "rise",
+  "i2733": "rise",
+  "i2735": "rise",
+  "i2743": "rise",
+  "i2745": "rise",
+  "i2753": "rise",
+  "i2754": "rise",
+  "i2755": "rise",
+  "i2763": "rise",
+  "i2765": "rise",
+  "i2767": "rise",
+  "i2768": "rise",
+  "i2777": "epic",
+  "i2781": "epic",
+  "i2799": "epic",
+  "i2806": "epic",
+  "i2811": "epic",
+  "i2824": "rise",
+  "i2826": "rise",
+  "i2827": "rise",
+  "i2832": "rise",
+  "i2836": "rise",
+  "i2837": "rise"
  },
  "cards": {
   "pg07": [
@@ -130,11 +193,11 @@
    "BATTLEWORLD",
    "Chapter 2"
   ],
-  "i2669": [
+  "i2668": [
    "GOD'S SECRET",
    "Chapter 3"
   ],
-  "i2712": [
+  "i2710": [
    "THE REBELLION",
    "Chapter 4"
   ],
@@ -142,7 +205,7 @@
    "THE FALL OF GOD",
    "Chapter 5"
   ],
-  "i2829": [
+  "i2824": [
    "EVERYTHING LIVES",
    "Epilogue"
   ]
@@ -251,6 +314,55 @@
     "p1",
     "BLACK PANTHER",
     "+ an Infinity Gauntlet"
+   ]
+  ],
+  "i2845": [
+   [
+    "p1",
+    "THE ILLUMINATI",
+    "Earth-616's secret council"
+   ]
+  ],
+  "i2846": [
+   [
+    "p1",
+    "THE CABAL",
+    "Thanos, Namor & co."
+   ]
+  ],
+  "i2631": [
+   [
+    "p1",
+    "ALEX POWER",
+    "Minister of Utopolis"
+   ]
+  ],
+  "i2637": [
+   [
+    "p2",
+    "MISTER SINISTER",
+    "Baron of Bar Sinister"
+   ]
+  ],
+  "i2642": [
+   [
+    "p2",
+    "BRIAN BRADDOCK",
+    "Captain Britain"
+   ]
+  ],
+  "i2753": [
+   [
+    "p1",
+    "NAMOR",
+    "king of the dead"
+   ]
+  ],
+  "i2763": [
+   [
+    "p1",
+    "THE PROPHET",
+    "leader of the Doom deniers"
    ]
   ]
  },
@@ -421,10 +533,13 @@
   ]
  ],
  "establish": [
-  "i2623",
+  "i2817",
   "i2639",
+  "i2636",
+  "i2763",
   "i2693",
-  "i2817"
+  "i2623",
+  "i2733"
  ],
  "depth": {
   "pg05": [
