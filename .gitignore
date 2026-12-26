@@ -55,3 +55,5 @@ comics/sw_full/raw/
 comics/*/build.log
 comics/*/check.json
 comics/*/render.log
+comics/*/work-*/
+comics/*/.*.hf-transaction-*/
