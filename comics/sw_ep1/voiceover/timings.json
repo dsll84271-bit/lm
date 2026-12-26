@@ -110,1461 +110,2280 @@
    "end": 62.196
   },
   {
-   "id": "pg08",
+   "id": "i2845",
    "start": 62.196,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "So, there are only two universes left. One of them is the Ultimate universe, Earth sixteen-ten, and Nick Fury is staring at a second planet, hanging right over Manhattan.",
+     "text": "Quick catch-up first. It all started in secret, with the Illuminati. The smartest heroes on Earth found out that universes were crashing into each other, and every time two Earths touched, both universes died. They called it an incursion.",
      "start": 62.196,
-     "end": 71.653
+     "end": 74.064
     }
    ],
-   "end": 71.978
+   "end": 74.437
+  },
+  {
+   "id": "i2846",
+   "start": 74.437,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They tried everything to stop it. And they broke. Something worse took their place. The Cabal. Thanos, Namor, and a bunch of villains willing to destroy other Earths to save their own.",
+     "start": 74.437,
+     "end": 84.313
+    }
+   ],
+   "end": 84.635
+  },
+  {
+   "id": "i2847",
+   "start": 84.635,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Reed's team couldn't win, so they planned for the only thing left. Not losing. That's what the life raft is for.",
+     "start": 84.635,
+     "end": 89.978
+    }
+   ],
+   "end": 90.321
+  },
+  {
+   "id": "i2848",
+   "start": 90.321,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, the last incursion begins.",
+     "start": 90.321,
+     "end": 91.897
+    }
+   ],
+   "end": 92.22
+  },
+  {
+   "id": "pg08",
+   "start": 92.22,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, there are only two universes left. One of them is the Ultimate universe, Earth sixteen-ten, and Nick Fury is staring at a second planet, hanging right over Manhattan.",
+     "start": 92.22,
+     "end": 101.677
+    }
+   ],
+   "end": 102.046
   },
   {
    "id": "pg09",
-   "start": 71.978,
+   "start": 102.046,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The guy advising him? The Maker. Which is basically Reed Richards, if Reed had zero morals. And he tells Fury to throw everything he's got at the other Earth.",
-     "start": 71.978,
-     "end": 79.592
+     "start": 102.046,
+     "end": 109.664
     }
    ],
-   "end": 79.943
+   "end": 110.001
   },
   {
    "id": "pg10",
-   "start": 79.943,
+   "start": 110.001,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But he's lying. He's run every simulation, and he knows nobody wins this. He just needs the heroes busy, while he and his Cabal, yes, including Thanos, work on the thing that actually matters.",
-     "start": 79.943,
-     "end": 88.575
+     "start": 110.001,
+     "end": 118.632
     }
    ],
-   "end": 88.923
+   "end": 119.004
   },
   {
    "id": "pg12",
-   "start": 88.923,
+   "start": 119.004,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "On the other side, it's the main Marvel universe, Earth six-one-six. And their plan is the most Avengers thing ever. Everybody just flies straight at it.",
-     "start": 88.923,
-     "end": 97.241
+     "start": 119.004,
+     "end": 127.322
     }
    ],
-   "end": 97.614
+   "end": 127.672
   },
   {
    "id": "pg13",
-   "start": 97.614,
+   "start": 127.672,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Well, everybody except Reed Richards. The real one has already given up on saving the world. He's built a life raft, to save whoever he can.",
-     "start": 97.614,
-     "end": 104.541
+     "start": 127.672,
+     "end": 134.599
     }
    ],
-   "end": 104.898
+   "end": 134.969
   },
   {
    "id": "pg14",
-   "start": 104.898,
+   "start": 134.969,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Black Widow drags the last scientists out, and a couple of them actually choose to stay behind. Launch is five minutes away.",
-     "start": 104.898,
-     "end": 110.804
+     "start": 134.969,
+     "end": 140.874
     }
    ],
-   "end": 111.155
+   "end": 141.232
   },
   {
    "id": "pg15",
-   "start": 111.155,
+   "start": 141.232,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Meanwhile, Iron Man and Captain Marvel are tearing through the enemy fleet. And honestly? For a minute, it's working.",
-     "start": 111.155,
-     "end": 117.711
+     "start": 141.232,
+     "end": 147.796
     }
    ],
-   "end": 118.047
+   "end": 148.123
   },
   {
    "id": "pg16",
-   "start": 118.047,
+   "start": 148.123,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Luke Cage. The Guardians. Storm. Thor. Everybody piles in.",
-     "start": 118.047,
-     "end": 122.386
+     "start": 148.123,
+     "end": 152.462
     }
    ],
-   "end": 122.708
+   "end": 152.814
   },
   {
    "id": "pg17",
-   "start": 122.708,
+   "start": 152.814,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But Cyclops has a plan of his own. And it's about to make all of this look small.",
-     "start": 122.708,
-     "end": 126.24
+     "start": 152.814,
+     "end": 156.346
     }
    ],
-   "end": 126.572
+   "end": 156.696
   },
   {
    "id": "i2600",
-   "start": 126.572,
+   "start": 156.696,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He sends the heavy hitters straight at the Maker's city. Hulk. She-Hulk. Colossus. Nightcrawler. And the city just takes it.",
-     "start": 126.572,
-     "end": 134.046
+     "start": 156.696,
+     "end": 164.186
     }
    ],
-   "end": 134.389
+   "end": 164.542
   },
   {
    "id": "i2602",
-   "start": 134.389,
+   "start": 164.542,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The Maker isn't even worried. As far as he's concerned, this was always how it was going to end. He's not trying to win the fight. He's trying to win whatever comes after it.",
-     "start": 134.389,
-     "end": 142.033
+     "start": 164.542,
+     "end": 172.172
     }
    ],
-   "end": 142.37
+   "end": 172.503
   },
   {
    "id": "i2604",
-   "start": 142.37,
+   "start": 172.503,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "His city opens up and launches an army of its own. And down in the streets, one kid is watching all of it. Miles Morales. Remember him. He matters later.",
-     "start": 142.37,
-     "end": 151.231
+     "start": 172.503,
+     "end": 181.362
     }
    ],
-   "end": 151.589
+   "end": 181.717
   },
   {
    "id": "i2608",
-   "start": 151.589,
+   "start": 181.717,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Cyclops plays his trump card. The Phoenix Force. The same cosmic fire that's nearly destroyed the X-Men more than once.",
-     "start": 151.589,
-     "end": 158.84
+     "start": 181.717,
+     "end": 188.983
     }
    ],
-   "end": 159.193
+   "end": 189.343
   },
   {
    "id": "i2613",
-   "start": 159.193,
+   "start": 189.343,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Over on the life raft, Reed has packed in everyone he could. T'Challa. His wife, Sue. Their kids, Franklin and Valeria. Ben Grimm. It's the best he can do.",
-     "start": 159.193,
-     "end": 167.176
+     "start": 189.343,
+     "end": 197.291
     }
    ],
-   "end": 167.518
+   "end": 197.627
   },
   {
    "id": "i2614",
-   "start": 167.518,
+   "start": 197.627,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And then something hits them.",
-     "start": 167.518,
-     "end": 168.592
+     "start": 197.627,
+     "end": 198.7
     }
    ],
-   "end": 168.948
+   "end": 199.045
   },
   {
    "id": "i2615",
-   "start": 168.948,
+   "start": 199.045,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "A whole section of the ship tears loose, and Sue, the kids, and Ben are on the wrong side of it. Sue throws up a force field to hold them together, and Reed begs her to drop it, so he can pull them in.",
-     "start": 168.948,
-     "end": 178.927
+     "start": 199.045,
+     "end": 209.053
     }
    ],
-   "end": 179.267
+   "end": 209.387
   },
   {
    "id": "i2616",
-   "start": 179.267,
+   "start": 209.387,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But there's no time left.",
-     "start": 179.267,
-     "end": 180.688
+     "start": 209.387,
+     "end": 210.809
     }
    ],
-   "end": 181.019
+   "end": 211.168
   },
   {
    "id": "i2617",
-   "start": 181.019,
+   "start": 211.168,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Reed's arm reaches out across the gap. And his family is gone.",
-     "start": 181.019,
-     "end": 184.622
+     "start": 211.168,
+     "end": 214.73
     }
    ],
-   "end": 184.965
+   "end": 215.101
+  },
+  {
+   "id": "i2618",
+   "start": 215.101,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Out in the white, all that's left is Reed's voice. You have children, and you know what you're living for. And now, I've lost everything.",
+     "start": 215.101,
+     "end": 222.514
+    }
+   ],
+   "end": 222.883
+  },
+  {
+   "id": "i2619",
+   "start": 222.883,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, Doom's voice. I believed in tomorrow. But now the walls have fallen. I have been overrun.",
+     "start": 222.883,
+     "end": 228.939
+    }
+   ],
+   "end": 229.269
   },
   {
    "id": "i2623",
-   "start": 184.965,
+   "start": 229.269,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then. Nothing. And after nothing, a brand new world. A world where young men line up, one by one, to try and lift a hammer.",
-     "start": 184.965,
-     "end": 192.624
+     "start": 229.269,
+     "end": 236.902
     }
    ],
-   "end": 192.981
+   "end": 237.234
   },
   {
    "id": "i2624",
-   "start": 192.981,
+   "start": 237.234,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And when one of them actually lifts it, he isn't just worthy. He becomes a Thor. One of hundreds.",
-     "start": 192.981,
-     "end": 199.102
+     "start": 237.234,
+     "end": 243.386
     }
    ],
-   "end": 199.449
+   "end": 243.74
   },
   {
    "id": "i2625",
-   "start": 199.449,
+   "start": 243.74,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The Thors are this world's police. They serve one law, and one ruler.",
-     "start": 199.449,
-     "end": 203.224
+     "start": 243.74,
+     "end": 247.521
     }
    ],
-   "end": 203.568
+   "end": 247.866
   },
   {
    "id": "i2626",
-   "start": 203.568,
+   "start": 247.866,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "This is who they kneel to. God Doom.",
-     "start": 203.568,
-     "end": 206.127
+     "start": 247.866,
+     "end": 250.434
     }
    ],
-   "end": 206.504
+   "end": 250.758
+  },
+  {
+   "id": "i2776",
+   "start": 250.758,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In Doomgard, the home of the Thors, a new recruit asks to hear the old story.",
+     "start": 250.758,
+     "end": 254.647
+    }
+   ],
+   "end": 255.018
   },
   {
    "id": "i2629",
-   "start": 206.504,
+   "start": 255.018,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Their creation story goes like this. There was nothing. Followed by everything. And God Doom created the light.",
-     "start": 206.504,
-     "end": 212.758
+     "start": 255.018,
+     "end": 261.28
     }
    ],
-   "end": 213.129
+   "end": 261.644
   },
   {
    "id": "i2630",
-   "start": 213.129,
+   "start": 261.644,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He raised up one world, carved it into kingdoms, and handed each one to a baron. Every border. Every rule. Every life. Doom demands order.",
-     "start": 213.129,
-     "end": 223.032
+     "start": 261.644,
+     "end": 271.53
     }
    ],
-   "end": 223.401
+   "end": 271.854
+  },
+  {
+   "id": "i2636",
+   "start": 271.854,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "There are almost a hundred kingdoms. Each one is a leftover piece of a dead universe, stitched together like a quilt. Doomstadt is the capital. Higher Avalon is ruled by Captain Britain.",
+     "start": 271.854,
+     "end": 281.54
+    }
+   ],
+   "end": 281.892
+  },
+  {
+   "id": "i2637",
+   "start": 281.892,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then there's Bar Sinister, a kingdom where everyone is a clone made by Mister Sinister. When the Thors come to arrest him, he barely looks up. Ah, the law. How very trashy.",
+     "start": 281.892,
+     "end": 292.622
+    }
+   ],
+   "end": 292.964
+  },
+  {
+   "id": "i2638",
+   "start": 292.964,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Thors don't argue. They hit him with lightning, and drag him in front of God.",
+     "start": 292.964,
+     "end": 296.802
+    }
+   ],
+   "end": 297.167
   },
   {
    "id": "i2639",
-   "start": 223.401,
+   "start": 297.167,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "At the center of it all is Castle Doom. It's guarded by a Sentinel the size of Galactus, and on the throne, inside a giant world tree, sits God himself.",
-     "start": 223.401,
-     "end": 231.624
+     "start": 297.167,
+     "end": 305.364
     }
    ],
-   "end": 231.978
+   "end": 305.738
   },
   {
    "id": "i2640",
-   "start": 231.978,
+   "start": 305.738,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "His right hand is Doctor Strange. Except here, he's the sheriff. And he says it straight out. I am the law.",
-     "start": 231.978,
-     "end": 238.444
+     "start": 305.738,
+     "end": 312.222
     }
    ],
-   "end": 238.797
+   "end": 312.552
+  },
+  {
+   "id": "i2642",
+   "start": 312.552,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Sinister is accused of plotting with another baron. And instead of a trial, he asks for a fight. Trial by combat, against Brian Braddock.",
+     "start": 312.552,
+     "end": 320.355
+    }
+   ],
+   "end": 320.678
+  },
+  {
+   "id": "i2643",
+   "start": 320.678,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And Sinister enjoys every second of it.",
+     "start": 320.678,
+     "end": 323.107
+    }
+   ],
+   "end": 323.464
   },
   {
    "id": "i2646",
-   "start": 238.797,
+   "start": 323.464,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "When Doom raises one finger, every single person in the room drops to their knees.",
-     "start": 238.797,
-     "end": 242.617
+     "start": 323.464,
+     "end": 327.284
     }
    ],
-   "end": 242.949
+   "end": 327.651
+  },
+  {
+   "id": "i2647",
+   "start": 327.651,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doom doesn't care about their little feud. He wants to know who's been plotting against him. He asks Brian's brother, Jamie, and when Jamie won't answer, Doom gives his verdict in one word. Doomed.",
+     "start": 327.651,
+     "end": 338.403
+    }
+   ],
+   "end": 338.746
   },
   {
    "id": "i2648",
-   "start": 242.949,
+   "start": 338.746,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And then comes the scariest twist of the whole first act. Doom is about to tear an entire noble family apart, and a woman steps in and says, Victor. Mercy. It's Sue Storm. She's his wife.",
-     "start": 242.949,
-     "end": 254.621
+     "start": 338.746,
+     "end": 350.398
     }
    ],
-   "end": 254.957
+   "end": 350.736
+  },
+  {
+   "id": "i2649",
+   "start": 350.736,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So Brian becomes a baron, and Jamie gets sent to the Shield.",
+     "start": 350.736,
+     "end": 353.916
+    }
+   ],
+   "end": 354.263
   },
   {
    "id": "i2650",
-   "start": 254.957,
+   "start": 354.263,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Valeria is here too. And on Battleworld, she's Doom's daughter. She runs the science. Strange runs the religion.",
-     "start": 254.957,
-     "end": 261.441
+     "start": 354.263,
+     "end": 360.761
     }
    ],
-   "end": 261.793
+   "end": 361.133
+  },
+  {
+   "id": "i2631",
+   "start": 361.133,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, in the kingdom of Utopolis, a scientist named Alex Power is looking into a strange quake. Except it wasn't an earthquake.",
+     "start": 361.133,
+     "end": 367.996
+    }
+   ],
+   "end": 368.351
+  },
+  {
+   "id": "i2632",
+   "start": 368.351,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Down in the hole, gravity flips upside down.",
+     "start": 368.351,
+     "end": 370.563
+    }
+   ],
+   "end": 370.909
+  },
+  {
+   "id": "i2633",
+   "start": 370.909,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the readings say something nobody on Battleworld is allowed to say out loud. This world isn't natural. It's a patchwork. Built.",
+     "start": 370.909,
+     "end": 378.123
+    }
+   ],
+   "end": 378.449
+  },
+  {
+   "id": "i2634",
+   "start": 378.449,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The rock is made of something that shouldn't exist. So they keep digging.",
+     "start": 378.449,
+     "end": 381.798
+    }
+   ],
+   "end": 382.149
+  },
+  {
+   "id": "i2635",
+   "start": 382.149,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And under all of it, they find a ship.",
+     "start": 382.149,
+     "end": 383.743
+    }
+   ],
+   "end": 384.118
+  },
+  {
+   "id": "i2651",
+   "start": 384.118,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Valeria takes it to Strange. The thing they dug up is older than creation itself. Which, on Battleworld, should be impossible. Strange calls it schism, and locks it all down.",
+     "start": 384.118,
+     "end": 394.567
+    }
+   ],
+   "end": 394.924
   },
   {
    "id": "i2652",
-   "start": 261.793,
+   "start": 394.924,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Around the edge of the world is the Shield. A wall two hundred and fifty feet tall, and sixteen thousand miles long. Doom built it with his own hands.",
-     "start": 261.793,
-     "end": 269.875
+     "start": 394.924,
+     "end": 403.012
     }
    ],
-   "end": 270.198
+   "end": 403.356
+  },
+  {
+   "id": "i2653",
+   "start": 403.356,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That's where Jamie Braddock is sentenced to go. Over the wall. He doesn't wait to be pushed. He jumps.",
+     "start": 403.356,
+     "end": 408.865
+    }
+   ],
+   "end": 409.238
   },
   {
    "id": "i2657",
-   "start": 270.198,
+   "start": 409.238,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Because on the other side are the Deadlands. An army of zombies, the Annihilation Wave, and a whole kingdom of killer robots. That wall is the only thing keeping them out.",
-     "start": 270.198,
-     "end": 278.865
+     "start": 409.238,
+     "end": 417.927
     }
    ],
-   "end": 279.193
+   "end": 418.283
   },
   {
-   "id": "i2635",
-   "start": 279.193,
+   "id": "i2660",
+   "start": 418.283,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "But in one of the kingdoms, a dig team finds something buried that shouldn't exist. A ship.",
-     "start": 279.193,
-     "end": 284.256
+     "text": "Back at the dig, a Thor explains why the ship has to stay hidden. God fears the loss of believers. And quarantine is for things that cause doubt.",
+     "start": 418.283,
+     "end": 425.129
     }
    ],
-   "end": 284.615
+   "end": 425.488
+  },
+  {
+   "id": "i2661",
+   "start": 425.488,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then the ship opens.",
+     "start": 425.488,
+     "end": 426.449
+    }
+   ],
+   "end": 426.788
   },
   {
    "id": "i2664",
-   "start": 284.615,
+   "start": 426.788,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And out of it steps Thanos. The Cabal survived the end of the universe asleep in that ship, and they have no idea where they are.",
-     "start": 284.615,
-     "end": 290.478
+     "start": 426.788,
+     "end": 432.679
     }
    ],
-   "end": 290.849
+   "end": 433.037
+  },
+  {
+   "id": "i2665",
+   "start": 433.037,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Thanos grabs the nearest survivor and demands to know where he is. And the answer depends on who you ask.",
+     "start": 433.037,
+     "end": 438.682
+    }
+   ],
+   "end": 439.014
   },
   {
    "id": "i2667",
-   "start": 290.849,
+   "start": 439.014,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "This is Doom's world. His believers call it God's kingdom. Everyone else just calls it Battleworld.",
-     "start": 290.849,
-     "end": 296.004
+     "start": 439.014,
+     "end": 444.149
     }
    ],
-   "end": 296.364
+   "end": 444.514
+  },
+  {
+   "id": "i2668",
+   "start": 444.514,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Strange brings Doom the news. And he warns him. You are omnipotent, not omniscient. The danger to your throne is what we don't know.",
+     "start": 444.514,
+     "end": 452.756
+    }
+   ],
+   "end": 453.123
   },
   {
    "id": "i2669",
-   "start": 296.364,
+   "start": 453.123,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Now here's where it gets interesting. Strange tells Doom something nobody else on Battleworld knows. He remembers. He remembers the world before, and that it could have been him on that throne. And Doom's answer is cold. I remember you didn't want it.",
-     "start": 296.364,
-     "end": 310.062
+     "start": 453.123,
+     "end": 466.782
     }
    ],
-   "end": 310.384
+   "end": 467.118
   },
   {
    "id": "i2670",
-   "start": 310.384,
+   "start": 467.118,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom has secrets of his own. Like the giant Molecule Man in his garden. Hold on to that one.",
-     "start": 310.384,
-     "end": 314.96
+     "start": 467.118,
+     "end": 471.643
     }
    ],
-   "end": 315.289
+   "end": 471.997
   },
   {
    "id": "i2674",
-   "start": 315.289,
+   "start": 471.997,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Strange tracks down the ship, and finds Miles Morales hiding on it. Miles mentions the other world in the sky, and Strange freezes. You remember?",
-     "start": 315.289,
-     "end": 324.205
+     "start": 471.997,
+     "end": 480.892
     }
    ],
-   "end": 324.562
+   "end": 481.252
+  },
+  {
+   "id": "i2676",
+   "start": 481.252,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Over at Castle Doom, Sue and Victor walk together, while the people sing songs about the man in the sun.",
+     "start": 481.252,
+     "end": 486.6
+    }
+   ],
+   "end": 486.939
+  },
+  {
+   "id": "i2677",
+   "start": 486.939,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That man is Johnny Storm. Johnny defied Doom. Doom would have struck him down, but he let Sue choose instead. So Johnny became the sun.",
+     "start": 486.939,
+     "end": 495.253
+    }
+   ],
+   "end": 495.609
   },
   {
    "id": "i2678",
-   "start": 324.562,
+   "start": 495.609,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Meanwhile, Doom walks with Sue, and admits something you'd never expect from him. In my perfect world, I am the one flawed thing.",
-     "start": 324.562,
-     "end": 331.681
+     "start": 495.609,
+     "end": 502.695
     }
    ],
-   "end": 332.043
+   "end": 503.02
   },
   {
    "id": "i2679",
-   "start": 332.043,
+   "start": 503.02,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "All this power, and he still can't heal his own face.",
-     "start": 332.043,
-     "end": 334.779
+     "start": 503.02,
+     "end": 505.779
     }
    ],
-   "end": 335.113
+   "end": 506.155
   },
   {
    "id": "i2682",
-   "start": 335.113,
+   "start": 506.155,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Strange opens the ship. Star-Lord. Thor. Captain Marvel. Spider-Man. And of course Peter's first words are, are we there yet?",
-     "start": 335.113,
-     "end": 343.548
+     "start": 506.155,
+     "end": 514.604
     }
    ],
-   "end": 343.89
+   "end": 514.945
   },
   {
    "id": "i2685",
-   "start": 343.89,
+   "start": 514.945,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "They've been asleep for eight years. In that time, everything died, and somebody built a new world out of the pieces.",
-     "start": 343.89,
-     "end": 350.343
+     "start": 514.945,
+     "end": 521.354
     }
    ],
-   "end": 350.684
+   "end": 521.711
   },
   {
    "id": "i2686",
-   "start": 350.684,
+   "start": 521.711,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So Reed asks the obvious question. Who's God? And Strange tells him. It's Doom, Reed. Victor saved us all.",
-     "start": 350.684,
-     "end": 357.702
+     "start": 521.711,
+     "end": 528.725
     }
    ],
-   "end": 358.053
+   "end": 529.054
   },
   {
-   "id": "i2689",
-   "start": 358.053,
+   "id": "i2687",
+   "start": 529.054,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Meanwhile, the Cabal are about to find out how Battleworld treats outsiders. Thanos looks up. And the sky is full of Thors.",
-     "start": 358.053,
-     "end": 366.393
+     "text": "Out in the wasteland, the Cabal make camp. And they notice something wrong. The sun is orbiting the planet.",
+     "start": 529.054,
+     "end": 534.353
     }
    ],
-   "end": 366.757
+   "end": 534.686
+  },
+  {
+   "id": "i2688",
+   "start": 534.686,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Thanos isn't worried. The answers will find us, he says. Because,",
+     "start": 534.686,
+     "end": 538.593
+    }
+   ],
+   "end": 538.949
+  },
+  {
+   "id": "i2689",
+   "start": 538.949,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "I'm looking up. And the sky is full of Thors.",
+     "start": 538.949,
+     "end": 541.58
+    }
+   ],
+   "end": 541.939
+  },
+  {
+   "id": "i2692",
+   "start": 541.939,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Strange takes them to his hidden island, and explains. This world is a place of constant conflict. It needs a god with a firm hand. Thus, Battleworld. Thus, Doom.",
+     "start": 541.939,
+     "end": 551.706
+    }
+   ],
+   "end": 552.068
   },
   {
    "id": "i2693",
-   "start": 366.757,
+   "start": 552.068,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Strange finally tells the real story. The Beyonders were behind the incursions all along. So Doom, Strange, and the Molecule Man went to them, killed them, and took their power. Strange looked into that kind of power, and ran. Doom didn't.",
-     "start": 366.757,
-     "end": 380.871
+     "start": 552.068,
+     "end": 566.17
     }
    ],
-   "end": 381.218
+   "end": 566.523
+  },
+  {
+   "id": "i2694",
+   "start": 566.523,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Miles asks the question everyone's thinking. So it's all gone? My world? My family? Not all of it, Strange says. Some small bits remain.",
+     "start": 566.523,
+     "end": 575.121
+    }
+   ],
+   "end": 575.479
+  },
+  {
+   "id": "i2697",
+   "start": 575.479,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Back at Castle Doom, a Thor begs God for help against the Cabal. And Doom decides to see for himself.",
+     "start": 575.479,
+     "end": 581.473
+    }
+   ],
+   "end": 581.816
+  },
+  {
+   "id": "i2699",
+   "start": 581.816,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Sue asks if he really needs to go. That won't be necessary, he says. Look. Stephen has arrived.",
+     "start": 581.816,
+     "end": 587.741
+    }
+   ],
+   "end": 588.084
   },
   {
    "id": "i2701",
-   "start": 381.218,
+   "start": 588.084,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom has spent years searching every kingdom for any version of one man. And now, here he is.",
-     "start": 381.218,
-     "end": 386.414
+     "start": 588.084,
+     "end": 593.271
     }
    ],
-   "end": 386.789
+   "end": 593.623
   },
   {
    "id": "i2702",
-   "start": 386.789,
+   "start": 593.623,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Richards. And Reed just looks around and says, it really is you. Look at what you've made.",
-     "start": 386.789,
-     "end": 391.879
+     "start": 593.623,
+     "end": 598.679
     }
    ],
-   "end": 392.242
+   "end": 599.027
   },
   {
    "id": "i2703b",
-   "start": 392.242,
+   "start": 599.027,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom isn't ashamed of any of it. He saved the unsavable. A throne was his birthright, and he's placed himself a little higher. I am God.",
-     "start": 392.242,
-     "end": 400.457
+     "start": 599.027,
+     "end": 607.229
     }
    ],
-   "end": 400.801
+   "end": 607.568
+  },
+  {
+   "id": "i2704",
+   "start": 607.568,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then he blasts all of them at once. I am mighty, he says, but I am also merciful. Bend your knee. Believe in me. For this world is mine.",
+     "start": 607.568,
+     "end": 615.702
+    }
+   ],
+   "end": 616.029
   },
   {
    "id": "i2705",
-   "start": 400.801,
+   "start": 616.029,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Cyclops, still burning with the Phoenix, tells Doom the future belongs to them. And he burns Doom's face to prove it.",
-     "start": 400.801,
-     "end": 406.911
+     "start": 616.029,
+     "end": 622.167
     }
    ],
-   "end": 407.236
+   "end": 622.504
   },
   {
    "id": "i2706",
-   "start": 407.236,
+   "start": 622.504,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom grabs him. That future is a dream, boy. And the dream is over. Cyclops doesn't walk away from that.",
-     "start": 407.236,
-     "end": 414.937
+     "start": 622.504,
+     "end": 630.183
     }
    ],
-   "end": 415.266
+   "end": 630.516
   },
   {
    "id": "i2708",
-   "start": 415.266,
+   "start": 630.516,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Strange scatters the others across Battleworld before Doom can touch them. And then he says the one thing you should never say to God. Even with all this power, you're still afraid of Reed. And you should be.",
-     "start": 415.266,
-     "end": 425.484
+     "start": 630.516,
+     "end": 640.734
     }
    ],
-   "end": 425.843
+   "end": 641.096
   },
   {
    "id": "i2709",
-   "start": 425.843,
+   "start": 641.096,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So Doom kills him. His oldest friend. The one person who knew the truth.",
-     "start": 425.843,
-     "end": 430.679
+     "start": 641.096,
+     "end": 645.898
     }
    ],
-   "end": 431.028
+   "end": 646.264
+  },
+  {
+   "id": "i2710",
+   "start": 646.264,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Battleworld gives Strange a hero's funeral. The Thors line the road, and the priests retell the story. Before the world, there was only God Doom, and his first disciple, Stephen Strange.",
+     "start": 646.264,
+     "end": 657.081
+    }
+   ],
+   "end": 657.432
   },
   {
    "id": "i2712",
-   "start": 431.028,
+   "start": 657.432,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "At Strange's funeral, Franklin promises that when they find whoever did this, he's gonna mash them. And his father just stands there.",
-     "start": 431.028,
-     "end": 437.304
+     "start": 657.432,
+     "end": 663.717
     }
    ],
-   "end": 437.662
+   "end": 664.049
+  },
+  {
+   "id": "i2713",
+   "start": 664.049,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Valeria has a question of her own. Why aren't the others dead? Who escapes the judgment of God?",
+     "start": 664.049,
+     "end": 669.508
+    }
+   ],
+   "end": 669.871
+  },
+  {
+   "id": "i2714",
+   "start": 669.871,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doom tells her to find them. And he warns her, undying love and eternal patience are not the same thing.",
+     "start": 669.871,
+     "end": 675.027
+    }
+   ],
+   "end": 675.36
   },
   {
    "id": "i2716",
-   "start": 437.662,
+   "start": 675.36,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Doom goes somewhere nobody else is allowed to go. The quietest place in the world.",
-     "start": 437.662,
-     "end": 442.857
+     "start": 675.36,
+     "end": 680.585
     }
    ],
-   "end": 443.183
+   "end": 680.943
   },
   {
    "id": "i2717",
-   "start": 443.183,
+   "start": 680.943,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And hanging upside down in the middle of it is Owen Reece. The Molecule Man. The real one. And the first thing he asks is whether Doom brought him something to eat.",
-     "start": 443.183,
-     "end": 451.457
+     "start": 680.943,
+     "end": 689.247
     }
    ],
-   "end": 451.82
+   "end": 689.616
+  },
+  {
+   "id": "i2724",
+   "start": 689.616,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doom tells him Strange is dead. Was it cancer, Owen asks. No, says Doom. His doubt killed him. And the two of them remember how all of this started.",
+     "start": 689.616,
+     "end": 698.65
+    }
+   ],
+   "end": 699.015
   },
   {
    "id": "i2725",
-   "start": 451.82,
+   "start": 699.015,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And this is the biggest secret in Secret Wars. The Beyonders built a bomb to destroy every universe. And that bomb was Owen. Every version of him, in every reality. So when Doom killed the Beyonders, their power had to go somewhere. It went into Owen.",
-     "start": 451.82,
-     "end": 465.672
+     "start": 699.015,
+     "end": 712.835
     }
    ],
-   "end": 466.045
+   "end": 713.159
+  },
+  {
+   "id": "i2726",
+   "start": 713.159,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So they made a plan. Doom and Owen hunted down the other Molecule Men, across universe after universe, so the bomb could never go off. As Owen puts it, we had to kill me. Lots of me's. And that's when Strange joined them, right before the end.",
+     "start": 713.159,
+     "end": 726.63
+    }
+   ],
+   "end": 726.973
   },
   {
    "id": "i2727",
-   "start": 466.045,
+   "start": 726.973,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Remember those two words from the start? Who dares stand before us? This is where they come from. I. Doom.",
-     "start": 466.045,
-     "end": 472.93
+     "start": 726.973,
+     "end": 733.977
     }
    ],
-   "end": 473.266
+   "end": 734.342
+  },
+  {
+   "id": "i2728",
+   "start": 734.342,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "They destroyed the Beyonders, stole their power, and stored it inside Owen. But someone still had to decide which pieces of which worlds got to live. Strange couldn't do it. It was too much. So Doom did.",
+     "start": 734.342,
+     "end": 745.778
+    }
+   ],
+   "end": 746.106
   },
   {
    "id": "i2729",
-   "start": 473.266,
+   "start": 746.106,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Owen can tell something's wrong. He says Doom reeks of shame. And he warns him, you've started something. An unraveling.",
-     "start": 473.266,
-     "end": 479.791
+     "start": 746.106,
+     "end": 752.648
     }
    ],
-   "end": 480.146
+   "end": 753.002
+  },
+  {
+   "id": "i2730",
+   "start": 753.002,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, Valeria puts her science team to work. God has a job for us, she tells them. And when I say God, I mean Dad.",
+     "start": 753.002,
+     "end": 759.476
+    }
+   ],
+   "end": 759.85
+  },
+  {
+   "id": "i2733",
+   "start": 759.85,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The rebels have scattered across Battleworld. A drinking hall in Doomgard. T'Challa and Namor in Egyptia. Bar Sinister. And they're planning to take this all the way to the end.",
+     "start": 759.85,
+     "end": 770.458
+    }
+   ],
+   "end": 770.782
+  },
+  {
+   "id": "i2735",
+   "start": 770.782,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And out at the Shield, Thanos has a plan of his own. We have to find out what they want, and why it scares God so badly.",
+     "start": 770.782,
+     "end": 777.218
+    }
+   ],
+   "end": 777.58
   },
   {
    "id": "i2742",
-   "start": 480.146,
+   "start": 777.58,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Somewhere under Battleworld, Reed and the Maker are working together. They call it Project Forty-Two. And the Maker doesn't want to beat Doom. He wants to destroy him. Reed is more worried about what happens to the world after.",
-     "start": 480.146,
-     "end": 491.393
+     "start": 777.58,
+     "end": 788.875
     }
    ],
-   "end": 491.767
+   "end": 789.248
+  },
+  {
+   "id": "i2743",
+   "start": 789.248,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Maker can't stop needling Reed. He looks at Reed's face, his own face, and calls it soft. Weak. And Reed shoots back, it's easy, when you learn to care about something other than yourself.",
+     "start": 789.248,
+     "end": 800.551
+    }
+   ],
+   "end": 800.901
   },
   {
    "id": "i2744",
-   "start": 491.767,
+   "start": 800.901,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "That's when the Maker shows Reed a hologram of Doom's family. Sue. Franklin. Valeria.",
-     "start": 491.767,
-     "end": 497.429
+     "start": 800.901,
+     "end": 806.519
     }
    ],
-   "end": 497.785
+   "end": 806.868
+  },
+  {
+   "id": "i2745",
+   "start": 806.868,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Over at Castle Doom, Peter and Miles sneak in, looking for the source of Doom's power. And Peter runs straight into Valeria. Is that really you, Val? Am I supposed to know you?",
+     "start": 806.868,
+     "end": 816.17
+    }
+   ],
+   "end": 816.521
   },
   {
    "id": "i2746",
-   "start": 497.785,
+   "start": 816.521,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Over at Castle Doom, Valeria catches the two Spider-Men sneaking around. They mention a drone built by Reed Richards, and she says she's never heard of him. Tell him it's shoddy work. That's his daughter.",
-     "start": 497.785,
-     "end": 507.636
+     "text": "They mention a drone built by Reed Richards, and she says she's never heard of him. Tell him it's shoddy work. That's his daughter.",
+     "start": 816.521,
+     "end": 822.587
     }
    ],
-   "end": 508.012
+   "end": 822.939
+  },
+  {
+   "id": "i2747",
+   "start": 822.939,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Under a statue, they find a man floating upside down, muttering about tectonic plates. Pieces from different puzzles, that were never meant to fit together. It's all going to fly apart.",
+     "start": 822.939,
+     "end": 832.475
+    }
+   ],
+   "end": 832.807
   },
   {
    "id": "i2748",
-   "start": 508.012,
+   "start": 832.807,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Under the castle, they find Owen. Miles gives him a burger. Seriously, remember the burger. And Owen tells them, you're looking for the source of Doom's power? You're looking at him.",
-     "start": 508.012,
-     "end": 517.868
+     "text": "It's Owen. Miles gives him a burger. Seriously, remember the burger. And Owen tells them, you're looking for the source of Doom's power? You're looking at him.",
+     "start": 832.807,
+     "end": 841.616
     }
    ],
-   "end": 518.196
+   "end": 841.951
+  },
+  {
+   "id": "i2753",
+   "start": 841.951,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, on Strange's hidden island, T'Challa and Namor are waiting. Namor puts it bluntly. You're a king of ashes now. I'm the king of the dead.",
+     "start": 841.951,
+     "end": 850.36
+    }
+   ],
+   "end": 850.709
+  },
+  {
+   "id": "i2754",
+   "start": 850.709,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And Strange left them a message. A hologram, recorded before he died. If you're seeing this, the key passed from my dying hand into yours.",
+     "start": 850.709,
+     "end": 858.197
+    }
+   ],
+   "end": 858.553
+  },
+  {
+   "id": "i2755",
+   "start": 858.553,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The key opens Strange's vault.",
+     "start": 858.553,
+     "end": 860.101
+    }
+   ],
+   "end": 860.426
   },
   {
    "id": "i2756",
-   "start": 518.196,
+   "start": 860.426,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Meanwhile, Strange's last trick kicks in. He left T'Challa a way to travel anywhere on Battleworld, and something else. When this world was built, Strange made sure one piece of it held every Infinity Stone. The one thing on this world that might be able to hurt God.",
-     "start": 518.196,
-     "end": 531.792
+     "text": "That's Strange's last trick. He left T'Challa a way to travel anywhere on Battleworld, and something else. When this world was built, Strange made sure one piece of it held every Infinity Stone. The one thing on this world that might be able to hurt God.",
+     "start": 860.426,
+     "end": 873.583
     }
    ],
-   "end": 532.159
+   "end": 873.951
   },
   {
    "id": "i2758",
-   "start": 532.159,
+   "start": 873.951,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "That night, Sue tells the kids the story of the Fantastic Four. Except Reed's not in it. Victor is.",
-     "start": 532.159,
-     "end": 538.629
+     "start": 873.951,
+     "end": 880.448
     }
    ],
-   "end": 539.001
+   "end": 880.818
   },
   {
    "id": "i2759",
-   "start": 539.001,
+   "start": 880.818,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Johnny became the sun. The Fantastic Four died, and were replaced with something better. That's the story she believes.",
-     "start": 539.001,
-     "end": 546.373
+     "start": 880.818,
+     "end": 888.217
     }
    ],
-   "end": 546.731
+   "end": 888.556
   },
   {
    "id": "i2760",
-   "start": 546.731,
+   "start": 888.556,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And the Shield? Doom built it out of Ben Grimm.",
-     "start": 546.731,
-     "end": 549.261
+     "start": 888.556,
+     "end": 891.066
     }
    ],
-   "end": 549.589
+   "end": 891.43
   },
   {
    "id": "i2761",
-   "start": 549.589,
+   "start": 891.43,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Thanos is locked up right next to him, and he knows exactly what to say. Doom is a petty thief of powers far greater than himself. He's convinced you to live on your knees.",
-     "start": 549.589,
-     "end": 558.111
+     "start": 891.43,
+     "end": 899.942
     }
    ],
-   "end": 558.479
+   "end": 900.297
   },
   {
    "id": "i2762",
-   "start": 558.479,
+   "start": 900.297,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So are you going to die here? Or are you going to stand up?",
-     "start": 558.479,
-     "end": 561.638
+     "start": 900.297,
+     "end": 903.426
     }
    ],
-   "end": 561.978
+   "end": 903.8
   },
   {
-   "id": "i2764",
-   "start": 561.978,
+   "id": "i2763",
+   "start": 903.8,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Meanwhile, an army is marching on Castle Doom, led by a prophet who says Doom is no god. And the prophet is Maximus. The mad Inhuman, who's mostly here because the end of the world sounds fun.",
-     "start": 561.978,
-     "end": 572.622
+     "text": "Out in the kingdoms, a prophet is preaching that Doom is no god. People pull down their idols, and his army grows with every kingdom it passes through. Who is this prophet?",
+     "start": 903.8,
+     "end": 913.484
     }
    ],
-   "end": 572.954
+   "end": 913.86
+  },
+  {
+   "id": "i2764",
+   "start": 913.86,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The army marches on Castle Doom. And the prophet is Maximus. The mad Inhuman, who's mostly here because the end of the world sounds fun.",
+     "start": 913.86,
+     "end": 921.522
+    }
+   ],
+   "end": 921.889
+  },
+  {
+   "id": "i2765",
+   "start": 921.889,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doom watches the armies from his Galactus. Sue tells him you can't fight how things are. But Valeria disagrees. This feels different, Mom. This is something more.",
+     "start": 921.889,
+     "end": 931.069
+    }
+   ],
+   "end": 931.415
   },
   {
    "id": "i2766",
-   "start": 572.954,
+   "start": 931.415,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And that's the point. Maximus is the distraction. While Doom is busy, a small team slips in to steal the most valuable thing left in the multiverse.",
-     "start": 572.954,
-     "end": 580.688
+     "start": 931.415,
+     "end": 939.185
     }
    ],
-   "end": 581.022
+   "end": 939.526
+  },
+  {
+   "id": "i2767",
+   "start": 939.526,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "T'Challa stands in front of Wakanda's army, and says goodbye to Reed. If we fail, I'll see you on the other side, my friend. Death is just a different kind of journey.",
+     "start": 939.526,
+     "end": 948.159
+    }
+   ],
+   "end": 948.524
+  },
+  {
+   "id": "i2768",
+   "start": 948.524,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then he and Namor use the Siege Courageous to jump straight to the Shield.",
+     "start": 948.524,
+     "end": 951.764
+    }
+   ],
+   "end": 952.09
   },
   {
    "id": "i2769",
-   "start": 581.022,
+   "start": 952.09,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "T'Challa and Namor blow a hole straight through the Shield. And what's on the other side of that wall? The dead.",
-     "start": 581.022,
-     "end": 586.809
+     "start": 952.09,
+     "end": 957.81
     }
    ],
-   "end": 587.152
+   "end": 958.186
   },
   {
    "id": "i2771",
-   "start": 587.152,
+   "start": 958.186,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "T'Challa offers them a second chance. Come with me, and together we strike down a false god. And they march.",
-     "start": 587.152,
-     "end": 593.289
+     "start": 958.186,
+     "end": 964.328
     }
    ],
-   "end": 593.648
+   "end": 964.691
+  },
+  {
+   "id": "i2777",
+   "start": 964.691,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In the great hall of Doomgard, the Thors are brawling with each other. Because one of them has started telling the truth about God Doom.",
+     "start": 964.691,
+     "end": 970.678
+    }
+   ],
+   "end": 971.041
   },
   {
    "id": "i2778",
-   "start": 593.648,
+   "start": 971.041,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Even the Thors turn. Jane Foster stands up in front of all of them and says it. God Doom isn't great. He's not even good.",
-     "start": 593.648,
-     "end": 599.907
+     "start": 971.041,
+     "end": 977.327
     }
    ],
-   "end": 600.266
+   "end": 977.701
   },
   {
    "id": "i2779",
-   "start": 600.266,
+   "start": 977.701,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Doom, watching it all, says it himself. I am betrayed. Again.",
-     "start": 600.266,
-     "end": 605.105
+     "start": 977.701,
+     "end": 982.507
     }
    ],
-   "end": 605.448
+   "end": 982.864
   },
   {
-   "id": "i2782",
-   "start": 605.448,
+   "id": "i2781",
+   "start": 982.864,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Then the Maestro, the evil future Hulk, shows up with an entire army of Hulks. Break the world.",
-     "start": 605.448,
-     "end": 611.315
+     "text": "And then, out of the sky, a ship. The Maestro is here.",
+     "start": 982.864,
+     "end": 986.352
     }
    ],
-   "end": 611.649
+   "end": 986.679
+  },
+  {
+   "id": "i2782",
+   "start": 986.679,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Maestro, the evil future Hulk, has brought an entire army of Hulks. Break the world.",
+     "start": 986.679,
+     "end": 991.945
+    }
+   ],
+   "end": 992.279
   },
   {
    "id": "i2784",
-   "start": 611.649,
+   "start": 992.279,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And in the chaos, Star-Lord flies Reed and the Maker straight at Castle Doom. Losing an engine on the way, obviously.",
-     "start": 611.649,
-     "end": 617.929
+     "start": 992.279,
+     "end": 998.557
     }
    ],
-   "end": 618.269
+   "end": 998.928
   },
   {
    "id": "i2785",
-   "start": 618.269,
+   "start": 998.928,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "The Maestro gets about two lines into his big speech, before Ben Grimm, now a hundred stories tall, smashes his ship out of the sky.",
-     "start": 618.269,
-     "end": 625.634
+     "start": 998.928,
+     "end": 1006.285
     }
    ],
-   "end": 625.961
+   "end": 1006.632
   },
   {
    "id": "i2789",
-   "start": 625.961,
+   "start": 1006.632,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Ben goes straight for Doom's giant Galactus. And that Galactus belongs to Franklin. Doom watches, and understands. If Grimm was the Shield, and the Shield has fallen,",
-     "start": 625.961,
-     "end": 636.152
+     "start": 1006.632,
+     "end": 1016.843
     }
    ],
-   "end": 636.479
+   "end": 1017.21
   },
   {
    "id": "i2790",
-   "start": 636.479,
+   "start": 1017.21,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "then here they come.",
-     "start": 636.479,
-     "end": 637.432
+     "start": 1017.21,
+     "end": 1018.163
     }
    ],
-   "end": 637.797
+   "end": 1018.511
   },
   {
    "id": "i2791",
-   "start": 637.797,
+   "start": 1018.511,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Franklin tells Ben his father's here. Ben asks, you mean Doom? Yeah.",
-     "start": 637.797,
-     "end": 642.024
+     "start": 1018.511,
+     "end": 1022.802
     }
    ],
-   "end": 642.353
+   "end": 1023.162
   },
   {
    "id": "i2792",
-   "start": 642.353,
+   "start": 1023.162,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Ben realizes this is Suzie's kid. This ain't gonna have a happy ending, is it, he says. You do what you gotta do, kiddo.",
-     "start": 642.353,
-     "end": 648.933
+     "start": 1023.162,
+     "end": 1029.745
     }
    ],
-   "end": 649.27
+   "end": 1030.098
   },
   {
    "id": "i2793",
-   "start": 649.27,
+   "start": 1030.098,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Up in the castle, Valeria asks her mom a question. Do you love me more than anything? No matter what? Then come with me.",
-     "start": 649.27,
-     "end": 656.019
+     "start": 1030.098,
+     "end": 1036.831
     }
    ],
-   "end": 656.351
+   "end": 1037.179
   },
   {
    "id": "i2797",
-   "start": 656.351,
+   "start": 1037.179,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Down at Star-Lord's ship, a seed gets planted. And a Groot the size of a world tree bursts straight out of Castle Doom.",
-     "start": 656.351,
-     "end": 662.38
+     "start": 1037.179,
+     "end": 1043.223
     }
    ],
-   "end": 662.751
+   "end": 1043.574
   },
   {
    "id": "i2798",
-   "start": 662.751,
+   "start": 1043.574,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Valeria leads her mother to a man she doesn't remember. Hello, Susan.",
-     "start": 662.751,
-     "end": 666.737
+     "start": 1043.574,
+     "end": 1047.557
     }
    ],
-   "end": 667.099
+   "end": 1047.925
+  },
+  {
+   "id": "i2799",
+   "start": 1047.925,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doom tears through the Annihilation Horde, until Thanos shouts, enough. You brought down the wall, Doom says. For what? This?",
+     "start": 1047.925,
+     "end": 1055.589
+    }
+   ],
+   "end": 1055.951
   },
   {
    "id": "i2800",
-   "start": 667.099,
+   "start": 1055.951,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Outside, Thanos faces Doom. He calls him a pretender. A weak god who should bow. And Doom asks him one question. Do you have an Infinity Gauntlet now? No. But I am still Thanos.",
-     "start": 667.099,
-     "end": 678.652
+     "start": 1055.951,
+     "end": 1067.467
     }
    ],
-   "end": 678.994
+   "end": 1067.826
   },
   {
    "id": "i2801",
-   "start": 678.994,
+   "start": 1067.826,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom ends him with one hand. That appears untrue.",
-     "start": 678.994,
-     "end": 682.347
+     "start": 1067.826,
+     "end": 1071.218
     }
    ],
-   "end": 682.698
+   "end": 1071.573
   },
   {
    "id": "i2803",
-   "start": 682.698,
+   "start": 1071.573,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But then a golden gate opens on the battlefield, and the dead come pouring through.",
-     "start": 682.698,
-     "end": 686.457
+     "start": 1071.573,
+     "end": 1075.322
     }
    ],
-   "end": 686.79
+   "end": 1075.654
   },
   {
    "id": "i2804b",
-   "start": 686.79,
+   "start": 1075.654,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And behind them, Black Panther, wearing an Infinity Gauntlet, and Namor. Your reign is over. And it ends with us.",
-     "start": 686.79,
-     "end": 693.902
+     "start": 1075.654,
+     "end": 1082.737
     }
    ],
-   "end": 694.274
+   "end": 1083.115
   },
   {
    "id": "i2805",
-   "start": 694.274,
+   "start": 1083.115,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Doom offers them both kingdoms. T'Challa turns him down. A fake kingdom on a manufactured world. Raising a new Wakanda takes a vision you just don't have.",
-     "start": 694.274,
-     "end": 704.272
+     "start": 1083.115,
+     "end": 1093.113
     }
    ],
-   "end": 704.63
+   "end": 1093.468
+  },
+  {
+   "id": "i2806",
+   "start": 1093.468,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Namor admits he always assumed everyone would want it to be him this time. You thought wrong, says Doom. Goodbye, Victor.",
+     "start": 1093.468,
+     "end": 1100.379
+    }
+   ],
+   "end": 1100.722
   },
   {
    "id": "i2807",
-   "start": 704.63,
+   "start": 1100.722,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Namor hits him first. That. Hurt.",
-     "start": 704.63,
-     "end": 707.22
+     "start": 1100.722,
+     "end": 1103.279
     }
    ],
-   "end": 707.594
+   "end": 1103.628
   },
   {
    "id": "i2808",
-   "start": 707.594,
+   "start": 1103.628,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then T'Challa opens up with the Gauntlet. And Doom says pain brings clarity. You have my full attention. Let us finish this, as gods.",
-     "start": 707.594,
-     "end": 715.692
+     "start": 1103.628,
+     "end": 1111.751
     }
    ],
-   "end": 716.05
+   "end": 1112.09
   },
   {
    "id": "i2809",
-   "start": 716.05,
+   "start": 1112.09,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Inside, Sue finally faces Reed. You murdered Stephen Strange, she says. It was Doom. You mean God. I mean Victor.",
-     "start": 716.05,
-     "end": 724.85
+     "start": 1112.09,
+     "end": 1120.86
     }
    ],
-   "end": 725.197
+   "end": 1121.228
   },
   {
    "id": "i2810",
-   "start": 725.197,
+   "start": 1121.228,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "This isn't the life we're supposed to have, Reed tells her. Who are you, really? My name is Reed Richards. And I'm the one who fixes things.",
-     "start": 725.197,
-     "end": 731.677
+     "start": 1121.228,
+     "end": 1127.761
     }
    ],
-   "end": 732.047
+   "end": 1128.104
   },
   {
-   "id": "i2812",
-   "start": 732.047,
+   "id": "i2811",
+   "start": 1128.104,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "Reed and the Maker reach Owen. So this is the battery. And then the Maker shows what he wanted all along.",
-     "start": 732.047,
-     "end": 737.86
+     "text": "Down in the quiet place, Owen greets them like old friends. Did you bring me something to eat, Reeds?",
+     "start": 1128.104,
+     "end": 1133.582
     }
    ],
-   "end": 738.213
+   "end": 1133.915
+  },
+  {
+   "id": "i2812",
+   "start": 1133.915,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this is the battery. The source of all of Doom's power. And then the Maker shows what he wanted all along.",
+     "start": 1133.915,
+     "end": 1139.515
+    }
+   ],
+   "end": 1139.88
   },
   {
    "id": "i2813",
-   "start": 738.213,
+   "start": 1139.88,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He traps Reed, and reaches for the power himself. Who's interested in a weepy god, he says. Me. Owen is not impressed. And that's the end of the Maker.",
-     "start": 738.213,
-     "end": 747.571
+     "start": 1139.88,
+     "end": 1149.2
     }
    ],
-   "end": 747.915
+   "end": 1149.525
   },
   {
    "id": "i2814",
-   "start": 747.915,
+   "start": 1149.525,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Outside, Doom crushes the Gauntlet on T'Challa's hand. What have you gained? Nothing.",
-     "start": 747.915,
-     "end": 752.74
+     "start": 1149.525,
+     "end": 1154.343
     }
    ],
-   "end": 753.117
+   "end": 1154.701
   },
   {
    "id": "i2815",
-   "start": 753.117,
+   "start": 1154.701,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But T'Challa is smiling. Because they were only ever buying time. And Doom realizes. This is all a distraction.",
-     "start": 753.117,
-     "end": 759.563
+     "start": 1154.701,
+     "end": 1161.131
     }
    ],
-   "end": 759.936
+   "end": 1161.479
   },
   {
    "id": "i2816",
-   "start": 759.936,
+   "start": 1161.479,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "He teleports straight down, and finds Sue waiting. Is it true, Victor? Is all of it true? Trust me, he says. Like Stephen trusted you? I'm sorry, Susan. I tried.",
-     "start": 759.936,
-     "end": 770.538
+     "start": 1161.479,
+     "end": 1172.11
     }
    ],
-   "end": 770.885
+   "end": 1172.446
   },
   {
    "id": "i2817",
-   "start": 770.885,
+   "start": 1172.446,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Doom finds Reed. I saved millions, Reed. You couldn't even save your family. And now I'll choose for you.",
-     "start": 770.885,
-     "end": 776.975
+     "start": 1172.446,
+     "end": 1178.504
     }
    ],
-   "end": 777.309
+   "end": 1178.866
   },
   {
    "id": "i2818",
-   "start": 777.309,
+   "start": 1178.866,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Owen asks Doom, did you bring me something to eat? No? Then that makes the two of you equal. And just like that, God isn't God anymore.",
-     "start": 777.309,
-     "end": 785.126
+     "start": 1178.866,
+     "end": 1186.667
     }
    ],
-   "end": 785.466
+   "end": 1187.016
   },
   {
    "id": "i2819",
-   "start": 785.466,
+   "start": 1187.016,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So it comes down to two men, fighting with their hands. You made yourself God, Reed shouts, and the first thing you did was replace me. You stole my family.",
-     "start": 785.466,
-     "end": 793.281
+     "start": 1187.016,
+     "end": 1194.857
     }
    ],
-   "end": 793.629
+   "end": 1195.213
   },
   {
    "id": "i2820",
-   "start": 793.629,
+   "start": 1195.213,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And this is the heart of the whole story. Doom says Reed always abandons the good, because he wants the perfect. Reed says Doom holds what he loves so tightly, it can never grow.",
-     "start": 793.629,
-     "end": 802.74
+     "start": 1195.213,
+     "end": 1204.345
     }
    ],
-   "end": 803.112
+   "end": 1204.686
   },
   {
    "id": "i2821",
-   "start": 803.112,
+   "start": 1204.686,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "Then Doom asks the question he's been afraid of his entire life. If you'd had this power, you think you could have done better. Don't you?",
-     "start": 803.112,
-     "end": 809.732
+     "start": 1204.686,
+     "end": 1211.287
     }
    ],
-   "end": 810.076
+   "end": 1211.636
   },
   {
    "id": "i2822",
-   "start": 810.076,
+   "start": 1211.636,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Reed says, yes. And we both know it. And Doom, of all people, admits it. Yes. That's all Owen needed to hear. If you both agree.",
-     "start": 810.076,
-     "end": 819.134
+     "start": 1211.636,
+     "end": 1220.73
     }
    ],
-   "end": 819.466
+   "end": 1221.062
   },
   {
    "id": "i2823",
-   "start": 819.466,
+   "start": 1221.062,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Battleworld breaks apart.",
-     "start": 819.466,
-     "end": 820.705
+     "start": 1221.062,
+     "end": 1222.3
     }
    ],
-   "end": 821.075
+   "end": 1222.638
   },
   {
-   "id": "i2829",
-   "start": 821.075,
+   "id": "i2824",
+   "start": 1222.638,
    "lines": [
     {
      "who": "NARRATOR",
-     "text": "When it's over, the main Marvel Earth is back. And in Wakanda, T'Challa launches a rocket, because his people are going to the stars.",
-     "start": 821.075,
-     "end": 827.942
+     "text": "When it's over, the main Marvel Earth is back. And T'Challa is standing in the white, still holding the Gauntlet.",
+     "start": 1222.638,
+     "end": 1228.245
     }
    ],
-   "end": 828.275
+   "end": 1228.569
+  },
+  {
+   "id": "i2826",
+   "start": 1228.569,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The Gauntlet held one last secret. A code hidden inside it, passed down through Wakanda's royal blood. And in Wakanda, the children gather around an obelisk, so they remember where they came from.",
+     "start": 1228.569,
+     "end": 1238.528
+    }
+   ],
+   "end": 1238.851
+  },
+  {
+   "id": "i2827",
+   "start": 1238.851,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It lights up into a map of the stars. Twelve planets. Not ours. But that's where they're headed.",
+     "start": 1238.851,
+     "end": 1244.604
+    }
+   ],
+   "end": 1244.97
+  },
+  {
+   "id": "i2829",
+   "start": 1244.97,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And T'Challa launches a rocket, because his people are going to the stars.",
+     "start": 1244.97,
+     "end": 1248.276
+    }
+   ],
+   "end": 1248.608
   },
   {
    "id": "i2831",
-   "start": 828.275,
+   "start": 1248.608,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "In New York, Owen drops in on Miles. Thanks for the burger. I owe you one. That's why Miles wakes up in the main Marvel universe, with his family alive.",
-     "start": 828.275,
-     "end": 837.176
+     "start": 1248.608,
+     "end": 1257.505
     }
    ],
-   "end": 837.513
+   "end": 1257.873
+  },
+  {
+   "id": "i2832",
+   "start": 1257.873,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Miles meets Peter on a rooftop. What did you tell your mom? Studying with a friend. You wanna go beat up some bad guys, Spider-Man?",
+     "start": 1257.873,
+     "end": 1265.615
+    }
+   ],
+   "end": 1265.975
   },
   {
    "id": "i2833",
-   "start": 837.513,
+   "start": 1265.975,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And now there are two Spider-Men in one New York.",
-     "start": 837.513,
-     "end": 839.813
+     "start": 1265.975,
+     "end": 1268.274
     }
    ],
-   "end": 840.164
+   "end": 1268.599
   },
   {
    "id": "i2835",
-   "start": 840.164,
+   "start": 1268.599,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "And Reed? He's out past the edge of everything with Sue, the kids, and the Future Foundation. Franklin dreams up worlds, and Reed uses Owen's power to make them real. They're rebuilding the multiverse, one universe at a time.",
-     "start": 840.164,
-     "end": 852.14
+     "start": 1268.599,
+     "end": 1280.601
     }
    ],
-   "end": 852.507
+   "end": 1280.935
+  },
+  {
+   "id": "i2836",
+   "start": 1280.935,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Sue calls it Lewis and Clark, for all of existence. And Valeria adds, if Lewis and Clark were also creating the land.",
+     "start": 1280.935,
+     "end": 1287.045
+    }
+   ],
+   "end": 1287.417
+  },
+  {
+   "id": "i2837",
+   "start": 1287.417,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And Franklin asks the big question. Are we not superheroes anymore?",
+     "start": 1287.417,
+     "end": 1291.465
+    }
+   ],
+   "end": 1291.805
   },
   {
    "id": "i2838",
-   "start": 852.507,
+   "start": 1291.805,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "No more Mister Fantastic. Just Dad. Ben and Johnny stay behind, because their story isn't finished. Which is why the Fantastic Four vanished from Marvel comics for years after this.",
-     "start": 852.507,
-     "end": 863.345
+     "start": 1291.805,
+     "end": 1302.689
     }
    ],
-   "end": 863.673
+   "end": 1303.066
   },
   {
    "id": "i2839",
-   "start": 863.673,
+   "start": 1303.066,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "But Reed had one last thing to fix. Back in Latveria, Victor stands on a balcony, holding his broken mask.",
-     "start": 863.673,
-     "end": 869.523
+     "start": 1303.066,
+     "end": 1308.898
     }
    ],
-   "end": 869.897
+   "end": 1309.258
   },
   {
    "id": "i2840",
-   "start": 869.897,
+   "start": 1309.258,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "His face is healed. He used to believe in the end of all things. Now he believes we endure. Everything lives.",
-     "start": 869.897,
-     "end": 876.075
+     "start": 1309.258,
+     "end": 1315.523
     }
    ],
-   "end": 876.425
+   "end": 1315.879
   },
   {
    "id": "i2820b",
-   "start": 876.425,
+   "start": 1315.879,
    "lines": [
     {
      "who": "NARRATOR",
      "text": "So when Secret Wars hits theaters, this is the blueprint. A God Doom. A world built from the wreckage. And a fight that comes down to Reed and Victor. How close the movie sticks to it, we'll find out. And if you want the stories happening inside Battleworld, like Old Man Logan's walk across it, tell me in the comments.",
-     "start": 876.425,
-     "end": 893.528
+     "start": 1315.879,
+     "end": 1332.989
     }
    ],
-   "end": 893.854
+   "end": 1333.335
   }
  ],
- "seconds": 893.85
+ "seconds": 1333.329
 }

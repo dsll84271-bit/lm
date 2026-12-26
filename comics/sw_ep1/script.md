@@ -106,7 +106,7 @@ NARRATOR: The Thors are this world's police. {0.25} They serve one law, and one 
 ### i2626
 NARRATOR: This is who they kneel to. {0.4} God Doom. {0.8}
 
-### i2628
+### i2776
 NARRATOR: In Doomgard, the home of the Thors, a new recruit asks to hear the old story. {0.5}
 
 ### i2629

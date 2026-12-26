@@ -19,13 +19,13 @@ This video covers the comics only. There are no movie spoilers beyond what the D
 
 ## Chapters
 0:00 Doomsday ends… what happens next
-0:34 Secret Wars #1: the last two Earths
-3:05 Battleworld: God Doom's world
-4:56 God's secret
-7:11 The rebellion
-10:18 The fall of God
-13:41 Everything lives
-14:36 How the movie could use this
+0:55 Secret Wars #1: the last two Earths
+3:49 Battleworld: God Doom's world
+7:24 God's secret
+10:46 The rebellion
+16:38 The fall of God
+20:22 Everything lives
+21:55 How the movie could use this
 
 Comic pages are shown for commentary and review. Secret Wars (2015) © Marvel.
 
