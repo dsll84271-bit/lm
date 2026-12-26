@@ -123,3 +123,27 @@ Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
 - 2730 B45: Future Foundation / Dept of Science; Valeria: "God has a job for us... and when I say God, I do mean Daddy" (find the rebels)
 - 2731 B46: God-particles detection; "Doom stuff" radiates from Castle Doom
 - 2732 B47: Strange's power read as an "absence of Doom"; spiked yesterday when rebels disappeared
+- 2733 B48: rebels hiding across domains: Doomgard (Thors drinking), Egyptia (Namor), Bar Sinister, Doomstadt; "we're going to take this all the way to the end of the line"
+- 2734 B49: Valeria: "I want to know what really happened... who these people are... what they're capable of" (Thanos, Cabal)
+- 2735 B50: THE SHIELD; Thanos: "we have to find out what they want... and why it scares God so badly"  <-- good chapter button
+- 2737 B53 (2736 tiny/skipped = B51-52): Castle Doom: "my world is in disarray... open rebellion in several kingdoms; my Thors grow weary"; captured Corvus Glaive + Proxima in tanks
+- 2738 B54: Black Swan (AVOID: revealing outfit; crop to Doom/Valeria only)
+- 2739 B55: "We have no idea where they are... what they're doing." (AVOID top-right rear Black Swan panel)
+- 2740 B56: Foundation; Valeria feels lied to ("spiders in my head")
+- 2741 B57: source of Doom's power: "You're standing on it" (Castle Doom); drones running a search pattern: "somebody's looking for something"
+- 2742 B58: PROJECT 42 inside Battleworld: Reed + Maker: "the only problem is finding a way to defeat Doom" "Oh, I mean DESTROY him" Reed: "what happens to this world... we have to be concerned about what's on the other side of Doom"  <-- KEY
+- 2743 B59: Prophet's army of Doom deniers marches on the throne; "how to kill a god"; Maker: "I look at your face, which is my face, and see the age... so soft, so weak" Reed: "easy when you learn to care about things other than yourself"
+- 2744 B60: Maker shows the hologram of Doom's family (Sue, Franklin, Valeria) CLICK; Reed's shock; "how Victor came to possess such power" "Oh, a plan exists..."  <-- KEY (Reed sees Sue with Doom)
+- 2745 B61: Spider-Men at Castle Doom find trapdoor; Valeria catches them: "Is that really you, Val?" "Am I supposed to know you?"  <-- great
+- 2746 B62: Valeria to Spider-Men: drone "built by... uh, Reed Richards" "Never heard of him... tell him this is shoddy work" (KEY irony: she doesn't know her real dad). AVOID: Valeria rear-view panels; use top-right + bottom-right only
+- 2747 B63: under the statue: Molecule Man upside down: "tectonic plates... they don't BELONG together... It's going to fly apart... I'm still HUNGRY" "Hellooo, Spider-Men"
+- 2748 B64: hamburger gag (fun light beat); "you're looking for the source of Doom's power... Oh yes... you're looking at HIM"  <-- KEY reveal
+- 2749 B65: Doom's council (Sinister, Maestro, Apocalypse, Baroness Pryor); THE PROPHET's army: upper and lower kingdoms fell "ignore him at your peril". AVOID top-right panel (Baroness outfit)
+- 2750 B66: Doom: "I hold the heavens up just so the earth can tremble beneath me. Damn you again, Stephen" Apocalypse: "kill the rest"; Doom: "You do it. All of you." Sinister: "that did not go as planned"
+- 2751 B67: Bar Sinister: Captain Marvel punches Sinister (CRACK) "Let's be naughty!" (short fun beat; ok)
+- (2752 not in todo; B68 gap?) 2753 B68: HIDDEN ISLE OF AGAMOTTO; Namor + T'Challa: "you're a king of ashes now... I am king of the dead... nothing behind us, only this new world"
+- 2754 B69: Stephen left a key (Eye of Agamotto); Strange's hologram: "Greetings, traveler... the key could have only passed from my dying hand into yours"
+- 2755 B70: Strange's will: "some things, such as my knowledge of this world God Doom and I built together, will be lost forever"; SIEGE COURAGEOUS (teleport anywhere + transform the traveler); "this world has been constructed from the surviving remnants of worlds destroyed in the multiversal collapse"
+- 2756 B71: "when I found one [slice] containing all the gems, I made sure Castle Doom was built in that section" -> AN INFINITY GAUNTLET for T'Challa: "it just may be the only thing on this world with which one can smite God" (KEY SPLASH)
+- 2757 B72: Castle Doom at night: Franklin rides Galactus's hand home; Sue's bedtime story. AVOID bottom-right panel (Sue chest framing); use top + bottom-left
+- 2758 B73: Sue tells the FF story with VICTOR swapped in for Reed: "And that's when you met Dad. That's when he saved us." (KEY: Doom rewrote his own history; Sue's face looks uncertain)
