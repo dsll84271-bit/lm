@@ -1,0 +1,58 @@
+# Secret Wars full video: page notes (reader page counter -> story)
+Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
+- 2599 p17: Cyclops "Landfall, I need a little more time"; Iron Man/Captain Marvel fight; Guardians (already in prototype)
+- 2600 p18: Hulk(Amadeus Cho)/She-Hulk/Colossus/Nightcrawler attack the Ultimate Triskelion/City; BOOM, Stark lost the Six
+- 2601 p19: City still standing; "launch your doomsday worldkiller weapon"
+- 2602 p20: Maker: "This was always how it was going to end... let me show you what I'll build on your ruins"; City explodes? Children of Tomorrow
+- 2603 p21: Brooklyn Bridge; pink temporal dome opening; Maker+Namor? (Maker & Black Swan?) "launch our doomsday weapon, send our children"
+- 2604 p22: City (Maker's dome) opens, ships launch; Miles Morales "What the..."
+- 2605 p23: second attack; Black Bolt, Medusa, Sam Wilson Cap: "who are these guys?"
+- 2606 p24: Kingpin's end-of-world party email; Punisher "what am I gonna do with all these bullets"
+- 2607 p25: Baxter Building courier shot down, "lost the Resurrection Team"; Reed/T'Challa + Eden (Manifold) option two
+- 2608 p26: Cyclops grabs the Phoenix egg "Remember me? Remember how this feels?"
+- 2609 p27: Cyclops-Phoenix "It's love." Guardians fall; Quill vanishes (?)
+- 2610 p28: Thor/Storm/Spider-Man/Captain Marvel/Iron Man glow (taken by Manifold?); "We're out of time", Eden stays
+- 2611 p29: Life raft away; Thanos vs Maker: "some things refuse to die"; "you can't kill an idea"
+- 2612 p30: Cyclops Phoenix "resurrected... reborn into a different form" - aboard life raft: Spidey, Thor, Thing, Cyclops, Captain Marvel, Star-Lord
+- 2613 p31: life raft interior: Reed, T'Challa, Franklin/Valeria, Sue, Thing, Brainstorm kids; "92% safety threshold"
+- 2614 p32: raft hit, hull breach (KRAKOOM)
+- 2615 p33: carrier section lost (Sue + kids), Sue holds a force bubble; Reed: drop the shield so I can pull them in
+- 2616 p34: countdown 5..4..3..2..1, Sue screaming
+- 2617 p35: Reed's arm reaches, section splinters: "NOOOO" - Sue, Franklin, Valeria, Thing lost. (#1 ending)
+- (2618-2622 tiny files = p36-41, probably white end pages / #2 cover; check later)
+#2 (Battleworld):
+- 2623 p42: Thor Corps test: young men pull a hammer, "God measures us all"
+- 2618 p36: white page, the two Earths collide and shatter; Reed caption "you have children... now I have lost everything"; "My entire life I believed in better days ahead"
+- 2619 p37: white page, blank-white Doom mask; "I believed in tomorrow... but now the walls have fallen. I have been overrun." (END OF THE MULTIVERSE - huge beat)
+- 2624 p43: boy lifts the hammer: "It is an awakening." "I... I did it."
+- 2625 p44: "JUSTICE!" Thor Corps cheer; "we Thors are the law, as the All-Father intended"
+- 2626 p45: giant Doom face statue in the hall; Thors kneel "until the end of days we labor to keep His peace"  <-- GOD DOOM REVEAL
+- 2628 p47: DOOMGARD. new Thor from Higher Avalon; "tell us the story"
+- 2629 p48: creation myth: "There was nothing. Followed by everything... God Doom created the light."  <-- great
+- 2630 p49: "He raised up a land, the world, and upon it set his kingdoms"; borders, barons; "Doom demands order"; flying Doomgard castle
+- 2631 p50: Kingdom of Utopolis, Minister Powers (Alex Power) investigates a dig - "it wasn't an earthquake"
+- 2632 p51: gravity reverses through the hole
+- 2633 p52: Dragon Man/Alex: "megatons of evidence this world is not natural... a composite"
+- 2634 p53: buried Thing-shaped rock (Ben Grimm's face = the Shield wall?) "fabricated exotic matter"; "dig it"
+- 2635 p54: they dig out a buried ship - the LIFE RAFT. "Dig it out."
+- 2636 p55: Thor-chariot tour: ~100 kingdoms, Doomstadt/Castle Doom; Baron James Braddock (Captain Britain) of Higher Avalon
+- 2637 p56: Bar Sinister, Mr Sinister on throne "Ah, the law. How very trashy."
+- 2638 p57: Sinister summoned for "crime of discord", teleported by Thor lightning to Doomstadt
+- 2639 p58: World-eating Sentinel (Human Torch? no: Galactus-Sentinel) guards Castle Doom; High Court; GOD DOOM on throne in Yggdrasil the World Tree; Sheriff Strange, Valeria at his side
+- 2640 p59: Stephen Strange = Sheriff of Agamatto, "right hand of Doom... I am the law"; Sinister charged with discord, allied with Hyperion of Utopolis
+- 2641 p60: kingdoms: Egyptia, Apocalypse's Horsemen, Madelyne Pryor (AVOID top-right panel: revealing outfits); Lady Meggan with child
+- 2642 p61: Strange finds Sinister guilty; Sinister demands trial by combat vs Brian Braddock
+- 2643 p62: stun sticks duel, Sinister roars
+- 2644 p63: WHAAM Brian decapitates? Sinister "came asunder", head talks "consider my thirst" (AVOID mid-right panel cleavage)
+- 2645 p64: Sinister kills? Brian down; Sinister taunts about Meggan's child
+- 2646 p65: Doom raises a glowing finger: "All of you... on your knees." Everyone kneels at Yggdrasil throne  <-- GREAT
+- 2647 p66: Doom asks Jamie about the Silent Chambers (heretics plotting to cast him down); "I find you at fault. Doomed."
+- 2648 p67: Doom: pull the entire house down... SUSAN (Sue is Doom's WIFE!) "Victor." "Mercy." "Yes, Susan. Of course."  <-- HUGE TWIST
+- 2649 p68: Brian made Baron; Jamie sent to the Shield; Valeria: "I need to speak with the Sheriff"
+- 2650 p69: Valeria (Doom's daughter, the Foundation) & Strange (the Law); "science called discovery, religion called Doom"; Minister Powers found something
+- 2651 p70: Galactus-Sentinel at Castle Doom; Valeria: object's carbon dating predates "the creation" -> heretical; Strange: "this is schism... I am invoking quarantine"
+- 2652 p71: THE SHIELD: 250 ft tall, 16,000 miles long, built by God Doom's own hands; Jamie Braddock sentenced to be thrown over
+- 2653 p72: "no great men above reproach, just God and his whims"; Jamie jumps into the Deadlands
+- 2654 p73: Deadlands: zombie Venom "I'm keepin' your brains"
+- 2655 p74: "the horror beyond the wall: the Deadlands"; Jamie fights zombies
+- 2657 p75: Shield also holds back the Annihilation Wave and the Ultron AI; Thors guard it
