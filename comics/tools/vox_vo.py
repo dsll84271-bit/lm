@@ -24,12 +24,28 @@ def heard(w, sr):
     return " ".join(s.text for s in segs)
 
 NUM = {"616": "six one six", "1610": "sixteen ten", "dr": "doctor"}
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+def spell(n):
+    """Digits as a narrator would say them, so whisper's '2015' or '250' matches the script's words."""
+    if n < 20: return ONES[n]
+    if n < 100: return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    if 1100 <= n < 2100 and n % 100 and n // 100 != 20:      # years: nineteen eighty four
+        return spell(n // 100) + " " + (spell(n % 100) if n % 100 >= 10 else "oh " + ONES[n % 10])
+    if 2010 <= n < 2100: return "twenty " + spell(n % 100)
+    if n < 1000: return ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " and " + spell(n % 100))
+    if n < 1000000: return spell(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + spell(n % 1000))
+    return str(n)
+
 def toks(t):
     t = t.lower().replace("-", " ")
+    t = re.sub(r"(?<=\d),(?=\d{3})", "", t)
     out = []
     for w in re.findall(r"[a-z0-9']+", t):
-        out += NUM.get(w, w).split()
-    return out
+        w = NUM.get(w, w)
+        out += (spell(int(w)) if w.isdigit() else w).split()
+    return [x for x in out if x != "and"]
 
 def score(target, got):
     """Share of the target's words heard in order (difflib), penalising extra words such as a spoken 'dot'."""
