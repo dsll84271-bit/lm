@@ -1,0 +1,67 @@
+{
+ "seconds": 36.775,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hall",
+   "start": 0.4,
+   "end": 36.923,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But your story doesn't end in the cave.",
+     "start": 0.4,
+     "end": 2.846
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because when you open your eyes, it's cold. And misty. And very, very quiet.",
+     "start": 3.163,
+     "end": 7.723
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You're in Niflheim.",
+     "start": 8.17,
+     "end": 9.453
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And walking toward you, half in light and half in shadow, is a woman you've never met.",
+     "start": 9.826,
+     "end": 15.14
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But you know her straight away. She has your father's eyes.",
+     "start": 15.456,
+     "end": 19.527
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your sister.",
+     "start": 20.109,
+     "end": 20.859
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods threw her down here to punish her. But down here, she's the one in charge.",
+     "start": 21.447,
+     "end": 26.653
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She gives you a seat at her table. And for the first time in your whole life, you're with your family.",
+     "start": 26.958,
+     "end": 33.359
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Not the gods' family. Yours.",
+     "start": 33.708,
+     "end": 36.344
+    }
+   ]
+  }
+ ]
+}

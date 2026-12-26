@@ -1,0 +1,124 @@
+{
+ "seconds": 76.175,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "missing",
+   "start": 0.4,
+   "end": 18.803,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So this guy grew up believing his older brother was missing.",
+     "start": 0.4,
+     "end": 3.531
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, his brother left home young, and then he was just\u2026 gone. And the family story was, nobody knows where he is.",
+     "start": 4.011,
+     "end": 10.84
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, years later, this guy decides to look for him himself.",
+     "start": 11.792,
+     "end": 15.097
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he tracks down a detective from the original case.",
+     "start": 15.767,
+     "end": 18.29
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "start": 18.803,
+   "end": 47.5,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the detective tells him something that makes no sense. His parents had taken his brother off the missing persons list.",
+     "start": 18.803,
+     "end": 24.423
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Why would you take your missing son\u2026 off the missing list?",
+     "start": 25.57,
+     "end": 28.165
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Unless he was never missing.",
+     "start": 28.872,
+     "end": 30.303
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that's what it was. His parents had known for years that his brother was alive. He'd actually reached out to them.",
+     "start": 31.429,
+     "end": 37.969
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they cut him off. Because he's gay.",
+     "start": 38.549,
+     "end": 41.275
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they let their other son believe his brother was just\u2026 missing. For years.",
+     "start": 42.346,
+     "end": 46.39
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 47.5,
+   "end": 66.768,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he gets his brother's number. And he calls him.",
+     "start": 47.5,
+     "end": 49.771
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his brother flies in. And stays for two weeks.",
+     "start": 50.629,
+     "end": 54.291
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it turns out his brother has this whole life. A career, a husband, kids. He's doing great.",
+     "start": 55.22,
+     "end": 61.292
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the poster says he can't forgive his parents. And honestly? I get it.",
+     "start": 61.99,
+     "end": 65.939
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 66.768,
+   "end": 76.275,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the parents\u2026 ten. And then some. But that ending? That's a ten too. Two brothers, finding each other again.",
+     "start": 66.768,
+     "end": 75.744
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "seconds": 39.976,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "facility",
+   "start": 0.4,
+   "end": 23.817,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On a mission in New Jersey, your team breaks into a secret facility for super-powered kids.",
+     "start": 0.4,
+     "end": 5.742
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Inside, they're holding a boy with white hair. He moves so fast he's a blur.",
+     "start": 6.129,
+     "end": 11.858
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when he stops\u2026 he has your face.",
+     "start": 12.264,
+     "end": 14.549
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His name is Tommy Shepherd. He's cocky, he's loud, and he's the fastest thing you've ever seen.",
+     "start": 15.176,
+     "end": 21.366
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He calls himself Speed.",
+     "start": 21.706,
+     "end": 23.287
+    }
+   ]
+  },
+  {
+   "id": "twins",
+   "start": 23.817,
+   "end": 40.481,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Same face. Two strangers, raised by two different families.",
+     "start": 23.817,
+     "end": 28.084
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then it clicks. The Scarlet Witch's lost twins. Billy and Tommy.",
+     "start": 28.441,
+     "end": 33.549
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's you. That's him.",
+     "start": 33.914,
+     "end": 35.272
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your favorite hero isn't just your hero.",
+     "start": 35.676,
+     "end": 38.224
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She's your mom.",
+     "start": 38.533,
+     "end": 39.545
+    }
+   ]
+  }
+ ]
+}

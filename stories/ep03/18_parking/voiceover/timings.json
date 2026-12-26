@@ -1,0 +1,119 @@
+{
+ "seconds": 99.744,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 20.535,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, last story, and it's an H.O.A. one again, because they just keep giving.",
+     "start": 0.4,
+     "end": 5.216
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a guy who collects cars. They're all registered, all running, and he keeps them in his driveway, nicely, not bothering anyone.",
+     "start": 5.416,
+     "end": 13.243
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the H.O.A. votes on a new rule. No more than two cars in a driveway. Which, I wonder who that could be aimed at.",
+     "start": 13.443,
+     "end": 20.535
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "start": 20.535,
+   "end": 40.81,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So he complies, and this is where it gets good. He does some digging, and according to one write-up, he finds out that the streets in the neighbourhood had been handed over to the city. Which means the H.O.A. has no say over who parks on them.",
+     "start": 20.935,
+     "end": 34.622
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he takes the extra cars, and he parks them on the street. Legally. On the narrow little neighbourhood street.",
+     "start": 34.822,
+     "end": 40.81
+    }
+   ]
+  },
+  {
+   "id": "chaos",
+   "start": 40.81,
+   "end": 59.659,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And suddenly the whole street is full of his cars, and everyone's having to squeeze past them, and the neighbours are furious.",
+     "start": 41.21,
+     "end": 48.054
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But not at him, at the H.O.A. Because they made the rule. And the complaints flood in to the H.O.A. president, from the same people who probably voted for the rule in the first place.",
+     "start": 48.254,
+     "end": 59.659
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 59.659,
+   "end": 75.358,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the board has to vote again, and they change the rule. And according to one write-up, they went all the way to allowing unlimited registered cars.",
+     "start": 60.059,
+     "end": 68.398
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he gets his driveway back, the street gets cleared, and the H.O.A. learns that some rules come with a cost.",
+     "start": 68.598,
+     "end": 75.358
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 75.358,
+   "end": 88.234,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I love that the people who complained were probably the same people who wanted the rule. They wanted his cars out of sight, and instead they got his cars right in front of their houses, every single day, until they gave in.",
+     "start": 75.758,
+     "end": 88.234
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 88.234,
+   "end": 99.744,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? That's the perfect ending, because he didn't break a single rule. He followed theirs, and the neighbours did the rest.",
+     "start": 88.634,
+     "end": 95.24
+    },
+    {
+     "who": "NARRATOR",
+     "text": "H.O.A., you've been caught, by your own rule, parked right outside your front door.",
+     "start": 95.44,
+     "end": 99.744
+    }
+   ]
+  }
+ ]
+}

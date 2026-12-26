@@ -1,0 +1,93 @@
+{
+ "seconds": 55.464,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "prophecy",
+   "start": 0.4,
+   "end": 13.85,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The older you get, the more powerful you become.",
+     "start": 0.4,
+     "end": 3.413
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A prophecy says one day you'll be the Demiurge. A being so powerful, it could rewrite the rules of magic itself.",
+     "start": 3.798,
+     "end": 11.322
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Basically, a god.",
+     "start": 11.725,
+     "end": 13.138
+    }
+   ]
+  },
+  {
+   "id": "wedding",
+   "start": 13.85,
+   "end": 39.456,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then Teddy finds out who he really is. Heir to two alien empires, at war for thousands of years.",
+     "start": 13.85,
+     "end": 20.635
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He unites them, and becomes Emperor of the Kree and Skrulls.",
+     "start": 20.998,
+     "end": 24.963
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he asks you to marry him.",
+     "start": 25.267,
+     "end": 27.267
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The wedding mixes Jewish tradition with alien ceremony. You become the empire's court wizard, and its prince.",
+     "start": 27.843,
+     "end": 34.929
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And somewhere in the crowd, your brother Tommy is watching.",
+     "start": 35.352,
+     "end": 38.803
+    }
+   ]
+  },
+  {
+   "id": "poison",
+   "start": 39.456,
+   "end": 55.701,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But empires have enemies. At a summit of galactic leaders, someone poisons the entire council.",
+     "start": 39.456,
+     "end": 46.219
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You and Teddy vanish. The whole galaxy thinks you're dead.",
+     "start": 46.529,
+     "end": 50.398
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You're not. You're stranded. Somewhere out in deep space.",
+     "start": 50.822,
+     "end": 55.034
+    }
+   ]
+  }
+ ]
+}

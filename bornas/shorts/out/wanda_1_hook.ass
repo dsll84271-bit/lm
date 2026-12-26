@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:30.90,Head,,0,0,0,,WHAT IF WANDA\NWAS YOUR MOM?
+Dialogue: 1,0:00:00.40,0:00:01.58,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IF WANDA MAXIMOFF
+Dialogue: 1,0:00:01.58,0:00:02.49,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS YOUR MOM,
+Dialogue: 1,0:00:02.49,0:00:03.41,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU'D BE MADE
+Dialogue: 1,0:00:03.41,0:00:04.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FROM A PIECE
+Dialogue: 1,0:00:04.26,0:00:05.24,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF THE DEVIL'S
+Dialogue: 1,0:00:05.24,0:00:05.63,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SOUL.
+Dialogue: 1,0:00:05.93,0:00:06.63,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A MAN WITH
+Dialogue: 1,0:00:06.63,0:00:07.71,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DEMON ARMS WOULD
+Dialogue: 1,0:00:07.71,0:00:08.66,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STEAL YOU FROM
+Dialogue: 1,0:00:08.66,0:00:09.36,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR CRIB.
+Dialogue: 1,0:00:09.64,0:00:10.58,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU'D BE BORN
+Dialogue: 1,0:00:10.58,0:00:11.05,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TWICE.
+Dialogue: 1,0:00:11.05,0:00:12.19,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO TWO DIFFERENT
+Dialogue: 1,0:00:12.19,0:00:12.80,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MOTHERS.
+Dialogue: 1,0:00:13.20,0:00:13.98,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND WHEN YOU
+Dialogue: 1,0:00:13.98,0:00:15.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FINALLY FOUND YOUR
+Dialogue: 1,0:00:15.13,0:00:15.73,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}REAL MOM,
+Dialogue: 1,0:00:15.73,0:00:16.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE'D BE ENGAGED
+Dialogue: 1,0:00:16.75,0:00:17.72,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO DOCTOR DOOM…
+Dialogue: 1,0:00:17.72,0:00:18.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND SHE WOULDN'T
+Dialogue: 1,0:00:18.75,0:00:19.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVEN KNOW YOUR
+Dialogue: 1,0:00:19.65,0:00:20.01,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NAME.
+Dialogue: 1,0:00:20.59,0:00:21.64,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT RIGHT NOW,
+Dialogue: 1,0:00:21.64,0:00:22.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU DON'T EXIST.
+Dialogue: 1,0:00:22.83,0:00:24.02,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR MOTHER JUST
+Dialogue: 1,0:00:24.02,0:00:25.00,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WANTS A BABY.
+Dialogue: 1,0:00:25.00,0:00:26.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND SHE'S MARRIED
+Dialogue: 1,0:00:26.26,0:00:27.10,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO A ROBOT.
+Dialogue: 1,0:00:27.52,0:00:28.27,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS IS WHAT
+Dialogue: 1,0:00:28.27,0:00:29.03,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S LIKE TO
+Dialogue: 1,0:00:29.03,0:00:29.90,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BE THE SCARLET
+Dialogue: 1,0:00:29.90,0:00:30.66,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITCH'S SON.
+Dialogue: 2,0:00:30.90,0:00:33.50,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:30.90,0:00:33.50,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF WANDA WAS YOUR MOM?

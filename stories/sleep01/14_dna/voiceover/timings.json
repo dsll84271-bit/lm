@@ -1,0 +1,132 @@
+{
+ "seconds": 122.42,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 30.359,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is from a forum where people post about the times they messed up. And this man messed up in a way nobody could have seen coming.",
+     "start": 0.7,
+     "end": 12.607
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he buys his wife a DNA test kit, as a fun gift. You know, find out where your family's from, maybe find some long lost relatives.",
+     "start": 13.107,
+     "end": 25.794
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she did find a long lost relative. Him.",
+     "start": 26.294,
+     "end": 30.359
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "start": 30.359,
+   "end": 42.959,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The results came back, and they showed that the two of them are first cousins.",
+     "start": 31.059,
+     "end": 37.044
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Husband and wife. First cousins. And they had no idea.",
+     "start": 37.544,
+     "end": 42.959
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "start": 42.959,
+   "end": 63.172,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's how. They both grew up in the same small town in the American South. And the family had kept quiet about the connection.",
+     "start": 43.659,
+     "end": 55.109
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that's the part that gets me. Somebody in that family knew. And they just, didn't mention it.",
+     "start": 55.609,
+     "end": 63.172
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 63.172,
+   "end": 80.709,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "I just picture one of those relatives at the wedding, like, should I say something? No. No, I'm good. Pass the bread.",
+     "start": 63.872,
+     "end": 73.742
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And now every family reunion is going to be very, very confusing.",
+     "start": 74.242,
+     "end": 80.709
+    }
+   ]
+  },
+  {
+   "id": "reaction",
+   "start": 80.709,
+   "end": 89.908,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And his wife? She laughed at first. And then, in his words, the reality of it all caught up to her.",
+     "start": 81.409,
+     "end": 89.908
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 89.908,
+   "end": 106.785,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So what did they decide? They're staying together. Neither of them is thinking of changing anything.",
+     "start": 90.608,
+     "end": 98.693
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the internet had a lot of opinions about that. But it's their marriage, and they made their call.",
+     "start": 99.193,
+     "end": 106.785
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 106.785,
+   "end": 122.42,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No real villain here, except maybe the relatives who kept quiet. So, a crazy score. And it's a nine and a half. Because that is the worst gift of all time.",
+     "start": 107.485,
+     "end": 122.42
+    }
+   ]
+  }
+ ]
+}

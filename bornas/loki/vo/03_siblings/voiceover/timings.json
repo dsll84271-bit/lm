@@ -1,0 +1,80 @@
+{
+ "seconds": 52.746,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "secret",
+   "start": 0.4,
+   "end": 27.703,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "That's how you find out. You're not your father's first family.",
+     "start": 0.4,
+     "end": 4.35
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Out east, in Jotunheim, the land of the giants, there's a giantess called Angrboda. Her name means \"the one who brings grief\".",
+     "start": 4.734,
+     "end": 14.081
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And your father has three children with her.",
+     "start": 14.507,
+     "end": 16.908
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A daughter called Hel. A wolf called Fenrir. And a serpent called Jormungandr.",
+     "start": 17.377,
+     "end": 23.402
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your half-siblings. And you've never met any of them.",
+     "start": 23.926,
+     "end": 26.997
+    }
+   ]
+  },
+  {
+   "id": "prophecy",
+   "start": 27.703,
+   "end": 52.992,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Odin has. Odin sees the future. And what he sees terrifies him.",
+     "start": 27.703,
+     "end": 33.063
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The prophecies say these children will bring disaster on the gods.",
+     "start": 33.47,
+     "end": 37.375
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods expect evil from them. Partly because of their mother. But mostly\u2026 because of their father.",
+     "start": 37.767,
+     "end": 44.227
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They haven't done anything yet. It doesn't matter.",
+     "start": 44.822,
+     "end": 47.741
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Odin sends his gods to Jotunheim to bring all three of them back.",
+     "start": 48.016,
+     "end": 52.316
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "seconds": 78.46,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "run",
+   "start": 0.4,
+   "end": 18.161,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But your powers keep growing. And one day, in a fight, you lose control. Just like she did.",
+     "start": 0.4,
+     "end": 7.19
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The Avengers decide you're too dangerous. They want to lock you away.",
+     "start": 7.59,
+     "end": 12.072
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So you run. And this time, you go looking for the one person who'd understand.",
+     "start": 12.47,
+     "end": 17.597
+    }
+   ]
+  },
+  {
+   "id": "grandpa",
+   "start": 18.161,
+   "end": 40.798,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the way, a man in a red helmet shows up. Magneto.",
+     "start": 18.161,
+     "end": 22.173
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He tells you he wants to be your grandfather.",
+     "start": 22.515,
+     "end": 25.087
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Years later, it turns out he isn't even related to you.",
+     "start": 25.344,
+     "end": 28.723
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then your uncle arrives. Quicksilver. Your mother's twin brother. The fastest man alive.",
+     "start": 29.164,
+     "end": 34.726
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the first thing he does when he meets you, is grab you and run off with you.",
+     "start": 35.038,
+     "end": 40.181
+    }
+   ]
+  },
+  {
+   "id": "wundagore",
+   "start": 40.798,
+   "end": 53.488,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You track your mother to Mount Wundagore, the mountain where she grew up.",
+     "start": 40.798,
+     "end": 45.324
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You find her there. You walk towards her.",
+     "start": 45.701,
+     "end": 48.385
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she isn't real. She's a robot. Built by Doctor Doom.",
+     "start": 48.854,
+     "end": 52.908
+    }
+   ]
+  },
+  {
+   "id": "latveria",
+   "start": 53.488,
+   "end": 78.999,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So you go to Latveria. To Doom's own castle.",
+     "start": 53.488,
+     "end": 57.048
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to get inside, you disguise yourself\u2026 as your own mother.",
+     "start": 57.393,
+     "end": 60.783
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And there she is. The real one. In a beautiful dress, in a palace.",
+     "start": 61.352,
+     "end": 66.837
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Engaged to Doctor Doom.",
+     "start": 67.304,
+     "end": 69.085
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She looks at you, like you're a stranger. She doesn't remember the Avengers. She doesn't remember her powers.",
+     "start": 69.529,
+     "end": 76.262
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She doesn't remember you.",
+     "start": 76.644,
+     "end": 78.03
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "seconds": 36.062,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.4,
+   "end": 36.298,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "If Loki was your dad, your big brother would be a giant wolf. Your other brother would be a snake wrapped around the whole world.",
+     "start": 0.4,
+     "end": 8.364
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your sister would rule the land of the dead.",
+     "start": 8.721,
+     "end": 11.293
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one of your brothers would be a horse. Your dad didn't father that one. He gave birth to it.",
+     "start": 11.574,
+     "end": 17.636
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods would decide you were evil before you could even walk.",
+     "start": 18.133,
+     "end": 21.812
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one by one, they'd come for every child your father ever had.",
+     "start": 22.1,
+     "end": 27.151
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Including you.",
+     "start": 27.564,
+     "end": 28.468
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Forget the movies. These are the oldest stories we have. This is what it's like to be Loki's son.",
+     "start": 29.023,
+     "end": 35.631
+    }
+   ]
+  }
+ ]
+}

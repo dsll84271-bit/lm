@@ -1,0 +1,61 @@
+{
+ "seconds": 40.584,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "02_birth",
+   "start": 0.4,
+   "end": 41.054,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're born in Doomstadt, the capital of Battleworld.",
+     "start": 0.4,
+     "end": 4.025
+    },
+    {
+     "who": "NARRATOR",
+     "text": "On the morning you arrive, the sun climbs over the rooftops. {0.3} And the sun has a face.",
+     "start": 4.441,
+     "end": 10.996
+    },
+    {
+     "who": "NARRATOR",
+     "text": "It's a man, wrapped in fire, lifted into the sky by God himself.",
+     "start": 11.368,
+     "end": 16.346
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mum holds you up to the window to see it.",
+     "start": 16.786,
+     "end": 19.528
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your dad doesn't look at the sun. {0.3} He's looking at the castle.",
+     "start": 19.814,
+     "end": 24.659
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Castle Doom, where God sits on a throne grown out of a giant tree.",
+     "start": 25.006,
+     "end": 29.688
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His mask is on every banner, every coin, and every wall in the city.",
+     "start": 30.087,
+     "end": 34.675
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because on Battleworld, God has a name. {0.4} Doom.",
+     "start": 35.102,
+     "end": 40.153
+    }
+   ]
+  }
+ ]
+}

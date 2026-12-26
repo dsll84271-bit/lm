@@ -1,0 +1,74 @@
+{
+ "seconds": 45.804,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "crash",
+   "start": 0.4,
+   "end": 22.763,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You make it back to Earth. Barely.",
+     "start": 0.4,
+     "end": 2.546
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Teddy is badly hurt. And the god-like power you were promised? It's gone.",
+     "start": 2.922,
+     "end": 8.412
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then a witch named Baba Yaga takes Teddy, and turns him into her puppet.",
+     "start": 8.882,
+     "end": 13.946
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The only way to save him is to walk the Witches' Road. A path through magic itself, that changes everyone who walks it.",
+     "start": 14.54,
+     "end": 22.141
+    }
+   ]
+  },
+  {
+   "id": "mother",
+   "start": 22.763,
+   "end": 46.156,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And you don't walk it alone.",
+     "start": 22.763,
+     "end": 24.477
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mother just took the title of Sorcerer Supreme. From Doctor Doom himself.",
+     "start": 24.87,
+     "end": 29.715
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The woman who made you, lost you, forgot you, and broke the world over you.",
+     "start": 30.062,
+     "end": 35.13
+    },
+    {
+     "who": "NARRATOR",
+     "text": "For the first time in your life, she isn't a hero on a poster. Or a stranger in a castle.",
+     "start": 35.563,
+     "end": 41.934
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She's just your mom. Right beside you.",
+     "start": 42.343,
+     "end": 45.373
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "shots": [
+  {
+   "id": "pg05",
+   "start": 0.4,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "At the very end of everything, three men stand in front of a light so bright, the comic literally calls it God.",
+     "start": 0.4,
+     "end": 5.787
+    }
+   ],
+   "end": 6.144
+  },
+  {
+   "id": "pg06",
+   "start": 6.144,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "One of them's a sorcerer. One can rewrite matter with a thought. And the third, is Doctor Doom.",
+     "start": 6.144,
+     "end": 11.117
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That light is the Beyonders. Beings from outside reality, and the reason the whole multiverse is dying.",
+     "start": 11.482,
+     "end": 16.514
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They ask who dares to stand before them.",
+     "start": 16.849,
+     "end": 18.781
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And Doom answers with two words.",
+     "start": 19.12,
+     "end": 20.932
+    }
+   ],
+   "end": 21.302
+  },
+  {
+   "id": "pg07",
+   "start": 21.302,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This is Secret Wars, the comic Avengers Doomsday is built on. And to understand how Doom ends up face to face with God, we need to rewind a few hours.",
+     "start": 21.302,
+     "end": 28.972
+    }
+   ],
+   "end": 29.294
+  },
+  {
+   "id": "pg08",
+   "start": 29.294,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, there are only two universes left. One of them is the Ultimate universe, Earth sixteen-ten, and Nick Fury is staring at a second planet, hanging right over Manhattan.",
+     "start": 29.294,
+     "end": 38.752
+    }
+   ],
+   "end": 39.12
+  },
+  {
+   "id": "pg09",
+   "start": 39.12,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The guy advising him? The Maker. Which is basically Reed Richards, if Reed had zero morals. And he tells Fury to throw everything he's got at the other Earth.",
+     "start": 39.12,
+     "end": 46.759
+    }
+   ],
+   "end": 47.107
+  },
+  {
+   "id": "pg10",
+   "start": 47.107,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But he's lying. He's run every simulation, and he knows nobody wins this. He just needs the heroes busy, while he and his Cabal, yes, including Thanos, work on the thing that actually matters.",
+     "start": 47.107,
+     "end": 55.738
+    }
+   ],
+   "end": 56.077
+  },
+  {
+   "id": "pg12",
+   "start": 56.077,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the other side, it's the main Marvel universe, Earth six-one-six. And their plan is the most Avengers thing ever. Everybody just flies straight at it.",
+     "start": 56.077,
+     "end": 64.395
+    }
+   ],
+   "end": 64.733
+  },
+  {
+   "id": "pg13",
+   "start": 64.733,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Well, everybody except Reed Richards. The real one has already given up on saving the world. He's built a life raft, to save whoever he can.",
+     "start": 64.733,
+     "end": 71.66
+    }
+   ],
+   "end": 71.996
+  },
+  {
+   "id": "pg14",
+   "start": 71.996,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Black Widow drags the last scientists out, and a couple of them actually choose to stay behind. Launch is five minutes away.",
+     "start": 71.996,
+     "end": 77.902
+    }
+   ],
+   "end": 78.249
+  },
+  {
+   "id": "pg15",
+   "start": 78.249,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile, Iron Man and Captain Marvel are tearing through the enemy fleet. And honestly? For a minute, it's working.",
+     "start": 78.249,
+     "end": 84.805
+    }
+   ],
+   "end": 85.158
+  },
+  {
+   "id": "pg16",
+   "start": 85.158,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Luke Cage. The Guardians. Storm. Thor. Everybody piles in.",
+     "start": 85.158,
+     "end": 89.497
+    }
+   ],
+   "end": 89.874
+  },
+  {
+   "id": "pg17",
+   "start": 89.874,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But Cyclops has a plan of his own. And it's about to make all of this look small.",
+     "start": 89.874,
+     "end": 93.406
+    }
+   ],
+   "end": 93.772
+  }
+ ],
+ "seconds": 93.772
+}

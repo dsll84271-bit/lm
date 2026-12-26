@@ -1,0 +1,131 @@
+{
+ "seconds": 160.079,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.703,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one has a twist I genuinely didn't see coming.",
+     "start": 0.7,
+     "end": 5.928
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a man has been with his boyfriend for three years. And for a while, he's had a feeling that something's off. Nothing he can point to, just a hunch. But he's not the type to go snooping, so he lets it go.",
+     "start": 6.428,
+     "end": 22.703
+    }
+   ]
+  },
+  {
+   "id": "mugged",
+   "start": 22.703,
+   "end": 51.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then his boyfriend is travelling for work, abroad, and he gets mugged. Which is horrible, and obviously, he's worried sick.",
+     "start": 23.403,
+     "end": 33.94
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when you get mugged, you lose your stuff, your phone, your logins, everything. So he's helping his boyfriend get back into his accounts, using his devices, because that's what you do for someone you love.",
+     "start": 34.44,
+     "end": 51.848
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 51.848,
+   "end": 78.313,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And that's when he sees the messages. With other men.",
+     "start": 52.548,
+     "end": 56.68
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it's not one slip-up. According to the write-ups, it was several affairs, going back more than two years. Out of a three-year relationship.",
+     "start": 57.18,
+     "end": 69.093
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he only found out because he was trying to help. If the mugging hadn't happened, he might never have known.",
+     "start": 69.593,
+     "end": 78.313
+    }
+   ]
+  },
+  {
+   "id": "debate",
+   "start": 78.313,
+   "end": 105.727,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the comments actually got into a big debate about this, about whether it's okay to look at a partner's messages. And look, normally, I'd say don't snoop.",
+     "start": 79.013,
+     "end": 92.69
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But he wasn't snooping. He was helping. The messages were just there.",
+     "start": 93.19,
+     "end": 98.516
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I couldn't find out what happened next, but I really hope he's single and thriving.",
+     "start": 99.016,
+     "end": 105.727
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 105.727,
+   "end": 139.451,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine the feeling? You're in full worried-partner mode, you're thinking about him getting hurt, you're helping him fix everything, and then, in the middle of all that care, you find that.",
+     "start": 106.427,
+     "end": 121.553
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The worst part isn't even the messages. It's that he went from being scared for his boyfriend to realising that his boyfriend had been lying to him for most of their relationship. In about one minute.",
+     "start": 122.053,
+     "end": 139.451
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 139.451,
+   "end": 160.079,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? You don't get to be the victim of a mugging and the villain of the story at the same time. Well, apparently you do.",
+     "start": 140.151,
+     "end": 150.8
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a nine. Two years of lying, exposed by the one time he actually needed help.",
+     "start": 151.3,
+     "end": 160.079
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "seconds": 40.65,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "born",
+   "start": 0.4,
+   "end": 40.782,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your mother is Sigyn. A goddess. Quiet, loyal, and the only person in Asgard who truly loves your father.",
+     "start": 0.4,
+     "end": 7.894
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You're born Narfi. And not long after, your little brother arrives. Vali.",
+     "start": 8.227,
+     "end": 14.372
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your father isn't the kind of dad who reads you bedtime stories. He's the kind who turns into a fly and steals the story.",
+     "start": 14.818,
+     "end": 22.209
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But he comes home. Every single night, he comes home.",
+     "start": 22.652,
+     "end": 26.384
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And for a while, you think you're a normal family.",
+     "start": 26.917,
+     "end": 29.774
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then one night, at dinner, a god you've never met looks at you\u2026 and says something that changes everything.",
+     "start": 30.182,
+     "end": 36.309
+    },
+    {
+     "who": "NARRATOR",
+     "text": "\"So this is the new one. How many does that make now?\"",
+     "start": 36.668,
+     "end": 40.219
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "seconds": 69.424,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 16.38,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's from 2024, so some of you might have heard it, but I want your opinion on it.",
+     "start": 0.4,
+     "end": 6.113
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a man proposes to his girlfriend with a lab-grown diamond ring. It cost about two thousand four hundred dollars. Which, for most people, is a lot of money for a ring.",
+     "start": 6.313,
+     "end": 16.38
+    }
+   ]
+  },
+  {
+   "id": "twenty",
+   "start": 16.38,
+   "end": 24.985,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she says yes. And then she tells him he should have spent at least twenty thousand dollars on it.",
+     "start": 16.78,
+     "end": 21.411
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Twenty thousand. On a ring. About eight times what he spent.",
+     "start": 21.611,
+     "end": 24.985
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 24.985,
+   "end": 32.448,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And a few days after proposing, he calls off the engagement.",
+     "start": 25.384,
+     "end": 28.786
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Just like that. Engaged on Monday, single by the weekend.",
+     "start": 28.986,
+     "end": 32.448
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 32.448,
+   "end": 58.28,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And look, I get that people have expectations. But there's a difference between, oh, I'd always pictured something different, and you should have spent twenty grand.",
+     "start": 32.848,
+     "end": 41.621
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I think what got him wasn't even the number. It was finding out, right at the start, how she'd measure the whole marriage.",
+     "start": 41.821,
+     "end": 48.012
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I'm sure some of you are going to say, well, he should have asked her what she wanted first. And maybe. But there's a way to say I'd hoped for something different, and it isn't a price tag.",
+     "start": 48.212,
+     "end": 58.28
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 58.28,
+   "end": 69.424,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He got a two thousand four hundred dollar lesson, and honestly, it was cheap.",
+     "start": 58.68,
+     "end": 63.404
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. But I want to know what you think. Was he right to call it off? Tell me in the comments.",
+     "start": 63.604,
+     "end": 69.424
+    }
+   ]
+  }
+ ]
+}

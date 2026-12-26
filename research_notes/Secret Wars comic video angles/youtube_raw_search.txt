@@ -1,0 +1,597 @@
+# Parsed YouTube search results, 23 Dec 2026 (~14:00-14:40 UTC). Columns: views | age | length | channel | videoId | title | number of queries it appeared in
+## Uploaded within ~60 days
+116,002,292 | 1mo ago      | 3:16     | Marvel Entertainment         | Wb8Tq_HD4E8 | Avengers: Doomsday | Final Trailer | In Theaters December 18 | 2q
+23,017,222 | 2w ago       | 1:00     | Marvel Entertainment         | iUmHyeNfcXo | Avengers: Doomsday | In Theaters December 18 | 1q
+19,877,647 | 2w ago       | 0:49     | Marvel Entertainment         | qfp8ZMglYvQ | Avengers: Doomsday | Official Clip "We've Got Trust Issues" | 2q
+16,671,322 | 1mo ago      | 3:16     | Marvel Latinoamérica Oficial | ygcH16d4v2w | Avengers: Doomsday | Tráiler Oficial | Doblado | 1q
+ 9,718,232 | 2w ago       | 0:48     | Marvel Entertainment         | Grd_L0JjeOk | Avengers: Doomsday | Official Clip: “Thor & Steve” | 1q
+ 9,144,702 | 6d ago       | 29:19    | New Rockstars                | mfgLIVLP3Mg | AVENGERS DOOMSDAY ENDING EXPLAINED | Post-Credit Scene | Secret Wars (SPOILERS) | 13q
+ 8,313,386 | 12d ago      | 2:24     | timeory                      | peU23nKPHG0 | Avengers: Doomsday – Sentry vs Doom Fight Scene | 4q
+ 8,072,763 | 8d ago       | 2:42     | timeory                      | V-r3dF9LlhU | Thor and Steve vs Doom Fight Scene – Avengers: Doomsday | 3q
+ 8,060,802 | 5d ago       | 22:06    | penguinz0                    | mqOUti4GRsE | Avengers Doomsday is Horrible | 2q
+ 6,358,990 | 12d ago      | 1:16:22  | El FedeWolf                  | hVrf2BO6hWg | Avengers Doomsday: Everything You Need to Know | 1q
+ 5,170,800 | 3w ago       | 1:02:14  | New Rockstars                | 9J5Qu4eA1vI | AVENGERS DOOMSDAY RECAP: Everything You Need To Know Before DOOMSDAY! | 1q
+ 4,965,282 | 2w ago       | 1:19:49  | Dieck Docs                   | 2h2KtQEZV-0 | How great was the potential of the villain MARVEL wasted? | 2q
+ 4,776,450 | 5d ago       | 21:23    | Battleworld Central          | YHPw2nPd5Ws | Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers) | 10q
+ 4,537,869 | 4d ago       | 2:06:14  | New Rockstars                | vXFfFQrjWRY | AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You Missed! | 5q
+ 4,256,185 | 7d ago       | 14:54    | Jimmy Kimmel Live            | ckBP_Wx-R-4 | Robert Downey Jr. on Avengers: Doomsday Premiere, Dr. Doom’s Accent & Message for Timothée Chalamet | 1q
+ 4,176,225 | 6d ago       | 31:38    | ComicVerse                   | F6YRFBTfh0Q | Avengers Doomsday Ending & Post Credits Explained! | 5q
+ 3,998,824 | 6d ago       | 1:05     | Trailer Piercer              | TBM17fwnp3U | Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept | 12q
+ 3,703,703 | 7d ago       | 13:01    | ComicVerse                   | wxyt8k-BIFk | Avengers Doomsday Movie Review (Spoiler Free) | 4q
+ 3,628,822 | 6d ago       | 19:17    | Battleworld Central          | sQqCuAbgU8Q | Avengers Doomsday Ending Explained + Easter Eggs You Missed! | 9q
+ 3,235,695 | 7d ago       | 9:02     | Jeremy Jahns                 | rS-MpDztZPE | Avengers: Doomsday - Movie Review | 1q
+ 3,196,378 | 6d ago       | 5:04     | YOGI BOLTA HAI               | yaKOSk7-oIA | Avengers Doomsday Review | Yogi Bolta Hai | 2q
+ 3,050,901 | 6d ago       | 12:04    | PJ Explained                 | xytt3aosGGI | Avengers Doomsday Movie Review (Spoiler Free) | 2q
+ 3,018,244 | 6d ago       | 21:03    | The Top Comics               | lYFSd4u0hlw | Avengers Doomsday Review WITH SPOILERS and post-credits scene - The Top Comics | 3q
+ 2,985,295 | 5d ago       | 21:32    | ScreenCrush                  | qhntxsTrLvU | Avengers: Doomsday: Post-Credits Scene and ENDING EXPLAINED | 1q
+ 2,939,169 | 7d ago       | 1:25     | Incursion Saga               | yxEbjzjoYcU | Avengers Doomsday Post-Credit Scene Explained  | 4q
+ 2,877,521 | 10d ago      | 18:48    | ComicVerse                   | dPTg5YiOn6g | Everything YOU NEED Before Doomsday! | 3q
+ 2,869,140 | 6d ago       | 52:25    | Pelicomic                    | bCKYuWC3cBc | Avengers Doomsday explained WITH SPOILERS and the final post-credits scene changes Secret Wars | 2q
+ 2,645,337 | 4d ago       | 31:30    | ComicVerse                   | JXYru3DPtHc | Is Avengers Doomsday Really Horrible? | 5q
+ 2,575,856 | 6d ago       | 10:12    | BnfTV                        | H2ZcgV3lPzc | Avengers Doomsday Movie Review | 1q
+ 2,574,711 | 3d ago       | 21:00    | PJ Explained                 | v6v7ykRPnGY | Avengers Secret Wars Explained | 13q
+ 2,508,998 | 4w ago       | 20:09    | ComicVerse                   | 3tXrwPkXdZg | Avengers Doomsday Final Trailer Breakdown! | 5q
+ 2,481,832 | 12d ago      | 13:39    | Popden                       | bRhUNx3HAAM | The Most Painful Doctor Doom Kills | 1q
+ 2,427,197 | 3w ago       | 15:01    | ComicVerse                   | _9RqdjkLrkw | What is Odinforce? Thor’s New Power in Doomsday | 2q
+ 2,396,215 | 3d ago       | 13:10    | ComicVerse                   | A78uiTpbv6w | What is Avengers Secret Wars? | 14q
+ 2,374,828 | 4w ago       | 27:56    | ScreenCrush                  | 2kOH5w8I2FU | Avengers: Doomsday Final Trailer BREAKDOWN - Easter Eggs You Missed! | 1q
+ 2,065,057 | 4d ago       | 14:51    | The Top Comics               | gBPGm2MpuUU | What Will Happen in Avengers Secret Wars? - The Top Comics | 10q
+ 2,059,894 | 3d ago       | 16:52    | New Rockstars                | 1KqYJxUS9wU | AVENGERS SECRET WARS: Who Will Return & In What Form? | 16q
+ 2,028,651 | 6d ago       | 9:09     | Fractura cinéfila            | ETUaGv5zbi0 | AVENGERS DOOMSDAY ENDING EXPLAINED and Post-credits scene | 2q
+ 1,928,129 | 11d ago      | 24:52    | New Rockstars                | 4xv8Z0LrlPc | BATTLEWORLD: What To Know Before Avengers Doomsday | 14q
+ 1,901,252 | 3w ago       | 15:17    | ComicVerse                   | cvDhLXebsfI | Doomsday New Trailers are Spoiling! Secret Wars Battleworld Confirm? - RoastVerse 190 | 5q
+ 1,873,980 | 2d ago       | 17:59    | ComicVerse                   | hM592rJzZhY | Everything they CUT from Avengers Doomsday! | 1q
+ 1,776,502 | 5d ago       | 17:05    | Emergency Awesome            | gmb8kZysrLQ | AVENGERS DOOMSDAY POST CREDIT SCENE & Ending Explained! | 4q
+ 1,765,558 | 5d ago       | 28:03    | PJ Explained and thePJ       | BkX9PJuZVgU | Avengers Doomsday Post-Credit Scenes & Ending Explained | 1q
+ 1,740,554 | 4w ago       | 13:38    | ComicVerse                   | 0SO0Fy0GzUE | I Cracked the Avengers: Doomsday Plot! | 1q
+ 1,662,163 | 7d ago       | 14:09    | Emergency Awesome            | ha9sgonKGZE | I Saw Avengers Doomsday | 1q
+ 1,659,656 | 2mo ago      | 21:13    | Comics Explained             | lk8NcAQqRg8 | This comic is what Avengers Doomsday will be | 1q
+ 1,649,595 | 2d ago       | 18:23    | YOGI BOLTA HAI               | SObb9JKxl08 | Doomsday Explained with Hidden Details 😎 | Yogi Bolta Hai | 1q
+ 1,644,140 | 2d ago       | 1:57     | timeory                      | yvFUwfw5834 | Avengers: Secret Wars – The Opening Scene | Doom Rules Battleworld | 12q
+ 1,572,541 | 6d ago       | 4:18     | Filmi Indian                 | OU-Xj40ouaE | Avengers Doomsday Movie REVIEW | Deeksha Sharma | 1q
+ 1,536,841 | 4d ago       | 24:06    | Pelicomic                    | 3F57HIeV10Q | This Is What Will Happen in Avengers SECRET WARS, Iron Man vs Doom, Thor Returns, Battleworld | 6q
+ 1,505,580 | 4d ago       | 21:20    | PJ Explained and thePJ       | S300pLry718 | How Tony Stark Is Alive In Doomsday | 1q
+ 1,497,870 | 8d ago       | 9:45     | Your Guy Max                 | BJOdOattBX4 | Secret Wars In 10 Minutes | 18q
+ 1,369,529 | 2d ago       | 28:45    | Pelicomic                    | 1Ka4u1zHkCc | Everything You MISSED in Avengers: Doomsday: Off-Screen Moments, Easter Eggs, Kang, and Spider-Man | 1q
+ 1,324,961 | 3d ago       | 21:31    | Battleworld Central          | zQdfs9VV1UI | Avengers Doomsday DELETED SCENES & Secrets You Missed! (Spoilers) | 1q
+ 1,281,258 | 2w ago       | 24:18    | The Top Comics               | SBieQlzhc7Y | Las teorías más LOCAS de Avengers Doomsday - The Top Comics | 1q
+ 1,214,948 | 2w ago       | 0:43     | Stream Drop                  | wbZeKZWfL70 | Thor VS Dr Doom FULL FIGHT SCENE : Avengers Doomsday New Clip | 1q
+ 1,164,982 | 5d ago       | 19:36    | Así Ocurrió                  | -a4O6RguV80 | AVENGERS: SECRET WARS en 20 MINUTOS | El día que DOOM se robó los PODERES del BEYONDER | Spider-Man | 1q
+ 1,118,938 | 2d ago       | 20:00    | Comics Explained             | hgJu_O7IJUI | Marvel Comics: Dr Doom’s Battleworld Explained | 11q
+ 1,090,309 | 2d ago       | 21:16    | ENMINUTOS                    | S0Dzb6op52M | AVENGERS: SECRET WARS: DOCTOR DOOM obtains the POWER of a GOD (Summary) IN MINUTES | 1q
+ 1,050,649 | 2d ago       | 25:56    | Emergency Awesome            | WwuGxsIOOoM | AVENGERS SECRET WARS TEASER 2027 | 2q
+ 1,006,389 | 3w ago       | 0:50     | MARVEL INSYDER 2.O           | nPrC72VV9bU | 🚨SPIDERMAN: BRAND NEW DAY Re-release post-credit SCENE LEAKED | DOOM captured SPIDERMAN |  | 2q
+   970,978 | 3w ago       | 18:14    | Spawn Point                  | S3SDNDNkLeA | Everything You Need to Know Before Doomsday in Just 18 Minutes | 1q
+   954,527 | 5d ago       | 11:16    | SuperSuper                   | h6l9l1_nD3Y | Avengers Doomsday Ending & Post Credit Scene Explained! | Secret Wars Setup | 3q
+   936,209 | 2w ago       | 21:29    | Emergency Awesome            | 5u2l0XMJ0b4 | AVENGERS DOOMSDAY Doctor Doom vs God Breakdown & Easter Eggs | 1q
+   917,393 | 6d ago       | 36:31    | Heavy Spoilers               | pZNmOG94CRY | AVENGERS DOOMSDAY Ending Explained | Full Movie Breakdown, Secret Wars Post Credits Scene & Review | 1q
+   877,672 | 6d ago       | 6:19     | SLUURP                       | tHzCUdDjlcg | AVENGERS DOOMSDAY (2026) | POST-CREDIT SCENE (SPOILER WARNING!) | 4q
+   860,167 | 5d ago       | 10:19    | Fractura cinéfila            | a3i3pab-bdk | This WILL HAPPEN in AVENGERS SECRET WARS (Thor in Valhalla, Iron Man variant, and Ant-Man... | 2q
+   787,034 | 10d ago      | 17:13    | PJ Explained                 | nZwTumP3B34 | Don't Watch Avengers Doomsday Before This | 1q
+   775,266 | 3w ago       | 20:16    | Thyview                      | 66WkCw1UfOU | Everything Before Avengers Doomsday Explained In Telugu | MCU Post-Endgame Recap | Thyview | 1q
+   746,430 | 6d ago       | 29:42    | Mr. Filmi and Mr. Filmi2.0   | 54h8qF-fnRc | Most Awaited Movie Avengers Doomsday (2026) Explained in Hindi | Movie Explained In Hindi | 1q
+   745,788 | 4d ago       | 13:18    | Multiverse Vex0ra            | 1SiRIkNLwu4 | AVENGERS: SECRET WARS Doom's Hero Collection You Missed! Breakdown! | 3q
+   730,356 | 2mo ago      | 2:08     | marvlovr                     | dTCHorSvL8s | Dr. Doom Meets The Living Tribunal – Avengers: Secret Wars | Alternate Ending Scene | 1q
+   711,761 | 4d ago       | 15:49    | SuperSuper                   | IejQmtSkD2Y | Avengers Secret Wars: How Doctor Doom Will Be Defeated! | 3q
+   697,102 | 7d ago       | 0:56     | MARVEL INSYDER 2.O           | xjmaKtppah0 | Avengers Doomsday POST-CREDIT scene 😱| TONY STARK Returns in AVENGERS SECRET WARS | SPOILER🚨 | 4q
+   670,648 | 7d ago       | 1:20     | MARVEL INSYDER 2.O           | dIElGS1NN5E | 🚨THOR Death in Avengers Doomsday 😭 | thor died in Doom hands | Thor goes to Valhalla | SPOILERS  | 3q
+   661,485 | 9d ago       | 57:46    | Nerd All Stars               | Bs7NngUxJ_A | SECRET WARS (2015) | Full Story | 2q
+   643,108 | 11d ago      | 2:02:21  | PIERROT - เปียโร             | EucaoV10H0Q | วันที่ Avengers แพ้ราบคาบ... และ Doctor Doom ก้าวขึ้นเหนือทุกสรรพสิ่งใน Secret Wars! | 4q
+   626,877 | 6d ago       | 5:17     | Urban 3.0                    | pJ_MT7Xp0Os | Avengers: Doomsday Post Credit Scene Explain Hindi | 1q
+   571,500 | 2d ago       | 22:25    | Variant Comics               | KcOu2_gyMcs | Avengers Doomsday: Battleworld Explained | 9q
+   567,756 | 8d ago       | 1:01:15  | Tsaava                       | LeRNl2tFkSY | Marvel's Secret Wars Explained in Detail | 12q
+   559,785 | 3d ago       | 23:12    | Bedah Lore                   | D5JPUd6aFVo | Penjelasan Secret Wars, dari Komik sampai Teori Filmnya Nanti | 1q
+   551,605 | 6d ago       |          |                              | RalMd9gzPww | 🚨LOKI Death in Avengers Doomsday 😭 | DOOM KILLED LOKI | LOKI HEART in DOOM'S HAND | SPOILERS  | 1q
+   543,322 | 2mo ago      | 13:02    | Cursed Domain                | xwhqdEvui0I | Ranking Marvel Characters By Who Can Defeat Doctor Doom | 1q
+   540,770 | 3w ago       | 22:52    | Variant Comics               | _UYEcDn-mCU | How Powerful is God Emperor Doctor Doom? | 2q
+   527,506 | 1mo ago      | 2:03     | marvlovr                     | lkPP9KCZnF0 | Dr. Doom Meets Molecule Man – Avengers: Secret Wars | Alternate Scene | 2q
+   506,929 | 2d ago       | 25:30    | Wildcard Studio              | FHeofSr7UcA | Avengers: Secret Wars Comic Explained in Hindi(full) | 4q
+   491,559 | 4d ago       | 19:27    | Chris Reviews                | SEsfl9p9edM | Avengers: Doomsday, Ending EXPLAINED and Loose Ends leading to SECRET WARS | 1q
+   457,229 | 3d ago       | 1:46     | Horizon                      | bkqJVYKtf30 | Marvel Characters in Doctor Doom’s Battleworld | 1q
+   456,252 | 5d ago       | 11:45    | IGN                          | 04ONEhNgOCw | Avengers: Doomsday Ending Explained - How This Bleak Marvel Movie Sets Up Secret Wars | 5q
+   453,812 | 2d ago       | 16:25    | TENSERRACT                   | jHZSx4n1SK8 | Why Doom Should Be Scared of This Tony Stark | 2q
+   453,393 | 1mo ago      | 29:19    | Comicsology                  | RXGtAl3A1_U | Every Difference Between Secret Wars 1984 And Secret Wars 2015 Explained | 5q
+   444,304 | 3d ago       | 37:37    | SinemaTalk                   | 8nkAybr_hQQ | Penjelasan Lengkap 40 Wilayah Di Dunia Baru Yang Diciptakan Dr. Doom (Battleworld) Versi Komik | 6q
+   437,591 | 3d ago       | 36:50    | Mastering The Mythos         | N3O8L5dTwMA | We Know Who That Tony Stark at the End of Doomsday Is (and How He Survived) | 2q
+   416,518 | 4d ago       | 11:13    | World Of Comics              | Lmhtzuab5iE | Easily Explaining Battle world!!! ( Marvel Secret wars) | 12q
+   397,186 | 1d ago       | 13:55    | ScreenCrush                  | M0zdOXVxb3s | What Does Avengers Doomsday's Ending Tell Us About Avengers Secret Wars? Well... | 2q
+   396,941 | 9d ago       | 16:14    | Cursed Domain                | o5zwtZavy4k | Ranking All 47 Avengers Doomsday Characters | 1q
+   389,764 | 2w ago       | 16:59    | Tony Explains                | dWYWZjKSvx4 | Avengers: Secret Wars is based on THIS Comic. It's BRUTAL. | 4q
+   387,145 | 3d ago       | 23:35    | Moviera                      | pwubpr1vNoM | Get Ready for Secret Wars: Every Clue Doomsday Left Behind | 3q
+   377,600 | 12d ago      | 1:02:20  | DypsyYaps                    | N_yfWW45Hp0 | Secret Wars Explained Before Avengers Doomsday (2015) | 5q
+   359,994 | 8d ago       | 55:36    | Haunting Tube Archives       | V_wy5HT5z44 | Who Is Doctor Doom? The Complete History Before you watch DOOMSDAY! | 1q
+   341,763 | 2w ago       | 20:47    | Rendraverse                  | -SPaFqgwKhI | DON'T WATCH DOOMSDAY UNTIL YOU UNDERSTAND THIS! (Full Explanation of INCURSION, DOOM, VARIANTS, e... | 1q
+   336,620 | 13d ago      | 22:53    | The Comic Canon              | ZYYLfsAzAuk | How I Would Fix the MCU's Loose Threads | 1q
+   331,946 | 2mo ago      | 22:08    | The Fiction Explained        | rvNcmLs_6w4 | The ENTIRE Story of SECRET WARS 2015 Explained in 22 Minutes | 2q
+   315,800 | 2w ago       | 25:29    | Haunting Tube Archives       | GB5JZF5oBBM | Don't Watch Avengers Doomsday Until You See This! | 1q
+   315,245 | 4w ago       | 12:58    | Herofy                       | BcptIQcooBU | Avengers Doomsday Explained: The Entire Multiverse Saga | Herofy | 1q
+   314,853 | 1mo ago      | 18:58    | Variant Comics               | ed3h1jm2m7U | Avengers Doomsday: Incursions Explained | 6q
+   285,515 | 6d ago       | 1:40     | MARVEL INSYDER 2.O           | PpsVlFdVCb0 | 🚨DOOM captured all POWERFUL SUPERHERO'S in Avengers Doomsday 😱| DOOM | HULK | SCARLET WITCH|SPOILERS | 2q
+   282,113 | 4w ago       | 9:55     | SuperSuper                   | c_Z47eQWWuk | Avengers Doomsday: Every STOLEN LIFE Explained! | 1q
+   280,166 | 4d ago       | 12:26    | O Vício and OVício TV        | iQOxeNvVhYk | EVERYTHING THAT HAPPENS IN SECRET WARS | 1q
+   278,776 | 2w ago       | 28:46    | TEEPR 叭啦叭啦研究室                | PKHb-lIH4LU | Doctor Doom Just Wants to Save Everyone!? Explaining the "Avengers: Doomsday" Comic Backstory | 1q
+   277,598 | 3d ago       | 17:24    | World Of Comics              | Ywm1bxlvrgg | Captain Americas Complete Timeline on Battle World!! | 2q
+   273,861 | 5d ago       | 16:56    | Heavy Spoilers               | -K7ZVqlhQDk | AVENGERS DOOMSDAY Credits Scenes Explained And How They Set Up Secret Wars | Full Ending Breakdown | 2q
+   272,333 | 9d ago       | 11:06    | Brandon Davis                | SEn2FjScdqs | Kevin Feige Reveals New MCU Film, Avengers: Secret Wars Plans, and More | Doomsday Interview | 1q
+   271,420 | 18h ago      | 15:56    | ScreenCrush                  | PUKhEvuv5AI | Why Avengers: SECRET WARS will be Even BETTER than Doomsday | 1q
+   262,481 | 4d ago       | 17:59    | Multiverse Doodles and 5 mor | TLO7oZtS7lE | The Avengers: Doomsday Ending Is Darker Than You Think | 1q
+   251,289 | 6d ago       | 1:24     | MARVEL INSYDER 2.O           | NQSCIjyvWrY | 🚨SENTRY stopping PLANETS colliding Avengers Doomsday😱 | SENTRY  USING FULL POWERS | SPOILERS | 1q
+   250,598 | 4d ago       | 15:08    | Thyview                      | 5x3kF8oigMA | Avengers Doomsday and Secret Wars - Plan Explained in Telugu | Marvel , MCU , Doomsday |  Thyview | 1q
+   246,281 | 3w ago       | 36:04    | Committee Of Comics          | VO7E5kmD-oo | Secret Wars Explained Before Avengers: Doomsday | 10q
+   243,980 | 6d ago       | 2:38     |  Master Prime                | j7usDo63eYI | TONY STARK Returns in DOOMSDAY (SPOILER ALERT!)... | 1q
+   243,233 | 6d ago       | 30:27    | Masum Senpai and 3 more      | 5b1mKoRHaIs | avengers secret wars explained in hindi | 3q
+   228,628 | 6d ago       | 8:07     | Spider-Larry                 | tWp_As73Wn8 | What Will Happen in Avengers: Secret Wars | 1q
+   227,862 | 5d ago       | 7:27     | Iora Lab                     | VpS7B30WztQ | Avengers: Doomsday Ending Explained (Spoilers) | 3q
+   216,303 | 10d ago      | 19:06    | o Arquivista  and Espaço Ner | T_xub-YuRlc | SECRET WARS 2015 EXPLAINED | 2q
+   212,203 | 3d ago       | 22:25    | The Robot-Man                | IjvIaFKf3gE | If You Watched Doomsday, You NEED To Know What Happens In Secret Wars | 2q
+   211,948 | 2w ago       | 11:44    | DesiNerd                     | FY-6WCl49bk | Incursion, Sacred Timeline, Canon Event Etc Explained | MCU Multiverse Guide Before Doomsday | 1q
+   211,710 | 6d ago       | 8:52     | Hero Theory                  | egi6BpvG6zk | Thor's Story Doesn't End in Doomsday | 1q
+   208,109 | 7d ago       | 15:08    | omeleteve                    | N55vdWjt_Vo | Doctor Doom's Final Explained | 1q
+   200,854 | 5d ago       | 1:37     | MARVEL INSYDER 2.O           | kHVzezpSKcA | 🚨DOOM creating BATTLEWORLD in Avengers Doomsday 😱| DOOM | STEVE ROGERS | TONY STARK | SPOILERS | 2q
+   197,021 | 2d ago       | 18:20    | Movies 24x7                  | 47IOISvi6XE | Avengers Doomsday Movie Explained In HINDI | Avengers Doomsday Full Story Explain In HINDI | MCU | 1q
+   194,283 | 3d ago       | 15:01    | Superior                     | zAYnc8Fb09Q | Battleworld Explained in 15 Minutes | All 41 Map Locations | 6q
+   194,024 | 2d ago       | 3:03     | SLUURP                       | eLbfvNydyYI | AVENGERS: SECRET WARS (2027) | TEASER TRAILER | Robert Downey Jr., Marvel Studios Concept | 2q
+   193,012 | 13d ago      | 27:01    | Variant Comics               | DWvNjRunAHc | The Dark Rivalry Between Doctor Doom and Reed Richards | 1q
+   190,157 | 2mo ago      | 2:15:14  | Daniel Comics                | 07oBJ9fMm-s | The Complete Story of Marvel's Secret Wars in 2 Hours | 1q
+   186,934 | 4d ago       | 36:51    | Keepin It Comic Full Story   | pqTyZ6Unj24 | Secret Wars: What Happens After Avengers Doomsday | 8q
+   181,673 | 2d ago       | 34:24    | REELOAD MEDIA                | QgeljX0M1PI | 41 Domains of Battleworld Explained in Malayalam | Reeload Media | 1q
+   181,558 | 6d ago       | 11:34    | SLUURP                       | WxYiYQTSqf4 | AVENGERS DOOMSDAY (2026) | ENDING SCENE: God Emperor Doom, Battleworld & Secret Wars Explained! | 2q
+   179,047 | 4d ago       | 1:48:52  | Comic World                  | q5E_hfkrs0k | เมื่อDr.Doomกลายเป็นพระเจ้า! เนื้อเรื่องAvengers DoomsdayและSecret Wars คอมมิคฉบับเต็ม - Comic World | 1q
+   176,189 | 4w ago       | 21:30    | Comics Explained             | 4LynrMYdphY | Secret Wars 2015: X-Men Incursions | 1q
+   174,259 | 10d ago      | 9:35     | El Mundo Geek!               | zDIcBHnlSm0 | La HISTORIA de Marvel Secret Wars de los 80's es una TREMENDA JOYOTA | 1q
+   173,496 | 1d ago       | 29:44    | Comics Explained             | c97F1WFXHRQ | Battleworld Domains Explained: Planet Hulk | 1q
+   161,317 | 6d ago       | 27:20    | Jasminunm                    | seVQmCl-28A | The Comic That EXPLAINS the POST-CREDITS AND ENDING of AVENGERS: DOOMSDAY | Planet Hulk | 1q
+   152,652 | 1mo ago      | 3:46:58  | OhHeckItsNoah                | Y_LoRDvZvuk | the entire history of Secret Wars, i guess | 1q
+   152,531 | 6d ago       | 2:22     |  Master Prime                | dwJlUR-MVEA | TOBEY MAGUIRE DEATH in Avengers: Doomsday (SPOILERS)... | 1q
+   148,333 | 5d ago       | 16:32    | Simplify Marvel Universe     | lafRIurMSbA | Entire Doomsday Explained (Spoilers!) | 1q
+   147,477 | 5d ago       | 3:17     | Rudeusfern                   | yTtVGYFu9Os | Avengers: Doomsday Post-Credit Scene Explained (Red Hulks, Stark Solutions & Secret Wars) | 2q
+   147,045 | 12d ago      | 11:03    | South Marvel                 | NciqRRG4Kjc | Every Zone on Battleworld Ranked From Safest to Deadliest | 3q
+   145,245 | 1mo ago      | 2:35:33  | Daniel Comics                | xHU1aN30F00 | Every District in Secret Wars Explained in 2 Hours | 5q
+   141,387 | 6d ago       | 25:25    | The Doom Scroll              | ztD4sqtYJwo | I Figured Out Doom's ENTIRE Secret Wars Plan (Battleworld Explained) | 3q
+   139,032 | 4d ago       | 13:00    | Battleworld Central          | 2vYaKINfcAE | Avengers Doomsday TONY STARK Return Explained + Secret Wars Leaks! (Spoilers) | 1q
+   136,488 | 1d ago       | 10:29    | Comic Glider                 | IyeNO1n3sLo | Marvel's Secret Wars: A Guide to All 41 Realms | Battleworld | 1q
+   135,360 | 13d ago      | 8:11     | ComixZack                    | ShoWc-N3WRs | Avengers Doomsday Reed Richards vs Deadpool Fight Scene REVEALED | Ant-Man Inside a Sentinel? | 1q
+   130,024 | 1mo ago      | 2:16:36  | Comic Book Theatre           | GFX2ly8y-3k | Marvel's Secret Wars FULL STORY | Jonathan Hickman's 2015 run | 8q
+   127,599 | 6d ago       | 2:11     |  Master Prime                | 334kWGPc7n4 | DR.DOOM Killed LOKI in Avengers: Doomsday (SPOILERS)... | 1q
+   125,394 | 4d ago       | 1:21:52  | Một Tập Nữa Thôi             | C-QajH29p7w | Xem Avengers: Doomsday Xong Thì Phải Xem Cái Này | Toàn Bộ Secret Wars 2015 | 1q
+   124,568 | 1d ago       | 28:06    | Battleworld Central          | xdzUUVkX0jU | Avengers Doomsday BATTLEWORLD & MCU Reset Explained! (Spoilers) | 3q
+   124,290 | 2w ago       | 11:32    | Tentakull                    | LOYGcRL4WjE | The ONLY Being Doctor Doom Feared: Beyonder | 1q
+   123,980 | 12d ago      | 1:00:35  | Nerd All Stars               | tlhRfF4rL14 | EVERYTHING UNTIL 'SECRET WARS' (Avengers: Time Runs Out) | Full Story | 1q
+   118,836 | 3w ago       | 16:30    | Mokka Commentry              | aMplM-dF4-k | Avengers Time Runs Out #6 - Hulk vs Hulk (தமிழ்) | 1q
+   117,347 | 7d ago       |          |                              | 5tGiHTz5usk | Blokees Marvel Avengers Doomsday Dr. Doom Champion Class Model Kit Build, Play Day and Review! | 1q
+   113,552 | 7d ago       | 16:08    | Pre-Credits                  | 95O7u2j1cg8 | Avengers: Doomsday Ending Explained + Post-Credits Scene | 3q
+   106,435 | 1d ago       | 14:13    | VillainXSaga                 | nnnkZe-kWvw | Doom Is Cooked: Ant-Man's Secret Plan Explained | Avengers Doomsday Theory | 1q
+   105,528 | 6d ago       | 9:34     | WhatCulture                  | BH3BfWCYS90 | Avengers Doomsday: Ending EXPLAINED (How It Sets Up Secret Wars) | 4q
+   102,065 | 6d ago       | 56:07    | Lore Horse                   | RtoeFVfFeIY | Marvel's "Secret Wars" Comic Explained: The Story Avengers: Doomsday is Building To | 8q
+   101,687 | 11d ago      | 8:06     | Simplify Marvel Universe     | bHakXnZ1D-0 | Entire Secret Wars Plot Leak | 1q
+   100,816 | 5d ago       | 16:43    | Castro on Culture            | HswefFSFpB0 | Marvel Is Destroying a Multiverse It Never Built | 1q
+    93,006 | 1d ago       | 10:17    | The Cosmic Wonder            | hXvVhsXOf-M | MARVEL JUST REVEALED HUGE DETAILS FOR AVENGERS SECRET WARS! | 2q
+    92,957 | 2mo ago      | 23:20    | The Explainer Comics         | g4cSDjZZRy8 | The ENTIRE Story Of The Beyonder | 1q
+    92,750 | 12d ago      | 19:29    | The Cosmic Wonder            | OwEtIUhgoLE | THE FULL STORY OF AVENGERS DOOMSDAY - What You Need to Know | 1q
+    88,524 | 1d ago       | 10:43    | Multiversed                  | m1eI2vSUSWE | Sentry Didn't Lose in Avengers Doomsday. The Void Saved Them (Spoilers) | 1q
+    80,308 | 3d ago       | 7:03     | Your Guy Max                 | -zhi0TQgPUs | Gladiator Cap Kills Hulks On Dr.Doom's Battleworld | 1q
+    77,420 | 4d ago       | 16:32    | 親愛なるマーベルゆっくりch               | XgrgNS8jvSk | 次のアベンジャーズはどうなる？『シークレット・ウォーズ』の原作と映画への繋がりを考察【ドゥームズデイ】【シークレットウォーズ】【 marvel】【ゆっくり解説】 | 1q
+    73,552 | 1d ago       | 15:01    | Casually Comics              | eEGk6nGeXnU | Is Avengers Doomsday A Disappointment? | 1q
+    70,222 | 6d ago       | 6:24     | Fernando Lara                | dkgq0Z1UZUw | Doomsday post-credits scenes EXPLAINED (SPOILERS) | 1q
+    68,430 | 6d ago       | 4:33     | Panel X                      | qj_c0Pf7K2E | SPOILERS: Doomsday Killed Thor and Loki. How They Return | 1q
+    64,048 | 6d ago       | 19:46    | Nerdflix                     | 3XNgHQcolks | Secret Wars erklärt: Die Comic-Vorlage für den nächsten Avengers-Film | 1q
+    60,993 | 3w ago       | 1:06:57  | Captain Bambino              | -02nbA6RBUU | 🤩AVENGERS DOOMSDAY: The Comic Book Story That Inspired the Film. | 1q
+    60,133 | 2d ago       | 32:13    |  BEYOND HISTORY              | S2Oi6Dg0Y4k | Avengers: Secret Wars Battleworld Explained | Doctor Doom, Thor & Tony's Darkest Future! | 1q
+    57,509 | 2d ago       | 17:57    | Efeito Multiverso            | zYtgmIc7LJY | The 10 BEST MARVEL Stories of All Time | 1q
+    55,514 | 21h ago      | 24:40    | Mr. Know-It-All              | Z_Q3bixxjSM | Marvel Already Told You What Happens in Avengers Secret Wars #avengersdoomsday | 2q
+    54,570 | 3w ago       | 28:38    | JarBear                      | hmg8aGQo76A | I Ranked Every Secret Wars Theory | 1q
+    50,377 | 4d ago       | 21:13    | JarBear                      | mmlt9f0PHt4 | Ranking EVERY Character in Avengers: Doomsday | 1q
+    48,078 | 1d ago       | 2:16     | ROX 1111                     | XZasvIyfsEU | Avengers: Secret Wars all Characters... 👀 [ Leaked List 🤫] | 1q
+    46,128 | 1d ago       | 36:18    | Mastering The Mythos         | Ec5KZ-krlgo | Why Thor and Loki Survived Doomsday (And Their Role in Avengers Secret Wars) | 1q
+    45,637 | 2w ago       | 35:01    | EmperorVerseOfficial         | fzarcCkLdrQ | What Happens After Avengers: Doomsday? Secret Wars Explained | 4K | 1q
+    45,363 | 1mo ago      | 11:40    | Looper                       | Fpk26I_e_Ss | The MCU's Incursions Explained Before Avengers: Doomsday | 1q
+    41,226 | 3w ago       | 20:30    | Radar dos Quadrinhos         | W5fNqft-ZDU | The Comic Book Behind AVENGERS: DOOMSDAY Incursions | The Illuminati FULL STORY in 20 Minutes | 1q
+    37,580 | 4d ago       | 26:47    | Beyond The POP Culture       | F3F-xfsdPdw | Give Me 27 Minutes, I'll Explain Everything Before Avengers: Secret Wars | Full Story After Doomsday | 1q
+    34,424 | 2w ago       | 1:24:16  | The Watcher - Comics         | xkok9YA9vRA | THE NEW AVENGERS: ILLUMINATI (Road to Secret Wars) - Comic Narrated | 2q
+    34,369 | 1d ago       | 18:35    | Fang Comic                   | vjANfT2hA2A | ดู Avengers: Doomsday จบแล้วงง? ตอบ 5 คำถามจากคอมมิคต้นฉบับ (มีสปอยล์ในคลิป) | 1q
+    33,596 | 12d ago      | 1:42:18  | Comics Narrator              | gjFyEsYPjYk | Avengers: Secret Wars (1984) | Motion Comic Movie | 2q
+    29,553 | 4d ago       | 31:49    | ComicOff                     | 4Wd4qKe6l0k | Qué sigue en los comics después de Avengers DOOMSDAY? | Planet Hulk: Historia Completa | 1q
+    28,782 | 9d ago       | 3:02     | NaturesWisdom34              | XEB3nZ9DbDU | Can They Escape Through the Portal Before Time Runs Out? | 1q
+    28,003 | 2d ago       | 9:28     | Looper                       | fm49U54M8-k | What Is Battleworld? Avengers: Doomsday’s Secret Wars Cliffhanger Explained | 4q
+    26,845 | 4w ago       | 36:20    | Expediente Viñeta            | _vRyoSB4OIE | Secret Wars 2015 EXPLICADO: el día que Doom destruyó el multiverso y se volvió Dios | 1q
+    22,860 | 2d ago       | 22:00    | Lůk Extra                    | OCzsO2dTDxE | Jak vypadal Doomsday v komiksech? (Avengers: Time Runs Out) | 1q
+    20,893 | 4d ago       | 0:28     | TL SNIPY                     | cY2uGtL9gmY | Timeline 11 | 1q
+    20,528 | 1d ago       | 2:23:40  | Only Comics                  | GLq9FyH5xjs | Is Avengers  Doomsday Really the Worst MCU Movie?! or Is it time to Boycott Rotten Tomatoes? | 1q
+    19,168 | 9d ago       | 4:34:58  | HAWK COMICS                  | ww_onwcn10w | La SAGA delle INCURSIONI - STORIA COMPLETA (Illuminati, Time Runs Out e Secret wars) | Marvel | 1q
+    19,056 | 1d ago       | 8:35     | Film Royalty                 | gzaT167tevw | Planet Hulk: Marvel Just Teased an Entire World of Hulks | 1q
+    18,845 | 2d ago       | 13:19    | World Of Comics              | E4Uhex-hung | Thors Complete Timeline on Battle World!! | 1q
+    18,745 | 3w ago       | 22:58    | Comicsology                  | y9Vf4XIowUE | Every Comic Avengers: Doomsday Is Based On | 1q
+    18,050 | 5d ago       | 7:02     | CinemaUnpacked               | e0CrImtCEg4 | What Happens In Avengers: Secret Wars? Doomsday Ending Explained | 1q
+    17,137 | 5d ago       | 10:28    | QuirkyByte                   | Liu-5ul57dM | What Is Battleworld? Avengers: Doomsday’s Ending Explained! | 1q
+    17,122 | 7h ago       | 19:02    | The Flick Circle             | KbhfJpOpcdY | Battleworld EXPLAINED | Avengers Doomsday Ending & Post Credit BREAKDOWN | 1q
+    16,755 | 7d ago       | 20:56    | noypi comics                 | ONBEINgUnLE | Kailangan nila PUMATAY ng mga MUNDO Para MABUHAY! | NEW AVENGERS | 1q
+    16,364 | 1d ago       | 12:39    | Emad Aboesaoud               | yrPjNbq7KVc | What Awaits Us in Avengers: Secret Wars? | 1q
+    16,028 | 4d ago       | 19:23    | Filmii Explain               | Jmafkxr9n4s | Avengers Secret Wars Comics Explained in Hindi | Doomsday के बाद क्या होगा? | 1q
+    14,818 | 10d ago      | 38:52    | Ryakira                      | 0Z-gX9sCsyg | The Avengers Destroyed Other Worlds to Save Their Own | 1q
+    14,602 | 1d ago       | 16:09    | Filmi Rishabhh               | qqc1fcL-Ihg | Thor will be Back in Secret Wars! But How? | 1q
+    11,818 | 3w ago       | 2:10:33  | Daniel Comics                | UDivQwaKDPw | The Complete Story of Marvels Incursions Explained in 2 Hours | 1q
+    11,403 | 8d ago       | 1:50:35  | Comixplaining                | NcAJ_GhM1Ao | SECRET WARS (1984) | FULL STORY of the first epic MARVEL CROSSOVER!!! | 3q
+    11,218 | 13d ago      | 1:50     | DoubleVision Comics          | A5kPhKOAIMg | Secret Wars: Part 1 | Reed Richards Confronts God Emperor Doom | 2q
+    10,760 | 6d ago       | 23:49    | Levi                         | kpommDItTUU | Battleworld Explained | All 41 Regions of Marvel’s Secret Wars | 1q
+    10,755 | 2mo ago      | 13:14    | TheCosmicTalker              | VBGy_P7RxbM | Molecule Man Explained: Can He Control Reality? | Marvel Science | 1q
+    10,302 | 8d ago       | 3:34     | ComicBookCast2               | nX5P_BAR6Pc | Avengers Secret Wars 2nd Main Character Leaked | 1q
+    10,044 | 3w ago       | 20:47    | Gökhan Efe                   | 1RBuynm-K9Y | Avengers: Doomsday | Doctor Doom'un Gizli Planı! | Beyonder ve Molecule Man Gerçeği! | 1q
+     9,291 | 1d ago       | 29:40    | Marvelous                    | Ny5dwI_iUPQ | Marvel's SECRET WARS Explained – Battleworld Is NOT What You Think! | 2q
+     9,080 | 7d ago       | 18:07    | The Beckoning Bookshelf      | HAX7qCrbR8s | Let's Talk About Jonathan Hickman's Avengers: Time Runs Out | 1q
+     8,627 | 3d ago       | 11:30    | CINEMYSTIC                   | xIrSpJlAH78 | Avengers: Secret Wars Got Spoiled and Nobody Noticed! 😱 | 1q
+     7,475 | 4d ago       | 20:01    | Superior                     | Kwg9tkiAk7o | What Is Secret Wars? Both Battleworlds Explained in 20 Minutes | 2q
+     7,464 | 10d ago      | 10:36    | TKO Takes                    | dBImYR17QMU | The Time Runs Out Comic Explained! What to Know Before Avengers Doomsday | 1q
+     7,331 | 1d ago       | 18:32    | MIM4U 2.0 and Movie in Minut | pU-3I6ePXR0 | SECRET WAR (2015) Full Comic Story Explained in Hindi  | 1q
+     5,734 | 20h ago      | 21:28    | Na ich miejscu               | s1YwQ7Wt1FU | Secret Wars: cała historia w 21 minut | 1q
+     4,940 | 5d ago       | 10:35    | Faisca Nerd                  | fp_sqSdXjew | Doctor Doom's FINAL PLANET is NOT what it SEEMS! | 2q
+     4,680 | 1d ago       | 12:01    | Superior                     | cwhkgXtjtL4 | Battleworld Explained in 12 Minutes | What Happens to the Avengers? | 1q
+     4,540 | 3w ago       | 1:19:56  | Comics Narrator              | 9c4VIin7IiU | Triumph and Torment | Motion Comic Movie | 1q
+     4,293 | 13d ago      | 12:57    | Marvelscopio                 | WnJvOEdWQv0 | Así podrían VOLVER los 4 Spider-Man en Doomsday y Secret Wars | 1q
+     3,877 | 2w ago       | 1:17:16  | Comics Recap and 3 more      | 0ie_beritJc | Marvel Super Heroes Secret Wars (1984-1985) Part 2 | Where Did Spider-Man’s Black Suit Come From? | 1q
+     3,840 | 2d ago       | 14:33    | Aaryan Roy                   | ntZWqVHPvDE | Give me 14 Minutes I will Explained Secret War  | 1q
+     3,779 | 9d ago       | 14:31    | Comic Book Herald            | FWW2XiabgVQ | What to Read AFTER Secret Wars: The Ultimate Guide | 1q
+     3,744 | 3d ago       | 8:23     | VillainXSaga                 | x-03IllK6W8 | Deadpool & Wolverine in Avengers Doomsday: Why Doom Kept Them | 1q
+     3,694 | 2d ago       | 8:51     | Superior                     | ecFYF5FJKZo | Who Really Beat Doctor Doom? Secret Wars Ending Explained (Comics) | 1q
+     3,516 | 10d ago      | 16:14    | PeakFiction                  | V0o6WkaD3wk | Every Battleworld Domain Ranked from Safest to Deadliest | Marvel Secret Wars | 1q
+     3,379 | 6d ago       | 27:55    | AnimeAddict                  | SXFoDU8eeg8 | AVENGERS: SECRET WARS - PART 1 | 1q
+     3,370 | 3w ago       | 10:11    | Simply Marvelous             | BOF6y1y0gAU | Old Man Logan Hugh Jackman’s Next Wolverine Variant? | 1q
+     3,237 | 10d ago      | 15:34    | PURO QUADRINHOS              | iES6GeOKybU | DAYS OF FUTURE PAST VS HOUSE OF M: Only One Universe Survives! | 1q
+     2,919 | 3w ago       | 30:58    | The.. Everything             | BQXhFFInng8 | The Entire History of the Avengers in Comics (2007-2015) | 1q
+     2,689 | 2w ago       | 19:35    | Gobby The Doblin             | hI8OiKATYpo | SECRET WARS EXPLAINED: How DOCTOR DOOM Became GOD (And What Doomsday Is Setting Up) | 3q
+     2,625 | 2d ago       | 7:06     | FactFlix                     | i-DHp_SFoYo | Why Doom Did NOT Kill Wolverine: The Avengers Doomsday Twist | 1q
+     2,514 | 4d ago       | 0:31     | Jesus Ortiz                  | 33oGEEKPTwU | Avengers Doomsday God Emperor Doom 4K Theater Reaction | 1q
+     2,384 | 2mo ago      | 5:24     | Afnyx                        | Inz9_fMER1Y | Every MCU Incursion Explained | 1q
+     2,371 | 1mo ago      | 24:06    |  Galaxia Nerd                | Vf1l5KPkJlY | Doom Lied to Captain America About Bucky | Planet Hulk | Full Story | 2q
+     2,240 | 3w ago       | 33:57    | Deadpool Explains            | C2WXPLLP4Rs | Every Marvel Crossover Event Explained | 1q
+     2,109 | 1d ago       | 11:33    | Vũ Trụ Comics                | aUBiMxG_FiQ | Giải Thích Toàn Bộ Battleworld & 41 Vương Quốc Của Doctor Doom (Secret Wars / Avengers Doomsday) | 2q
+     1,974 | 2w ago       | 4:55     | Sylvester Simón              | FfY6DrNyVog | WOULD YOU DESTROY A PLANET? | 1q
+     1,954 | 3w ago       | 9:00     | Comic Assemble               | jyFxSZhjYWg | When Ultron Allies with Zombie Magneto & Sabretooth | 1q
+     1,912 | 2w ago       | 17:19    | Eslam Gamal | Cinemira       | FLOdwU_v4kw | Why Did Marvel Heroes Betray Captain America? | New Avengers Comics | The Road to Doomsday | 1q
+     1,767 | 9d ago       | 19:55    | MrVolkov                     | y6IkLod_HK8 | Doomsday Movie vs Comic: 10 Things That Don't Add Up | 1q
+     1,669 | 11d ago      | 11:56    | Wonder Break                 | lly0mv5ihu0 | Avengers vs X-Men in Doomsday: What the New Scene Reveals | 1q
+     1,646 | 6d ago       | 21:23    | Hero Recap                   | mfuVdJl6pWc | Every Major Battleworld Domain Explained | 4q
+     1,548 | 20h ago      | 2:25     | InfoVibe                     | 703FkZbMa0c | Who Killed Who in Marvel Zombies Comics? | Marvel Zombies part 2 | 1q
+     1,478 | 4d ago       | 11:18    | REKONSTRUKSI                 | xBwejoJb7uY | Rahasia Kelam Para Avengers | Episode Doctor Strange | 1q
+     1,473 | 2d ago       | 14:08    | Panel Pantheon               | 2dW6BYM3TZ8 | Doomsday Already Told Us Where Secret Wars Is Going (Spoilers) | 2q
+     1,419 | 3w ago       | 4:32     | The Comic Timeline           | bON-ZfTGu_E | NAMOR ALREADY DESTROYED WORLDS TO SAVE HIS OWN — THEORY | 1q
+     1,357 | 4d ago       | 17:30    | Destrincha HQ                | XjLzF_Up1j0 | O que aconteceu nas Guerras Secretas? (a história que vai virar o próximo Vingadores) | 1q
+     1,337 | 1h ago       | 1:01:17  | Tentakull                    | fG9tVNQV-mo | The FULL Story of Battleworld - Secret Wars | 1q
+     1,265 | 10d ago      | 10:41    | Page SpoilDer                | r_wmAunYu2U | Battleworld: A World Stitched Together from Countless Universes | Secret Wars (2015) Before Watch... | 1q
+     1,233 | 2d ago       | 13:30    | Liga Nerdola                 | 6eljE9dXgJk | Guerras Secretas: o preço da vitória de Destino | 1q
+     1,199 | 4w ago       | 12:42    | Comic Assemble               | jHVRr5s7QJY | Is This The Darkest Marvel Timeline? Age of Ultron vs Marvel Zombies | 1q
+     1,129 | 4w ago       | 9:33     | Cartoon Doom · MCU Recaps    | guW0uLh19gg | What Is an Incursion? Avengers: Doomsday Explained | Animated | 1q
+     1,017 | 3w ago       | 28:51    | Cómic 13                     | 0Sr4J6IevoU | Secret Wars 1984: la historia completa | 1q
+       794 | 3d ago       | 19:33    | Mikey HQs                    | 5jW-Z6CYV0E | BEYONDER, O SER MAIS PODEROSO DA MARVEL | GUERRAS SECRETAS II COMPLETO | 1q
+       781 | 2w ago       | 26:29    | Penn Sketches                | ipotne9Z0hI | Secret Wars Explained: The One Man Who Could Control Every Universe | 1q
+       750 | 1d ago       | 9:24     | PeakJad                      | oDp3XlGF828 | จุดอ่อนเดียวของพระเจ้า Doctor Doom | Secret Wars | 1q
+       747 | 2w ago       | 17:51    | Variante Nerd                | Pt9CTYgQprs | How did Marvel heroes become zombies? The story of Marvel Zombies comics | 1q
+       725 | 3w ago       | 18:54    |  Galaxia Nerd                | eG60Bwr6SgY | Civil War Secret Wars | 1q
+       723 | 2d ago       | 10:14    | Hero Theory                  | F1IAateEVeg | Loki, Wanda Aur Tony WAPAS? Doom Ki 3 Galtiyan | Secret Wars Theory | 1q
+       717 | 11d ago      | 12:50    | Multiverse STUDIOS           | WkEkji37AUc | The Illuminati Choice Returning In Doomsday! | 1q
+       705 | 13d ago      | 4:21     | Dorkumented                  | 2utGeEnzmNU | Why Doctor Doom Built Marvel’s Biggest Wall | 1q
+       651 | 1d ago       | 10:07    | Felina Geek                  | 7LhPQ_KZ_ds | A DC E A MARVEL DESTRUÍRAM TUDO NO MESMO MÊS | 1q
+       646 | 1d ago       | 9:53     | UNMATCHED                    | iK_h4GdA3KY | WHAT EXACTLY IS BATTLEWORLD? Avengers Doomsday || UNMATCHED | 1q
+       630 | 11d ago      | 12:50    | Comic Incursion              | R7KdrJX9UkI | What If Doctor Doom Actually Wins Avengers: Doomsday? | 1q
+       572 | 3w ago       | 13:30    | Comic Assemble               | YswnRYIyMZc | Vision & Heroes Charge Into Chaos Against Ultron! | 1q
+       551 | 2d ago       | 0:36     | MrvlEditz                    | PKfOb6zOKhk | Thor Odin force | The Valhalla Scene? Avengers Secret War. #marvel  | 1q
+       531 | 2mo ago      | 1:03     | branescan                    | DxyNnidye60 | Secret Wars (2015) | Motion Comic Film Trailer | 1q
+       515 | 22h ago      | 8:16     | Punto Sin Retorno            | 3KGuDH-T6ys | Todos los REINOS del Battleworld y quién REGRESA en Avengers SECRET WARS | 1q
+       398 | 5d ago       | 19:32    | Lanni                        | Oms7gQvHtGs | Will Spiderman Come Back In Avengers Secret Wars? (SPOILERS!) | 1q
+       392 | 3w ago       | 11:12    | Comic Assemble               | RHYh9gb0Mgs | How Ultron Used Wonder Man's Brain to Create Vision | 1q
+       356 | 3w ago       | 10:00    | Born Beyond                  | U204lQpy70g | What If The Beyonder Joined The Avengers? | 1q
+       353 | 4w ago       | 11:13    |  Galaxia Nerd                | OMRB_mUMECc | Age of Ultron vs Marvel Zombies | Secret Wars | 1q
+       352 | 2d ago       | 9:49     | Quick Comics                 | 6GBKBGTLZ7Q | What Doom Did to SPIDER-MAN (Secret Wars Explained) | 1q
+       348 | 2d ago       | 7:04     | B.B.B Archivos               | egOltWYob6A | ¿Quién es el BEYONDER? El ser de Marvel que MATÓ A LA MUERTE | Secret Wars | 1q
+       339 | 1mo ago      | 9:17     | Comic Rogue                  | 5haq_5tdBfw | Marvel’s Incursions Explained — What Happens When Universes Collide? | 1q
+       331 | 2w ago       | 16:16    | Ranked & Curious             | dKYIMj1bA_Y | Beyond the Spider-Verse Trailer Explained | Secret Wars, Tom Holland & Miguel O'Hara's Plan | 1q
+       311 | 3w ago       | 9:18     | Just Ask Otto                | HrE_BUBprms | Incursions Explained Before Avengers: Doomsday | 1q
+       309 | 6d ago       | 23:57    | Gobby The Doblin             | i4Rx8emmlFw | Avengers: Doomsday Surprise Cameos: Hulk, Tobey, Wolverine and More (No Spoilers) | 1q
+       302 | 2w ago       | 3:12     | NERDY MUSIC & AMV            | ozuiMUXNH2g | STARKILLER FLOW | Secret Weapon | Star Wars the Force Unleashed Rap + AMV | by Rudi361 | 1q
+       302 | 4d ago       | 11:18    | The Comic Chronicles         | snCZMHG3XCY | Secret Wars Explained — What Comes After Avengers: Doomsday | 1q
+       276 | 20h ago      | 9:54     | Amazing topics               | EUcSpL6uqOk | What is Avengers Secret Wars? | 1q
+       272 | 14h ago      | 17:20    | Plot Paradox                 | W4lHWmB-_TM | Secret Wars 2015 Full Story Explained in 17 Minutes | Doomsday | 2q
+       269 | 1d ago       | 17:15    | Beyond The POP Culture       | O-f9AR83IRQ | Give Me 17 Minutes, I'll Explain House of M | Why Doom Has Scarlet Witch Before Avengers Secret Wars | 1q
+       233 | 3d ago       | 17:49    | COMIXBOX                     | n8Ha7UhsK7U | Wolverine – Old Man Logan Omnibus (2026) | 1q
+       230 | 1d ago       | 20:58    | Timeswood Now                | ubfNBTyFImg | Doctor Doom's Battleworld Full Explained! | 1q
+       228 | 2d ago       | 3:39     | Ti Comic Story               | KJT-BpSwW4o | Marvel Secret Wars Explained in Bangla | Ultimate Universe-এর শেষ | Part 15 | 1q
+       225 | 4d ago       | 41:19    | Scar's Comics                | HcY85QU2tV4 | Ultron vs. Marvel Zombies | Secret Wars Battleworld: The Full Story | 2q
+       220 | 3d ago       | 7:18     | Tech Yap                     | lLcnIsCJccI | Why Tony Stark Is Back. Why Does Doom Wear His Face? | 1q
+       216 | 4d ago       | 33:54    | Yugi Jo                      | -EP5j6YXAoY | Every Battleword Domain and Baron EXPLAINED | Avengers: Secret Wars | 1q
+       208 | 3d ago       | 7:14     | Rsk Creations                | y7Z6fRUR1Sw | Avengers Secret Wars Explained in Telugu | Spider-Man vs Avengers? | Rsk Creations | 1q
+       199 | 3d ago       | 11:33    | Beyond The Panels            | aBuqmay7efk | The Time Doctor Doom Became Iron Man | 1q
+       198 | 6d ago       | 10:18    | The Watcher's Room           | qbMju2P7dm4 | Incursions Explained: The Rule That Can Delete a Universe | 1q
+       178 | 2w ago       | 1:19:38  | Lawst                        | jaBwzubsmYw | How a 1984 Toy Commercial Destroyed the Marvel Multiverse | 1q
+       107 | 17h ago      | 16:12    | MochiNobi                    | zSMWpIdKNU8 | Secret Wars (2015) Issue #1 Explained | The End of the Marvel Universe! (Full Story) | 1q
+       103 | 6d ago       | 8:08     | Bookbyte studio              | TvY5WcngZFA | Doctor Doom Became a God Twice: Read This Before Avengers: Doomsday (Secret Wars Comics) | 1q
+       100 | 3w ago       | 8:21     | Gusleti                      | 4cGi1yqmXZg | DOOMSDAY VAI SER A CASA DE M? (VEREDICTO em 7 pistas) 🔴 | 1q
+        93 | 21h ago      | 4:06     | Movies_Lores                 | HdSuRAyF93I | What is Avengers Secret Wars? | 1q
+        88 | 2d ago       | 2:19     | InfoTuber                    | rt2ISmHuudg | Marvel Characters in Doctor Doom's Battleworld | All Heroes Explained | 1q
+        88 | 12d ago      | 52:20    | Mindspace                    | 7iGEC5mxOhA | What If Ultron Won? | 1q
+        86 | 3d ago       | 4:21     | ViewVerse                    | RlA1xJnEvQo | Secret Wars + House of M Theory in Hindi | Spider-Man & X-Men Setup! | 1q
+        65 | 2w ago       | 2:33     | Dorkumented                  | uUSUjne7TkU | The Marvel World Where Saving People Is a Crime | 1q
+        60 | 2w ago       | 2:25     | The Cinema Theory Room       | EKx9U4qK1yI | The END of God Emperor Doom! 🔥 | Marvel Secret Wars Part 5 (Finale) | 1q
+        32 | 1d ago       | 1:04     | ComicList                    | MvHI8m_eZ-0 | Every Domain and Their Baron in Dr. Doom's Battleworld Part1 | 1q
+        31 | 45 min ago   | 22:15    | Committee Of Comics          | tdbL4ys8-IQ | How Avengers: Secret Wars Will Actually End | 1q
+        30 | 1d ago       | 11:56    | Still NotParanoia            | zIETXSAp4M4 | Battleworld Explained: Every Domain in Avengers Secret Wars | Battleworld Watch EP 2 | 1q
+        29 | 8d ago       | 13:15    | Multiverse Tales             | RLg8Tcz6MIs | The Incursions Explained in 13 Minutes | 1q
+        26 | 1d ago       | 19:32    | Nach dem Abspann             | IlUs4X3JgE0 | Welcher Tony ist das? Die ganze Secret-Wars-Theorie nach Doomsday | 1q
+        18 | 5d ago       | 11:20    | Multiverse Watcher           | S25ZMSzcLj0 | How Two Spider-Men Survived the End of the Multiverse | Secret Wars | 1q
+        12 | 2d ago       | 3:44     | Multiverse Decoded           | dMvOofsAbJo | How Black Panther Fooled Doctor Doom With the Infinity Gauntlet | Secret Wars Decoded Ep. 3 | 1q
+        12 | 5d ago       | 43:40    | ZØRC                         | wpEHqd6Ne-E | Avengers Secret Wars Motion Comic English Fan Made | 1q
+        12 | 3d ago       | 7:46     | Fun n Learn                  | iNxioDXbDVU | Avengers: Doomsday — The ULTIMATE Explained Guide, Review, Deaths, Secret Wars & 2 Quizzes! | 1q
+        12 | 1d ago       | 11:06    | GengkhisCorner               | LXrcDSRzvLo | Wolverine Remembers the World Doctor Doom Erased | 1q
+        10 | 2d ago       | 9:08     | Cape Explained               | 2IvaRKIRbgA | Every Dark Secret in Doom's Battleworld, Explained | 1q
+
+## Older / evergreen
+10,093,319 | 8y ago       | 2:28:45  | Comics Explained             | vxw00NkUugo | Marvel’s Infinity Gauntlet: Full Story | 1q
+ 5,899,787 | 3y ago       | 43:11    | The Top Comics               | FtrIdmhwWEc | Secret Wars: El fin está aquí I Comic narrado - The Top Comics | 3q
+ 5,209,948 | 10y ago      | 4:29     | Marvel Entertainment         | hluLMqxyF3E | What is Civil War? - Marvel TL;DR | 1q
+ 4,733,972 | 12y ago      | 1:19     | Marvel Entertainment         | 3FQRDW3IaZ4 | Secret Wars: Battleworld Revealed! | 2q
+ 4,618,614 | 16y ago      | 5:19     | Nikkolas Mical               | sCaIyoQ4Rd0 | The Power of The Beyonder | 1q
+ 4,422,992 | 6y ago       | 2:57:54  | Comicstorian                 | 7nHzX9XYweM | Old Man Logan Full Story | Comicstorian | 1q
+ 4,417,469 | 6y ago       | 1:52:51  | Comics Explained             | LkIQTDsRePY | Secret Wars 1984: Full Story | Comics Explained | 10q
+ 3,949,496 | 11y ago      | 13:14    | Comicstorian                 | Ed8UZprDgkw | Civil War - The Complete Story | Comicstorian | 1q
+ 3,584,693 | 4mo ago      | 19:28    | Comicsology                  | tSc3Q6ht6-Q | The Secret Wars Explained In 19 Minutes (2015) | 14q
+ 3,176,922 | 7y ago       | 1:40:46  | Comicstorian                 | 4hZo5vi9bac | Planet Hulk & World War Hulk - Full Story | Comicstorian | 1q
+ 3,039,520 | 10y ago      | 3:31     | Marvel Entertainment         | ciBwOTxLx0I | What is Planet Hulk? - Marvel TL;DR | 1q
+ 2,984,071 | 6y ago       | 9:04:39  | Comics Explained             | fQ9Dv6xuCmY | Jonathan Hickman's Avenger's/Secret Wars: Full Story | Comics Explained | 17q
+ 2,878,817 | 8y ago       | 2:58     | Marvel Entertainment         | HyMlLzqZxdo | Spider-Gwen | Marvel TL;DR | 1q
+ 2,831,031 | 1y ago       | 8:06     | GameClips                    | sVjkp0F23JQ | Doctor Doom Absorbs Galactus & Avengers Powers Scene (2025) 4K ULTRA HD | 2q
+ 2,805,188 | 8y ago       | 1:12:55  | Comics Explained             | tQ-kClO560I | Death of The Marvel Multiverse (Secret Wars 2015 Full Story) | 15q
+ 2,655,142 | 3y ago       | 26:22    | Comicstorian Full Story      | bkgH2Fel9WI | Marvel's Secret Wars - Full Story From Comicstorian | 20q
+ 2,410,646 | 2y ago       | 27:33    | Comics Explained             | 6Xda61P5FFM | Marvel's Secret Wars 2015 Simplified | 16q
+ 2,257,635 | 8y ago       | 2:00:40  | Comics Explained             | ce7xyHYzFlk | The Strongest Hulk Vs The Marvel Universe! (Planet Hulk/World War Hulk: Full Story) | 1q
+ 1,738,529 | 12y ago      | 21:37    | Comics Explained             | vak_NNOwYTo | The Infinity Gauntlet - 1 of 8 - God | 1q
+ 1,697,300 | 10y ago      | 14:00    | Comicstorian                 | MY-uw9GW44Q | Civil War (2015) "What if it never ended" - Complete Story | Comicstorian | 1q
+ 1,649,256 | 11y ago      | 13:11    | Comicstorian                 | TK_ra6nNAM8 | House of M (X-Men) - Complete Story | Comicstorian | 1q
+ 1,600,747 | 10mo ago     | 9:00     | A Talking Hat                | _kIqZ4k1QrQ | What Dying From Every Domain Expansion Feels Like | 1q
+ 1,578,645 | 2y ago       | 2:09:53  | GameClips                    | wY-WUPWEzdQ | Avengers Secret Wars Full Movie Cinematic 4K ULTRA HD Action Fantasy | 1q
+ 1,557,540 | 3y ago       | 2:24:58  | Asword                       | oUSOUxAY2tw | SECRET WARS | Historia Completa | Asword | 1q
+ 1,472,971 | 12y ago      | 15:42    | Comicstorian                 | oDf_vtCPTpY | New Avengers Everything Dies (Secret Wars 2015 Prep) | Comicstorian | 1q
+ 1,331,238 | 2y ago       | 25:37    | Comic Stories                | 6jGeuqHia5c | Marvel’s Incursions Were Even More Brutal in the Comics | 1q
+ 1,311,802 | 8mo ago      | 9:10     | Inferno Jae                  | H01Y3gM8q3s | RATING YOUR DOMAIN EXPANSIONS | 1q
+ 1,277,965 | 11y ago      | 10:53    | Comics Explained             | I63KihoavEo | Marvel Comics The Beyonder: A Complete History | 1q
+ 1,272,358 | 4mo ago      | 26:37    | Comicsology                  | Jp8RfV_p6QE | Give Me 26 Minutes, I'll Explain You Secret Wars (1984) | 3q
+ 1,268,345 | 3mo ago      | 2:14     | marvlovr                     | f6WIPgYfUNc | Dr. Doom Meets Beyonder – Avengers: Secret Wars | Alternate Ending Scene | 2q
+ 1,187,665 | 6mo ago      | 32:06    | Comicsology                  | 6thuGqZx3u4 | The Ultimate Guide To Battleworld | 5q
+ 1,179,906 | 11y ago      | 1:01:04  | ComicIsland                  | BxgJHwnrV4U | Secret Wars (1984) – The Complete Story | 4q
+ 1,176,157 | 10y ago      | 12:05    | Comicstorian                 | H0Q38tNW_qw | Old Man Logan "Wolverine" (2015) - ANAD Complete Story | Comicstorian | 1q
+ 1,006,644 | 4y ago       | 26:43    | Comicstorian                 | SjW8X0-4tCw | Avengers: Secret Wars (Doomsday Movie Inspiration) - Full Story | Comicstorian | 1q
+   921,991 | 5y ago       | 16:56    | Owen Likes Comics            | CXElUzcoRnk | How SECRET WARS (1984) Changed Marvel Forever | 1q
+   921,203 | 6y ago       | 6:40:49  | Comics Explained             | r3Vn53sVxIw | The Collapse Of The Multiverse: Avengers & New Avengers Remastered Full Story | Comics Explained | 3q
+   890,465 | 1y ago       | 29:26    | Comics Explained             | mx3uWcjGR2o | Marvel’s Secret Wars: Dr Doom Explained | 1q
+   883,776 | 7y ago       | 1:22:04  | Comics Explained             | Cw7h98F9xRY | Infinity Wars: Full Story | 1q
+   818,409 | 3y ago       | 24:09    | Plot Armor Comics            | tmV_p0pmNIk | Old Man Logan Slaughtered Hulk's Entire Family For This... | 1q
+   796,143 | 2y ago       | 3:55:40  | Comicstorian                 | R0-DA2S0xNs | Old Man Logan & Dead Man Logan - Full Story Supercut | 1q
+   738,436 | 3y ago       | 1:04:12  | RCBG                         | K8TJUOT9BCI | Wolverine: Old Man Logan Motion Comic Movie | 1q
+   730,982 | 10y ago      | 18:08    | Comics Explained             | 3RuZt3P9tps | Secret Wars 2015: Age of Ultron vs Marvel Zombies | 2q
+   716,369 | 4y ago       | 9:44     | New Rockstars                | loqRdkKT6sQ | Doctor Strange Multiverse of Madness INCURSIONS: Multiverse War Next? | 1q
+   683,171 | 11y ago      | 7:42     | Comicstorian                 | 9TpB0UoIsIg | Secret Wars 2015 Prelude / Time Runs Out Abridged | Comicstorian | 1q
+   673,840 | 3y ago       | 34:22    | Comics Explained             | edrQGerjqFg | Avengers Fight Marvel's Most Powerful Gods | 1q
+   648,022 | 2y ago       | 7:57     | ShadowMaster20               | 34D4VthdS70 | Avengers Assemble Beyonder Fight Scenes | 1q
+   604,314 | 11y ago      | 11:37    | Variant Comics               | oZXhn6yaE8A | Secret Wars: What You Need To Know | 1q
+   589,387 | 11y ago      | 10:11    | Variant Comics               | CpXZJ0MyNDw | Planet Hulk - Full Story | 1q
+   578,440 | 1y ago       | 20:27    | Jaydone Films                | -tSqcBRML7s | Every God-Like Being in Marvel Explained | 1q
+   571,589 | 11y ago      | 1:00:58  | ComicIsland                  | qa6XswHmNk8 | Time Runs Out - Road To Secret Wars (2015) - The Complete Story | 3q
+   561,478 | 7y ago       | 18:33    | YouGambit                    | pth7IPVm-10 | AGE OF ULTRON VS MARVEL ZOMBIES Part 1 of 2 💀 Full Story || YouGambit | 1q
+   493,153 | 7y ago       | 10:53    | Comics Explained             | TpdK5JFLF9k | The Beyonders powers explained | 1q
+   478,189 | 1y ago       | 17:39    | The Explainer Comics         | tFZp8nvT4c0 | Every Overpowered Marvel Character Explained In 17 Minutes | 1q
+   449,539 | 10y ago      | 5:30     | Comicstorian                 | mGmGy0P3pJA | 15 People That Have Used The Infinity Gauntlet - Know Your Universe | Comicstorian | 1q
+   433,219 | 6y ago       | 55:52    | Comics Explained             | sxSTWu0ca5c | Secret Wars II Full Story (It’s actually Secret Wars 2 this time lol) | Comics Explained | 1q
+   432,932 | 1y ago       | 1:12:55  | Comics Explained Full Storie | w_xc7qsOylc | Marvel Comics: Secret Wars 2015 Full Story | 1q
+   430,460 | 10y ago      | 56:06    | ComicIsland                  | 5UGQr2cxWE8 | Secret Wars (2015) – The Complete Story | 2q
+   415,082 | 4mo ago      | 36:02    | The Explainer Comics         | es3qPo490aw | The ENTIRE Story Of The Battleworld (Secret Wars) | 5q
+   375,394 | 10y ago      | 24:05    | Comics Explained             | OLC0wfhAI7w | Rise Avengers World (Hickman's Avengers) | 1q
+   367,297 | 4y ago       | 23:51    | Comic Drake                  | jXG0ZrPfEpA | Marvel's Illuminati Explained! | 1q
+   358,174 | 6y ago       | 29:55    | Comics Explained             | RV-Lb0LTiOU | Hyperion & Thor vs The Beyonders: Avengers/New Avengers Conclusion When Gods Fall | Comics Explained | 1q
+   351,789 | 7y ago       | 15:44    | Comics Explained             | 41Lm6r8Srb0 | Too Powerful For Marvel Movies: Molecule Man | Comics Explained | 1q
+   349,409 | 9y ago       | 31:56    | Linkara-AtopTheFourthWall    | wB5h96UgFbw | The Infinity Gauntlet - Atop the Fourth Wall | 1q
+   348,848 | 11y ago      | 11:35    | Comics Explained             | J9sWM0lAN50 | Secret Wars 2015 Lead Up: Molecule Man/Owen Reece | 1q
+   348,011 | 4mo ago      | 45:52    | REELOAD MEDIA                | oLO3z22HgBk | Avengers Secret Wars Comic Story in Malayalam | Reeload Media | 1q
+   330,115 | 4y ago       | 15:36    | ComicsAlliance               | 5ZTEt-1ldi8 | The Marvel ANIMATED Universe SECRET WARS Explained | 1q
+   329,149 | 3mo ago      | 26:58    | The Explainer Comics         | Rd9g5BE2rFo | The Major Differences Between Secret Wars (1984) And Secret Wars (2015) | 2q
+   326,618 | 6mo ago      | 32:30    | Comics Explained             | NW8DzX4mE6w | The Avengers return to Secret Wars 2015 | 7q
+   319,468 | 6mo ago      | 1:00     | marvlovr                     | EbNanbbTOD4 | Dr. Doom Meets Beyonder - Avengers: Secret Wars | Alternate Post-Credit Scene | 1q
+   299,300 | 11y ago      | 15:07    | Comics Explained             | jYfW-X68x0g | Where To Start: Secret Wars 2015 | 1q
+   298,075 | 1y ago       | 1:52:35  | Comixplaining                | 8nRl2C7apNM | SECRET WARS (2015) | FULL STORY of the Multiversal War and the INCURSIONS!!! | 4q
+   294,570 | 8mo ago      | 1:27:31  | Dark Bruuce and 2 more       | 8KDFz_FLfQc | The Entire History of Secret Wars (1984) | 1q
+   265,678 | 4mo ago      | 25:13    | The Explainer Comics         | fV3aGLl2qwI | Every Land In The Battleworld Explained In 25 Minutes | 5q
+   265,460 | 11y ago      | 5:30     | Comics Explained             | LiN9K4VWiXE | Secret Wars 2015: Part 3 - Spider-Man | 1q
+   265,076 | 5mo ago      | 25:46    | Comics Explained             | BiJsxSQymZc | The ending of Marvel’s Ultimate Universe | 1q
+   263,174 | 6y ago       | 12:08    | Comics Explained             | fR7OiDeuDwA | Too Powerful For Marvel Movies: The Beyonders | Comics Explained | 1q
+   259,854 | 3y ago       | 1:42     | ImJustDaniel                 | iTRPojMmfFY | DOCTOR DOOM & REED RICHARDS argue semantics. | 1q
+   254,273 | 5y ago       | 21:30    | Comics Explained             | SEfbIsuRQVs | The Illuminati: Marvel's secret society | 1q
+   250,868 | 4mo ago      | 2:54:10  | Comics Narrator              | AXQ7o-GztBk | Avengers: Secret Wars | Motion Comic Movie | 4q
+   250,523 | 8y ago       | 18:30    | Comics Explained             | e98ivmkpsbM | Infinity War: The Infinity Gauntlet (Item) Explained | 1q
+   249,179 | 11y ago      | 10:40    | Comics Explained             | H_Uiz24JpTM | Secret Wars 2015: Time Runs Out - 001 - Multiversal Avengers | 2q
+   247,341 | 5y ago       | 2:02:29  | ComicPop                     | RmZhjEYc7z8 | Marvel Comics' WEIRDEST event! | Secret Wars TWO | 1q
+   241,248 | 5mo ago      | 32:46    | Comics Explained             | uExwBT5b5UI | How Secret Wars 2015 was supposed to end | 2q
+   238,700 | 8y ago       | 7:54     | Comicstorian                 | kU_oxiJkdkk | Avengers 4: Death Infinity Stone | Comicstorian | 1q
+   230,902 | 11y ago      | 9:02     | Comics Explained             | e-dDxmyqsG8 | Secret Wars 2015: Part 6 - The Infinity Gauntlet | 1q
+   206,632 | 8y ago       | 10:17    | WatchMojo.com                | a5NjdFz-mqw | Infinity Gauntlet Story Arc Explained | 1q
+   206,625 | 3y ago       | 38:36    | MerryMarvelite               | kZ5HoGNYRgU | The Origin and History of Marvel's Molecule Man | 1q
+   199,595 | 3mo ago      | 30:15    | The Explainer Comics         | dh9d2BT0jv0 | Every Baron Of The Battleworld Explained | 3q
+   197,554 | 7y ago       | 5:57     | Comics Explained             | Wo9N5jOypz8 | Beyond Omega Level: Molecule Man | 1q
+   196,027 | 8mo ago      | 38:37    | Tsaava                       | UN5pEKoks6I | Confusing History of The Beyonder | 1q
+   186,004 | 10y ago      | 1:51:28  | ComicIsland                  | 3sED34vO28Q | Time Runs Out & Secret Wars – A Comic Island MEGAVIDEO | 2q
+   183,655 | 6y ago       | 32:36    | Comics Explained             | VDYW2ONUiIE | End of The Multiverse (Hickman Avengers/New Avengers) | 1q
+   182,835 | 11y ago      | 6:02     | Comic Drake                  | XeXWu3XhCNY | Who is Old Man Logan? - Comic Drake | 1q
+   179,975 | 4mo ago      | 12:01    | Lorevault                    | ZaQuix1_1Lo | 7 Ways Avengers: Doomsday Could End | 1q
+   177,391 | 1y ago       | 6:40:49  | Comics Explained Full Storie | AhE1oXrXe2o | Marvel Comics Secret Wars: The Collapse of The Multiverse | 3q
+   171,823 | 6y ago       | 24:54    | Near Mint Condition          | 3Pisq29WAcw | A comprehensive look at the reading order of EVERY Marvel Crossover Event! | 1q
+   171,074 | 11y ago      | 9:36     | Comics Explained             | g8JCrffxOSo | Secret Wars 2015 Lead Up: History of Earth 616 | 1q
+   166,590 | 6y ago       | 30:25    | Comicstorian                 | AW9FRZ_XmbM | Infinity Gauntlet - Full Story | Comicstorian | 1q
+   164,561 | 8y ago       | 14:35    | Comicstorian                 | zNg3dJlVDRU | The Infinity Gauntlet "Half the Universe... Dead" Pt 1 - InComplete Story | Comicstorian | 1q
+   164,345 | 3y ago       | 22:31    | New Rockstars                | Vgo6N69BXpg | AVENGERS TIME RUNS OUT BREAKDOWN: Doctor Strange Secret Wars Timeline | 1q
+   161,278 | 6y ago       | 16:29    | Comics Explained             | 5D8Pe_tZ2pI | Secret Wars 1984: Galactus vs Everyone | Comics Explained | 1q
+   158,682 | 4y ago       | 23:47    | Owen Likes Comics            | ymsNI8Q0LYk | SECRET WARS (2015) - A Love Letter to the Fantastic Four | 2q
+   157,535 | 6y ago       | 13:10    | Comics Explained             | 42GXzPRoN68 | Fall of The Illuminati (Hickman Avengers/New Avengers) | 2q
+   150,874 | 3y ago       | 24:01    | Comics Explained             | 4S_EmooMSe0 | Dr. Doom vs The Beyonder: Secret Wars 3 (Comics Explained) | 2q
+   149,463 | 6y ago       | 32:31    | Comics Explained             | mqJiF9cAYj0 | Secret Wars II Part 1: The Beyonder Comes To Earth | Comics Explained | 1q
+   149,411 | 11y ago      | 37:27    | ComicIsland                  | ycV1CVy2l-E | A Visitor's Guide to Battleworld (Secret Wars 2015) | 1q
+   148,729 | 1y ago       | 20:25    | DanCo                        | sGhXmwImU6w | Why Dr. Manhattan VS Molecule Man Isn't Even Close! | 1q
+   148,449 | 3mo ago      | 11:30:40 | Comics Narrator              | svFQJm9gfVQ | Avengers: Secret Wars Saga - Part Two - The Movie Marathon | 1q
+   147,888 | 6y ago       | 20:38    | Comics Explained             | lHUrx1UT5Hk | The Secret Wars End (Secret Wars 2015) | 2q
+   147,730 | 3mo ago      | 10:21    | Flop Guy                     | Lo4lBJb9cSk | Every INCURSION Avengers Caused Explained in 10 Minutes | 1q
+   146,246 | 10y ago      | 1:28:14  | ComicPop                     | 6-LgjQtbxxw | The Hulk becomes a GLADIATOR! | The Incredible Hulk: Planet Hulk | 1q
+   144,003 | 6y ago       | 24:57    | Comics Explained             | afDCCXuK4Yk | Secret Wars II Conclusion: The Beyonder vs The Molecule Man | Comics Explained | 1q
+   139,248 | 5mo ago      | 20:29    | Colton Ogburn                | y6QrOkHAa4Y | Let's Read the Avengers Secret Wars Plot Leak | 1q
+   138,981 | 9y ago       | 10:27    | DopeSpill Comics             | tHT0LhEjGF8 | Black Panther Uses The Infinity Gauntlet! | Secret Wars 2015: Conclusion | 1q
+   138,104 | 6y ago       | 27:13    | Comics Explained             | vAO_EFhN14Y | Secret Wars 1984: Conclusion | Comics Explained | 1q
+   137,204 | 11y ago      | 17:00    | ComicIsland                  | Rsb7REuMzIY | Age of Ultron vs. Marvel Zombies – The Complete Story (2015 Secret Wars Tie-In) | 2q
+   135,311 | 4y ago       | 9:01     | Comics Explained             | 1eM9z18NezI | Marvel Comics: The Incursions Explained | Comics Explained | 1q
+   133,935 | 5mo ago      | 1:51:08  | Midnight Marvel              | 57X1uR7gmTI | The Entire Secret Wars Story Explained To Fall Asleep To | 3q
+   129,739 | 9y ago       | 13:04    | Comics Explained             | Pmk7UX_3wTI | The Secret Origin of Old Man Logan Prelude | 1q
+   125,461 | 6y ago       | 19:26    | Comics Explained             | Yd-3_7YTiiU | The Secret of Battleworld (Secret Wars 2015) | 1q
+   117,016 | 9y ago       | 16:23    | Comics Explained             | qnYhTU0obAY | Everyone Becomes Thor! (Secret Wars: Thors) | 1q
+   114,912 | 4mo ago      | 16:50    | troyoboyo17                  | Z1BmFItf1Gk | 10 Comics to Read Instead of Seeing "Avengers: Doomsday" | 2q
+   112,943 | 1y ago       | 45:57    | Official-legends_07          | vL19VeXXlys | Avengers secret wars Full comic (தமிழ்) #marvel #comics | 1q
+   111,757 | 2y ago       | 1:29:54  | Linkara-AtopTheFourthWall    | hNZ_abKV5_8 | Secret Wars II - Atop the Fourth Wall | 1q
+   110,844 | 6y ago       | 17:34    | Comics Explained             | VhFStd224mo | The Multiversal Avengers (Hickman Avengers/New Avengers) | 1q
+   103,846 | 1y ago       | 14:13    | The Den of Nerds             | 2Q3KZRXTFTg | 2015 Secret Wars Explained by HUGE Nerd: 85+ Issues in 14 Minutes | Marvel Comics Lore | 1q
+   103,314 | 6y ago       | 14:17    | Comics Explained             | IXNVLWEK9KE | Marvel's Justice League (Hickman Avengers/New Avengers) | 1q
+    86,628 | 11y ago      | 23:24    | ComicIsland                  | _FucsdGXxGg | Old Man Logan – The Complete 2015 Secret Wars Tie-In | 1q
+    85,603 | 9mo ago      | 12:26    | Nerdcanon                    | yRXVJmbNgNw | Every ZONE Inside Battleworld Explained in 12 Minutes | 2q
+    82,186 | 3y ago       | 22:16    | Marvelous Videos             | OCmcdPav43k | Beyonder Origin - This Mysterious Malevolent Ultra-Powerful Entity Can Crack Open Entire MCU For Fun | 1q
+    78,175 | 5mo ago      | 48:40    | Linkara-AtopTheFourthWall    | 5iXevKVNsIk | Secret Wars (2015) - Atop the Fourth Wall | 3q
+    76,861 | 5mo ago      | 1:05:50  | Near Mint Condition          | 0iosnQeojjU | Marvel Events Reading Order: The Ultimate Marvel Event Guide from 1984 to Present Day! | 1q
+    68,277 | 1y ago       | 17:00    | IGN                          | 0lLxBhlzOnM | The 75 Comics Doomsday Will Pull From (According to the Avengers Cast Reveal) | 1q
+    68,263 | 11y ago      | 1:29     | Marvel Entertainment         | jWtbirID6lM | Netflix Casting! Spider-Gwen! More Thors! - Marvel Minute 2015 | 1q
+    65,490 | 11y ago      | 16:41    | ComicIsland                  | joLM64tTCEA | Planet Hulk – The Complete Story (2015 Secret Wars Tie-In) | 1q
+    61,892 | 1y ago       | 15:02    | CBR                          | _2Y9gtNsPLM | Marvel's Battleworld FULLY Explained: Origins, Secrets, and Impact Revealed | 3q
+    61,693 | 8y ago       | 16:02    | Matt Draper                  | 8ArMnfAW0Ec | INFINITY GAUNTLET - The Burden of Godhood | 1q
+    55,487 | 10y ago      | 22:53    | ComicIsland                  | ryNyBw7IVhc | Infinity Gauntlet Complete Story (Secret Wars Tie In) | 1q
+    54,932 | 5y ago       | 14:54    | Maddogg Comics               | JuRA_BKDmOs | Where To Start: Hulk | 10 Best comics for beginners | 1q
+    54,350 | 11y ago      | 5:13     | Comics Explained             | DZJEivg0KUU | Top 5 2015 Secret Wars Tie Ins | 1q
+    52,831 | 5y ago       |          |                              | wBSoTxPlv74 | Marvel Legends Dr  Doom 2021 Battle World God King Xemnu BAF Comic Hasbro Action Figure Review | 1q
+    52,827 | 7mo ago      | 23:24    | The Den of Nerds             | SRLF4OsRvyU | 4 Comics that predict EVERYTHING in Avengers Doomsday! (SPOILERS!) | 1q
+    52,358 | 9y ago       | 11:59    | TheComicBookLounge           | 6VbYZEfhnrg | Jonathan Hickman's Avengers Run/Reading Order (Infinity, Secret Wars & More) | 1q
+    49,312 | 2y ago       | 29:34    | Captain Away                 | XyNn5ppcwQQ | Secret Wars (1984) SERIES BREAKDOWN | 1q
+    49,310 | 3mo ago      | 27:36    | The Explainer Comics         | t__VQNDlBPw | The ENTIRE Story of Secret Wars (1984) Explained in 28 Minutes | 5q
+    47,179 | 11y ago      | 0:29     | Marvel Entertainment         | hc_A7da737c | Harken back to Marvel 1602 with Angela in Marvel Future Fight! | 1q
+    45,464 | 1y ago       | 1:43:57  | Smokey's Comic Vault         | HgN-Z6iWta4 | Marvel's BEST Event! - SECRET WARS (2015) | 4q
+    45,141 | 11y ago      | 2:55     | Marvel Entertainment         | iS6xHRk1y-s | Introducing Silk & Spider-Gwen! - The Watcher 2015 | 1q
+    43,084 | 5y ago       | 0:32     | The Goofy Joe                | 3yDtRPjNA2o | Zombie Wanda vs Infinity Ultron | What if - Episode 9 | 1q
+    39,205 | 11y ago      | 7:39     | camincontrol archive         | 05PqONwMJZM | Ultimate End Issue #1 Full Comic Review! (Secret Wars 2015) | 1q
+    38,590 | 3y ago       | 3:17     | Origin Story                 | bTekrSNR0Hw | Age of Ultron vs Marvel Zombies #2 | 1q
+    36,586 | 11y ago      | 2:24     | Marvel Entertainment         | zU5_oW1phJ8 | Marvel History Lesson - The Watcher 2015 | 1q
+    36,551 | 4mo ago      | 43:28    | Keepin It Comic Full Story   | tTrKS8mZnCk | Time Runs Out: The Story Behind Avengers Doomsday | 2q
+    35,686 | 1y ago       | 55:52    | Comics Explained Full Storie | 2mzbw7dgUq8 | Marvel Comics: Secret Wars II Full Story | 1q
+    35,670 | 5mo ago      | 8:17:11  | Comics Narrator              | 93rd0oVQAiU | Avengers: Secret Wars Saga - Part One | The Movie Marathon | 1q
+    35,426 | 11y ago      | 20:33    | ComicIsland                  | sGt-jgEbny4 | A-Force – The Complete 2015 Secret Wars Tie-In | 2q
+    34,017 | 1y ago       | 23:15    | Near Mint Condition          | CCQSIe_cgjE | Secret Wars By Jonathan Hickman Omnibus Overview | Avengers: Time Runs Out | Avengers Illuminati | 2q
+    33,220 | 6y ago       | 11:36    | Notifriki TV                 | cBUaszI2ATA | Ultimates vs. Avengers Part 1 || Ultimate End #1 / Secret Wars | 1q
+    29,421 | 6mo ago      | 48:15    | Mc80's Entertainment         | Jjpf15JOLGo | Marvel Zombies Battleworld - Full Story | 1q
+    28,896 | 10y ago      | 15:26    | Dante Black                  | N-KXG8yhS9s | OLD MAN LOGAN (WOLVERINE) SECRET WARS | 1q
+    28,618 | 10y ago      | 33:12    | ComicIsland                  | QMAdGLm2G3o | Civil War (Secret Wars Tie-In): The Complete Story | 1q
+    27,687 | 10mo ago     | 7:39     | C4mpelo                      | YRQPReo33oA | When Ultron faced off against Marvel's Zombies... the ending was absurd. | 1q
+    25,797 | 10y ago      | 6:12     | Linkara-AtopTheFourthWall    | 5P7jq8pGE20 | Secret Wars: Marvel Zombies - Longbox of the Damned | 1q
+    25,035 | 2y ago       | 1:44     | ImJustDaniel                 | AZHqHjLRjfI | SECRET WARS - GOD EMPEROR DOOM & REED RICHARDS CONFRONTATION [Comic Dub] | 2q
+    24,481 | 7y ago       | 8:26     | Gem Mint Collectibles        | adpkjcYt8QY | Revisiting SECRET WARS 2015 by Jonathan Hickman | 1q
+    22,496 | 11y ago      | 7:34     | camincontrol archive         | Wvl5riR6LJs | Ultimate End Issue #4 Full Comic Review! (Secret Wars 2015) | 1q
+    22,009 | 3y ago       | 3:06     | Origin Story                 | IT-u6_GcKnQ | Age of Ultron vs. Marvel Zombies #4 | 1q
+    21,888 | 3y ago       | 2:57     | ImJustDaniel                 | ZAZyWYYqP6w | DOCTOR DOOM & REED RICHARDS in SECRET WARS | 1q
+    21,569 | 10y ago      | 10:10    | camincontrol archive         | b2NElLYeM08 | Ultimate End Issue #5 Full Comic Review! (Secret Wars 2015) | 1q
+    21,326 | 5mo ago      | 1:19:08  | Comics Narrator              | KMU9k4-LYOA | Avengers by Hickman: Time Runs Out (Part 1) | Motion Comic Movie | 1q
+    20,840 | 9mo ago      | 1:04:18  | Eco                          | xZp4kZ5g2vk | Timeline of Old Man Logan | 1q
+    19,967 | 11y ago      | 7:31     | camincontrol archive         | uaBJRG4lW-8 | Ultimate End Issue #2 Full Comic Review! (Secret Wars 2015) | 1q
+    19,784 | 11y ago      | 6:38     | ComicIsland                  | ny2-43U8408 | Infinity Gauntlet #2 Review/Recap. Time Travel In BattleWorld | 1q
+    19,659 | 1y ago       | 15:57    | OMNIBUS GOD                  | YF8X3ucDvLo | MARVEL’S BEST Saga | Reading Vlog | | 1q
+    19,526 | 11y ago      | 8:22     | camincontrol archive         | Hbu1Tfys2eM | Ultimate End Issue #3 Full Comic Review! (Secret Wars 2015) | 1q
+    19,186 | 11y ago      | 51:42    | ComicPop                     | -_2Df3K36ck | SECRET WARS: TL;DR (First Week of Tie-Ins) | 1q
+    17,531 | 1y ago       | 11:13    | Marvelous Videos             | ONHzBcNEMeE | Who Are The Beyonders? What is Their True Purpose In Marvel Universe? - Explored | 1q
+    17,075 | 3y ago       | 15:38    | Maddogg Comics               | 7uMw1qJpkhs | Hickman's Avengers: The good, the bad & the bloated | 1q
+    16,825 | 5y ago       |          |                              | Wy_QdCLAGsw | Marvel Legends DOCTOR DOOM God Emperor Super Villains Xemnu BAF Wave Figure Review | 1q
+    16,643 | 7y ago       | 37:20    | ComicIsland                  | pqggPF5TDLE | The Beyonder comes to Earth: The Complete Story of Secret Wars II | 1q
+    15,174 | 3y ago       | 2:57     | Coy Jandreau                 | Ahe-F0DnVaE | Avengers : Secret Wars - What To Read? ( Marvel / MCU / Comic Books ) | 1q
+    14,411 | 10mo ago     | 2:45:03  | Comics Narrator              | u1vM18h5TJA | Planet Hulk | Motion Comic Movie | 1q
+    13,453 | 11y ago      | 0:29     | 넷마블                          | QixdODoOLYA | Marvel Future Fight! New Secret Wars Uniform Update! – ANGELA (1602 WITHCH HUNTER ANGELA) | 1q
+    12,197 | 10mo ago     |          |                              | Llr64fnvGJI | Marvel Legends EMPEROR DOOM One World Under Doctor Doom Comic Figure Review | 1q
+    12,035 | 11y ago      | 7:05     | camincontrol archive         | 4qMVJIfWDo8 | Civil War "Secret Wars" Issue #2 Full Comic Review! (Secret Wars 2015) | 1q
+    11,586 | 11y ago      | 11:28    | batman of europe             | 2DtW_Yt0OMY | Secret Wars Ultimate End #2 | 1q
+    11,330 | 1y ago       | 17:01    | Owen Likes More Comics and 2 | VOG5m_I8m6Q | Why SECRET WARS (2015) is a Perfect Comic | 2q
+    11,261 | 10y ago      | 21:06    | ComicIsland                  | kLKzZ4Pr0wI | Top 10 Secret Wars Tie-Ins – A Comic Island List | 1q
+    10,571 | 11y ago      | 12:23    | batman of europe             | SB4wCSRAUMY | Secret Wars Ultimate End #3 | 1q
+    10,455 | 11y ago      | 7:48     | camincontrol archive         | bTkjnvdibPQ | Civil War "Secret Wars" Issue #3 Full Comic Review! (Secret Wars 2015) | 1q
+    10,259 | 11y ago      | 40:26    | ComicPop                     | qMsmiMGUP_g | SECRET WARS: TL;DR (Week 4 of tie-Ins) | 1q
+    10,256 | 11y ago      | 13:42    | batman of europe             | fYMz7khQre0 | Secret Wars Ultimate End #4 | 1q
+     9,811 | 11y ago      | 6:51     | camincontrol archive         | 0fepRcFfAVU | Civil War "Secret Wars" Issue #4 Full Comic Review! (Secret Wars 2015) | 1q
+     9,451 | 3y ago       | 16:37    | Maddogg Comics               | kiuPYKjDuiY | Secret Wars (1984) hasn't aged well | 1q
+     9,162 | 11y ago      | 8:25     | camincontrol archive         | Dy-GaMk4-jg | Civil War "Secret Wars" Issue #5 Full Comic Review! (2015) | 1q
+     8,172 | 13y ago      | 14:19    | Mr. Multiverse               | bR2lzPsEu0w | New Avengers: Illuminati review | 1q
+     7,877 | 4y ago       | 2:03     | ImJustDaniel                 | uo-aZ7tSj5o | GOD EMPEROR DOOM in SECRET WARS [Comic Dub] | 1q
+     7,840 | 11y ago      | 32:00    | ComicPop                     | AEO4FtjdcZw | SECRET WARS: TL;DR (Week 8 of tie-ins) | 1q
+     7,431 | 4mo ago      | 8:21     | Semilla Maligna              | wCiBveYxJxI | Secret Wars - Motion Comic | 1q
+     7,138 | 2y ago       | 30:33    | Captain Away                 | rLDkxG-AK_8 | Secret Wars II SERIES BREAKDOWN | 1q
+     7,054 | 10mo ago     | 19:57    | Near Mint Condition          | fNU1aY-DDnU | Secret Wars  Battleworld Omnibus Vol. 3 Overview | Old Man Logan | Planet Hulk | Marvel Zombies | 1q
+     7,002 | 3y ago       | 18:39    | JLS Comics                   | 9SoTtetTdB8 | History and Origin of Marvel's MOLECULE MAN! (Owen Reece from Secret Wars) | 1q
+     6,737 | 4mo ago      | 6:25     | Graphic Policy               | 0K1i9hzVSEY | Avengers: Time Runs Out gets a Marvel Premier Collection and collects the lead up to Secret Wars | 1q
+     6,699 | 1y ago       | 58:02    | Kode Donal                   | JoIqiJPa_HU | Secret Wars (2015) - Full Story | Kode Donal | 1q
+     6,419 | 6y ago       | 10:17    | Notifriki TV                 | 7FZBq_6yszU | Age of Ultron VS Marvel Zombies Part 3 || Secret Wars | 1q
+     6,365 | 11y ago      | 11:12    | batman of europe             | xJn6WnWbs8E | Secret Wars Spider Verse #2 | 1q
+     6,358 | 2y ago       | 24:33    | Punished Otaku               | UpEJGV3GSLs | The Edgiest Comic I've Ever Read: Old Man Logan | 1q
+     6,295 | 11y ago      | 20:15    | ComicPop                     | O_l2SjvnTmo | SECRET WARS: TL;DR (Infinity Gauntlet & 1602) | 1q
+     6,038 | 11y ago      | 5:43     | wbangcaHD                    | 5YQKst2rD_Q | Marvel: Future Fight - ANGELA! 1602 Witch Hunter! [Secret Wars] | 1q
+     5,849 | 1y ago       | 48:15    | Mc80's Entertainment         | VHcQ977e4Ws | Marvel Zombies: Secret Wars – FULL MOVIE | 1q
+     5,505 | 2y ago       | 36:04    | Marvelous Long Reads         | oiKTWn6IbWg | Entire Old Man Logan Saga Explored - One Of The Most Intense Marvel Stories Of All Time | 1q
+     5,501 | 4mo ago      | 1:19:23  | Comics Narrator              | VgfEVxLU1SA | Avengers: Time Runs Out - Part 4 | Motion Comic Movie | 1q
+     5,194 | 9y ago       | 6:16     | Comics Guide101              | qkGF1efhxIQ | Planet Hulk Review | 1q
+     5,060 | 4y ago       | 23:33    | Fresh Comic Stories          | rflA_S7DxR4 | The Ultimate Marvel Universe Vs The Main Marvel Universe (Ultimate End) | 1q
+     4,422 | 3mo ago      | 23:34    | Semilla Maligna              | ti8kISMdFwY | Marvel Super Heroes Secret Wars - Motion Comic (Full Episode 1) | 1q
+     4,172 | 3mo ago      | 3:15     | HeroVault X                  | VXcrOgbQGXw | What Is an Incursion? Marvel’s Multiverse Explained in 3 Minutes | 1q
+     4,010 | 4mo ago      | 58:56    | Comics Narrator              | P7ky7-Nlk1I | Avengers: Time Runs Out (Part 3) | Motion Comic Movie | 1q
+     3,780 | 3y ago       | 8:23     | Comicstube                   | xOU3BcbYdhE | MARVEL ZOMBIES Get BRUTALIZED By Ultron Army l Marvel Zombies Vs Age Of Ultron #1 | 1q
+     3,203 | 5mo ago      | 10:05    | Nemesis Comics               | qNGPP1grbDA | The Marvel Multiverse Collapses: Time Runs Out Marvel Comics | 1q
+     3,019 | 1y ago       | 10:11    | Mc80's Entertainment         | mUOZb_ZdwSo | The Marvel Zombies Secret Wars - Finale | 1q
+     2,632 | 11y ago      | 17:50    | StadiumComics                | qLgJD7GzU8c | Secret Wars #1, Spider-Gwen #4, Convergence #5, more! Unboxing Wednesdays 236 | 1q
+     2,603 | 12y ago      | 1:19     | Comicbook.com                | qNWUMZRALe4 | Secret Wars Battleworld Revealed | 1q
+     2,414 | 4y ago       | 17:26    | Review With You              | IzE78ZoRzN0 | Who Is The Molecule Man? | 1q
+     2,243 | 9mo ago      | 3:18     | ComicBookCast2               | 6FHq8BC7984 | Spider-Gwen to appear in Avengers Secret Wars | 1q
+     2,185 | 2y ago       | 22:16    | Captain Away                 | zVYuegX5KKs | Marvel Zombies (Battleworld) SERIES BREAKDOWN | 1q
+     2,150 | 4y ago       | 24:12    | Omega Blu                    | YuduffegEf8 | Secret Wars 2 Omnibus retro review | 1q
+     2,149 | 3y ago       | 51:38    | Fresh Comic Stories          | IPfQyUWDCgY | The Series of Retcons That Change Marvel |New Avengers Illuminati| Fresh Comic Stories | 1q
+     2,104 | 1y ago       | 8:55     | What's On Hollywood 🇺🇸       | QGGHOzYmyQ0 | God Emperor Doom vs Beyonders: Who Is Stronger? | What's On Hollywood | 1q
+     1,587 | 8y ago       | 0:31     | Gone But Not Forgotten T.V.  | SWb71O1UMpg | Mattel Secret Wars Commercial 1985 | 1q
+     1,585 | 2y ago       | 19:22    | Captain Away                 | 7KvvaC9bUA0 | Age of Ultron vs Marvel Zombies SERIES BREAKDOWN | 1q
+     1,584 | 3y ago       | 32:20    | Fresh Comic Stories          | B3HBtVlCXV8 | Captain America Vs The Red King |Warzone Planet Hulk| Fresh Comic Stories | 1q
+     1,474 | 5y ago       | 5:11     | ReckVinci                    | Zsl1wsnsziQ | Beyonders Explained: All You Need To Know About Marvel's Most Powerful Race! | 1q
+     1,245 | 4y ago       | 24:06    | Fresh Comic Stories          | BX4aoeQi53M | Avengers Vs Illuminati |Johnathan Hickman's Avengers/ New Avengers| Fresh Comic Stories | 1q
+     1,223 | 2y ago       | 14:15    | Comics Icons                 | 60IuPIfHp7c | Return Of The Illuminati | New Avengers #1 | 1q
+     1,130 | 4y ago       | 16:44    | UltimateChance               | 97PF33bP9kA | Old Man Logan: How A Single Comic Created A Universe | 1q
+     1,118 | 11y ago      | 5:14     | Spidergate Animations        | MKtObkgkQlo | Spider-Verse #1 Secret Wars Review | 1q
+     1,002 | 11y ago      | 4:44     | Spidergate Animations        | juVaAAKY6oo | Ultimate End #1 Secret Wars Review | 1q
+       898 | 4y ago       | 17:03    | Fresh Comic Stories          | MFLDHQd17fE | Avengers Vs Illuminati Again |Johnathan Hickman Avengers 39/New Avengers 28| Fresh Comic Stories | 1q
+       770 | 7y ago       | 3:45     | Comics Guide101              | wccTvbz-Wls | Planet Hulk Review | 1q
+       762 | 4y ago       | 27:15    | Fresh Comic Stories          | 5NGTLS8U8NA | A New Member To The Illuminati |Johnathan Hickman's Avengers/New Avengers| Fresh Comic Stories | 1q
+       758 | 1y ago       | 2:14     | Tharo Comix                  | 7wngajyG5hM | Reed Richards Stretches Doctor Doom – The Final God Battle | Secret Wars | 1q
+       756 | 3mo ago      | 9:30     | Loreverse                    | thEKJXmaqb4 | How Avengers Doomsday Is Adapting The Time Runs Out Avengers Comic! | 1q
+       705 | 5y ago       | 3:08     | SMASH                        | Klbn7WatWUQ | ¿Qué es Planet Hulk? - Marvel TL;DR | 1q
+       691 | 5mo ago      | 6:33     | RJACKSONCOMICS               | 12aEtDOVkP4 | Secret Wars 1984 Explained: The Toy Commercial That Changed Marvel Forever | 1q
+       630 | 11y ago      | 4:53     | Spidergate Animations        | e4KUBz2g_QU | House of M #1 Secret Wars Complete Review | 1q
+       415 | 6y ago       | 7:27     | Cavoti's Comics              | tzIt6E-2fn4 | Secret Wars: Ultimate End | 1q
+       376 | 10mo ago     | 24:28    | Kevin Bukkart in English     | GAlzllySIqs | MARVEL ZOMBIES Leads to Secret Wars! Ending Explained and Breakdown | 1q
+       330 | 7y ago       | 8:40     | Son of Capwolf               | XNGjfghNFf8 | What Went Wrong With Secret Wars II? | 1q
+       318 | 8mo ago      | 4:58     | ComicIsland                  | W_KhqmgLY4U | The Iron & The Blue - How the Civil War of Secret Wars 2015 tore apart a Kingdom and killed millions | 1q
+       317 | 1y ago       | 7:21     | Logan's Comics               | p2_E8kmL8IQ | A Force Marvel’s Most Underrated Team Explained | 1q
+       304 | 11y ago      | 12:19    | comics - X                   | M4PzSW-IC14 | 1602 Witch Hunter Angela #1 | 1q
+       239 | 11y ago      | 10:21    | comics - X                   | 4OeDRFOXQFQ | House of M #1 Secret Wars | 1q
+       229 | 4y ago       | 0:42     | A.D.I.L. Gaming              | e8lfj5pkMks | Angela in Secret Wars: 1602 The Witch Hunter Angela suit skills preview | Marvel Future Fight | 1q
+       208 | 11y ago      | 14:11    | Page3sGameZone               | 6Td-A3X7Gbc | Shop Talk - Episode #23 Secret Wars Planet Hulk #1 Review (2015 Marvel Comic) | 1q
+       201 | 10y ago      | 5:14     | Любовь Максимова             | yxP65ORRDjM | Spider Island 2015 #3 - COMICS EXPLAINED INFINITY GAUNTLET | 1q
+       195 | 6y ago       | 11:05    | Cavoti's Comics              | R4LCykx0ylI | Secret Wars: House of M | 1q
+       181 | 11mo ago     | 4:05     | Built in a Cave              | L22GxcPHyTg | LEAKED! SPIDER GWEN AND ANDREW'S SPIDER MAN IN AVENGERS SECRET WARS | 1q
+       144 | 11y ago      | 15:34    | comics - X                   | HA80aC4tSNw | 1602 Witch Hunter Angela #2 | 1q
+       142 | 11y ago      | 5:15     | Comic Book Weekly            | _1j0vBrh5-M | Secret Wars: House of M #1 (Review) | 1q
+       139 | Streamed 5y ago | 59:15    | The Nerd Herd                | w0rsqi_VVCU | Secret Wars II (Marvel 1985) | 1q
+       131 | 2y ago       | 1:41     | JesstheNerd999               | OpFrKAURTQE | Age of Ultron vs. Marvel Zombies | 1q
+       123 | 1y ago       | 6:55     | Spydei                       | bV7O9gXkQiM | Who is Angela? Asgard's Lost Daughter  | 1q
+       117 | 11y ago      | 11:12    | comics - X                   | AYpbe-MmLgA | Age of Ultron vs  Marvel Zombies #1 | 1q
+       104 | 9y ago       | 5:41     | TheComixkid2099              | -HgSMFfgGxE | 1602 Witch Hunter Angela Review | 1q
+        62 | 7y ago       | 3:51     | Comic Center                 | 1qRyz51dwU4 | 1602 Witch Hunter Angela (2015) #1 | 1q
+        60 | 5y ago       | 3:38     | LBC                          | sIzFXuksFHc | Secret Wars II Tie ins | 1q
+        29 | 7y ago       | 3:21     | Comic Center                 | B5iB2OZUNUo | 1602 Witch Hunter Angela (2015) #4 | 1q
+        24 | 7y ago       | 3:21     | Comic Center                 | WSPFC-ecfgQ | 1602 Witch Hunter Angela (2015) #2 | 1q
+        23 | 7y ago       | 3:21     | Comic Center                 | fOZOV_2bPU4 | 1602 Witch Hunter Angela (2015) #3 | 1q
+        17 | 11y ago      | 1:42     | Joey                         | eN0LhpBWC58 | Spider-Verse 2 Secret Wars 2015 SPIDER VERSE 2  REVEW | 1q
+         8 | 7y ago       | 6:11     | Comic Center                 | QzUF0ySuZ2I | 1602 (2003) #8 | 1q
+         3 | 7y ago       | 4:24     | Comic Center                 | ZqCpIcqxUaw | 1602 (2003) #2 | 1q

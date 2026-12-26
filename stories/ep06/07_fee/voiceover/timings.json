@@ -1,0 +1,131 @@
+{
+ "seconds": 88.696,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 20.991,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, quick honesty note. This next one didn't start on Reddit. It started as a Facebook rant, and Reddit made it legendary. And it's too good to leave out.",
+     "start": 0.4,
+     "end": 9.335
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, back in 2018, a bride is planning her dream wedding. And the dream is expensive. We're talking around sixty thousand dollars.",
+     "start": 9.535,
+     "end": 17.863
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she has an idea for how to pay for it. The guests.",
+     "start": 18.063,
+     "end": 20.991
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "start": 20.991,
+   "end": 33.476,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "She asked every guest to pay about fifteen hundred bucks a head. To come to her wedding.",
+     "start": 21.391,
+     "end": 25.925
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So imagine opening that invitation. Dear friend, you're invited to celebrate our love. That'll be fifteen hundred dollars, please.",
+     "start": 26.125,
+     "end": 33.476
+    }
+   ]
+  },
+  {
+   "id": "rsvps",
+   "start": 33.476,
+   "end": 54.014,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And shockingly, most people said no. Only a handful said yes.",
+     "start": 33.876,
+     "end": 37.522
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she did not take it well. She posted a furious rant, and I can't read you the original, because it was full of swear words. But the gist was, she blamed her friends and family for ruining her wedding.",
+     "start": 37.722,
+     "end": 49.129
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her friends and family, who were being asked to pay for her wedding. Ruined it. Okay.",
+     "start": 49.329,
+     "end": 54.014
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 54.014,
+   "end": 65.824,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And look, weddings are expensive, I get it. But if you can't afford the wedding, you have a smaller wedding. You don't send your guests the bill.",
+     "start": 54.414,
+     "end": 61.775
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's not a wedding anymore, that's a concert. And nobody bought tickets.",
+     "start": 61.975,
+     "end": 65.824
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 65.824,
+   "end": 79.51,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, according to a bunch of news outlets, the wedding was cancelled. And the couple broke up.",
+     "start": 66.224,
+     "end": 71.355
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, to be fair, nobody ever confirmed the posts were real. But the screenshots went everywhere, and it's been internet history ever since.",
+     "start": 71.555,
+     "end": 79.51
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 79.51,
+   "end": 88.696,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Your guests are not your bank.",
+     "start": 79.91,
+     "end": 82.11
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. She didn't just ask for money, she was mad that people wouldn't pay to watch her get married.",
+     "start": 82.31,
+     "end": 88.696
+    }
+   ]
+  }
+ ]
+}

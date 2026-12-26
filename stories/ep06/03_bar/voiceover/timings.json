@@ -1,0 +1,131 @@
+{
+ "seconds": 92.767,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 18.47,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is told by the groom's sister. And it's his wedding day.",
+     "start": 0.4,
+     "end": 4.154
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Everyone's getting ready, the bride's getting ready, and the groom is not where he's supposed to be. He's at a bar.",
+     "start": 4.354,
+     "end": 10.216
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And his sister overhears a phone call. His brothers and his brothers-in-law are on the phone with him, trying to get him to leave, and come to his own wedding.",
+     "start": 10.416,
+     "end": 18.47
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "start": 18.47,
+   "end": 34.295,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he won't go. He's refusing. And the way she described it, he sounded \"like a five-year-old who didn't want to go to the doctor.\"",
+     "start": 18.87,
+     "end": 25.916
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And just so you know how big this is. These two had been together for eighteen years. Eighteen. And one write-up says they'd been engaged for eight of them.",
+     "start": 26.116,
+     "end": 34.295
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 34.295,
+   "end": 47.142,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the sister has a choice. Does she pretend she didn't hear anything? Let the bride walk down the aisle and find out the hard way?",
+     "start": 34.695,
+     "end": 41.331
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Or does she tell her? And she decided the bride deserved to know. So she let the bride hear it for herself.",
+     "start": 41.531,
+     "end": 47.142
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 47.142,
+   "end": 64.596,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the bride called off the wedding. Eighteen years, done, on the wedding day.",
+     "start": 47.542,
+     "end": 51.484
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one write-up adds that she went on the honeymoon anyway. By herself. Which, honestly? Iconic. You already paid for it. Go.",
+     "start": 51.684,
+     "end": 59.3
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the sister posted asking, am I the one to blame here? Did I ruin my brother's wedding?",
+     "start": 59.5,
+     "end": 64.596
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 64.596,
+   "end": 81.671,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And no. No, babe. Your brother ruined his own wedding, from a bar stool. You just made sure the bride didn't marry a man who had to be begged to show up.",
+     "start": 64.996,
+     "end": 73.148
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because think about the other version. They get him there, he says I do, and then what? She finds out a year later that his whole family had to talk him into it?",
+     "start": 73.348,
+     "end": 81.671
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 81.671,
+   "end": 92.767,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If your family has to talk you into your own wedding, you already know your answer.",
+     "start": 82.071,
+     "end": 86.836
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. Eighteen years, and he couldn't just be honest with her, before she put the dress on.",
+     "start": 87.036,
+     "end": 92.767
+    }
+   ]
+  }
+ ]
+}

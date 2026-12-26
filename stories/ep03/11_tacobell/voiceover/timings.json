@@ -1,0 +1,124 @@
+{
+ "seconds": 101.579,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 25.054,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is older, it's from a couple of years ago, but I had to include it, because I think it's one of the funniest reveals I've ever read.",
+     "start": 0.4,
+     "end": 8.313
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a twenty-four-year-old woman, and she meets a guy on a dating app, he's thirty-two, and he's impressive. He tells her he's a doctor, at a hospital nearby, with a biology degree from an Ivy League university.",
+     "start": 8.513,
+     "end": 21.218
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they start dating, and as far as she knows, she's dating a doctor.",
+     "start": 21.418,
+     "end": 25.054
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 25.054,
+   "end": 50.356,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one day she just happens to go to a Taco Bell, and there he is. Working there. At Taco Bell.",
+     "start": 25.454,
+     "end": 31.255
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Not visiting, not grabbing lunch between surgeries, working there. Her Ivy League doctor boyfriend, behind the counter.",
+     "start": 31.454,
+     "end": 38.147
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And look, there's nothing wrong with working at Taco Bell. That's a real job, and a hard one. The problem is that he told her he was a doctor.",
+     "start": 38.347,
+     "end": 46.005
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her reaction was exactly what yours would be. What else is he lying about?",
+     "start": 46.205,
+     "end": 50.356
+    }
+   ]
+  },
+  {
+   "id": "experiment",
+   "start": 50.356,
+   "end": 73.152,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then she posted an update, and according to one write-up, he admitted the whole thing was an experiment. He wanted to see if having a fancy job on his profile would make him more successful on the app.",
+     "start": 50.756,
+     "end": 61.938
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she was the experiment. She was dating a fake doctor so he could run a study on her.",
+     "start": 62.138,
+     "end": 66.931
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I have to say, his experiment worked, technically. It just ended with him getting caught at the register.",
+     "start": 67.131,
+     "end": 73.152
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 73.152,
+   "end": 86.934,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the ending is honestly the strangest part. They decided they were, in the words of the update, officially over, but not exactly. They wanted to keep some kind of bond.",
+     "start": 73.552,
+     "end": 83.227
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the comments were, let's say, not impressed with that decision.",
+     "start": 83.427,
+     "end": 86.934
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 86.934,
+   "end": 101.579,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He's been caught, behind the counter, in uniform. Doctor, please. You can't fake a medical degree when the receipts have your employer printed right across the top.",
+     "start": 87.334,
+     "end": 97.213
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to her, girl, I love you, but officially over means officially over.",
+     "start": 97.413,
+     "end": 101.579
+    }
+   ]
+  }
+ ]
+}

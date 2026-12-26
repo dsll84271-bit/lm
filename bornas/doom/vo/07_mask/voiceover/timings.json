@@ -1,0 +1,31 @@
+{
+ "seconds": 14.283,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "forge",
+   "start": 0.4,
+   "end": 14.853,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You have them forge a suit of armor. And a mask, to hide your face forever.",
+     "start": 0.4,
+     "end": 5.618
+    },
+    {
+     "who": "NARRATOR",
+     "text": "When the mask finally comes out of the fire, still glowing hot\u2026 you don't wait for it to cool.",
+     "start": 6.038,
+     "end": 12.108
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You put it on.",
+     "start": 12.852,
+     "end": 13.852
+    }
+   ]
+  }
+ ]
+}

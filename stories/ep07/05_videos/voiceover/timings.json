@@ -1,0 +1,118 @@
+{
+ "seconds": 76.778,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "secret",
+   "start": 0.4,
+   "end": 14.118,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, so this woman had two sisters. And one of them passed away, not long after her daughter was born.",
+     "start": 0.4,
+     "end": 6.107
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then\u2026 the husband married her other sister.",
+     "start": 6.782,
+     "end": 8.945
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the whole family raised the little girl believing her aunt was her mom.",
+     "start": 9.658,
+     "end": 13.251
+    }
+   ]
+  },
+  {
+   "id": "pact",
+   "start": 14.118,
+   "end": 35.356,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the dad got rid of everything. Anything that showed he and his first wife had ever been together. Gone.",
+     "start": 14.118,
+     "end": 20.04
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he made the whole family swear. Nobody ever tells her.",
+     "start": 20.534,
+     "end": 24.303
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But here's the part that got me. Before she died, her mom had recorded videos. For her daughter. To watch one day.",
+     "start": 25.09,
+     "end": 31.962
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the aunt still had them.",
+     "start": 32.822,
+     "end": 34.36
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 35.356,
+   "end": 64.508,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So once her niece was grown, the truth finally came out. The aunt told her everything.",
+     "start": 35.356,
+     "end": 40.64
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then she gave her the videos.",
+     "start": 41.151,
+     "end": 42.575
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Can you imagine? Hearing your real mom's voice, for the first time you can remember. Talking to you.",
+     "start": 43.392,
+     "end": 49.081
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her dad and the sister who raised her were furious. Like, absolutely raging. But the comments were almost all on the aunt's side. That girl deserved to know.",
+     "start": 49.983,
+     "end": 61.087
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And one write-up says she moved out after.",
+     "start": 61.549,
+     "end": 63.747
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 64.508,
+   "end": 76.905,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain score for this one. I'm just giving the aunt a ten, for keeping those videos safe all those years.",
+     "start": 64.508,
+     "end": 70.908
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, something lighter. A mom who booked a hotel room\u2026 in the worst possible place.",
+     "start": 71.533,
+     "end": 76.347
+    }
+   ]
+  }
+ ]
+}

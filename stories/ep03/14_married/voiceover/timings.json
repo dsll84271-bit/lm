@@ -1,0 +1,118 @@
+{
+ "seconds": 99.338,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.057,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one only got picked up by one site that I could find, so take it with a pinch of salt, but the way she found out is so wild, I had to tell you.",
+     "start": 0.4,
+     "end": 9.543
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a woman who's been seeing a guy for about six months. He's moved to Europe for work, and things are going well, they're properly together, she thinks this is serious.",
+     "start": 9.743,
+     "end": 19.057
+    }
+   ]
+  },
+  {
+   "id": "profile",
+   "start": 19.057,
+   "end": 44.241,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And one day they're messaging, and he accidentally switches profiles. Like, he's got a second account, and for a moment she sees the real one.",
+     "start": 19.457,
+     "end": 27.622
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And on that profile, his background is wedding photos. His wedding. And there's a little counter on it, counting the days he's been married.",
+     "start": 27.822,
+     "end": 35.297
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to the write-up, it was around ten years.",
+     "start": 35.497,
+     "end": 38.2
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Ten years married, and he's been dating her for six months, with a whole second profile so she'd never see it.",
+     "start": 38.4,
+     "end": 44.241
+    }
+   ]
+  },
+  {
+   "id": "wife",
+   "start": 44.241,
+   "end": 62.383,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it gets worse, because according to the write-up, his wife was planning to come and join him abroad.",
+     "start": 44.641,
+     "end": 50.198
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he moved countries for work, started a whole relationship, and his wife was getting ready to move over and be with him, and neither of them knew about the other.",
+     "start": 50.398,
+     "end": 59.107
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And all of it came apart because he tapped the wrong profile.",
+     "start": 59.307,
+     "end": 62.383
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 62.383,
+   "end": 83.778,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I keep thinking about how much effort that takes. Two profiles, two relationships, in two different countries, and he's keeping it all straight, every day, for months.",
+     "start": 62.783,
+     "end": 72.157
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it doesn't come apart because of a detective, or a friend, or a suspicious text. It comes apart because of one wrong tap, which is somehow both the most and least satisfying way to get caught.",
+     "start": 72.357,
+     "end": 83.778
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 83.778,
+   "end": 99.338,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? He's been caught, by his own wedding photos. Honestly, if you're going to live a double life, maybe don't keep a running counter of how long you've been married.",
+     "start": 84.178,
+     "end": 93.449
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to her, I'm so sorry, but you found out at six months, not six years, and that's a lucky escape.",
+     "start": 93.649,
+     "end": 99.338
+    }
+   ]
+  }
+ ]
+}

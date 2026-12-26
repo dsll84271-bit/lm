@@ -1,0 +1,175 @@
+{
+ "seconds": 120.259,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "pg04",
+   "start": 0.4,
+   "end": 11.444,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Avengers Doomsday ends with Doctor Doom ruling a world he built himself. {0.3} But the comic it comes from opens with something even crazier.",
+     "start": 0.4,
+     "end": 10.909
+    }
+   ]
+  },
+  {
+   "id": "pg05",
+   "start": 11.444,
+   "end": 16.893,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Three men, standing in front of a light so bright the story calls it God.",
+     "start": 11.444,
+     "end": 16.25
+    }
+   ]
+  },
+  {
+   "id": "pg06",
+   "start": 16.893,
+   "end": 33.615,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Doctor Strange, the Molecule Man, and Doom. {0.3} And that light is the Beyonders, the beings who destroy whole realities for fun. {0.3} They ask who dares to stand before them. {0.3} And Doom answers with two words.",
+     "start": 16.893,
+     "end": 33.097
+    }
+   ]
+  },
+  {
+   "id": "pg07",
+   "start": 33.615,
+   "end": 44.114,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then the comic rewinds. {0.3} The multiverse is dying. {0.25} Only two universes are left, and today, their Earths collide.",
+     "start": 33.615,
+     "end": 43.587
+    }
+   ]
+  },
+  {
+   "id": "pg08",
+   "start": 44.114,
+   "end": 52.887,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On one side is the Ultimate universe, Earth sixteen-ten, where Nick Fury is staring at a second planet hanging over Manhattan.",
+     "start": 44.114,
+     "end": 52.314
+    }
+   ]
+  },
+  {
+   "id": "pg09",
+   "start": 52.887,
+   "end": 61.826,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The man advising him is the Maker, an evil version of Reed Richards, and he tells Fury to throw everything he has at the other world.",
+     "start": 52.887,
+     "end": 61.312
+    }
+   ]
+  },
+  {
+   "id": "pg10",
+   "start": 61.826,
+   "end": 73.408,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But the Maker is lying. {0.25} He knows nobody wins this fight. {0.25} He just needs the heroes busy while his real plan gets ready.",
+     "start": 61.826,
+     "end": 72.74
+    }
+   ]
+  },
+  {
+   "id": "pg12",
+   "start": 73.408,
+   "end": 81.363,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the other side is the main Marvel universe, Earth six-one-six, and every hero they have flies up to meet the attack.",
+     "start": 73.408,
+     "end": 80.754
+    }
+   ]
+  },
+  {
+   "id": "pg13",
+   "start": 81.363,
+   "end": 92.039,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Meanwhile the real Reed Richards has already given up on saving the world. {0.25} He's built a life raft, to save whoever he can.",
+     "start": 81.363,
+     "end": 91.352
+    }
+   ]
+  },
+  {
+   "id": "pg14",
+   "start": 92.039,
+   "end": 99.033,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Black Widow pulls the last scientists out. {0.2} They have five minutes until launch.",
+     "start": 92.039,
+     "end": 98.398
+    }
+   ]
+  },
+  {
+   "id": "pg15",
+   "start": 99.033,
+   "end": 103.686,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In the sky, Iron Man and Captain Marvel tear into the enemy ships.",
+     "start": 99.033,
+     "end": 103.17
+    }
+   ]
+  },
+  {
+   "id": "pg16",
+   "start": 103.686,
+   "end": 113.214,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Luke Cage, the Guardians, Storm and Thor all pile in, {0.2} and for a minute, it looks like they might actually win.",
+     "start": 103.686,
+     "end": 112.505
+    }
+   ]
+  },
+  {
+   "id": "pg17",
+   "start": 113.214,
+   "end": 120.533,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But Cyclops has a plan of his own. {0.25} And it's going to change everything.",
+     "start": 113.214,
+     "end": 119.829
+    }
+   ]
+  }
+ ]
+}

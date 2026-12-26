@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:35.80,Head,,0,0,0,,WHAT IF LOKI\NWAS YOUR DAD?
+Dialogue: 1,0:00:00.40,0:00:01.14,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IF LOKI WAS
+Dialogue: 1,0:00:01.14,0:00:01.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR DAD,
+Dialogue: 1,0:00:01.75,0:00:02.79,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR BIG BROTHER
+Dialogue: 1,0:00:02.79,0:00:03.46,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WOULD BE A
+Dialogue: 1,0:00:03.46,0:00:04.20,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GIANT WOLF.
+Dialogue: 1,0:00:04.20,0:00:05.36,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR OTHER BROTHER
+Dialogue: 1,0:00:05.36,0:00:06.04,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WOULD BE A
+Dialogue: 1,0:00:06.04,0:00:07.32,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SNAKE WRAPPED AROUND
+Dialogue: 1,0:00:07.32,0:00:08.36,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE WHOLE WORLD.
+Dialogue: 1,0:00:08.72,0:00:09.75,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR SISTER WOULD
+Dialogue: 1,0:00:09.75,0:00:10.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}RULE THE LAND
+Dialogue: 1,0:00:10.55,0:00:11.29,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF THE DEAD.
+Dialogue: 1,0:00:11.57,0:00:12.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND ONE OF
+Dialogue: 1,0:00:12.26,0:00:13.51,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR BROTHERS WOULD
+Dialogue: 1,0:00:13.51,0:00:14.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BE A HORSE.
+Dialogue: 1,0:00:14.26,0:00:15.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR DAD DIDN'T
+Dialogue: 1,0:00:15.26,0:00:16.32,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FATHER THAT ONE.
+Dialogue: 1,0:00:16.32,0:00:17.20,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE GAVE BIRTH
+Dialogue: 1,0:00:17.20,0:00:17.64,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO IT.
+Dialogue: 1,0:00:18.13,0:00:18.99,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE GODS WOULD
+Dialogue: 1,0:00:18.99,0:00:19.91,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DECIDE YOU WERE
+Dialogue: 1,0:00:19.91,0:00:20.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVIL BEFORE YOU
+Dialogue: 1,0:00:20.83,0:00:21.81,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}COULD EVEN WALK.
+Dialogue: 1,0:00:22.10,0:00:22.94,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND ONE BY
+Dialogue: 1,0:00:22.94,0:00:23.32,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ONE,
+Dialogue: 1,0:00:23.32,0:00:24.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEY'D COME FOR
+Dialogue: 1,0:00:24.55,0:00:25.85,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVERY CHILD YOUR
+Dialogue: 1,0:00:25.85,0:00:27.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FATHER EVER HAD.
+Dialogue: 1,0:00:27.56,0:00:28.47,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INCLUDING YOU.
+Dialogue: 1,0:00:29.02,0:00:30.30,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FORGET THE MOVIES.
+Dialogue: 1,0:00:30.30,0:00:31.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THESE ARE THE
+Dialogue: 1,0:00:31.25,0:00:32.46,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OLDEST STORIES WE
+Dialogue: 1,0:00:32.46,0:00:32.87,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HAVE.
+Dialogue: 1,0:00:32.87,0:00:33.74,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS IS WHAT
+Dialogue: 1,0:00:33.74,0:00:34.62,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S LIKE TO
+Dialogue: 1,0:00:34.62,0:00:35.63,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BE LOKI'S SON.
+Dialogue: 2,0:00:35.80,0:00:38.40,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:35.80,0:00:38.40,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF LOKI WAS YOUR DAD?

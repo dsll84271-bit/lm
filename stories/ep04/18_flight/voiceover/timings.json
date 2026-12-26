@@ -1,0 +1,137 @@
+{
+ "seconds": 106.44,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.821,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, last one, and it's the perfect way to end, because this is malicious compliance at its finest.",
+     "start": 0.4,
+     "end": 6.303
+    },
+    {
+     "who": "NARRATOR",
+     "text": "This is a post that went viral, and it's from a woman whose company has a very strict travel rule. Always book the least expensive option. Always. No exceptions.",
+     "start": 6.503,
+     "end": 16.171
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she books the travel for her boss, because he never books his own.",
+     "start": 16.371,
+     "end": 19.821
+    }
+   ]
+  },
+  {
+   "id": "trip",
+   "start": 19.821,
+   "end": 36.766,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So they go to a conference in London. And she's booking the flights home, and there's a direct flight. But according to one write-up, the direct one is about two hundred and fifty dollars more.",
+     "start": 20.221,
+     "end": 30.493
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she follows the rule. She books the cheapest option. Which has a four-hour layover. On a Friday evening.",
+     "start": 30.693,
+     "end": 36.766
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "start": 36.766,
+   "end": 49.742,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the boss, the one who wanted the cheapest option, gets home hours late. He misses date night with his wife. And on top of that, he's got an extra hour's drive home.",
+     "start": 37.166,
+     "end": 46.534
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she didn't break a single rule. She just followed his.",
+     "start": 46.734,
+     "end": 49.742
+    }
+   ]
+  },
+  {
+   "id": "monday",
+   "start": 49.742,
+   "end": 72.145,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then on Monday, the H.R. team calls her in. And they ask her, very nicely, to use her best judgment when she's booking travel.",
+     "start": 50.142,
+     "end": 57.7
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her best judgment. The thing the policy didn't allow.",
+     "start": 57.9,
+     "end": 60.856
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, the company is now changing the travel policy, for everyone.",
+     "start": 61.056,
+     "end": 66.13
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So one long layover on a Friday night fixed a rule that probably annoyed the whole office for years.",
+     "start": 66.33,
+     "end": 72.145
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 72.145,
+   "end": 90.377,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I love that she didn't even have to do anything mean. There was no trick. She just did exactly what the policy said, the same way everyone else had to.",
+     "start": 72.545,
+     "end": 80.867
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I bet the rest of the office had been doing those layovers for years, with nobody listening. It just took the one person who made the rule to sit through it himself.",
+     "start": 81.067,
+     "end": 90.377
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 90.377,
+   "end": 106.44,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Nothing teaches management faster than living under their own rules. Company travel policies, still the undefeated villains of this channel.",
+     "start": 90.777,
+     "end": 99.702
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a four. Not really a villain, just a rule that met the wrong boss. And I love that for everyone.",
+     "start": 99.902,
+     "end": 106.44
+    }
+   ]
+  }
+ ]
+}

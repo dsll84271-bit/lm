@@ -1,0 +1,131 @@
+{
+ "seconds": 124.02,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 26.603,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, mother-in-law time. And this one is a trap so simple, I wish I'd thought of it.",
+     "start": 0.7,
+     "end": 8.325
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a couple moves into a new house. And the husband's mom wants a key. For emergencies.",
+     "start": 8.825,
+     "end": 16.294
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, the poster is nervous about this, because back at their old apartment, she'd let herself in before. So, no.",
+     "start": 16.794,
+     "end": 26.603
+    }
+   ]
+  },
+  {
+   "id": "key",
+   "start": 26.603,
+   "end": 45.731,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But she keeps pushing. Emergencies, what if something happens, I need a key.",
+     "start": 27.303,
+     "end": 33.917
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the poster gives her one. A key that doesn't work.",
+     "start": 34.417,
+     "end": 38.771
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because if she only ever uses it in an emergency, she'll never find out.",
+     "start": 39.271,
+     "end": 45.731
+    }
+   ]
+  },
+  {
+   "id": "christmas",
+   "start": 45.731,
+   "end": 66.529,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, at Christmas dinner, in front of the whole family, the mother-in-law brings it up. The key you gave me doesn't work.",
+     "start": 46.431,
+     "end": 56.063
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the poster goes, how do you know? You promised you'd only use it in an emergency. So why were you trying to get in?",
+     "start": 56.563,
+     "end": 66.529
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 66.529,
+   "end": 84.916,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Oh, that's checkmate. Because there is no good answer to that question.",
+     "start": 67.229,
+     "end": 72.741
+    },
+    {
+     "who": "NARRATOR",
+     "text": "If there had been an emergency, you'd think they would have heard about it. So all she's actually saying is, I tried to let myself into your house.",
+     "start": 73.241,
+     "end": 84.916
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 84.916,
+   "end": 104.086,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she left the table in a huff. And the husband said the poster had ruined Christmas dinner for the whole family.",
+     "start": 85.616,
+     "end": 95.242
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that's where the poster left it. One exposed mother-in-law, and one very awkward Christmas.",
+     "start": 95.742,
+     "end": 104.086
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 104.086,
+   "end": 124.02,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? The poster didn't ruin Christmas. The key just told the truth.",
+     "start": 104.786,
+     "end": 111.505
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the mother-in-law, an eight. Asking for a key for emergencies, and then trying it without one, is the whole confession.",
+     "start": 112.005,
+     "end": 124.02
+    }
+   ]
+  }
+ ]
+}

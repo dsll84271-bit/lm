@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:42.60,Head,,0,0,0,,THEY TIED MY BROTHER\NWITH A RIBBON
+Dialogue: 1,0:00:00.11,0:00:00.96,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE GODS TAKE
+Dialogue: 1,0:00:00.96,0:00:01.92,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR BROTHER TO
+Dialogue: 1,0:00:01.92,0:00:02.71,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AN ISLAND IN
+Dialogue: 1,0:00:02.71,0:00:03.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE MIDDLE OF
+Dialogue: 1,0:00:03.55,0:00:04.40,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A BLACK LAKE.
+Dialogue: 1,0:00:04.73,0:00:05.93,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND FENRIR ISN'T
+Dialogue: 1,0:00:05.93,0:00:06.50,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STUPID.
+Dialogue: 1,0:00:06.50,0:00:07.49,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A RIBBON THAT
+Dialogue: 1,0:00:07.49,0:00:07.92,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIN?
+Dialogue: 1,0:00:07.92,0:00:08.84,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THERE HAS TO
+Dialogue: 1,0:00:08.84,0:00:09.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BE A TRICK.
+Dialogue: 1,0:00:10.11,0:00:10.86,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO HE SAYS
+Dialogue: 1,0:00:10.86,0:00:11.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FINE.
+Dialogue: 1,0:00:11.26,0:00:12.01,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT ONE OF
+Dialogue: 1,0:00:12.01,0:00:12.76,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU PUTS A
+Dialogue: 1,0:00:12.76,0:00:13.51,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HAND IN MY
+Dialogue: 1,0:00:13.51,0:00:14.61,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MOUTH WHILE YOU
+Dialogue: 1,0:00:14.61,0:00:15.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TIE IT.
+Dialogue: 1,0:00:15.15,0:00:16.11,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AS A PROMISE.
+Dialogue: 1,0:00:16.57,0:00:17.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOBODY MOVES.
+Dialogue: 1,0:00:18.07,0:00:19.10,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EXCEPT TYR.
+Dialogue: 1,0:00:19.10,0:00:20.56,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIS ONLY FRIEND.
+Dialogue: 1,0:00:21.15,0:00:22.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE RIBBON GOES
+Dialogue: 1,0:00:22.26,0:00:22.54,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON.
+Dialogue: 1,0:00:22.54,0:00:23.52,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FENRIR PULLS.
+Dialogue: 1,0:00:23.52,0:00:24.56,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE HARDER
+Dialogue: 1,0:00:24.56,0:00:25.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE PULLS,
+Dialogue: 1,0:00:25.26,0:00:26.30,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE TIGHTER IT
+Dialogue: 1,0:00:26.30,0:00:26.72,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GETS.
+Dialogue: 1,0:00:27.14,0:00:28.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVERYONE LAUGHS.
+Dialogue: 1,0:00:28.61,0:00:30.33,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVERYONE EXCEPT TYR.
+Dialogue: 1,0:00:30.33,0:00:31.73,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BECAUSE TYR JUST
+Dialogue: 1,0:00:31.73,0:00:32.96,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LOST HIS HAND.
+Dialogue: 1,0:00:33.49,0:00:34.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEY JAM A
+Dialogue: 1,0:00:34.15,0:00:35.30,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SWORD BETWEEN YOUR
+Dialogue: 1,0:00:35.30,0:00:36.39,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BROTHER'S JAWS TO
+Dialogue: 1,0:00:36.39,0:00:37.36,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}KEEP THEM OPEN.
+Dialogue: 1,0:00:37.36,0:00:38.20,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE DROOL
+Dialogue: 1,0:00:38.20,0:00:39.11,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FROM HIS MOUTH
+Dialogue: 1,0:00:39.11,0:00:40.14,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BECOMES A RIVER.
+Dialogue: 1,0:00:40.54,0:00:41.44,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEY CALL THAT
+Dialogue: 1,0:00:41.44,0:00:42.17,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}RIVER HOPE.
+Dialogue: 2,0:00:42.60,0:00:45.20,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:42.60,0:00:45.20,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF LOKI WAS YOUR DAD?

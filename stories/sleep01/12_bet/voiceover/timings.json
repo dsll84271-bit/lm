@@ -1,0 +1,131 @@
+{
+ "seconds": 111.699,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.076,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one is about family. And not in a good way.",
+     "start": 0.7,
+     "end": 6.232
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman is engaged, she's planning her wedding, and she's happy. And then her cousin tells her something.",
+     "start": 6.732,
+     "end": 15.513
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her family has a betting pool going.",
+     "start": 16.013,
+     "end": 19.076
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "start": 19.076,
+   "end": 42.287,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the bet is on how long it'll take her fianc\u00e9 to realise she isn't the \"good little wife\" he expected.",
+     "start": 19.776,
+     "end": 29.374
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her own family. Betting on her marriage failing. Before it's even started.",
+     "start": 29.874,
+     "end": 36.086
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And when she found out, the family said, oh, it's just a joke.",
+     "start": 36.586,
+     "end": 42.287
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 42.287,
+   "end": 73.855,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, let's talk about it's just a joke. A joke is something you say to someone's face, and everyone laughs, including them.",
+     "start": 42.987,
+     "end": 54.219
+    },
+    {
+     "who": "NARRATOR",
+     "text": "If you have to keep it secret from the person, and you're betting on it, it's not a joke. It's a bet. And they were betting against her.",
+     "start": 54.719,
+     "end": 64.65
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the cousin, honestly, respect. Because the cousin was the one who thought, she deserves to know this.",
+     "start": 65.15,
+     "end": 73.855
+    }
+   ]
+  },
+  {
+   "id": "fiance",
+   "start": 73.855,
+   "end": 82.596,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And her fianc\u00e9? He knew about the bet too. And he told her, it's your call. Whatever you want to do.",
+     "start": 74.555,
+     "end": 82.596
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 82.596,
+   "end": 95.297,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And here's what she said she was doing. She was cancelling the big wedding, and marrying at the courthouse instead. Without them.",
+     "start": 83.296,
+     "end": 92.862
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And that's where she left it.",
+     "start": 93.362,
+     "end": 95.297
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 95.297,
+   "end": 111.699,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If your family is betting on your marriage, they don't get a seat at your wedding.",
+     "start": 95.997,
+     "end": 102.909
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the family, a nine. Because they didn't just doubt her. They turned it into a game.",
+     "start": 103.409,
+     "end": 111.699
+    }
+   ]
+  }
+ ]
+}

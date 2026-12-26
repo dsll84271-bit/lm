@@ -1,0 +1,55 @@
+{
+ "seconds": 30.788,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "sample",
+   "start": 0.4,
+   "end": 30.897,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're born on Battleworld. A planet stitched together from the wreckage of dead universes.",
+     "start": 0.4,
+     "end": 6.199
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your parents don't celebrate. They pray.",
+     "start": 6.708,
+     "end": 9.511
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because on Battleworld, every baby is shown to God. And God has a name.",
+     "start": 9.823,
+     "end": 14.991
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Doom.",
+     "start": 15.308,
+     "end": 16.031
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your dad holds you up to the window. Out there, a statue of him fills the whole sky.",
+     "start": 16.608,
+     "end": 22.223
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You take one look... and scream.",
+     "start": 22.537,
+     "end": 25.029
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your mum covers your mouth. Fast. Because the Thors are always listening.",
+     "start": 25.307,
+     "end": 30.357
+    }
+   ]
+  }
+ ]
+}

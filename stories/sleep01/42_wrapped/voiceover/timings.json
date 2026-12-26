@@ -1,0 +1,125 @@
+{
+ "seconds": 148.012,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 27.957,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's only been covered by one site, but I had to include it, because it's the most twenty-twenty-five way to get caught that I've ever heard.",
+     "start": 0.7,
+     "end": 13.945
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this guy opens his Spotify Wrapped, you know, the thing that shows you your top artists of the year. And his top artist is someone he has never heard of.",
+     "start": 14.445,
+     "end": 27.957
+    }
+   ]
+  },
+  {
+   "id": "artist",
+   "start": 27.957,
+   "end": 46.544,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Not a big name. This artist has under five hundred monthly listeners. Five hundred. And somehow, he's one of their biggest fans.",
+     "start": 28.657,
+     "end": 40.27
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he's confused, and he does what anyone would do. He looks them up.",
+     "start": 40.77,
+     "end": 46.544
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 46.544,
+   "end": 77.562,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he goes on the artist's Instagram, and in their story highlights, there's his girlfriend.",
+     "start": 47.245,
+     "end": 54.064
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it all clicks. She'd been playing this artist's songs at his place. Over and over. On the nights he thought she was working late.",
+     "start": 54.564,
+     "end": 65.073
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So his own Spotify had been keeping a record, the whole time, and it told him at the end of the year, with a little animation and a share button.",
+     "start": 65.573,
+     "end": 77.562
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 77.562,
+   "end": 83.85,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And he said, afterwards, that he couldn't even listen to music anymore.",
+     "start": 78.262,
+     "end": 83.85
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 83.85,
+   "end": 127.146,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the five hundred listeners part is what makes it. If it had been a huge artist, he'd never have noticed. But it's so small, it's basically a fingerprint.",
+     "start": 84.55,
+     "end": 97.89
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she probably had no idea Spotify Wrapped was even keeping count. She thought she was just putting some music on. She was actually writing a report.",
+     "start": 98.39,
+     "end": 111.821
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine finding out from an animation? With the colours and the little music and the confetti. Your top artist of the year is, the reason your relationship is over.",
+     "start": 112.321,
+     "end": 127.146
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 127.146,
+   "end": 148.012,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you're going to sneak around, don't do it on someone else's Spotify account. The algorithm sees everything.",
+     "start": 127.846,
+     "end": 139.043
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, an eight. Playing the other guy's music on your boyfriend's account is bold.",
+     "start": 139.543,
+     "end": 148.012
+    }
+   ]
+  }
+ ]
+}

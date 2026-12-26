@@ -1,0 +1,191 @@
+{
+ "seconds": 164.741,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 16.864,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay. This next one is a bit more serious. It's not a villain story, exactly. But it is a secret. A big one.",
+     "start": 0.85,
+     "end": 7.98
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A woman in Colorado posts on Reddit, and she starts with this line. I knew something was off, but I never suspected he had lost his job.",
+     "start": 8.4,
+     "end": 16.864
+    }
+   ]
+  },
+  {
+   "id": "off",
+   "start": 16.864,
+   "end": 42.855,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she's married. And for a while, things at home feel weird. Not dramatic. Just, off. Something's not right, but she can't put her finger on it.",
+     "start": 17.714,
+     "end": 26.449
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And here's what was actually going on. Her husband had quit his job. Months earlier. And he hadn't told her.",
+     "start": 26.869,
+     "end": 33.115
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Months. Of getting up, and, what? Pretending? Going somewhere during the day? Coming home and saying, work was fine?",
+     "start": 33.535,
+     "end": 39.991
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And meanwhile, the rent isn't getting paid.",
+     "start": 40.411,
+     "end": 42.855
+    }
+   ]
+  },
+  {
+   "id": "summons",
+   "start": 42.855,
+   "end": 73.34,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And she finds out the worst possible way. They get served. An eviction summons. They owe three thousand dollars in back rent.",
+     "start": 43.705,
+     "end": 51.416
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then, according to the write-up, it gets worse. Because she learns there had already been legal papers earlier that month. And he'd ignored them.",
+     "start": 51.836,
+     "end": 60.218
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So she's not finding out at the start of the problem. She's finding out at the end. When it's already gone to court.",
+     "start": 60.638,
+     "end": 66.748
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And on top of that, because he walked out of the job, the report says he wouldn't even qualify for unemployment.",
+     "start": 67.168,
+     "end": 73.34
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 73.34,
+   "end": 108.542,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, she asks him. Why. Why didn't you tell me?",
+     "start": 74.19,
+     "end": 76.912
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he tells her he'd been struggling with depression. And he didn't know how to tell her.",
+     "start": 77.332,
+     "end": 81.672
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I want to be careful here, because I don't think this is a story with a bad guy, really. Depression is real. And it makes people do things that make no sense from the outside. Like hiding the one thing you most need help with, from the one person who'd help you.",
+     "start": 82.092,
+     "end": 97.456
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I also think she's allowed to be furious. Both of those things can be true. You can feel for him, and still be angry that you're about to lose your home, and you found out from a court letter.",
+     "start": 97.876,
+     "end": 108.542
+    }
+   ]
+  },
+  {
+   "id": "update",
+   "start": 108.542,
+   "end": 140.238,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then she posted an update. And this is the part that made me so happy.",
+     "start": 109.392,
+     "end": 113.772
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her boss lent her the money. The three thousand dollars.",
+     "start": 114.192,
+     "end": 117.1
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Her boss. Just stepped in.",
+     "start": 117.52,
+     "end": 118.994
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the landlady agreed to drop the case, once the rent was paid.",
+     "start": 119.414,
+     "end": 122.986
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So, they kept their home.",
+     "start": 123.406,
+     "end": 124.801
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And I just think, what a boss. Imagine telling your manager, hey, so, I'm about to get evicted, because of a secret my husband was keeping. And your manager goes, how much do you need?",
+     "start": 125.221,
+     "end": 136.537
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That's the kind of person you remember for the rest of your life.",
+     "start": 136.957,
+     "end": 140.238
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 140.238,
+   "end": 164.741,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict. This one's complicated. He hid something huge, and it nearly cost them everything. That's not nothing, and she gets to decide what happens next with him.",
+     "start": 141.088,
+     "end": 151.093
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But I'm going to give the award for tonight's best human to that boss. Whoever you are. You're a legend.",
+     "start": 151.513,
+     "end": 157.185
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And he has been caught. Liar number four. But I really hope he's doing better. And I hope next time, he tells her first.",
+     "start": 157.605,
+     "end": 164.741
+    }
+   ]
+  }
+ ]
+}

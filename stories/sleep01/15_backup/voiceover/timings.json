@@ -1,0 +1,125 @@
+{
+ "seconds": 106.304,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.608,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one was posted by a server at a restaurant.",
+     "start": 0.7,
+     "end": 5.7
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a man is on a date. And before the main courses even arrive, his date gets up and walks out.",
+     "start": 6.2,
+     "end": 15.066
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And normally, that's the end. You pay, you leave, you go home and stare at the ceiling.",
+     "start": 15.566,
+     "end": 22.608
+    }
+   ]
+  },
+  {
+   "id": "stays",
+   "start": 22.608,
+   "end": 40.973,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But he doesn't leave. He stays. He orders. And he barely eats any of it. And then he asks the server for a box.",
+     "start": 23.308,
+     "end": 33.433
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the server's thinking, okay, poor guy, he's taking it home, sad dinner for one.",
+     "start": 33.933,
+     "end": 40.973
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 40.973,
+   "end": 49.733,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then his next date arrives.",
+     "start": 41.673,
+     "end": 44.108
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Same restaurant, same night. He had a second date lined up.",
+     "start": 44.608,
+     "end": 49.733
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 49.733,
+   "end": 74.831,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I have so many questions. Did he plan this from the start? Like, I'll book two, just in case one walks out? Is that a strategy? Should I be doing that?",
+     "start": 50.433,
+     "end": 63.654
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Because honestly, he's either the most efficient man alive, or the most unhinged. And I genuinely can't decide which.",
+     "start": 64.154,
+     "end": 74.831
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 74.831,
+   "end": 93.726,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the server says the second date went a lot better than the first. And that he left a sixty dollar tip.",
+     "start": 75.531,
+     "end": 84.703
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Which, honestly, fair. That server watched the whole thing unfold, and deserved every cent.",
+     "start": 85.203,
+     "end": 93.726
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 93.726,
+   "end": 106.304,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Cheeky, but he tipped well, so I'll allow it.",
+     "start": 94.426,
+     "end": 99.463
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six. Not a villain. Just a man with a plan B.",
+     "start": 99.963,
+     "end": 106.304
+    }
+   ]
+  }
+ ]
+}

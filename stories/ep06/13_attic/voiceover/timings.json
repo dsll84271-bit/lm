@@ -1,0 +1,125 @@
+{
+ "seconds": 83.934,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 15.494,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one gives me chills. In a fun way.",
+     "start": 0.4,
+     "end": 3.42
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a homeowner climbs up into his attic. And up there, instead of just beams and insulation, he finds a wall. An old outside wall, with siding on it, like the outside of a house.",
+     "start": 3.62,
+     "end": 14.188
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Inside his attic.",
+     "start": 14.388,
+     "end": 15.494
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "start": 15.494,
+   "end": 30.623,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And when he looks closer, it's not just a wall. It's a whole little house, sitting inside his attic, rooms and all. Apparently with a living room, bedrooms, and a bathroom.",
+     "start": 15.894,
+     "end": 25.31
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He posted the pictures to Reddit, and people could not believe it. A house, inside a house.",
+     "start": 25.51,
+     "end": 30.623
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "start": 30.623,
+   "end": 48.122,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So how does that even happen? Well, by the owner's account, the building started out as a home. Then it became a church. And then it was turned back into a home.",
+     "start": 31.023,
+     "end": 39.766
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And at some point, the owners just didn't want to bother knocking the old house down. So they built around it.",
+     "start": 39.966,
+     "end": 45.685
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Like, that's so lazy it's almost genius.",
+     "start": 45.886,
+     "end": 48.122
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 48.122,
+   "end": 62.246,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And I need to know, what was it like living there before he found it? Every creak at night, every little noise from the ceiling. And the whole time, there's an entire house up there.",
+     "start": 48.522,
+     "end": 57.79
+    },
+    {
+     "who": "NARRATOR",
+     "text": "I would never sleep again. I'd be up there with a flashlight every night, just checking.",
+     "start": 57.99,
+     "end": 62.246
+    }
+   ]
+  },
+  {
+   "id": "part2",
+   "start": 62.246,
+   "end": 75.655,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And about three years later, he posted a part two. He said the attic was still just as creepy. And that there's a hole inside the little house, that leads to another attic.",
+     "start": 62.646,
+     "end": 71.754
+    },
+    {
+     "who": "NARRATOR",
+     "text": "An attic, inside the house, inside the attic. It just keeps going.",
+     "start": 71.954,
+     "end": 75.655
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 75.655,
+   "end": 83.934,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain, just a crazy score. And it's an eight and a half. Nobody got hurt, nobody lied, but I will be thinking about that hole forever.",
+     "start": 76.055,
+     "end": 83.934
+    }
+   ]
+  }
+ ]
+}

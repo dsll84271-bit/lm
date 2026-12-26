@@ -1,0 +1,98 @@
+{
+ "seconds": 71.167,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "builder",
+   "start": 0.4,
+   "end": 38.075,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Not all your siblings come from Jotunheim. One of them is your father's fault in a completely different way.",
+     "start": 0.4,
+     "end": 6.948
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Years ago, a builder offered to wall Asgard in, in a single winter. His price? The sun, the moon, and the goddess Freyja.",
+     "start": 7.296,
+     "end": 17.224
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your father talked the gods into saying yes. He was sure the builder would fail.",
+     "start": 17.603,
+     "end": 22.465
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Then the builder's horse, Svadilfari, started hauling whole mountains of stone through the night.",
+     "start": 22.818,
+     "end": 29.245
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Three days before winter ended, the wall was almost finished. And the gods told your father to fix it. Or die.",
+     "start": 29.592,
+     "end": 37.498
+    }
+   ]
+  },
+  {
+   "id": "mare",
+   "start": 38.075,
+   "end": 71.351,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So your father did the only thing he could think of.",
+     "start": 38.075,
+     "end": 41.218
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He turned himself into a beautiful mare. And galloped past the builder's horse.",
+     "start": 41.5,
+     "end": 46.388
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The horse chased him into the woods all night. The wall was never finished.",
+     "start": 46.805,
+     "end": 51.481
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Months later, your father came back. With a foal.",
+     "start": 51.855,
+     "end": 54.898
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Grey. Eight legs.",
+     "start": 55.354,
+     "end": 56.949
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your brother Sleipnir. The fastest horse in all nine worlds.",
+     "start": 57.287,
+     "end": 61.922
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your dad gave birth to him. And then gave him to Odin.",
+     "start": 62.312,
+     "end": 66.045
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So yes. The king of the gods rides your brother into battle.",
+     "start": 66.386,
+     "end": 70.736
+    }
+   ]
+  }
+ ]
+}

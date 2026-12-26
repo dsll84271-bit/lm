@@ -1,0 +1,106 @@
+{
+ "seconds": 78.301,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 22.966,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one is short, and it made me laugh out loud.",
+     "start": 0.4,
+     "end": 3.444
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a guy, and his internet has been really slow for ages, and one day he's chatting with his upstairs neighbour, and he complains about it. Just small talk, ugh, my wifi's terrible.",
+     "start": 3.644,
+     "end": 14.733
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the neighbour agrees with him. And not in a polite, oh that's annoying way. He agrees like someone who knows. He says it isn't great for what you're paying.",
+     "start": 14.933,
+     "end": 22.966
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "start": 22.966,
+   "end": 37.603,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And our guy's like, wait, how would you know?",
+     "start": 23.366,
+     "end": 25.634
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And it turns out the neighbour had been using his wifi, for about eight months.",
+     "start": 25.834,
+     "end": 29.753
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And according to one write-up, he'd got the password from the sticky note on the router, through the open door, on moving day. Eight months ago.",
+     "start": 29.953,
+     "end": 37.603
+    }
+   ]
+  },
+  {
+   "id": "provider",
+   "start": 37.603,
+   "end": 52.567,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then, the neighbour, who's been using this wifi for free for eight months, gives him some advice. Honestly, you should call your provider.",
+     "start": 38.003,
+     "end": 45.712
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Call your provider! He's sitting upstairs on the free wifi, giving customer service tips. He's the reason it's slow!",
+     "start": 45.912,
+     "end": 52.567
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 52.567,
+   "end": 65.983,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine the neighbour's face in that moment? Because he didn't have to say anything. He could've just said, oh, that's annoying, and walked off, and kept the free wifi forever. But no, he had to join in, and he had to be specific.",
+     "start": 52.967,
+     "end": 65.983
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 65.983,
+   "end": 78.301,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? The easiest catch of the night. He didn't need cameras or receipts, the neighbour just confessed, out loud, while giving advice.",
+     "start": 66.383,
+     "end": 74.202
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And to the neighbour, thank you for your feedback, the password's been changed.",
+     "start": 74.402,
+     "end": 78.301
+    }
+   ]
+  }
+ ]
+}

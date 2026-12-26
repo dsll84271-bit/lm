@@ -1,0 +1,131 @@
+{
+ "seconds": 101.463,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 18.019,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this one's only been written up by one site, so take it with that in mind. But if it's true, this might be the worst mother-in-law I've ever covered.",
+     "start": 0.4,
+     "end": 8.671
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So years ago, a couple moved out of the husband's mother's house, and cut contact with her. And not long after that, someone starts reporting them to child services.",
+     "start": 8.87,
+     "end": 18.019
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "start": 18.019,
+   "end": 29.065,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it keeps happening. Over and over. For about six years.",
+     "start": 18.419,
+     "end": 21.761
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And every time, the mother-in-law swears it isn't her. She even suggests that maybe the wife is reporting herself. Which, what?",
+     "start": 21.961,
+     "end": 29.065
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "start": 29.065,
+   "end": 51.587,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then she goes further. She sues them, for custody of her grandchild.",
+     "start": 29.465,
+     "end": 33.412
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So now the couple are selling what they can to pay for the fight, and the husband's dad, who's been divorced from her for years, is actually helping them.",
+     "start": 33.612,
+     "end": 41.933
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then they get to court. And the mother-in-law is up there, playing the victim, and then, under oath, she admits it. She'd called child services on them, multiple times.",
+     "start": 42.133,
+     "end": 51.587
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 51.587,
+   "end": 65.218,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Six years of denying it, and it took a courtroom to get the truth out.",
+     "start": 51.987,
+     "end": 55.644
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Now, the write-up doesn't say how the custody case ended, but the couple were looking at taking legal action against her, because false reports like that can be a crime.",
+     "start": 55.844,
+     "end": 65.218
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 65.218,
+   "end": 89.58,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the thing I keep thinking about is how many of those visits that family had to sit through. Every single one, because she was angry they moved out.",
+     "start": 65.618,
+     "end": 73.743
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the bit about suggesting the wife was reporting herself. Think about how cold that is. You're doing it, and you're telling your son that his wife is the one doing it.",
+     "start": 73.943,
+     "end": 82.561
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the father-in-law stepping in to help them. I love that. Because he probably knew exactly who she was, better than anyone.",
+     "start": 82.761,
+     "end": 89.58
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 89.58,
+   "end": 101.463,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? Six years of lying, undone by one oath. The truth always gets out eventually. It just took a judge.",
+     "start": 89.98,
+     "end": 96.895
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a ten. Our first ten of the night, and honestly, it's not close.",
+     "start": 97.095,
+     "end": 101.463
+    }
+   ]
+  }
+ ]
+}

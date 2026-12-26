@@ -1,0 +1,447 @@
+{
+ "seconds": 482.73,
+ "shots": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "end": 11.843,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're standing on an asteroid. One gentle hop, and you'd float off into space, and never come back down. And the ground under your feet was smashed by a spaceship. On purpose.",
+     "start": 0.25,
+     "end": 11.343
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "start": 11.843,
+   "end": 29.726,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "This is Dimorphos. Four years ago, NASA crashed a spacecraft into it, to find out if we could push an asteroid off course. Last month, a new spacecraft arrived to see the damage. And in this story, you're riding along. No human has ever been here. You're the first.",
+     "start": 12.093,
+     "end": 29.226
+    }
+   ]
+  },
+  {
+   "id": "roadmap",
+   "start": 29.726,
+   "end": 40.615,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Before this is over, you'll see what happens when a spaceship hits an asteroid at fourteen thousand miles an hour, and you'll find out what it's like to weigh less than a paperclip.",
+     "start": 29.976,
+     "end": 39.815
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "start": 40.615,
+   "end": 58.189,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So why would anyone crash into an asteroid? Because asteroids have hit Earth before. Sixty six million years ago, one about ten kilometres wide hit Earth, and the dinosaurs were wiped out. If one were ever heading our way again, we'd want to know how to push it aside.",
+     "start": 40.865,
+     "end": 57.789
+    }
+   ]
+  },
+  {
+   "id": "pair",
+   "start": 58.189,
+   "end": 73.569,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So scientists picked a safe target. It's a pair of asteroids. The big one is called Didymos. The little one, Dimorphos, goes round and round it, like a tiny moon. And don't worry. Neither of them is any danger to Earth.",
+     "start": 58.439,
+     "end": 73.169
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "start": 73.569,
+   "end": 91.014,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And how big are they? Dimorphos is about a hundred and fifty metres across. That's about one and a half football fields. The big one, Didymos, is around five times wider, and it spins really fast. One whole day on Didymos lasts just two and a quarter hours.",
+     "start": 73.819,
+     "end": 90.614
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "start": 91.014,
+   "end": 106.66,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's the clever part. Dimorphos takes eleven hours and fifty five minutes to go once around the big asteroid. So if you hit it, and that time changes, you know you've pushed it. NASA's goal was to change it by just seventy three seconds.",
+     "start": 91.264,
+     "end": 106.26
+    }
+   ]
+  },
+  {
+   "id": "dart",
+   "start": 106.66,
+   "end": 126.508,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The spacecraft was called DART. It weighed about six hundred kilograms. It was a box about as tall as a grown-up, with two long solar panels, each over eight metres long. It launched in November twenty twenty one, and flew for ten months, all on its own, with one job. To hit Dimorphos.",
+     "start": 106.91,
+     "end": 126.108
+    }
+   ]
+  },
+  {
+   "id": "watcher",
+   "start": 126.508,
+   "end": 140.126,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "It even brought a little friend. Two weeks before the crash, a tiny Italian satellite, about the size of a shoebox, let go of DART and hung back, so it could take pictures of the crash from a safe distance.",
+     "start": 126.758,
+     "end": 139.726
+    }
+   ]
+  },
+  {
+   "id": "approach",
+   "start": 140.126,
+   "end": 151.855,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "On the night of the twenty sixth of September, twenty twenty two, DART closed in. In its last pictures, Dimorphos looked like a giant, lumpy egg, covered in boulders.",
+     "start": 140.376,
+     "end": 151.455
+    }
+   ]
+  },
+  {
+   "id": "impact",
+   "start": 151.855,
+   "end": 169.83,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, at about fourteen thousand miles an hour, it hit. First, its solar panels smashed into two boulders, each about six metres wide. Then the rest of the spacecraft slammed into the ground. A huge cone of dust and rock blasted out into space.",
+     "start": 152.105,
+     "end": 169.23
+    }
+   ]
+  },
+  {
+   "id": "plume",
+   "start": 169.83,
+   "end": 184.561,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Less than three minutes later, the little camera satellite flew past, less than sixty kilometres away, snapping pictures as fast as it could. About ten million kilograms of dust and boulders were flying off into space.",
+     "start": 170.08,
+     "end": 184.161
+    }
+   ]
+  },
+  {
+   "id": "tail",
+   "start": 184.561,
+   "end": 199.31,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Telescopes on Earth, and the Hubble Space Telescope, watched the dust stream away, like the tail of a comet. It grew to about a hundred and sixty thousand kilometres long. That's longer than twelve Earths lined up in a row.",
+     "start": 184.811,
+     "end": 198.91
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "start": 199.31,
+   "end": 217.147,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And did it work? Remember, the goal was seventy three seconds. The crash changed Dimorphos's orbit by about thirty two minutes. That's about twenty five times more than the goal. Humans had moved a natural object in space, on purpose, for the very first time.",
+     "start": 199.56,
+     "end": 216.547
+    }
+   ]
+  },
+  {
+   "id": "hera",
+   "start": 217.147,
+   "end": 229.627,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "But nobody knew exactly what the crash had done to the asteroid itself. So, in October twenty twenty four, Europe launched a spacecraft called Hera, to go and look. And you're on board.",
+     "start": 217.397,
+     "end": 229.227
+    }
+   ]
+  },
+  {
+   "id": "mars",
+   "start": 229.627,
+   "end": 239.416,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The trip takes two years. On the way, you swing past Mars, and fly within a few hundred kilometres of one of its tiny moons, called Deimos.",
+     "start": 229.877,
+     "end": 239.016
+    }
+   ]
+  },
+  {
+   "id": "arrive",
+   "start": 239.416,
+   "end": 249.217,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then, in November twenty twenty six, two little dots in the dark grow bigger and bigger. You've arrived. And the first close-up pictures are a shock.",
+     "start": 239.666,
+     "end": 248.817
+    }
+   ]
+  },
+  {
+   "id": "crater",
+   "start": 249.217,
+   "end": 262.456,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "DART left a huge crater on Dimorphos. The asteroid's whole shape has changed. It's been squashed and stretched, and its surface is covered in a layer of rubble that fell back down after the crash.",
+     "start": 249.467,
+     "end": 262.056
+    }
+   ]
+  },
+  {
+   "id": "tumble",
+   "start": 262.456,
+   "end": 276.403,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And it's not spinning neatly anymore. Before the crash, Dimorphos always kept the same side facing the big asteroid. Now it's tumbling, wobbling around in a way that nobody fully understands yet.",
+     "start": 262.706,
+     "end": 276.003
+    }
+   ]
+  },
+  {
+   "id": "boulders",
+   "start": 276.403,
+   "end": 284.468,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "There are boulders everywhere, too. Hundreds of them, knocked loose by the crash, are still drifting around the two asteroids.",
+     "start": 276.653,
+     "end": 284.068
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "start": 284.468,
+   "end": 298.387,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, here's your choice. Stay safely up here in orbit, and look through the cameras? Or climb into your little lander, and touch down on a tumbling asteroid that was hit by a spaceship? You go for it. You land.",
+     "start": 284.718,
+     "end": 297.787
+    }
+   ]
+  },
+  {
+   "id": "release",
+   "start": 298.387,
+   "end": 309.022,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You have to let go of Hera very gently. Only a few centimetres a second. Any faster, and you'd miss the asteroid completely, and drift away into space.",
+     "start": 298.637,
+     "end": 308.622
+    }
+   ]
+  },
+  {
+   "id": "touchdown",
+   "start": 309.022,
+   "end": 319.391,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You touch down. And you bounce. Slowly. Up, and over, and down again, like a balloon. On an asteroid this small, there's almost nothing pulling you down.",
+     "start": 309.272,
+     "end": 318.991
+    }
+   ]
+  },
+  {
+   "id": "gravity",
+   "start": 319.391,
+   "end": 327.402,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The gravity here is about two hundred thousand times weaker than on Earth. On a scale, you'd weigh less than a paperclip.",
+     "start": 319.641,
+     "end": 327.002
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "start": 327.402,
+   "end": 341.384,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Here's how weak it is. If you let go of your glove at shoulder height, it wouldn't drop. It would drift down, slowly, slowly. It would take about four minutes to reach the ground. On Earth, it takes about half a second.",
+     "start": 327.652,
+     "end": 340.984
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "start": 341.384,
+   "end": 354.636,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And jumping? Don't. To escape from Dimorphos, you only need to go about nine centimetres a second. That's much, much slower than you walk. One hop, and you'd sail off the asteroid forever.",
+     "start": 341.634,
+     "end": 354.136
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "start": 354.636,
+   "end": 361.591,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So you can't walk. You have to pull yourself along, hand over hand, from rock to rock, clipped to a rope.",
+     "start": 354.886,
+     "end": 361.191
+    }
+   ]
+  },
+  {
+   "id": "rubble",
+   "start": 361.591,
+   "end": 380.472,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the ground isn't solid. Dimorphos is a rubble pile. It's a heap of rocks and boulders, held together by its own very weak gravity. Scientists think it formed from rubble that broke off the big asteroid. Push your hand in, and it sinks, like reaching into a bag of gravel.",
+     "start": 361.841,
+     "end": 380.072
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "start": 380.472,
+   "end": 395.61,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Now look up. The big asteroid, Didymos, fills the sky above you. And because Dimorphos is tumbling, it slowly slides and wobbles around the sky. You're going round it once every eleven hours and twenty two minutes.",
+     "start": 380.722,
+     "end": 395.21
+    }
+   ]
+  },
+  {
+   "id": "cubesats",
+   "start": 395.61,
+   "end": 408.836,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "You're not alone for long. Hera carries two little satellites of its own. One will map what the asteroid is made of. The other has a radar to look deep inside it, and it's planned to land, just like you.",
+     "start": 395.86,
+     "end": 408.436
+    }
+   ]
+  },
+  {
+   "id": "why2",
+   "start": 408.836,
+   "end": 422.263,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "All of this matters, because if a dangerous asteroid is ever found heading for Earth, we now know a spacecraft can give it a push. Find it years early, give it a small nudge, and it misses us completely.",
+     "start": 409.086,
+     "end": 421.663
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "start": 422.263,
+   "end": 432.968,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, no human has ever stood on Dimorphos. But Hera is there right now, studying it, and it will send back pictures until twenty twenty seven.",
+     "start": 422.513,
+     "end": 432.568
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "start": 432.968,
+   "end": 458.848,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "In real life, DART was built and flown for NASA by the Johns Hopkins Applied Physics Laboratory. Hera is the European Space Agency's spacecraft. One of Hera's little satellites is named after Andrea Milani, the scientist who started Europe's system for checking whether asteroids might hit Earth. And Dimorphos was discovered in two thousand and three, by Petr Pravec and his team.",
+     "start": 433.218,
+     "end": 458.448
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 458.848,
+   "end": 482.73,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So, be honest. A tumbling asteroid, where you weigh less than a paperclip, and one wrong hop sends you into space forever. Would you stay in orbit, or land on it? A, or B? Tell me in the comments. And next time, you're on the first balloon flight ever to carry passengers. A sheep, a duck and a rooster.",
+     "start": 459.098,
+     "end": 478.73
+    }
+   ]
+  }
+ ]
+}

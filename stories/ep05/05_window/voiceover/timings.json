@@ -1,0 +1,119 @@
+{
+ "seconds": 78.494,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 13.226,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, I promised myself no more plane stories, and I lied, because this one is too satisfying.",
+     "start": 0.4,
+     "end": 6.375
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So someone books a flight, and they pay extra for a window seat. Not a lot extra, but extra. They wanted that window.",
+     "start": 6.575,
+     "end": 13.226
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "start": 13.226,
+   "end": 31.635,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And a dad across the aisle leans over and asks if they'll swap, so his kid can have the window. And they say, politely, sorry, no. I paid for this seat.",
+     "start": 13.626,
+     "end": 22.634
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the dad does not take no for an answer. He calls over a flight attendant.",
+     "start": 22.834,
+     "end": 26.768
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So now the flight attendant comes and asks too. Would you mind swapping with the little one?",
+     "start": 26.968,
+     "end": 31.635
+    }
+   ]
+  },
+  {
+   "id": "receipt",
+   "start": 31.635,
+   "end": 37.41,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And they just show the flight attendant their ticket. And the receipt. Paid extra, for this exact seat.",
+     "start": 32.035,
+     "end": 37.41
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 37.41,
+   "end": 50.398,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the flight attendant apologises. To them. For the interruption. And tells the dad, nope, that swap isn't happening.",
+     "start": 37.81,
+     "end": 44.807
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he went over a stranger's head, to the crew, to get a seat he didn't pay for, and the crew said no.",
+     "start": 45.007,
+     "end": 50.398
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 50.398,
+   "end": 67.173,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And look, I get it, kids love the window. But if the window's that important, you can book the window. That's what the extra money is for.",
+     "start": 50.798,
+     "end": 58.366
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, the flight attendant handled it perfectly. They didn't make a scene, they just looked at the ticket, and that was that. The receipt did all the talking.",
+     "start": 58.566,
+     "end": 67.173
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 67.173,
+   "end": 78.494,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? You don't get to escalate to the flight attendant over a seat that was never yours.",
+     "start": 67.573,
+     "end": 72.659
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score, a six. Asking is fine. Calling the crew on someone for saying no is not.",
+     "start": 72.859,
+     "end": 78.494
+    }
+   ]
+  }
+ ]
+}

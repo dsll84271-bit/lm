@@ -1,0 +1,49 @@
+{
+ "seconds": 29.006,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "deal",
+   "start": 0.4,
+   "end": 29.162,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "When you're four, your mother wants to protect your people from the king. So she makes a deal with a demon.",
+     "start": 0.4,
+     "end": 6.34
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The magic is powerful. But it goes horribly wrong, and the king's men hunt her down.",
+     "start": 6.716,
+     "end": 12.361
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She never comes home.",
+     "start": 13.142,
+     "end": 14.36
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Start counting. Your mother is the first thing you lose.",
+     "start": 14.98,
+     "end": 18.824
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Before she's gone, she makes your father promise one thing. You will never learn magic.",
+     "start": 19.219,
+     "end": 24.777
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So he hides her trunk. And you grow up without her.",
+     "start": 25.168,
+     "end": 28.575
+    }
+   ]
+  }
+ ]
+}

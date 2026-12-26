@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:39.60,Head,,0,0,0,,HE FIGHTS THE DEVIL\NEVERY SINGLE YEAR
+Dialogue: 1,0:00:00.22,0:00:01.08,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ONCE A YEAR,
+Dialogue: 1,0:00:01.08,0:00:01.74,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU GO TO
+Dialogue: 1,0:00:01.74,0:00:02.80,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FIGHT THE DEVIL
+Dialogue: 1,0:00:02.80,0:00:03.40,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIMSELF,
+Dialogue: 1,0:00:03.40,0:00:04.06,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MEPHISTO.
+Dialogue: 1,0:00:04.06,0:00:05.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOR YOUR MOTHER'S
+Dialogue: 1,0:00:05.26,0:00:05.65,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SOUL.
+Dialogue: 1,0:00:06.09,0:00:06.81,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND ONCE A
+Dialogue: 1,0:00:06.81,0:00:07.20,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YEAR,
+Dialogue: 1,0:00:07.20,0:00:07.86,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU LOSE.
+Dialogue: 1,0:00:08.79,0:00:09.87,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}UNTIL ONE YEAR,
+Dialogue: 1,0:00:09.87,0:00:10.94,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU BRING HELP.
+Dialogue: 1,0:00:10.94,0:00:12.02,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOCTOR STRANGE,
+Dialogue: 1,0:00:12.02,0:00:13.50,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE SORCERER SUPREME.
+Dialogue: 1,0:00:13.50,0:00:14.31,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE OWES YOU
+Dialogue: 1,0:00:14.31,0:00:14.91,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A FAVOR.
+Dialogue: 1,0:00:15.30,0:00:15.93,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TOGETHER,
+Dialogue: 1,0:00:15.93,0:00:16.69,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU GO DOWN
+Dialogue: 1,0:00:16.69,0:00:17.39,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INTO HELL.
+Dialogue: 1,0:00:17.39,0:00:18.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND YOU FIND
+Dialogue: 1,0:00:18.21,0:00:18.53,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HER.
+Dialogue: 1,0:00:19.18,0:00:20.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT YOUR PLAN
+Dialogue: 1,0:00:20.13,0:00:21.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ONLY WORKS ONE
+Dialogue: 1,0:00:21.15,0:00:21.49,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAY.
+Dialogue: 1,0:00:21.49,0:00:22.71,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU OFFER STRANGE
+Dialogue: 1,0:00:22.71,0:00:23.52,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO TAKE HER
+Dialogue: 1,0:00:23.52,0:00:24.00,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PLACE.
+Dialogue: 1,0:00:24.45,0:00:25.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND YOUR MOTHER
+Dialogue: 1,0:00:25.45,0:00:26.45,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IS SO DISGUSTED
+Dialogue: 1,0:00:26.45,0:00:27.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BY WHAT HER
+Dialogue: 1,0:00:27.21,0:00:28.21,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SON HAS BECOME,
+Dialogue: 1,0:00:28.21,0:00:29.15,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE'S TOO PURE
+Dialogue: 1,0:00:29.15,0:00:29.84,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO STAY IN
+Dialogue: 1,0:00:29.84,0:00:30.22,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HELL.
+Dialogue: 1,0:00:30.86,0:00:31.63,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE'S FREE.
+Dialogue: 1,0:00:31.63,0:00:32.47,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THE LAST
+Dialogue: 1,0:00:32.47,0:00:33.44,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THING SHE EVER
+Dialogue: 1,0:00:33.44,0:00:34.35,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FEELS FOR YOU
+Dialogue: 1,0:00:34.35,0:00:34.93,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IS HATE.
+Dialogue: 1,0:00:35.61,0:00:36.53,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU JUST LOST
+Dialogue: 1,0:00:36.53,0:00:37.25,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HER TWICE.
+Dialogue: 1,0:00:37.76,0:00:38.56,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU DECIDE IT
+Dialogue: 1,0:00:38.56,0:00:39.37,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS WORTH IT.
+Dialogue: 2,0:00:39.60,0:00:42.20,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:39.60,0:00:42.20,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF YOU WERE BORN\NAS DOCTOR DOOM?

@@ -1,0 +1,106 @@
+{
+ "seconds": 62.046,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "deal",
+   "start": 0.4,
+   "end": 25.125,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Only one outlet wrote this one up, so take it as the poster told it.",
+     "start": 0.4,
+     "end": 4.368
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So this woman is moving into a shared house. And she's allergic to grass. Like, properly allergic.",
+     "start": 4.904,
+     "end": 11.364
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So before she moves in, they all agree. She doesn't have to mow the lawn. Fine. Easy.",
+     "start": 11.93,
+     "end": 17.764
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But then her housemates keep pushing. Come on, just do it. Are you even really allergic?",
+     "start": 18.387,
+     "end": 24.442
+    }
+   ]
+  },
+  {
+   "id": "pillow",
+   "start": 25.125,
+   "end": 45.203,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And one of them decides to prove she's faking.",
+     "start": 25.125,
+     "end": 27.633
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So they secretly put grass\u2026 inside her pillow.",
+     "start": 28.195,
+     "end": 30.763
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And of course, she gets sick. Because she was telling the truth the whole time.",
+     "start": 31.917,
+     "end": 36.775
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the line from her post that every headline used? Watched me suffer for weeks.",
+     "start": 37.42,
+     "end": 42.45
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Weeks.",
+     "start": 43.547,
+     "end": 44.17
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 45.203,
+   "end": 48.301,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she packed up, and moved out.",
+     "start": 45.203,
+     "end": 47.454
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 48.301,
+   "end": 62.279,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score? Ten. Testing someone's allergy on them, in their own bed, is genuinely scary.",
+     "start": 48.301,
+     "end": 54.469
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Okay, something weird now. But in a good way. A guy buys a house\u2026 and there's something buried in the backyard.",
+     "start": 55.106,
+     "end": 61.616
+    }
+   ]
+  }
+ ]
+}

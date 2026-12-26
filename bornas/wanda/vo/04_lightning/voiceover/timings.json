@@ -1,0 +1,98 @@
+{
+ "seconds": 49.393,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "bully",
+   "start": 0.4,
+   "end": 25.525,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "School is rough. There's one kid who picks on you every single day.",
+     "start": 0.4,
+     "end": 5.175
+    },
+    {
+     "who": "NARRATOR",
+     "text": "One day it goes too far. You end up hurt, alone, on the ground.",
+     "start": 5.54,
+     "end": 10.074
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And a woman in red kneels down next to you.",
+     "start": 10.557,
+     "end": 13.415
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She puts her hand on you, and the pain just\u2026 stops.",
+     "start": 13.784,
+     "end": 17.132
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She tells you to stand up for yourself. And then she's gone.",
+     "start": 17.489,
+     "end": 21.113
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You have no idea who she was.",
+     "start": 21.631,
+     "end": 23.781
+    },
+    {
+     "who": "NARRATOR",
+     "text": "She does.",
+     "start": 24.088,
+     "end": 24.882
+    }
+   ]
+  },
+  {
+   "id": "spark",
+   "start": 25.525,
+   "end": 49.475,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "The next time the bully goes after a smaller kid, you stand between them.",
+     "start": 25.525,
+     "end": 29.934
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And lightning comes out of your hands.",
+     "start": 30.283,
+     "end": 32.453
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You scare everyone in that schoolyard. Including yourself.",
+     "start": 32.812,
+     "end": 36.004
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And slowly, you figure out how it works. You say what you want, out loud, over and over. And the world does it.",
+     "start": 36.393,
+     "end": 43.513
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You can fly. Throw lightning. Teleport.",
+     "start": 43.906,
+     "end": 46.931
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And you still have homework.",
+     "start": 47.338,
+     "end": 48.962
+    }
+   ]
+  }
+ ]
+}

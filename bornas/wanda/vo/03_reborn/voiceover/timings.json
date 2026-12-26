@@ -1,0 +1,55 @@
+{
+ "seconds": 33.962,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "kaplan",
+   "start": 0.4,
+   "end": 34.06,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Years later, in New York City, a baby boy is born.",
+     "start": 0.4,
+     "end": 4.34
+    },
+    {
+     "who": "NARRATOR",
+     "text": "His dad, Jeff, is a heart doctor. His mom, Rebecca, is a psychologist. They name him Billy. Billy Kaplan.",
+     "start": 4.74,
+     "end": 12.364
+    },
+    {
+     "who": "NARRATOR",
+     "text": "That baby is you.",
+     "start": 12.762,
+     "end": 14.163
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Somehow, a piece of you survived the devil. And it found its way into a brand new life.",
+     "start": 14.756,
+     "end": 20.342
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You don't remember any of it. You just grow up. A nerdy kid with comic books, superhero posters, and way too many opinions about the Avengers.",
+     "start": 20.716,
+     "end": 29.317
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Your favorite heroes? The Avengers.",
+     "start": 29.675,
+     "end": 32.366
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Of course.",
+     "start": 32.662,
+     "end": 33.531
+    }
+   ]
+  }
+ ]
+}

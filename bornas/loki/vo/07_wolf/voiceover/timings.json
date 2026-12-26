@@ -1,0 +1,104 @@
+{
+ "seconds": 60.31,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "pup",
+   "start": 0.4,
+   "end": 29.987,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then there's Fenrir.",
+     "start": 0.4,
+     "end": 1.939
+    },
+    {
+     "who": "NARRATOR",
+     "text": "The gods don't throw him anywhere. He's too dangerous to let out of their sight. So they raise him in Asgard.",
+     "start": 2.222,
+     "end": 9.117
+    },
+    {
+     "who": "NARRATOR",
+     "text": "You finally meet one of your siblings. And he's a puppy.",
+     "start": 9.462,
+     "end": 13.098
+    },
+    {
+     "who": "NARRATOR",
+     "text": "A big, clumsy, happy puppy, who just wants someone to play with.",
+     "start": 13.455,
+     "end": 17.712
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But the gods are scared of him. Only one of them is brave enough to feed him. Tyr. The god of war.",
+     "start": 18.074,
+     "end": 24.9
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Tyr brings him meat every day. Tyr is his only friend.",
+     "start": 25.31,
+     "end": 29.42
+    }
+   ]
+  },
+  {
+   "id": "grows",
+   "start": 29.987,
+   "end": 60.535,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Then Fenrir starts to grow.",
+     "start": 29.987,
+     "end": 32.087
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every single day, he's bigger. Bigger than a horse. Bigger than a house.",
+     "start": 32.363,
+     "end": 37.272
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the prophecy says one day, he'll kill Odin.",
+     "start": 37.621,
+     "end": 40.595
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So the gods make a chain. They call it Leyding, and they make it a game. Can you break it, Fenrir?",
+     "start": 41.041,
+     "end": 47.713
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He breaks it with one stretch.",
+     "start": 48.071,
+     "end": 49.945
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So they make a chain twice as strong. Dromi.",
+     "start": 50.218,
+     "end": 53.202
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He breaks that too.",
+     "start": 53.515,
+     "end": 54.701
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And everyone's smiling. But you can see it in their eyes. They're not playing anymore.",
+     "start": 54.984,
+     "end": 59.879
+    }
+   ]
+  }
+ ]
+}

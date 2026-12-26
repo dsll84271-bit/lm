@@ -1,0 +1,43 @@
+{
+ "seconds": 31.607,
+ "voice": "bella E_natural (Qwen3-TTS)",
+ "shots": [
+  {
+   "id": "who",
+   "start": 0.4,
+   "end": 31.889,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Your father is Loki. And he isn't a god. Not really.",
+     "start": 0.4,
+     "end": 4.543
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He's the son of two giants. Farbauti and Laufey. The gods' oldest enemies.",
+     "start": 4.924,
+     "end": 10.891
+    },
+    {
+     "who": "NARRATOR",
+     "text": "But somehow, your father lives in Asgard anyway. He eats at Odin's table. He drinks from Odin's cup.",
+     "start": 11.217,
+     "end": 18.463
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He's handsome. He's clever. And he lies the way other people breathe.",
+     "start": 18.877,
+     "end": 23.555
+    },
+    {
+     "who": "NARRATOR",
+     "text": "When the gods get into trouble, it's usually because of your father. And when they get out of it\u2026 that's usually because of him too.",
+     "start": 24.033,
+     "end": 31.176
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "seconds": 40.421,
+ "shots": [
+  {
+   "id": "hello",
+   "start": 0.0,
+   "end": 40.421,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Hi. Get comfy, turn the lights down, and get ready to drift off.",
+     "start": 0.7,
+     "end": 6.409
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Tonight I've got fifty-three Reddit stories for you. Liars, mothers-in-law, wedding disasters, and a few that are just really, really strange. Like a dentist who found a jaw in his parents' floor.",
+     "start": 6.909,
+     "end": 24.835
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Every villain still gets an audacity score out of ten. But tonight, you're allowed to fall asleep before you hear it.",
+     "start": 25.335,
+     "end": 34.456
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So put the game on, close your eyes if you want to, and let's start.",
+     "start": 34.956,
+     "end": 40.421
+    }
+   ]
+  }
+ ]
+}

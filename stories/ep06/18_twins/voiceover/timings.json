@@ -1,0 +1,106 @@
+{
+ "seconds": 73.833,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 19.068,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, last story, and I saved a happy one for the end. Because after tonight, we all need it.",
+     "start": 0.4,
+     "end": 5.816
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So a woman has an elderly neighbour. And he has a dog. And some days, he is lovely. He's friendly, he says hello, he's the nicest man on the street.",
+     "start": 6.016,
+     "end": 14.548
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then the next day, he scowls at her. Grumpy. Like he's never seen her before.",
+     "start": 14.748,
+     "end": 19.068
+    }
+   ]
+  },
+  {
+   "id": "years",
+   "start": 19.068,
+   "end": 28.262,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this goes on for years. Nice one day, rude the next. And she's trying to work out what she did. Is it me? Did I park in the wrong spot? Is he okay?",
+     "start": 19.468,
+     "end": 28.262
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 28.262,
+   "end": 44.006,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then one day, the truth came out.",
+     "start": 28.662,
+     "end": 30.551
+    },
+    {
+     "who": "NARRATOR",
+     "text": "They're twins. Identical twin brothers, living next door. One of them is lovely, and one of them is grumpy.",
+     "start": 30.751,
+     "end": 36.917
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And they have identical dogs.",
+     "start": 37.117,
+     "end": 38.77
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she added, \"For the record, they also dressed in nearly identical matching outfits.\"",
+     "start": 38.97,
+     "end": 44.006
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 44.006,
+   "end": 63.482,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "I'm sorry, the matching outfits are sending me. Like, they had to know. You can't be identical twins, with identical dogs, dressed the same, and not realise you're confusing the whole street.",
+     "start": 44.406,
+     "end": 55.315
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And the poor grumpy one has probably been getting waved at by a stranger for years, going, who is this woman, and why is she so friendly?",
+     "start": 55.515,
+     "end": 63.482
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 63.482,
+   "end": 73.833,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "No villain, so it's a crazy score. And it's a seven. No betrayal, no secret family, no fake keys. Just two men, two dogs, and one very confused neighbour.",
+     "start": 63.882,
+     "end": 73.833
+    }
+   ]
+  }
+ ]
+}

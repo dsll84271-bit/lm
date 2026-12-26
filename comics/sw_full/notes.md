@@ -1,0 +1,244 @@
+# Secret Wars full video: page notes (reader page counter -> story)
+Chapter A ("Page x/100", Secret Wars 2015 #1 continued):
+- 2599 p17: Cyclops "Landfall, I need a little more time"; Iron Man/Captain Marvel fight; Guardians (already in prototype)
+- 2600 p18: Hulk(Amadeus Cho)/She-Hulk/Colossus/Nightcrawler attack the Ultimate Triskelion/City; BOOM, Stark lost the Six
+- 2601 p19: City still standing; "launch your doomsday worldkiller weapon"
+- 2602 p20: Maker: "This was always how it was going to end... let me show you what I'll build on your ruins"; City explodes? Children of Tomorrow
+- 2603 p21: Brooklyn Bridge; pink temporal dome opening; Maker+Namor? (Maker & Black Swan?) "launch our doomsday weapon, send our children"
+- 2604 p22: City (Maker's dome) opens, ships launch; Miles Morales "What the..."
+- 2605 p23: second attack; Black Bolt, Medusa, Sam Wilson Cap: "who are these guys?"
+- 2606 p24: Kingpin's end-of-world party email; Punisher "what am I gonna do with all these bullets"
+- 2607 p25: Baxter Building courier shot down, "lost the Resurrection Team"; Reed/T'Challa + Eden (Manifold) option two
+- 2608 p26: Cyclops grabs the Phoenix egg "Remember me? Remember how this feels?"
+- 2609 p27: Cyclops-Phoenix "It's love." Guardians fall; Quill vanishes (?)
+- 2610 p28: Thor/Storm/Spider-Man/Captain Marvel/Iron Man glow (taken by Manifold?); "We're out of time", Eden stays
+- 2611 p29: Life raft away; Thanos vs Maker: "some things refuse to die"; "you can't kill an idea"
+- 2612 p30: Cyclops Phoenix "resurrected... reborn into a different form" - aboard life raft: Spidey, Thor, Thing, Cyclops, Captain Marvel, Star-Lord
+- 2613 p31: life raft interior: Reed, T'Challa, Franklin/Valeria, Sue, Thing, Brainstorm kids; "92% safety threshold"
+- 2614 p32: raft hit, hull breach (KRAKOOM)
+- 2615 p33: carrier section lost (Sue + kids), Sue holds a force bubble; Reed: drop the shield so I can pull them in
+- 2616 p34: countdown 5..4..3..2..1, Sue screaming
+- 2617 p35: Reed's arm reaches, section splinters: "NOOOO" - Sue, Franklin, Valeria, Thing lost. (#1 ending)
+- (2618-2622 tiny files = p36-41, probably white end pages / #2 cover; check later)
+#2 (Battleworld):
+- 2623 p42: Thor Corps test: young men pull a hammer, "God measures us all"
+- 2618 p36: white page, the two Earths collide and shatter; Reed caption "you have children... now I have lost everything"; "My entire life I believed in better days ahead"
+- 2619 p37: white page, blank-white Doom mask; "I believed in tomorrow... but now the walls have fallen. I have been overrun." (END OF THE MULTIVERSE - huge beat)
+- 2624 p43: boy lifts the hammer: "It is an awakening." "I... I did it."
+- 2625 p44: "JUSTICE!" Thor Corps cheer; "we Thors are the law, as the All-Father intended"
+- 2626 p45: giant Doom face statue in the hall; Thors kneel "until the end of days we labor to keep His peace"  <-- GOD DOOM REVEAL
+- 2628 p47: DOOMGARD. new Thor from Higher Avalon; "tell us the story"
+- 2629 p48: creation myth: "There was nothing. Followed by everything... God Doom created the light."  <-- great
+- 2630 p49: "He raised up a land, the world, and upon it set his kingdoms"; borders, barons; "Doom demands order"; flying Doomgard castle
+- 2631 p50: Kingdom of Utopolis, Minister Powers (Alex Power) investigates a dig - "it wasn't an earthquake"
+- 2632 p51: gravity reverses through the hole
+- 2633 p52: Dragon Man/Alex: "megatons of evidence this world is not natural... a composite"
+- 2634 p53: buried Thing-shaped rock (Ben Grimm's face = the Shield wall?) "fabricated exotic matter"; "dig it"
+- 2635 p54: they dig out a buried ship - the LIFE RAFT. "Dig it out."
+- 2636 p55: Thor-chariot tour: ~100 kingdoms, Doomstadt/Castle Doom; Baron James Braddock (Captain Britain) of Higher Avalon
+- 2637 p56: Bar Sinister, Mr Sinister on throne "Ah, the law. How very trashy."
+- 2638 p57: Sinister summoned for "crime of discord", teleported by Thor lightning to Doomstadt
+- 2639 p58: World-eating Sentinel (Human Torch? no: Galactus-Sentinel) guards Castle Doom; High Court; GOD DOOM on throne in Yggdrasil the World Tree; Sheriff Strange, Valeria at his side
+- 2640 p59: Stephen Strange = Sheriff of Agamatto, "right hand of Doom... I am the law"; Sinister charged with discord, allied with Hyperion of Utopolis
+- 2641 p60: kingdoms: Egyptia, Apocalypse's Horsemen, Madelyne Pryor (AVOID top-right panel: revealing outfits); Lady Meggan with child
+- 2642 p61: Strange finds Sinister guilty; Sinister demands trial by combat vs Brian Braddock
+- 2643 p62: stun sticks duel, Sinister roars
+- 2644 p63: WHAAM Brian decapitates? Sinister "came asunder", head talks "consider my thirst" (AVOID mid-right panel cleavage)
+- 2645 p64: Sinister kills? Brian down; Sinister taunts about Meggan's child
+- 2646 p65: Doom raises a glowing finger: "All of you... on your knees." Everyone kneels at Yggdrasil throne  <-- GREAT
+- 2647 p66: Doom asks Jamie about the Silent Chambers (heretics plotting to cast him down); "I find you at fault. Doomed."
+- 2648 p67: Doom: pull the entire house down... SUSAN (Sue is Doom's WIFE!) "Victor." "Mercy." "Yes, Susan. Of course."  <-- HUGE TWIST
+- 2649 p68: Brian made Baron; Jamie sent to the Shield; Valeria: "I need to speak with the Sheriff"
+- 2650 p69: Valeria (Doom's daughter, the Foundation) & Strange (the Law); "science called discovery, religion called Doom"; Minister Powers found something
+- 2651 p70: Galactus-Sentinel at Castle Doom; Valeria: object's carbon dating predates "the creation" -> heretical; Strange: "this is schism... I am invoking quarantine"
+- 2652 p71: THE SHIELD: 250 ft tall, 16,000 miles long, built by God Doom's own hands; Jamie Braddock sentenced to be thrown over
+- 2653 p72: "no great men above reproach, just God and his whims"; Jamie jumps into the Deadlands
+- 2654 p73: Deadlands: zombie Venom "I'm keepin' your brains"
+- 2655 p74: "the horror beyond the wall: the Deadlands"; Jamie fights zombies
+- 2657 p75: Shield also holds back the Annihilation Wave and the Ultron AI; Thors guard it
+- 2658 p76: Castle Doom; Strange: Jamie "died well"; "it was the will of God, who are we to question"
+- 2659 p77: Strange to Thor captain: "schism... a breach, must be contained", object quarantined
+- 2660 p78: "God, he fears the loss of believers. Quarantine is for things that cause doubt." AIM diggers at raft
+- 2661 p79: "it is Doom and nothing threatens his reign" - the raft OPENS
+- 2662 p80: Thor speared "my goddoomed grave"; "tell the Sheriff we found DEATH here!"
+- 2663 p81: Thors slaughtered at the raft (heroes inside - Cabal/heroes waking)
+- 2664 p82: THANOS & the Cabal step out of the raft: "What is this place?"  <-- great reveal
+- 2665 p83: Cabal survived in stasis; "This is Doom's world... the High Born call it Latverion, believers God's Kingdom, everyone else... we call it..." (end of #2 page turn)
+- 2667 p85: BATTLEWORLD MAP (41 domains) - crop to map ONLY (reader comments below, avoid)
+- 2668 p87 (#3 start?): Strange briefs Doom; "You are omnipotent, not omniscient. The danger to your throne... comes from what we do not know"
+- 2669 p88: Strange: "I remember what was... you and I making all of this... I could have been God and not you." Doom: "I remember you did not WANT it"  <-- KEY Strange/Doom secret
+- 2670 p89: "you have the full favor of Doom"; Molecule Man statue/giant in garden (the power source!); "foreboding news from Doomgard"
+- 2671 p90: Strange at the raft in Utopolis: "we have fallen... something is wrong here"
+- 2672 p91: Strange's all-seeing eye: "what I see here is not of this time, not of this world... we are not alone"
+- 2673 p92: "Once every day was dark like this. Bringing order... has a high cost"; "hidden friend, come out"
+- 2674 p93: MILES MORALES hid on the raft; mentions "another world in the sky" -> Strange: "You REMEMBER?"
+- 2676 p95: Castle Doom; Sue walks with Doom; song about "the man in the sun"
+- 2677 p96: Johnny Storm defied Doom -> Sue's choice: Johnny became THE SUN; Franklin & Valeria with Galactus-Sentinel; "they worship him"
+- 2678 p97: Doom to Sue: "I am a poor god... perhaps I should have removed myself... in my perfect world, I am the one flawed thing"  <-- KEY character beat
+- 2679 p98: "all this power and still I cannot heal my face"; Sue: take off your mask; Doom shows burned face "a god with great love for his people" (scarred face - keep brief/soft zoom for ad safety)
+- 2681 p100 (end of reader vol A): Hidden Isle of Agamotto, Strange's Sanctum, "refugees from the time before"
+=== READER VOL B starts (Page N/100 resets) ===
+- 2682 B1: Strange opens the raft: Star-Lord, Thor (Jane), Captain Marvel, Spider-Man (Peter) "are we there yet?"
+- 2683 B2: Peter & Miles meet; Carol: "last thing I remember the world was ending"
+- 2684 B3: Cyclops is the PHOENIX; Reed & T'Challa alive, Reed grieving "we lost people"
+- 2685 B4: "EIGHT YEARS" in stasis; "Everything died, but in that moment God made a new world... out of the remnants of incursion points"; no one remembers; "who is this God?"
+- 2686 B5: "Doom. It's Doom, Reed. Victor saved us all." Strange found raft 3 years ago, hid it; "he is very, very good at playing God"  <-- KEY
+- 2687 B6: Cabal campfire in Utopolis wasteland; "the sun is orbiting this planet"
+- 2688 B7: Thanos: "the answers will find us... because..."
+- 2689 B8: "...I am looking up." Army of Thors descends on Thanos  <-- splash
+- 2690 B10: Thor vs Thanos KRAKOOM
+- 2691 B11: Thors vs Cabal; captions: "this new world is unnatural... formed from shattered remnants of broken Earths, I watched Doom will them into singularity" (AVOID bottom-left Black Swan panel)
+- 2692 B12: Sanctum: "a place of testing... needs a god with a firm hand. Thus, Battleworld. Thus... Doom." "Long may he wear his crown." Reed: "How did it happen?"
+- 2693 B13: FLASHBACK: the Beyonders were behind the incursions; "we killed them and took their power for ourselves" (Doom + Strange + Molecule Man); "I looked into the abyss of omnipotence and ran from it. Doom did not."  <-- THE ORIGIN, KEY
+- 2694 B14: "Now he is God. Doubt him... it doesn't matter. He reigns." bits of New York, Wakanda remain
+- 2695 B15: Phoenix-Cyclops: "if you were playing God and the world you want is not the one you have... burn it down and raise something better?"
+- 2696 B16: Utopolis: Thors losing to Cabal; Beta Ray Bill-type Thor "prays" to God
+- 2697 B17: Castle Doom; Thor prays to "All-Father"; Doom hooded white robes on throne; Valeria; "I judge things with my own eyes"
+- 2698 B18: AVOID top panel (Susan rear view, tight suit). Doom teleports to the fight (bottom panel ok)
+- 2699 B19: Valeria analyzes; "I see gnats"; Sue: "reconsider intervening?" "That won't be necessary, Susan. Look... Stephen has arrived."
+- 2700 B20: "call them VARIABLES" (Loki-fan term); "something disquieting and familiar"
+- 2701 B21: Doom: "I spent years looking in every corner of every kingdom for some version of you... and now here you are." to Sue: "I will return shortly" WHOUUMFFF teleport  <-- great
+- 2702 B22: Doom arrives on battlefield: "RICHARDS." Reed: "It really is you, isn't it, Victor? ...a world where there should be nothing. Look at what you've made."  <-- KEY confrontation
+- 2703 B23: Doom: "I saved the unsavable in the face of total annihilation." "A throne was my birthright. I've placed myself a good bit higher." Thanos doubts; Doom: "I AM GOD."  <-- KEY (eye close-up)
+- 2704 B24: Doom blasts them all; "while I am mighty, I am also merciful... bend your knee... Believe in me, for this world is MINE." Phoenix-Cyclops: "I do not need your mercy... things change, they evolve"
+- 2705 B25: Cyclops (Phoenix) burns Doom's face: "I am the future here in the present... this planet is ours"
+- 2706 B26: Doom grabs Cyclops: "That future you speak of is a dream, boy. And the dream..." Strange to T'Challa "remember this"
+- 2707 B27: CRACK: "...the dream is over." Doom snaps Cyclops' neck (implied; keep brief, no gore). Strange scattered the others "to the wind" to save them
+- 2708 B28: "Call them back." "No." "You will not test me, Stephen." Strange: "how hard will Reed try when he finds out you stole his entire LIFE? ...Even with all this power, you're still afraid of him." "I think you should be."  <-- KEY
+- 2709 B29: ZZZNNKT: Doom kills Strange (energy blast, no gore). Doom's eyes after  <-- KEY (end of #3)
+- 2710 B31 (#4 open): funeral at Strange's sanctum; Thors line the path; "Before the world there was the ether... only God Doom and his first disciple Stephen Strange"
+- 2711 B32: Strange statue; "If Valhalla is for the brave..." (AVOID Franklin rear top-right; crop)
+- 2712 B33: Franklin: "I'm sorry you died, Mister Strange... when we find who did this I'm gonna mash them" (dramatic irony; Doom stands silent)  <-- great
+- 2713 B34: Doom: "the high cost of living is death... we all deserve better." Valeria: "why aren't they dead? who escapes the judgment of God?"
+- 2714 B35: Doom: "I just might break the world... undying love and eternal patience are not the same thing, child." "Then find them."
+- 2715 B36: Doom alone at Strange's statue: "Damn you, Stephen." walks into a hidden stair
+- 2716 B37: Molecule Man's quiet place (warm white): "find the quietest place in the world... our ears lie so much"; flashback Doom grabs Strange
+- 2717 B38: Molecule Man upside down: "a disturbance in the world... we have the appearance of peace... it all might fly apart" "Did you bring me something to eat?" Doom: "Stephen Strange is dead."
+- 2724 B39 (NOTE 2718-2723 not in Drive): Owen: "was it cancer?" Doom: "His DOUBT killed him." "In the beginning it was just you and them." BEYONDERS: "omnipotent, more curious than a cat... built whole universes"
+- 2725 B40: Beyonders got bored, loved death; made Owen "a bomb built to destroy a universe"... the same person across all reality; "they made you a man, they gave you CHOICE"; "my choice was YOU"  <-- KEY lore
+- 2726 B41: "we had to kill me, lots of me's"; Black Swans religion; "so we got tricky"; "that's when Stephen joined us, right before the end" (AVOID top-right Black Swans panel)
+- 2727 B42: "a better bomb, a better me" (many Owens); Beyonders: "WE ARE BEYOND... who dares stand before us?" Doom's eye: "I. DOOM."  <-- KEY splash
+- 2728 B43: "destroy them... steal their power... store it someplace safe"; "Molecule Man will serve as a conduit... how do you choose what lives and dies?" Strange: "too much"; "YOU have to do it."
+- 2729 B44: Owen: "you reek of shame, God"; Doom: "He left me no choice." Owen: "you've started something... an unraveling... if we kiss God Doom goodbye, say farewell to this world"
+- 2730 B45: Future Foundation / Dept of Science; Valeria: "God has a job for us... and when I say God, I do mean Daddy" (find the rebels)
+- 2731 B46: God-particles detection; "Doom stuff" radiates from Castle Doom
+- 2732 B47: Strange's power read as an "absence of Doom"; spiked yesterday when rebels disappeared
+- 2733 B48: rebels hiding across domains: Doomgard (Thors drinking), Egyptia (Namor), Bar Sinister, Doomstadt; "we're going to take this all the way to the end of the line"
+- 2734 B49: Valeria: "I want to know what really happened... who these people are... what they're capable of" (Thanos, Cabal)
+- 2735 B50: THE SHIELD; Thanos: "we have to find out what they want... and why it scares God so badly"  <-- good chapter button
+- 2737 B53 (2736 tiny/skipped = B51-52): Castle Doom: "my world is in disarray... open rebellion in several kingdoms; my Thors grow weary"; captured Corvus Glaive + Proxima in tanks
+- 2738 B54: Black Swan (AVOID: revealing outfit; crop to Doom/Valeria only)
+- 2739 B55: "We have no idea where they are... what they're doing." (AVOID top-right rear Black Swan panel)
+- 2740 B56: Foundation; Valeria feels lied to ("spiders in my head")
+- 2741 B57: source of Doom's power: "You're standing on it" (Castle Doom); drones running a search pattern: "somebody's looking for something"
+- 2742 B58: PROJECT 42 inside Battleworld: Reed + Maker: "the only problem is finding a way to defeat Doom" "Oh, I mean DESTROY him" Reed: "what happens to this world... we have to be concerned about what's on the other side of Doom"  <-- KEY
+- 2743 B59: Prophet's army of Doom deniers marches on the throne; "how to kill a god"; Maker: "I look at your face, which is my face, and see the age... so soft, so weak" Reed: "easy when you learn to care about things other than yourself"
+- 2744 B60: Maker shows the hologram of Doom's family (Sue, Franklin, Valeria) CLICK; Reed's shock; "how Victor came to possess such power" "Oh, a plan exists..."  <-- KEY (Reed sees Sue with Doom)
+- 2745 B61: Spider-Men at Castle Doom find trapdoor; Valeria catches them: "Is that really you, Val?" "Am I supposed to know you?"  <-- great
+- 2746 B62: Valeria to Spider-Men: drone "built by... uh, Reed Richards" "Never heard of him... tell him this is shoddy work" (KEY irony: she doesn't know her real dad). AVOID: Valeria rear-view panels; use top-right + bottom-right only
+- 2747 B63: under the statue: Molecule Man upside down: "tectonic plates... they don't BELONG together... It's going to fly apart... I'm still HUNGRY" "Hellooo, Spider-Men"
+- 2748 B64: hamburger gag (fun light beat); "you're looking for the source of Doom's power... Oh yes... you're looking at HIM"  <-- KEY reveal
+- 2749 B65: Doom's council (Sinister, Maestro, Apocalypse, Baroness Pryor); THE PROPHET's army: upper and lower kingdoms fell "ignore him at your peril". AVOID top-right panel (Baroness outfit)
+- 2750 B66: Doom: "I hold the heavens up just so the earth can tremble beneath me. Damn you again, Stephen" Apocalypse: "kill the rest"; Doom: "You do it. All of you." Sinister: "that did not go as planned"
+- 2751 B67: Bar Sinister: Captain Marvel punches Sinister (CRACK) "Let's be naughty!" (short fun beat; ok)
+- (2752 not in todo; B68 gap?) 2753 B68: HIDDEN ISLE OF AGAMOTTO; Namor + T'Challa: "you're a king of ashes now... I am king of the dead... nothing behind us, only this new world"
+- 2754 B69: Stephen left a key (Eye of Agamotto); Strange's hologram: "Greetings, traveler... the key could have only passed from my dying hand into yours"
+- 2755 B70: Strange's will: "some things, such as my knowledge of this world God Doom and I built together, will be lost forever"; SIEGE COURAGEOUS (teleport anywhere + transform the traveler); "this world has been constructed from the surviving remnants of worlds destroyed in the multiversal collapse"
+- 2756 B71: "when I found one [slice] containing all the gems, I made sure Castle Doom was built in that section" -> AN INFINITY GAUNTLET for T'Challa: "it just may be the only thing on this world with which one can smite God" (KEY SPLASH)
+- 2757 B72: Castle Doom at night: Franklin rides Galactus's hand home; Sue's bedtime story. AVOID bottom-right panel (Sue chest framing); use top + bottom-left
+- 2758 B73: Sue tells the FF story with VICTOR swapped in for Reed: "And that's when you met Dad. That's when he saved us." (KEY: Doom rewrote his own history; Sue's face looks uncertain)
+- 2759 B74: Sue's version: "when it was forged, this world was a frightening place... there was a light... it was your father. He made a world from nothing... the day the Fantastic Four died and was replaced with something better... Uncle Johnny became the sun" (KEY: the rewritten origin). Use top + middle panels; AVOID bottom (Sue rear/curves)
+- 2760 B75: Shield detention: Ben Grimm IS the Shield wall ("God needed someone to keep the nightmares out"); Thanos: "your god put you here because he fears you... just as he feared the Torch... I know a secret"
+- 2761 B76: Thanos: "where I am from you are the closest friend of Doom's greatest enemy... Doom is a petty usurper of powers far grander than himself... Doom convinced you to live on your knees... are you going to die here..." (KEY Thanos line)
+- 2762 B77: "...or are you going to STAND UP?" Ben breaks out of the Shield, RRRUMBLE (KEY SPLASH)
+- 2763 B79 (B78 not shot): THE PROPHET: "This Doom is no god... he spoke of liberty, people pulled down their idols... marched his army to Castle Doom to cast out God himself. Who is this Prophet?"
+- 2764 B80: Prophet reveal: "It's me, you idiots. MAXIMUS!" "You followed me here to certain doom... to the very end of all that is. And it's going to be so... much... fun." (fun twist; battle in mist, no gore)
+## #5 ends / #6 starts somewhere here (Prophet war)
+- 2765 B81: Doom watches the armies from Galactus's height; Sue: "you can't fight how things are, my love"; Valeria: "you're wrong, Mom. This feels different. This is something more." Doom: "Summon my Thors." AVOID top panel (Black Swan rear)
+- 2766 B82: PROJECT 42: Maker: "Maximus and his army... with one hand we distract them... we slip a small team past them to steal the most valuable thing left of the multiverse" Star-Lord pilots ("Absolutely. Probably.") Reed: "they're not MY plans at all... can you hear me, T'Challa?"  <-- KEY heist plan
+- 2767 B83: T'Challa at Wakanda's army: "if we fail, this is the end... then I will see you on the other side, my friend... death is just a different kind of journey"
+- 2768 B84: Namor + T'Challa at the Shield; Siege Courageous; T'Challa uses gauntlet bombs
+- 2769 B85: BA-BOOOM blows a hole in the Shield wall: "what is on the other side of that wall?" "THE DEAD." (KEY)
+- 2770 B86: T'Challa recruits the zombie horde: "a second chance... come with me... together we will face a false god and strike him down". AVOID: zombie faces gross-ish; keep top panel short, it's ok (no gore). Skip bottom-right (brains joke)
+- 2771 B87: zombie army chants "GLORY AND HONOR!" (use bottom crowd splash only; AVOID top-left THUNK impale panel)
+- 2772 B88: Castle Doom battle; Maximus "embrace the end!"; Sinister: "tell your clones we're switching sides" (betrayal setup). AVOID mid panel (monster maul)
+- 2773 B89: Sinister's army turns on the Goblin Queen BOOOM; Captain Marvel WHAM "this is about betrayal". AVOID (Goblin Queen outfit / downed pose) -> skip page or crop top-left only
+- 2774 B90: ZZAAAK: Sinister blasted; axe in Sinister (HURK) — VIOLENT; skip
+- 2775 B91: Apocalypse holds Sinister's severed head — SKIP (gore)
+- 2776 B92: DOOMGARD Citadel of the Thors: "the worthy"; Franklin: "the Thors have arrived"; Sue: "...but where is your host?" (good establishing splash)
+- 2777 B93: THE GREAT HALL: Thors brawl; Jane Thor: "the newcomer speaks the truth about All-Father Doom"
+- 2778 B94: Jane Thor: "You have been deceived. God Doom is not great... he is not even GOOD! Who will come with me?" -> Thors fly out (KEY SPLASH: Thors turn)
+- 2779 B95: "...so that we might smite God?" Thors attack the Barons; Doom: "I am betrayed. Again." (KEY close-up eye). AVOID bottom-left (Black Swan cleavage) -> use top splash + right eye panel
+- 2780 B96: Sinister/Apocalypse; skip (bloody)
+- 2781 B97: "For the Maestro is here": Maestro's sky-ship; "Worldbreakers... GO!"
+- 2782 B98: "BREAK THE WORLD." Hulk army SMASH (big splash; fine)
+- 2783 B99: chaos battle (AVOID: Sinister bleeding w/ arrows) — skip; use bottom ship panel only
+- 2784 B100: Star-Lord's ship flies the Project 42 team (Reed/Maker) to Castle Doom; a Hulk hits the ship; "we've lost our aft engines" (end of vol B = #6 end?)
+
+## VOL C (reader resets "Page 1/83") — final issues (#7-9)
+- 2785 C1: Maestro: "Can you see me from your castle, Doom?... I am coming for you, God..." then Ben Grimm (giant) KA-BOOM smashes the Maestro's ship: "clearly imma giant orange guy on his way to settle old scores" (great fun beat)
+- 2786 C2: Castle Doom shaken: Sue: "Oh, Ben. What are you doing?" Valeria: "I think it's too late, Mom." AVOID bottom-right (Valeria/Swan framing); use top splash + top-left Sue/Doom
+- 2787 C3: Terrax vs Galactus; Ben: "Hey dummy, I hope you like getting your butt kicked" (Ben vs Galactus-sentinel)
+- 2788 C4: Reed + Maker land in Castle Doom; Star-Lord left with ship "all alone in this creepy castle" (minor; mild language in balloon -> don't show that panel)
+- 2789 C5: Giant Ben vs Galactus (Franklin's sentinel): "You wish, squirt. Time for bed." Sue: "Franklin!... it's like a nightmare, Victor." Doom: "Grimm was the Shield... and if the Shield has fallen..." (KEY: Galactus is Franklin's)
+- 2790 C6: Doom: "Yes. Here they come..." — the Annihilation Horde pours in (Annihilus/Thanos riders). Doom teleports (ZIMM) "Victor?" — top panel has zombies (mild; ok brief)
+- 2791 C7: Franklin: "God is here--MY FATHER--and he is totally in a bad mood." Ben: "You said he's your father... you mean DOOM?" "Yeah." (KEY irony)
+- 2792 C8: Ben: "So that makes you Suzie's kid?" "Franklin von Doom" — "this just ain't gonna have a happy ending, is it?... You do whatcha gotta do, kiddo." Galactus ZZAAK blasts Ben (KEY emotional)
+- 2793 C9: Sue & Valeria: "This is some show... like theater." Val: "Do you love me more than anything? No matter what?" "You're my daughter, Valeria." "Then come with me..." (KEY: Valeria takes Sue to the truth)
+- 2794 C10: Black Swan confronts Star-Lord at the ship (AVOID: Swan outfit middle panel) -> skip or crop Star-Lord only bottom-left
+- 2795 C11: Star-Lord beaten by Black Swan (blood + outfit) -> SKIP
+- 2796 C12: "Say hello to my little friend" -> Groot seed; giant roots; "I... I..." (AVOID middle-top panel Swan) -> use bottom wide only
+- 2797 C13: "I. AM. GROOT!" World-Tree Groot explodes out of Castle Doom (KEY fun splash; safe) + Franklin: "Now this looks like trouble."
+- 2798 C14: Val leads Sue: "I think we've been lied to. For a very long time." -> finds Reed: "Hello, Susan." (KEY: Sue meets Reed). AVOID middle panel (rear view) -> use top-right faces + bottom Reed close-up
+- 2799 C15: Doom vs Annihilation Horde; Thanos: "ENOUGH!" Doom: "You have brought down the wall... for what? This?" (good)
+- 2800 C16: Doom offers Thanos Baron of the Waste; Thanos: "You are a weak god. A pretender. It is YOU who should bow before ME." Doom: "And do you have an Infinity Gauntlet now?" Thanos: "I do not... yet I remain Thanos." (KEY face-off)
+- 2801 C17: Doom crushes Thanos (HURK; skeleton = Thanos killed) "That appears... untrue." AVOID bottom (bloody skull) -> use top panel + implied (KEY: Doom kills Thanos)
+- 2802 C18: Annihilus told to "devour them"; FWASSSH — Captain Marvel: "What now?" "There's something coming through!" (golden Siege gate opens)
+- 2803 C19: Doom: "No." The dead pour through the gate; AVOID zombie crowd close; use top Doom eye panel + "VICTOR!" panel
+- 2804 C20: KEY SPLASH: Black Panther w/ Infinity Gauntlet + Namor walk out of the light: "Your reign is over... and it ends with us." (BEST shot in the book)
+- 2805 C21: Doom: "You orchestrated this, didn't you?" Namor: "It's over, Victor." Doom offers New Atlantis/Wakanda; T'Challa: "A fake kingdom, on a manufactured world... raising a new Wakanda requires a vision you just don't possess." Doom: "The fallen king of Wakanda... reborn as a messiah?" AVOID top-left zombie inset
+- 2806 C22: Namor: "I always assumed everyone would prefer it be ME this time." Doom: "You thought wrong." T'Challa: "Goodbye, Victor." (crop out zombie on right of mid splash)
+- 2807 C23: Namor smashes Doom (KRSSHH) with Siege trident; "It can't be that easy." "It won't be." Doom: "That. Hurt."
+- 2808 C24: T'Challa blasts Doom with the Gauntlet; Doom: "pain often brings clarity... you have my full attention." "Good. Then let's get started." Doom: "Let us finish this... and do so as GODS..." battle "on the earth, in the sky, and the heavens above" (KEY: Gauntlet vs God)
+- 2809 C25: Sue meets Reed: "YOU! I remember you... You murdered Stephen Strange." Reed: "It was Doom." "You mean God." "I mean VICTOR." (KEY face close-up)
+- 2810 C26: Maker/Reed attack: "however well-intentioned this world of his is, I mean to put things back the way they are supposed to be... end this charade." Reed: "This is not the life we are supposed to have. Not Val. Not me. And certainly not you, Susan." "Who are you? Really?" "My name is Reed Richards... and I'm the one who fixes things." (KEY line)
+- 2811 C27: Panther vs Owen's Battleworld? Reed & Maker reach Molecule Man ("Owen"): "Find the quietest place... you can hear the screaming." Owen: "Did you bring me something to eat, Reeds?" (KEY: reaching the battery)
+- 2812 C28: "So this is the battery? The repository for all of Doom's power?" "Yes." Maker: "please excuse us for a moment" — Maker traps Reed in a temporal bubble with... (KEY twist setup: Maker betrays)
+- 2813 C29: Maker betrays Reed: "I could apologize for this betrayal... who's interested in a weepy god? ME." Owen kills/slices the Maker (HURK; "holistically enjoy pizza... comes in slices") — AVOID last panel (dismemberment); ok top panels. KEY: Maker wants to be god, Owen stops him
+- 2814 C30: Owen: "Reed. You better buck up, cowboy... he's going to be here soon." Doom CRUNCHES the Gauntlet on T'Challa: "Now we're done... What have you gained? NOTHING." (KEY) AVOID bottom-right (bloody T'Challa face)
+- 2815 C31: Doom: "Why are you smiling at me, T'Challa?" T'Challa: "Because we were biding time... reeks of machination." Doom: "This is all a distraction." Doom teleports to the quiet place (light beam). AVOID T'Challa bloody panel; use Doom eye + wide
+- 2816 C32: Doom arrives; Sue & Val there: "Is it true, Victor? Is all of it true?" Doom: "Trust me as you always have--" Sue: "Like Stephen trusted you?" "I'm sorry, Susan. I tried." (KEY heartbreak) AVOID rear-view panels; use Doom face top-left, Sue mid-left
+- 2817 C33: Doom vs Reed at the battery: "RICHARDS! you're a meddler." Reed: "I came to convince Owen there's a better solution than you." Doom: "I saved millions, Reed... You couldn't even save your family." Reed: "How dare you." Doom: "I dared to choose... and now I'll choose for you as well." SNAP (KEY)
+- 2818 C34: Owen (Molecule Man) removes Doom's power: "Did you bring me something to eat, Victor? No. Then that makes the two of you EQUAL." Reed charges RRAARR: "Fair's fair, right?" "Things aren't so easy when you're not omnipotent, are they?" (KEY TURN: powers stripped)
+- 2819 C35: Reed vs powerless Doom (stretch fight): Doom: "I have ALWAYS had power, Reed. Nothing has ever been easy. The first thing I offered was salvation." Reed: "You made yourself God and the first thing you did was replace me. YOU STOLE MY FAMILY." (KEY)
+- 2820 C36: Checkerboard Doom/Reed face mosaic: "They chose ME... she believed." "Can't you accept that I have done good things here?" Reed: "You closed your hands around everything that was left and called it YOURS... so afraid of losing the things you've saved that you hold them too tight." "A tree is just a seed in its realized state." Doom: "This is what always causes your fall, Reed. Abandoning the good because you desire the perfect." (KEY SPLASH: thematic core)
+- 2821 C37: Doom: "You think you are better than I am." Reed: "No, Victor... I've always believed you could be better than what you are." Doom: "If you had this power, you think you could have done so much better... Don't you? DON'T YOU?!" (KEY: the question)
+- 2822 C38: Reed: "Yes. And we both know it, don't we?" Doom: "Yes. Damn you... NOW DIE!" Owen: "Okay, then. If you both agree..." Doom: "Wait. No..." (KEY: Doom admits Reed would do better -> Owen gives Reed the power) [mild "damn" — say it in narration as "curses him"]
+- 2823 C39: BA-DA-DOOOM: Battleworld explodes / cracks from orbit (KEY splash: end of Battleworld)
+- 2824 C40: T'Challa in the white-out holding the Gauntlet; the gems... fading (transition to epilogue)
+(C41 IMG_2825 skipped as tiny/missing)
+## EPILOGUE (the new 616)
+- 2826 C42: T'Challa's gauntlet gem: "It worked... the Sundiata code... a hidden cipher... passed down through blood." WAKANDA: kids at an obelisk "so we remember where we came from..."
+- 2827 C43: obelisk -> star map: "twelve planets. It's not ours." "But it is where you are headed." T'Challa: "Congratulations, Makers... finest of your generation." (note: young Wakandan "Makers" — contrast w/ the evil Maker)
+- 2828 C44: T'Challa: "Pride, not shame... great societies are crumbling... all eyes turn to you, our children, to build us something better." M23-671A, "Your prize... are the stars themselves." (Use top-right + mid-left)
+- 2829 C45: Wakandan rocket launch (RRRUUMM): "Some people see the future sooner than others... we will drag mankind to the stars on the back of Wakandan science. Step by step." "Our alpha flight." (KEY hopeful splash)
+- 2831 C47: NEW YORK CITY: Miles on a rooftop; upside-down Owen (Molecule Man): "Hey little spider person... Thanks for the burger... I owe you one." (Owen thanks Miles -> that's why Miles' world/family survives in 616) (KEY)
+- 2832 C48: Miles + Peter Parker on rooftop: "What did you tell your mom?... Studying with a friend." "You wanna go beat up some bad guys, Spider-Man?" (KEY: Miles now in main universe; his mom alive)
+- 2833 C49: Peter + Miles swing through NYC (beautiful splash). Miles' inset line has mild language -> crop to the swing only. (KEY visual)
+- 2834 C50: Valeria explains: "Owen... a human repository of unlimited power... has to be directed by an individual. In this case, Dad... Franklin is a universal shaper. A dreamer." Sue + Val + Future Foundation in a cosmic void. (KEY: how the multiverse is rebuilt)
+- 2835 C51: Franklin dreams up worlds ("For UNIVERSES, Mom!"); Reed uses Owen's power to spin them into reality; "slice off a bit of Owen... an anchor... make the Molecule Man better. Whole." "Healing him." Sue: "start of what we're doing... catalogued, recorded, EXPLORED." (KEY)
+- 2836 C52: Sue: "Lewis and Clark, except for all of existence." Val: "...if Lewis and Clark were also creating the land." Future Foundation kids (Bentley, Dragon Man, Onome, etc.)
+- 2837 C53: Sue+Reed embrace before a cosmic swirl: "This sure is something." Franklin: "Are we not super heroes anymore?" (KEY)
+- 2838 C54: Reed: "It's DOING good that counts... No more super heroes for a while, just science. No more Mister Fantastic, just Dad." Sue: "Still... Ben. Johnny. They can't be with us... their act isn't anywhere close to being finished." "The life raft broke... then you saved us." (KEY: why the FF vanish from 616 -> sets up Doomsday/Fantastic Four film links)
+- 2839 C55: Reed narrates: "I had some help" (Owen). "That help bought me just enough time to fix so many things I've been wrong about. I learned the difference between living and dying is managing fear. Not being so afraid of losing the things you love that you hold them too tight." Latveria castle; hooded Victor on a balcony holding his broken mask. (KEY)
+- 2840 C56: VICTOR UNMASKED, face HEALED (Reed's gift): "I used to believe in universal contraction... Well, I've changed my mind. I'm letting go. Because now I believe in expansion. I believe we endure. Don't you see? Everything lives." THE END. (KEY: final shot of the video; Doom smiling)
+## AFTER "THE END" (C57+): bonus/preview material, not Secret Wars #9 itself
+- 2841 C58: Baxter Building, Valeria: countdown 95:42:03 "in four days the world is ending" (preview story; probably skip, or tease)
+- 2842 C59: Future Foundation kids building... (preview)
+- 2843 C60: "It's a ship." (preview; this is the FF/Future Foundation ship that becomes the Raft? = backstory epilogue of the Life Raft build — could be used as a 'how the Raft got made' aside)
+- 2845 C62: (bonus/Future Foundation story) recap: "It started in secret, with the Illuminati... universes were colliding... destroying worlds!" Illuminati table splash (USEFUL for the cold open/recap: Incursions explained, clean art)
+- 2846 C63: "They all broke. They splintered... something worse took their place — the Cabal" (Thanos & Cabal; heroes fighting). USEFUL recap art.
+- 2847 C64: Valeria: "We couldn't win. So we came up with the only solution left: not losing. Which is what the Raft is for... the only hope we have left." (Life Raft origin — USEFUL)
+- 2848 C65: "FOUR DAYS LATER. INCURSION EVENT COMMENCES." Red Earth in the sky over NYC. (USEFUL for cold open: Earth-616 vs Ultimate Earth)
+- 2849 C66: Final incursion splash: all heroes vs the Ultimate Earth's fleet; Iron Man centre. Bottom half = reader comments UI -> CROP to the top art only. (KEY cold-open splash)
+## DONE: all Drive screenshots read (C67-83 not shot; bonus material only).

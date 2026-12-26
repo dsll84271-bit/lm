@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Head,Inter Display Black,88,&H00FFFFFF,&H00FFFFFF,&H002E10C8,&H002E10C8,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
+Style: Cap,Inter Display Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,330,1
+Style: End,Inter Display Black,92,&H0000D8FF,&H0000D8FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,5,60,60,0,1
+Style: End2,Inter Display Black,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:32.80,Head,,0,0,0,,MY MOM IS MARRYING\NDOCTOR DOOM?!
+Dialogue: 1,0:00:00.20,0:00:01.03,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU FIND HER
+Dialogue: 1,0:00:01.03,0:00:01.48,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THERE.
+Dialogue: 1,0:00:01.48,0:00:02.57,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU WALK TOWARDS
+Dialogue: 1,0:00:02.57,0:00:02.89,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HER.
+Dialogue: 1,0:00:03.36,0:00:04.35,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND SHE ISN'T
+Dialogue: 1,0:00:04.35,0:00:04.78,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}REAL.
+Dialogue: 1,0:00:04.78,0:00:05.84,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE'S A ROBOT.
+Dialogue: 1,0:00:05.84,0:00:06.98,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUILT BY DOCTOR
+Dialogue: 1,0:00:06.98,0:00:07.41,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOOM.
+Dialogue: 1,0:00:07.99,0:00:08.78,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO YOU GO
+Dialogue: 1,0:00:08.78,0:00:09.81,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO LATVERIA.
+Dialogue: 1,0:00:09.81,0:00:10.92,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO DOOM'S OWN
+Dialogue: 1,0:00:10.92,0:00:11.55,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CASTLE.
+Dialogue: 1,0:00:11.89,0:00:12.50,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND TO GET
+Dialogue: 1,0:00:12.50,0:00:12.93,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INSIDE,
+Dialogue: 1,0:00:12.93,0:00:14.19,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU DISGUISE YOURSELF…
+Dialogue: 1,0:00:14.19,0:00:14.85,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AS YOUR OWN
+Dialogue: 1,0:00:14.85,0:00:15.28,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MOTHER.
+Dialogue: 1,0:00:15.85,0:00:17.00,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THERE SHE
+Dialogue: 1,0:00:17.00,0:00:17.33,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IS.
+Dialogue: 1,0:00:17.33,0:00:18.47,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE REAL ONE.
+Dialogue: 1,0:00:18.47,0:00:19.70,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN A BEAUTIFUL
+Dialogue: 1,0:00:19.70,0:00:20.27,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DRESS,
+Dialogue: 1,0:00:20.27,0:00:21.34,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN A PALACE.
+Dialogue: 1,0:00:21.81,0:00:23.14,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ENGAGED TO DOCTOR
+Dialogue: 1,0:00:23.14,0:00:23.59,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOOM.
+Dialogue: 1,0:00:24.03,0:00:24.83,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE LOOKS AT
+Dialogue: 1,0:00:24.83,0:00:25.13,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU,
+Dialogue: 1,0:00:25.13,0:00:25.99,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE YOU'RE A
+Dialogue: 1,0:00:25.99,0:00:26.60,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STRANGER.
+Dialogue: 1,0:00:26.60,0:00:27.89,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE DOESN'T REMEMBER
+Dialogue: 1,0:00:27.89,0:00:28.74,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE AVENGERS.
+Dialogue: 1,0:00:28.74,0:00:30.03,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE DOESN'T REMEMBER
+Dialogue: 1,0:00:30.03,0:00:30.76,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HER POWERS.
+Dialogue: 1,0:00:31.14,0:00:32.26,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHE DOESN'T REMEMBER
+Dialogue: 1,0:00:32.26,0:00:32.53,Cap,,0,0,0,,{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU.
+Dialogue: 2,0:00:32.80,0:00:35.40,End,,0,0,0,,{\pos(540,880)\fad(150,0)}FULL STORY\NON MY CHANNEL
+Dialogue: 2,0:00:32.80,0:00:35.40,End2,,0,0,0,,{\pos(540,1130)\fad(250,0)}WHAT IF WANDA WAS YOUR MOM?

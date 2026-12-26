@@ -1,0 +1,125 @@
+{
+ "seconds": 73.657,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 15.381,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, back to work drama. And this one is a lesson for every new manager out there.",
+     "start": 0.4,
+     "end": 5.27
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So there's a veteran worker. Been there forever. Knows everything. And he's a key guy, the kind of person who stays late whenever he's needed.",
+     "start": 5.47,
+     "end": 13.484
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And then a new foreman shows up.",
+     "start": 13.684,
+     "end": 15.381
+    }
+   ]
+  },
+  {
+   "id": "writeup",
+   "start": 15.381,
+   "end": 27.108,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And the new foreman catches him being late. A minute late one week. A few minutes late the next. And he writes him up for it.",
+     "start": 15.781,
+     "end": 22.424
+    },
+    {
+     "who": "NARRATOR",
+     "text": "This is the guy who stays late all the time. And he gets written up, for a few minutes.",
+     "start": 22.623,
+     "end": 27.108
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "start": 27.108,
+   "end": 40.772,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the worker goes, okay. You want me to follow the rules exactly? I'll follow the rules exactly.",
+     "start": 27.508,
+     "end": 33.07
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He shows up on time, and he leaves on time. No more staying late. No more overtime.",
+     "start": 33.27,
+     "end": 38.236
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And without him, production came to a halt.",
+     "start": 38.436,
+     "end": 40.772
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 40.772,
+   "end": 55.14,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And this is what bad managers never understand. The stuff people do out of goodwill isn't in the rule book. So the moment you start playing by the rule book, you lose all of it.",
+     "start": 41.172,
+     "end": 50.924
+    },
+    {
+     "who": "NARRATOR",
+     "text": "He didn't save a few minutes. He lost the guy who kept the whole place running.",
+     "start": 51.124,
+     "end": 55.14
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "start": 55.14,
+   "end": 63.937,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So the worker got the last laugh. And according to one write-up, the foreman got his walking papers. And his replacement was told, leave that man alone.",
+     "start": 55.54,
+     "end": 63.937
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 63.937,
+   "end": 73.657,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? If you're going to count someone's minutes, you'd better count their extra hours too.",
+     "start": 64.337,
+     "end": 69.339
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the foreman, a six. Petty, short sighted, and gone.",
+     "start": 69.539,
+     "end": 73.657
+    }
+   ]
+  }
+ ]
+}

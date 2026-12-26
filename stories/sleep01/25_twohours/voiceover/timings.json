@@ -1,0 +1,137 @@
+{
+ "seconds": 163.62,
+ "shots": [
+  {
+   "id": "setup",
+   "start": 0.0,
+   "end": 29.263,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "Okay, this next one didn't start on Reddit, it went viral online, but I had to include it, because the ending is unreal.",
+     "start": 0.7,
+     "end": 11.29
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So it's the morning of a woman's sister's wedding. Everything's booked, everything's paid for, everyone's getting ready.",
+     "start": 11.79,
+     "end": 20.955
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And about two hours before the ceremony, she finds out that the groom is cheating on her sister.",
+     "start": 21.455,
+     "end": 29.263
+    }
+   ]
+  },
+  {
+   "id": "tell",
+   "start": 29.263,
+   "end": 54.64,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "So she has two hours. And she does the hardest thing you could possibly do. She goes to her sister and says, you can't get married.",
+     "start": 29.963,
+     "end": 40.748
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And her sister, the bride, doesn't want to hear it. According to one write-up, she says too much money's been spent, and they'll work things out after the wedding.",
+     "start": 41.248,
+     "end": 54.64
+    }
+   ]
+  },
+  {
+   "id": "liar",
+   "start": 54.64,
+   "end": 76.216,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then it gets worse. The bride and their mum turn on her. They say she's lying, she's making drama, she's trying to ruin the day.",
+     "start": 55.34,
+     "end": 65.972
+    },
+    {
+     "who": "NARRATOR",
+     "text": "So now she's the villain. She told the truth, two hours before a wedding, and her own family thinks she's the problem.",
+     "start": 66.472,
+     "end": 76.216
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "start": 76.216,
+   "end": 104.778,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And then the groom calls off the wedding. Himself.",
+     "start": 76.916,
+     "end": 80.784
+    },
+    {
+     "who": "NARRATOR",
+     "text": "According to that same write-up, he called it off because he was in love with someone else. So the person who proved she was telling the truth was the cheater.",
+     "start": 81.284,
+     "end": 94.22
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And another write-up says it had been going on for about eight months. Eight months, and he waited until the wedding day.",
+     "start": 94.72,
+     "end": 104.778
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "start": 104.778,
+   "end": 142.2,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "And can you imagine those two hours? You find out something terrible, and the clock's ticking, and you know that whatever you do, someone's going to get hurt.",
+     "start": 105.478,
+     "end": 116.748
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And she picked the hard option. The easy option was to say nothing, smile in the photos, and let her sister find out later. She didn't do that.",
+     "start": 117.248,
+     "end": 129.595
+    },
+    {
+     "who": "NARRATOR",
+     "text": "And honestly, if your sister comes to you two hours before your wedding and says that, she is not doing it for fun. Nobody wants to be that person.",
+     "start": 130.095,
+     "end": 142.2
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "start": 142.2,
+   "end": 163.62,
+   "lines": [
+    {
+     "who": "NARRATOR",
+     "text": "My verdict? She was right, she was brave, and she got called a liar for it. I hope her sister and her mum said sorry. Loudly.",
+     "start": 142.899,
+     "end": 154.258
+    },
+    {
+     "who": "NARRATOR",
+     "text": "Audacity score for the groom, a nine. Eight months, and he let them get all the way to the wedding morning.",
+     "start": 154.758,
+     "end": 163.62
+    }
+   ]
+  }
+ ]
+}
