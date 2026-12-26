@@ -40,7 +40,8 @@ def spell(n):
 
 # the same word as the script, spelled another way by whisper: not a misread
 ALIAS = {"sioux": "sue", "steven": "stephen", "grim": "grimm", "reese": "reece", "susie": "suzie", "mr": "mister",
-         "tachala": "t'challa", "tchalla": "t'challa", "thor's": "thors", "maker's": "maker"}
+         "tachala": "t challa", "tchalla": "t challa", "t'challa": "t challa", "t'challa's": "t challa's",
+         "read": "reed", "susie's": "suzie's", "thor's": "thors", "maker's": "maker"}
 
 def toks(t):
     t = t.lower().replace("-", " ")
